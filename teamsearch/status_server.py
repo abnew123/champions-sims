@@ -218,7 +218,8 @@ def cards():
                                  ('round_synergy_v43.log', 'Synergy check on v43n1: does the sim value a team\'s game plan beyond an ordinary swap?', 'synergy check done'),
                                  ('regsim/regsim.log', 'Regional sims: the five M-C regionals through v43n1 (real pairings, then Monte Carlo)', 'report done'),
                                  ('predictor/predictor.log', 'Matchup predictor: a model fitted to real games (ridge tuning, then the three tests)', 'done'),
-                                 ('predictor/regional_meta.log', 'Stuttgart meta forecast: predictor fits at each cutoff, then the ten-event backtest', 'regional meta finished')):
+                                 ('predictor/regional_meta.log', 'Stuttgart meta forecast: predictor fits at each cutoff, then the ten-event backtest', 'regional meta finished'),
+                                 ('predictor/stuttgart_score.log', 'Stuttgart forecast scoring: waits for the final results on Limitless, fetches the field, scores', 'stuttgart score finished')):
         c = step_card(C(logname), title, done, bool(CD))
         if c and (not pr or pr.get('phase') == 'done' or os.path.getmtime(C(logname)) > (pr.get('at') or 0)): cards.append(c)
     if stt:

@@ -903,7 +903,7 @@ pub(crate) fn slot_options(b: &mut Battle, s: u8, i: usize) -> Vec<PChoice> {
                 out.push(PChoice::Move(k, t as i64 + 1, mega));
             }
             // the partner as the target (planner_issues 17, the user's scope, 2026-10-13): the moves players aim at their partner over
-            // 10% of the time, where they do something to it (Instruct and Beat Up wait for their ports)
+            // 10% of the time, where they do something to it (Instruct and Beat Up behind PARTNER_EXTRA=1, v45)
             if let Some(a) = b.sides[s as usize].active[1 - i] { if !b.p((s, a)).fainted && partner_target(b, s, mid, (s, a)) { out.push(PChoice::Move(k, if i == 0 { -2 } else { -1 }, mega)); } }
         } else if target == "adjacentAlly" {
             if let Some(a) = b.sides[s as usize].active[1 - i] { if !b.p((s, a)).fainted { out.push(PChoice::Move(k, if i == 0 { -2 } else { -1 }, mega)); } }
@@ -922,7 +922,10 @@ pub(crate) fn slot_options(b: &mut Battle, s: u8, i: usize) -> Vec<PChoice> {
 /// moves played at the partner nearly always or whose effect suits it (Decorate, After You, Speed Swap, Heal Pulse, Soak, Skill Swap,
 /// Entrainment, Roar); a stat drop into Contrary (Charm, Fake Tears, Parting Shot: Defiant and Competitive ignore an ally's drop);
 /// Psych Up onto a boosted partner; Simple Beam onto a boosted partner or one held back by its ability; U-turn and Grassy Glide into
-/// Weak Armor or Stamina. PARTNER_TARGETS=0 off, s0 / s1 for one side only (head-to-heads), on otherwise
+/// Weak Armor or Stamina. PARTNER_TARGETS=0 off, s0 / s1 for one side only (head-to-heads), on otherwise. With PARTNER_EXTRA=1 (v45,
+/// the user 2026-11-30, from Eval bar's Stuttgart Masters final: Farigiraf's Beat Up into its own Annihilape for Rage Fist), also Beat
+/// Up onto a partner the hits help (it knows Rage Fist, has Justified or Stamina, or holds Weakness Policy with Dark super effective on
+/// it) and Instruct always; off by default, so the bot's options stay as they were until the user says otherwise
 fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
     static ON: std::sync::OnceLock<[bool; 2]> = std::sync::OnceLock::new();
     let on = *ON.get_or_init(|| match std::env::var("PARTNER_TARGETS").as_deref() { Ok("0") => [false, false], Ok("s0") => [true, false], Ok("s1") => [false, true], _ => [true, true] });
@@ -934,9 +937,16 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
         "psychup" => boosted,
         "simplebeam" => boosted || ["truant", "slowstart", "defeatist", "klutz"].contains(&ab),
         "uturn" | "grassyglide" => ab == "weakarmor" || ab == "stamina",
+        "beatup" if partner_extra() => {
+            let dark_se = p.types.iter().chain(std::iter::once(&p.added_type)).filter(|t| !t.is_empty()).map(|t| b.dex.effectiveness("Dark", t)).sum::<i64>() > 0;
+            ab == "justified" || ab == "stamina" || p.move_slots.iter().any(|x| x.id == "ragefist") || (p.item == "weaknesspolicy" && dark_se)
+        }
+        "instruct" if partner_extra() => true,
         _ => false,
     }
 }
+/// PARTNER_EXTRA=1: Beat Up and Instruct also aimed at the partner (partner_target); unset or anything else, not
+fn partner_extra() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_EXTRA").as_deref() == Ok("1")) }
 /// EG_MEGA_ALWAYS=1 (or both): both sides keep the old rule; =0 / =1 as a side number: only that side does (head-to-head tests)
 fn mega_always() -> [bool; 2] { static F: std::sync::OnceLock<[bool; 2]> = std::sync::OnceLock::new(); *F.get_or_init(|| match std::env::var("EG_MEGA_ALWAYS").as_deref() { Ok("s0") => [true, false], Ok("s1") => [false, true], Ok(_) => [true, true], Err(_) => [false, false] }) }
 /// DP2 (champ-battle-v8): the small option set for the second turn of the two-turn Protect check: the Pokemon's Protect (if it has one)

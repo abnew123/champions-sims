@@ -1490,6 +1490,16 @@ registrations since its second version) and checks reachability of real logs in 
   BATTLE_EVAL=0 and 8 with BATTLE_EVAL=1 at budget 3000, and v44 matches v43's Nov 7 run. Test scripts: pssim/results/md_audit/v44_check
   (git-ignored: gen_v44_cases.js, coverage_v44.py, regress_mc, regress_rain/run.sh). `bin/champ-battle-v44.sha256`,
   `src_battle_v44.tar.gz`. Not on the bot.
+- **champ-battle-v45 (2026-11-30, 12:20 pm) = v44 + Beat Up and Instruct aimed at the partner, behind `PARTNER_EXTRA=1` (the user's
+  go-ahead, "behind a flag").** Eval bar found the Stuttgart Masters final's G1 T2 play (Farigiraf's Beat Up into its own Annihilape to
+  power up Rage Fist) could not be scored: plan.rs `partner_target` (planner_issues 17) had left Beat Up and Instruct out until their
+  ports, and both have since been ported (handlers/moves.rs, batch9.rs). With the flag: Beat Up onto a partner that knows Rage Fist, has
+  Justified or Stamina, or holds Weakness Policy with Dark super effective on it; Instruct always. Unset (the default), the planner's
+  options are as v44's. **Checked**: flag off, the rain confirmation starts (v43's s40 / s8, 40 with BATTLE_EVAL=0 and 8 with
+  BATTLE_EVAL=1 at budget 3000) play identically to v44; flag on, a Farigiraf (Beat Up) + Annihilape (Rage Fist) lead gets 6 more
+  joint options on turn 1 (42 vs 36, the opponent's unchanged) in six test games (v45_check/beatup_jobs.json; the planner did not pick it
+  there). Test scripts: pssim/results/md_audit/v45_check (git-ignored). `bin/champ-battle-v45.sha256`, `src_battle_v45.tar.gz`. Not on
+  the bot (it runs champ-bot-2026-11-05); the Eval bar opts in with CHAMP_BIN=champ-battle-v45 and PARTNER_EXTRA=1.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

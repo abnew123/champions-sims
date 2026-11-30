@@ -28,6 +28,10 @@ ladder alone, 2.5 for the last event carried over, 3.0 for online sheets; archet
 all ten: ladder 0.5, last event 0.2, online top cuts 0.2, last events' Day 2 0.1. Day 2: mix 3.7 points, against 3.9 for 'Day 2
 looks like Day 1' and 3.05 for knowing the real Day 1 (Day 2 is ~150 teams at most, so much of its error is sampling noise); the
 Day 2 slope is 1.7 ± 0.15 per unit of z.
+Stuttgart, scored Nov 30 (regional_meta_score.txt; sheets counted from pokemon-zone's standings while Limitless had none): Day 1
+Pokemon error 2.1 (as the backtest; Sao Paulo alone would have scored 1.7, the ladder alone 3.2), archetypes 8 misplaced; Day 2
+'mix' 2.6 (the real Day 1 as Day 2: 2.6). Biggest misses: Rillaboom 38% said, 47% real (Day 2: 54 teams said, 76 real),
+Raichu-Mega-Y 17 / 25, Salamence-Mega 14 / 19; Tailwind under, Sun over.
 Archetypes as pssim/pro_replays.arch (Perish, Rain + Sun, Sun, Rain, Sand, Snow, Indeedee TR, Trick Room, Tailwind, Balance).
   teamsearch/bin/teamsearch-py predictor/regional_meta.py fit    the predictor at each cutoff -> predictor/cache_rm/<date>.pkl
   teamsearch/bin/teamsearch-py predictor/regional_meta.py        backtest + Stuttgart -> predictor/regional_meta.json, .txt (log: predictor/regional_meta.log)
@@ -370,15 +374,34 @@ def main():
     report(J)
     M.say(f"regional meta finished ({int((time.time() - t0) / 60)} min)")
 
+def real_counts(path):
+    """real Day 1 and Day 2 shares from team counts (stuttgart_counts.json: 'species' or 'species|Mega Stone' = all,day2), checked against
+    six per team"""
+    C = json.load(open(path)); f1, f2 = collections.Counter(), collections.Counter()
+    for part in C['f'].split(';'):
+        k, v = part.rsplit('=', 1); a, b = map(int, v.split(',')); sp, _, item = k.partition('|')
+        fm = L.battle_forme(L.species_name(sp), item); f1[fm] += a; f2[fm] += b
+    n1, n2 = C['n1'], C['n2']
+    assert sum(f1.values()) == 6 * n1 and sum(f2.values()) == 6 * n2, (sum(f1.values()), sum(f2.values()))
+    assert sum(a for a, _ in C['a'].values()) == n1 and sum(b for _, b in C['a'].values()) == n2
+    return (({k: v / n1 for k, v in f1.items()}, {k: a / n1 for k, (a, _) in C['a'].items()}),
+            ({k: v / n2 for k, v in f2.items() if v}, {k: b / n2 for k, (_, b) in C['a'].items() if b}), C)
+
 def score(dry=None, out=OUT.replace('.json', '_score')):
     """the stored Stuttgart forecast (regional_meta.json) against the real field (regionals/stuttgart_*.json, wait_stuttgart.py);
     dry: score against that earlier event's field instead (a test of this code only)"""
     M.LOG = os.path.join(M.HERE, 'stuttgart_score.log')
     J = json.load(open(OUT)); T = J['target']; m2 = J['bands']['day2_method']
     if dry: e = load_events()[dry]
-    else: e = load_events((('stuttgart_pairings.json', ('stuttgart_sets.json',)),), [TARGET])[T['event']]
-    sh = e['sheets']; d2 = [s for s in sh if s.day2]; n1, n2 = len(sh), len(d2)
-    (r1f, r1a), (r2f, r2a) = shares([(s, 1) for s in sh]), shares([(s, 1) for s in d2])
+    else: e = load_events((('stuttgart_pairings.json', ('stuttgart_sets.json',)),), [TARGET]).get(T['event'])
+    if e and e['sheets']:
+        sh = e['sheets']; d2 = [s for s in sh if s.day2]; n1, n2 = len(sh), len(d2)
+        (r1f, r1a), (r2f, r2a) = shares([(s, 1) for s in sh]), shares([(s, 1) for s in d2])
+        src = f"{e['structure'][0]} Day 1 rounds, {e['structure'][1]} Day 2 rounds, top {e['structure'][2]}"
+    else:                                   # no sheets on Limitless yet: the counts made in the browser from pokemon-zone's standings
+        (r1f, r1a), (r2f, r2a), C = real_counts(os.path.join(REG, 'stuttgart_counts.json')); n1, n2 = C['n1'], C['n2']
+        e = dict(players=C['players'], day2=C['n2'], structure=None)
+        src = "sheets counted from pokemon-zone's standings (Limitless had no team lists yet); Day 2 = 9+ games in the record"
     f1, a1 = T['day1']['formes'], T['day1']['arch']; f2, a2 = T['day2'][m2]['formes'], T['day2'][m2]['arch']
     n2_said = ATTEND * D2_FRAC
     def cover(day, kind, pred, real, n):
@@ -396,8 +419,7 @@ def score(dry=None, out=OUT.replace('.json', '_score')):
     bt1, bt2 = J['day1']['methods']['blend (LOO)'], J['day2'][m2]; pe = [v['mae'] for v in J['day1']['per_event'].values()]
     pt = lambda x: f"{100 * x:.1f}"
     L_ = [f"{R['event']} meta forecast, scored (forecast made blind from data before {T['cutoff']}, commit cec3ed9; this file only adds the real field)",
-          f"Field: {e['players']} players (forecast assumed {ATTEND}), {n1} full sheets; Day 2: {e['day2']} players, {n2} sheets (forecast assumed about {n2_said:.0f});"
-          f" {e['structure'][0]} Day 1 rounds, {e['structure'][1]} Day 2 rounds, top {e['structure'][2]}", '',
+          f"Field: {e['players']} players (forecast assumed {ATTEND}), {n1} full sheets; Day 2: {e['day2']} players, {n2} sheets (forecast assumed about {n2_said:.0f}); {src}", '',
           f"Day 1 Pokemon error (mean abs over Pokemon at 2%+, points): forecast {pt(R['day1']['forecast']['mae'])}"
           f" (backtest {pt(bt1['mae'])}, events {pt(min(pe))}-{pt(max(pe))}); each source alone: " +
           ', '.join(f"{k} {pt(v['mae'])}" for k, v in sorted(R['day1']['sources'].items(), key=lambda kv: kv[1]['mae'])),

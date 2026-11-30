@@ -32,6 +32,11 @@ Stuttgart, scored Nov 30 (regional_meta_score.txt; sheets counted from pokemon-z
 Pokemon error 2.1 (as the backtest; Sao Paulo alone would have scored 1.7, the ladder alone 3.2), archetypes 8 misplaced; Day 2
 'mix' 2.6 (the real Day 1 as Day 2: 2.6). Biggest misses: Rillaboom 38% said, 47% real (Day 2: 54 teams said, 76 real),
 Raichu-Mega-Y 17 / 25, Salamence-Mega 14 / 19; Tailwind under, Sun over.
+Why the ladder missed at Stuttgart (ladder_check.py, Nov 30): its 14 days held only 6 days of replays (none saved Nov 14-23) and 43%
+of them Bo1 (collect.py, from Nov 27, saves both ladders; the replays before were nearly all Bo3). The Bo1 ladder alone is 5.2-5.4
+points off at every event where it has 20+ players, the Bo3 ladder alone 1.9 at Stuttgart; leaving out bots changes nothing (they
+are 1-2% of ladder sheets before Nov 23), and rated 1300+ / 1500+ is worse. load_ladder keeps Bo3 games only since; the Stuttgart
+forecast above (regional_meta.json) was made with both, and with Bo3 only its blend would have scored 1.7.
 Archetypes as pssim/pro_replays.arch (Perish, Rain + Sun, Sun, Rain, Sand, Snow, Indeedee TR, Trick Room, Tailwind, Balance).
   teamsearch/bin/teamsearch-py predictor/regional_meta.py fit    the predictor at each cutoff -> predictor/cache_rm/<date>.pkl
   teamsearch/bin/teamsearch-py predictor/regional_meta.py        backtest + Stuttgart -> predictor/regional_meta.json, .txt (log: predictor/regional_meta.log)
@@ -124,7 +129,7 @@ def load_online():
 def load_ladder(rows, meta):
     out = []
     for g, (A, B, *_) in zip(meta, rows):
-        if g['reg'] != 'M-C' or g['src'] != 'ladder': continue
+        if g['reg'] != 'M-C' or g['src'] != 'ladder' or not g['fmt'].endswith('bo3'): continue      # Bo3 only: ladder_check.py
         out.append(Sheet(g['p1'], g['six1'], g['sets1'], g['t'], team=A)); out.append(Sheet(g['p2'], g['six2'], g['sets2'], g['t'], team=B))
     return out
 

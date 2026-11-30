@@ -1,0 +1,512 @@
+{
+ "alone": {
+  "all": {
+   "Baltimore": 0.017653598791766575,
+   "Brisbane": 0.02178431746086183,
+   "Frankfurt": 0.01550055539247685,
+   "Recife": 0.023515876016482307,
+   "Louisville": 0.016159629704388473,
+   "Nice": 0.023235874313394314,
+   "Puebla": 0.026365773785962016,
+   "Gda\u0144sk": 0.0201037769817517,
+   "Buenos Aires": 0.03547229211004612,
+   "S\u00e3o Paulo": 0.02192281217616835,
+   "Stuttgart": 0.03164107714755588
+  },
+  "Bo3": {
+   "Baltimore": 0.017653598791766575,
+   "Brisbane": 0.02178431746086183,
+   "Frankfurt": 0.01550055539247685,
+   "Recife": 0.023515876016482307,
+   "Louisville": 0.015529288419365263,
+   "Nice": 0.02206075189205959,
+   "Puebla": 0.026365773785962016,
+   "Gda\u0144sk": 0.0201037769817517,
+   "Buenos Aires": 0.03547229211004612,
+   "S\u00e3o Paulo": 0.02192281217616835,
+   "Stuttgart": 0.019254682082485212
+  },
+  "no bots": {
+   "Baltimore": 0.017654190277441695,
+   "Brisbane": 0.021764980410895623,
+   "Frankfurt": 0.015476154404743966,
+   "Recife": 0.023492281484671213,
+   "Louisville": 0.016177474891740994,
+   "Nice": 0.02326927864161606,
+   "Puebla": 0.026406610709789197,
+   "Gda\u0144sk": 0.02009682600218781,
+   "Buenos Aires": 0.035515833968322905,
+   "S\u00e3o Paulo": 0.02163810782290149,
+   "Stuttgart": 0.03157524227274378
+  },
+  "human vs human": {
+   "Baltimore": 0.017667456016244743,
+   "Brisbane": 0.02167533585077594,
+   "Frankfurt": 0.015413893011976931,
+   "Recife": 0.023432765759596234,
+   "Louisville": 0.016194886482396097,
+   "Nice": 0.023238004065554405,
+   "Puebla": 0.026462092655727815,
+   "Gda\u0144sk": 0.020025303781552272,
+   "Buenos Aires": 0.035445091935323234,
+   "S\u00e3o Paulo": 0.021642596162430177,
+   "Stuttgart": 0.031555242996819305
+  },
+  "rated 1300+": {
+   "Baltimore": 0.029954500829974896,
+   "Brisbane": 0.026794208427620998,
+   "Frankfurt": 0.01699084354161224,
+   "Recife": 0.023137756632254515,
+   "Louisville": 0.01915459352989574,
+   "Nice": 0.018131428864231497,
+   "Puebla": 0.026818165404463277,
+   "Gda\u0144sk": 0.014243616072493429,
+   "Buenos Aires": 0.03058694191583596,
+   "S\u00e3o Paulo": 0.027802133968415906,
+   "Stuttgart": 0.04096118091456778
+  },
+  "Bo3, no bots": {
+   "Baltimore": 0.017654190277441695,
+   "Brisbane": 0.021764980410895623,
+   "Frankfurt": 0.015476154404743966,
+   "Recife": 0.023492281484671213,
+   "Louisville": 0.015591116017859319,
+   "Nice": 0.022088352793890542,
+   "Puebla": 0.026406610709789197,
+   "Gda\u0144sk": 0.02009682600218781,
+   "Buenos Aires": 0.035515833968322905,
+   "S\u00e3o Paulo": 0.02163810782290149,
+   "Stuttgart": 0.019103161112705967
+  },
+  "rated 1500+": {
+   "Recife": 0.060188657939523,
+   "Louisville": 0.03782964228551348,
+   "Nice": 0.037374950039552476,
+   "Puebla": 0.046192631320224775,
+   "Gda\u0144sk": 0.03890893940320824,
+   "Buenos Aires": 0.04576661377774997,
+   "S\u00e3o Paulo": 0.04136019155889132,
+   "Stuttgart": 0.0619733285035713
+  },
+  "Bo1": {
+   "Louisville": 0.05155022156657321,
+   "Nice": 0.054324032984903584,
+   "Stuttgart": 0.052704408200112005
+  }
+ },
+ "window": {
+  "Baltimore": {
+   "sheets": 828,
+   "days": 9,
+   "first": "09-09",
+   "last": "09-17",
+   "bo1": 0.0,
+   "bots": 0.014492753623188406,
+   "rated": 0.9927536231884058
+  },
+  "Brisbane": {
+   "sheets": 2506,
+   "days": 15,
+   "first": "09-11",
+   "last": "09-25",
+   "bo1": 0.0,
+   "bots": 0.008778930566640064,
+   "rated": 0.9932162809257782
+  },
+  "Frankfurt": {
+   "sheets": 2506,
+   "days": 15,
+   "first": "09-11",
+   "last": "09-25",
+   "bo1": 0.0,
+   "bots": 0.008778930566640064,
+   "rated": 0.9932162809257782
+  },
+  "Recife": {
+   "sheets": 2888,
+   "days": 15,
+   "first": "09-18",
+   "last": "10-02",
+   "bo1": 0.0,
+   "bots": 0.006232686980609419,
+   "rated": 0.9930747922437673
+  },
+  "Louisville": {
+   "sheets": 21844,
+   "days": 15,
+   "first": "09-24",
+   "last": "10-08",
+   "bo1": 0.03671488738326314,
+   "bots": 0.009567844717084783,
+   "rated": 0.4193828969053287
+  },
+  "Nice": {
+   "sheets": 52054,
+   "days": 15,
+   "first": "10-02",
+   "last": "10-16",
+   "bo1": 0.015407077265916164,
+   "bots": 0.018365543474084603,
+   "rated": 0.3683098320974373
+  },
+  "Puebla": {
+   "sheets": 52278,
+   "days": 15,
+   "first": "10-09",
+   "last": "10-23",
+   "bo1": 0.0,
+   "bots": 0.018554650139638088,
+   "rated": 0.36824285550327096
+  },
+  "Gda\u0144sk": {
+   "sheets": 44602,
+   "days": 15,
+   "first": "10-16",
+   "last": "10-30",
+   "bo1": 0.0,
+   "bots": 0.010694587686650823,
+   "rated": 0.3655217254831622
+  },
+  "Buenos Aires": {
+   "sheets": 36900,
+   "days": 15,
+   "first": "10-30",
+   "last": "11-13",
+   "bo1": 0.0,
+   "bots": 0.018672086720867207,
+   "rated": 0.36140921409214094
+  },
+  "S\u00e3o Paulo": {
+   "sheets": 26822,
+   "days": 10,
+   "first": "11-05",
+   "last": "11-14",
+   "bo1": 0.0,
+   "bots": 0.012527030049958988,
+   "rated": 0.36048765938408767
+  },
+  "Stuttgart": {
+   "sheets": 17982,
+   "days": 6,
+   "first": "11-13",
+   "last": "11-27",
+   "bo1": 0.4303192080969859,
+   "bots": 0.08597486375264153,
+   "rated": 0.601879657435213
+  }
+ },
+ "blend": {
+  "all": {
+   "mean": 0.020805318413480243,
+   "per_event": {
+    "Baltimore": 0.01765359879176658,
+    "Brisbane": 0.01941363222021047,
+    "Frankfurt": 0.0158830202510349,
+    "Recife": 0.025927333221236814,
+    "Louisville": 0.01974425566070505,
+    "Nice": 0.018075303134843866,
+    "Puebla": 0.023482701213590838,
+    "Gda\u0144sk": 0.019526407261507433,
+    "Buenos Aires": 0.03299903122247089,
+    "S\u00e3o Paulo": 0.015597926881914909,
+    "Stuttgart": 0.020555292689000935
+   },
+   "ladder_weight": {
+    "Baltimore": 0.3,
+    "Brisbane": 0.4,
+    "Frankfurt": 0.3,
+    "Recife": 0.3,
+    "Louisville": 0.3,
+    "Nice": 0.4,
+    "Puebla": 0.3,
+    "Gda\u0144sk": 0.3,
+    "Buenos Aires": 0.4,
+    "S\u00e3o Paulo": 0.3,
+    "Stuttgart": 0.5
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.3,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.0,
+    "online_cut": 0.3,
+    "online_reg": 0.0,
+    "ladder": 0.3
+   }
+  },
+  "Bo3": {
+   "mean": 0.020582677635768234,
+   "per_event": {
+    "Baltimore": 0.01765359879176658,
+    "Brisbane": 0.021015968960121038,
+    "Frankfurt": 0.015925812488081854,
+    "Recife": 0.025152512647214947,
+    "Louisville": 0.019755278421255046,
+    "Nice": 0.01807208452511318,
+    "Puebla": 0.023610752649552844,
+    "Gda\u0144sk": 0.01895347714845224,
+    "Buenos Aires": 0.0332267808861329,
+    "S\u00e3o Paulo": 0.01640909037523979,
+    "Stuttgart": 0.016634097100520124
+   },
+   "ladder_weight": {
+    "Baltimore": 0.5,
+    "Brisbane": 0.5,
+    "Frankfurt": 0.4,
+    "Recife": 0.4,
+    "Louisville": 0.3,
+    "Nice": 0.5,
+    "Puebla": 0.4,
+    "Gda\u0144sk": 0.5,
+    "Buenos Aires": 0.5,
+    "S\u00e3o Paulo": 0.6,
+    "Stuttgart": 0.5
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.2,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.0,
+    "online_cut": 0.2,
+    "online_reg": 0.0,
+    "ladder": 0.5
+   }
+  },
+  "Bo1": {
+   "mean": 0.11089612013613502,
+   "per_event": {
+    "Baltimore": 1.0,
+    "Brisbane": 0.01915646140103491,
+    "Frankfurt": 0.01750865448929813,
+    "Recife": 0.02826748441587747,
+    "Louisville": 0.02484066720588779,
+    "Nice": 0.018632634921550713,
+    "Puebla": 0.026554858409791243,
+    "Gda\u0144sk": 0.019786625174315915,
+    "Buenos Aires": 0.03035246049563369,
+    "S\u00e3o Paulo": 0.01786147925423655,
+    "Stuttgart": 0.016895995729858643
+   },
+   "ladder_weight": {
+    "Baltimore": 0.0,
+    "Brisbane": 0.0,
+    "Frankfurt": 0.0,
+    "Recife": 0.1,
+    "Louisville": 0.0,
+    "Nice": 0.1,
+    "Puebla": 0.0,
+    "Gda\u0144sk": 0.1,
+    "Buenos Aires": 0.1,
+    "S\u00e3o Paulo": 0.0,
+    "Stuttgart": 0.0
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.4,
+    "events_reg": 0.0,
+    "events_d2": 0.2,
+    "online": 0.1,
+    "online_cut": 0.3,
+    "online_reg": 0.0,
+    "ladder": 0.0
+   }
+  },
+  "no bots": {
+   "mean": 0.020802580045576672,
+   "per_event": {
+    "Baltimore": 0.017654190277441695,
+    "Brisbane": 0.019412327908050468,
+    "Frankfurt": 0.015876706779538906,
+    "Recife": 0.025923137862843698,
+    "Louisville": 0.019762323971251713,
+    "Nice": 0.018084308682805673,
+    "Puebla": 0.02348916695886268,
+    "Gda\u0144sk": 0.01951352749942053,
+    "Buenos Aires": 0.033002851167700735,
+    "S\u00e3o Paulo": 0.01561050286860928,
+    "Stuttgart": 0.020499336524818043
+   },
+   "ladder_weight": {
+    "Baltimore": 0.3,
+    "Brisbane": 0.4,
+    "Frankfurt": 0.3,
+    "Recife": 0.3,
+    "Louisville": 0.3,
+    "Nice": 0.4,
+    "Puebla": 0.3,
+    "Gda\u0144sk": 0.3,
+    "Buenos Aires": 0.4,
+    "S\u00e3o Paulo": 0.3,
+    "Stuttgart": 0.5
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.3,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.0,
+    "online_cut": 0.3,
+    "online_reg": 0.0,
+    "ladder": 0.3
+   }
+  },
+  "human vs human": {
+   "mean": 0.020804075308048783,
+   "per_event": {
+    "Baltimore": 0.01766745601624474,
+    "Brisbane": 0.01940018589792946,
+    "Frankfurt": 0.01588041427032304,
+    "Recife": 0.025915249429394535,
+    "Louisville": 0.019738100623414998,
+    "Nice": 0.01805886576660411,
+    "Puebla": 0.023906000915881142,
+    "Gda\u0144sk": 0.019497792136821603,
+    "Buenos Aires": 0.032960768626176855,
+    "S\u00e3o Paulo": 0.01559773801955657,
+    "Stuttgart": 0.020222256686189582
+   },
+   "ladder_weight": {
+    "Baltimore": 0.3,
+    "Brisbane": 0.4,
+    "Frankfurt": 0.3,
+    "Recife": 0.3,
+    "Louisville": 0.3,
+    "Nice": 0.4,
+    "Puebla": 0.4,
+    "Gda\u0144sk": 0.3,
+    "Buenos Aires": 0.4,
+    "S\u00e3o Paulo": 0.3,
+    "Stuttgart": 0.5
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.3,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.0,
+    "online_cut": 0.3,
+    "online_reg": 0.0,
+    "ladder": 0.3
+   }
+  },
+  "rated 1300+": {
+   "mean": 0.021890259545293715,
+   "per_event": {
+    "Baltimore": 0.0299545008299749,
+    "Brisbane": 0.019428498875258066,
+    "Frankfurt": 0.015505101441045584,
+    "Recife": 0.025885996652904756,
+    "Louisville": 0.019838005794094914,
+    "Nice": 0.015632781131341825,
+    "Puebla": 0.02468790980620418,
+    "Gda\u0144sk": 0.017862785274957608,
+    "Buenos Aires": 0.028379311070995845,
+    "S\u00e3o Paulo": 0.018062716936859277,
+    "Stuttgart": 0.025555247184593916
+   },
+   "ladder_weight": {
+    "Baltimore": 0.3,
+    "Brisbane": 0.3,
+    "Frankfurt": 0.3,
+    "Recife": 0.3,
+    "Louisville": 0.3,
+    "Nice": 0.3,
+    "Puebla": 0.3,
+    "Gda\u0144sk": 0.3,
+    "Buenos Aires": 0.3,
+    "S\u00e3o Paulo": 0.3,
+    "Stuttgart": 0.5
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.3,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.1,
+    "online_cut": 0.2,
+    "online_reg": 0.0,
+    "ladder": 0.3
+   }
+  },
+  "rated 1500+": {
+   "mean": 0.1108034268308597,
+   "per_event": {
+    "Baltimore": 1.0,
+    "Brisbane": 0.01923137876223102,
+    "Frankfurt": 0.017782045773630416,
+    "Recife": 0.02966920593840088,
+    "Louisville": 0.02373146355052637,
+    "Nice": 0.01711703506370144,
+    "Puebla": 0.025788703352630494,
+    "Gda\u0144sk": 0.019740746452665377,
+    "Buenos Aires": 0.029573746850645056,
+    "S\u00e3o Paulo": 0.01882321382642652,
+    "Stuttgart": 0.01738015556859914
+   },
+   "ladder_weight": {
+    "Baltimore": 0.1,
+    "Brisbane": 0.1,
+    "Frankfurt": 0.1,
+    "Recife": 0.1,
+    "Louisville": 0.1,
+    "Nice": 0.1,
+    "Puebla": 0.1,
+    "Gda\u0144sk": 0.1,
+    "Buenos Aires": 0.1,
+    "S\u00e3o Paulo": 0.1,
+    "Stuttgart": 0.1
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.4,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.1,
+    "online_cut": 0.3,
+    "online_reg": 0.0,
+    "ladder": 0.1
+   }
+  },
+  "Bo3, no bots": {
+   "mean": 0.020454840879323553,
+   "per_event": {
+    "Baltimore": 0.017654190277441695,
+    "Brisbane": 0.02101433856992103,
+    "Frankfurt": 0.015919427883082763,
+    "Recife": 0.02514691883602413,
+    "Louisville": 0.019770681053930723,
+    "Nice": 0.018080448763770934,
+    "Puebla": 0.023443263184953912,
+    "Gda\u0144sk": 0.018928963009708442,
+    "Buenos Aires": 0.033236546050370415,
+    "S\u00e3o Paulo": 0.015261526199179845,
+    "Stuttgart": 0.016546945844175206
+   },
+   "ladder_weight": {
+    "Baltimore": 0.5,
+    "Brisbane": 0.5,
+    "Frankfurt": 0.4,
+    "Recife": 0.4,
+    "Louisville": 0.3,
+    "Nice": 0.5,
+    "Puebla": 0.5,
+    "Gda\u0144sk": 0.5,
+    "Buenos Aires": 0.5,
+    "S\u00e3o Paulo": 0.5,
+    "Stuttgart": 0.5
+   },
+   "weights_all": {
+    "events": 0.0,
+    "events_last": 0.2,
+    "events_reg": 0.0,
+    "events_d2": 0.1,
+    "online": 0.0,
+    "online_cut": 0.2,
+    "online_reg": 0.0,
+    "ladder": 0.5
+   }
+  }
+ }
+}

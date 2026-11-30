@@ -219,7 +219,8 @@ def cards():
                                  ('regsim/regsim.log', 'Regional sims: the five M-C regionals through v43n1 (real pairings, then Monte Carlo)', 'report done'),
                                  ('predictor/predictor.log', 'Matchup predictor: a model fitted to real games (ridge tuning, then the three tests)', 'done'),
                                  ('predictor/regional_meta.log', 'Stuttgart meta forecast: predictor fits at each cutoff, then the ten-event backtest', 'regional meta finished'),
-                                 ('predictor/stuttgart_score.log', 'Stuttgart forecast scoring: waits for the final results on Limitless, fetches the field, scores', 'stuttgart score finished')):
+                                 ('predictor/stuttgart_score.log', 'Stuttgart forecast scoring: waits for the final results on Limitless, fetches the field, scores', 'stuttgart score finished'),
+                                 ('predictor/ladder_bots.log', 'Ladder bots: label bot accounts in the M-C ladder replays, then rescore the ladder source without them', 'ladder check finished')):
         c = step_card(C(logname), title, done, bool(CD))
         if c and (not pr or pr.get('phase') == 'done' or os.path.getmtime(C(logname)) > (pr.get('at') or 0)): cards.append(c)
     if stt:

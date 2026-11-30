@@ -638,6 +638,11 @@ and keep the outcome that matches the HP boxes: abilities like Stamina, item use
   Stuttgart 2027 final's G1 turn 1) ended the decision screen, and its return made a new, empty turn: turn 1's moves were read as turn 2.
   A line of 17-39 letters within 0.8 of the phrase now counts as the decision screen. On the 170 saved games: 2 change, each losing an
   empty turn (the other, Gdansk Day 2's M2 G2, also loses an Electric Terrain end that came a turn early).
+- Team-sheet moves whose line starts a little left of the Pokemon's name were dropped (the Stuttgart 2027 final: "* Rage Fist", the
+  type icon read as text, and "Drain Punch"; Annihilape kept only Bulk Up and Protect, so the engine gave it no attack). A line up to 0.02
+  left of the column now counts when, with an icon read as text cut off, it is a move's exact name: the fragments there ("etect",
+  "s Shield", "ter Punch") would fuzzy-match a wrong move. On the 170 saved games: 18 sets of 2-3 moves gain 22 moves, none loses one,
+  and no battle line changes.
 - Two messages alike but about different Pokemon, back to back with no blank frame ("The opposing Staraptor's perish count fell to 3!",
   then Sinistcha's), were read as one (the run splits only below 0.85 similarity): Reader.other_mon now splits them when both name a
   Pokemon, not the same one, and the names as read differ more than a misread (similarity under 0.8). On the four days it adds 11 lines and

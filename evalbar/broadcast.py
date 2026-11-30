@@ -103,6 +103,11 @@ def sheet_species(t):
     if not base: return None
     form = base + '-' + reg if reg else base + '-F' if g == 'FEMALE' else base + '-' + shape if shape else None
     return E['species'][toid(form)].get('name', form) if form and toid(form) in E['species'] else base
+def left_move(t):
+    """a sheet line that starts a little left of the move column (Stuttgart 2027 final: "* Rage Fist", the type icon read as text, and
+    "Drain Punch" were lost): only an exact move name once an icon read as text is cut off, since the cut-off fragments there ("etect",
+    "s Shield") would match a wrong move"""
+    return NAMES['moves'].get(re.sub(r'^([^A-Za-z]+|[A-Za-z][^A-Za-z]+)', '', t.strip()).strip(' .,!*~•').upper())
 def sheet(lines):
     """one team-sheet screen -> [set, ...]: each panel starts with the species name in capitals"""
     L = [(t.strip(), x, y) for t, x, y, w, h in lines]
@@ -114,7 +119,8 @@ def sheet(lines):
         near = [(t, x, y) for t, x, y in L if -0.02 < x - x0 < 0.2 and 0.02 < y - y0 < 0.26]
         ability = next((fuzzy(t, 'abilities') for t, x, y in sorted(near, key=lambda r: r[2]) if abs(x - x0) < 0.02 and y - y0 < 0.08 and fuzzy(t, 'abilities')), '')
         nature = next((n.title() for t, x, y in near for n in NATURES if t.upper().startswith(n)), '')   # "JollyAspeed": text run together
-        moves = [fuzzy(t, 'moves') for t, x, y in sorted(near, key=lambda r: r[2]) if 0 <= x - x0 < 0.03 and y - y0 > 0.07 and fuzzy(t, 'moves')]
+        moves = [m for t, x, y in sorted(near, key=lambda r: r[2]) if y - y0 > 0.07
+                 for m in [fuzzy(t, 'moves') if 0 <= x - x0 < 0.03 else left_move(t) if -0.02 < x - x0 < 0 else None] if m]
         item = next((fuzzy(t, 'items') for t, x, y in near if x - x0 > 0.1 and y - y0 > 0.15 and fuzzy(t, 'items')), '')
         if sp == 'Indeedee' and ('Follow Me' in moves or 'Trick Room' in moves): sp = 'Indeedee-F'   # the sheet shows only the name
         if item and E['items'].get(toid(item), {}).get('megaStone'):            # the species that holds this stone (Floette -> Floette-Eternal)

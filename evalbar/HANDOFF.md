@@ -627,6 +627,13 @@ and keep the outcome that matches the HP boxes: abilities like Stamina, item use
   waking counts as nearly lost while it sits on the bench. One-turn payoff tables (the luck pass, decision costs) then mark switching
   it out as a blunder: the final's G1 turn 5 read 34 points, 4 with Politoed read as awake at depth 4x. The bar's depth-4x read is
   barely touched (73% and 71% on turns 5-6); a sleep input with the turns left would need a net retrain.
+- A forfeit with no "<name> lost!" after it (the Stuttgart 2027 final's G2, the user, 2026-11-30: the broadcast cut from "The battle
+  has ended due to a forfeit." to the trophy screen): the game stayed open and the match highlights that follow ("REPLAY" in the corner)
+  were read as more moves. When it is shown, "lost!" comes 2-4 frames after the forfeit on every saved stream; now a forfeit with no
+  result 20 frames (10 s) after it ends the game, the side with fewer Pokemon left losing (as close() already did). On the 168 saved games
+  plus the two finals, old reader against new: 28 games change, all at a forfeit; 3 gain a winner (none flips); the highlight lines after
+  the forfeit go (one game had gained a false turn 3 from them), and the next game's lead abilities (Intimidate, Defiant, terrain) are now
+  read, since the previous game had ended before its leads came in.
 - Two messages alike but about different Pokemon, back to back with no blank frame ("The opposing Staraptor's perish count fell to 3!",
   then Sinistcha's), were read as one (the run splits only below 0.85 similarity): Reader.other_mon now splits them when both name a
   Pokemon, not the same one, and the names as read differ more than a misread (similarity under 0.8). On the four days it adds 11 lines and

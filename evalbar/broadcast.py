@@ -178,7 +178,7 @@ class Reader:
     def new_game(s):
         s.out = []; s.games.append(s.out); s.meta.append({}); s.started = False; s.turn = 0; s.in_decision = False; s.ended = False
         s.active = {}; s.hp = {}; s.last_text = None; s.slot_free = {'p1': [], 'p2': []}; s.megas = {'p1': False, 'p2': False}
-        s.fainted = {'p1': set(), 'p2': set()}; s.open = None; s.cur = {}; s.changed = {}; s.foreign = 0; s.timed = {}; s.sent = []; s.forfeit = False; s.closed = False; s.poked = {'p1': set(), 'p2': set()}; s.lead_seen = False; s.pending = []; s.pairs = {'p1': -999, 'p2': -999}; s.game_names = collections.Counter(); s.sides_checked = False; s.settle = []; s.off = 0
+        s.fainted = {'p1': set(), 'p2': set()}; s.open = None; s.cur = {}; s.changed = {}; s.foreign = 0; s.timed = {}; s.sent = []; s.forfeit = False; s.forfeit_at = 0; s.closed = False; s.poked = {'p1': set(), 'p2': set()}; s.lead_seen = False; s.pending = []; s.pairs = {'p1': -999, 'p2': -999}; s.game_names = collections.Counter(); s.sides_checked = False; s.settle = []; s.off = 0
     def team(s, sd): return s.sheets.get(sd, [])
     def species(s, sd, name):
         """an OCR'd Pokémon name on side sd -> the species on that side's sheet (Mega names map back to the base)"""
@@ -262,7 +262,7 @@ class Reader:
         if s.open and re.search(r'(hurt by|buffeted by|pelted by|restored (a little )?HP|regained health|is hurt|was hurt|perish count fell)', text): s.shut()   # end-of-turn damage, healing, Perish counts
         if re.search(r"won the battle|forfeit|\b(lost|won)!$|You won", text, re.I) and 'lost some' not in text:
             if not s.ended:
-                if 'forfeit' in text: s.forfeit = True; return                  # who forfeited: the "... lost!" message that follows says
+                if 'forfeit' in text: s.forfeit = True; s.forfeit_at = s.frame; return   # who forfeited: the "... lost!" message that follows says
                 left = {sd: 4 - len(s.fainted[sd]) for sd in ('p1', 'p2')}
                 win = 'p1' if left['p1'] > left['p2'] else 'p2' if left['p2'] > left['p1'] else None
                 m = re.match(r"'?(.+?) (lost|won)!$", text)
@@ -529,6 +529,10 @@ class Reader:
     def mark(s): s.meta[-1].setdefault('times', {})[s.turn] = s.now()
     def feed(s, lines):
         L = [l for l in lines]; s.frame += 1
+        if s.started and not s.ended and s.forfeit and s.frame - s.forfeit_at > 20:   # a forfeit and no "<name> lost!" within 10 s (it
+            s.close()                                                       # comes 2-4 frames after when shown; the Stuttgart 2027 final's
+                                                                            # G2 cut to the trophy screen): the side behind forfeited, and
+                                                                            # the highlights that follow are not read as more turns
         NAT = sum(1 for l in L if l[0].strip().upper() in NATURES)
         if NAT >= 3:
             if s.started and not s.ended: s.close()

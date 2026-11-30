@@ -8,6 +8,7 @@ for all, about as well as their own earlier record (54.1-54.9%), with a weaker c
 2+ players, plus one-Pokemon swaps of the best 150 of them against each field (each species' most common recent set; species and
 item clauses kept). Each candidate's score is its predicted game win share against the field. Bootstrap refits (resampled
 matches) give a spread, and the ranking uses mean - 1 sd, so a team with thin evidence does not win on noise.
+Bo1 ladder games are left out of the fields, candidates, sets and validation records (meta.bo3; the model still fits on all games).
   teamsearch/bin/teamsearch-py predictor/best.py [reg=M-C] [days=14] [--ladder]   -> predictor/best_<reg>.json and .txt
   teamsearch/bin/teamsearch-py predictor/best.py validate [reg] [ladder|online]
 """
@@ -30,7 +31,7 @@ def lambdas():
 def recent_sets(meta, reg, lo, hi):
     c = collections.defaultdict(collections.Counter)
     for g in meta:
-        if g['reg'] != reg or not (lo <= X.day(g['t']) <= hi): continue
+        if g['reg'] != reg or not (lo <= X.day(g['t']) <= hi) or not X.bo3(g): continue
         for sets in (g['sets1'], g['sets2']):
             for s in sets or []:
                 c[M.idf(s['species'])][(s['species'], s['item'], s['ability'], s.get('nature', ''), tuple(sorted(s['moves'])))] += 1
@@ -46,7 +47,7 @@ def candidates(meta, rows, reg, lo, hi):
     """seen sixes (2+ players): key -> (group of Teams, a representative sheet as sets, n players)"""
     by = collections.defaultdict(list); pl = collections.defaultdict(set)
     for g, (A, B, *_) in zip(meta, rows):
-        if g['reg'] != reg or not (lo <= X.day(g['t']) <= hi): continue
+        if g['reg'] != reg or not (lo <= X.day(g['t']) <= hi) or not X.bo3(g): continue
         for p, T, sets in ((g['p1'], A, g['sets1']), (g['p2'], B, g['sets2'])):
             if sets: k = tuple(sorted(T.sp)); by[k].append((T, sets)); pl[k].add(p)
     return {k: ([T for T, _ in v], collections.Counter(json.dumps(s, sort_keys=True) for _, s in v).most_common(1)[0][0], len(pl[k]))
@@ -103,11 +104,11 @@ def main(reg='M-C', days=14):
     fields = {k: f for k, f in (('ladder', field(meta, rows, reg, lo, last, 'ladder') if LADDER else None), ('tournaments', field(meta, rows, reg, lo, last, 'online'))) if f}
     C = candidates(meta, rows, reg, lo2, last); keys = list(C)
     psets = recent_sets(meta, reg, lo2, last)
-    use_sp = collections.Counter(M.idf(s['species']) for g in meta if g['reg'] == reg and lo <= X.day(g['t']) <= last for v in (g['sets1'], g['sets2']) for s in (v or []))
+    use_sp = collections.Counter(M.idf(s['species']) for g in meta if g['reg'] == reg and lo <= X.day(g['t']) <= last and X.bo3(g) for v in (g['sets1'], g['sets2']) for s in (v or []))
     top_species = [s for s, _ in use_sp.most_common(NSWAP)]
     together = collections.Counter()
     for g in meta:
-        if g['reg'] == reg and lo2 <= X.day(g['t']) <= last:
+        if g['reg'] == reg and lo2 <= X.day(g['t']) <= last and X.bo3(g):
             for v in (g['six1'], g['six2']):
                 ids = sorted({M.idf(x) for x in v})
                 for a in range(len(ids)):
@@ -185,7 +186,7 @@ def validate(reg='M-C', days=14, hold=7, src='ladder'):
     pred = crossfit(rows, y, lam, use, keys, [C[k][0] for k in keys], F, int(src == 'online'), skip=later)
     past, fut = collections.defaultdict(lambda: [0, 0]), collections.defaultdict(lambda: [0, 0])
     for g, (A, B, *_), lt in zip(meta, rows, later):
-        if g['reg'] != reg or (src and g['src'] != src): continue
+        if g['reg'] != reg or (src and g['src'] != src) or not X.bo3(g): continue
         if not lt and X.day(g['t']) < lo2: continue
         for T, w in ((A, g['win']), (B, 1 - g['win'])):
             r = (fut if lt else past)[tuple(sorted(T.sp))]; r[0] += w; r[1] += 1

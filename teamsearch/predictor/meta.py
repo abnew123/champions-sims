@@ -30,12 +30,18 @@ def formes(six, sets):
     by = {M.idf(s['species']): s for s in (sets or [])}
     return [L.battle_forme(x, (by.get(M.idf(x)) or {}).get('item')) for x in six]
 
+def bo3(g):
+    """tournament games and Bo3 ladder games: Bo1 ladder games are left out of every field, pool and usage count (the user, 2026-11-30;
+    ladder_check.py: Bo1 ladder teams are 5+ points off every in-person event's usage, Bo3 ones about 2). The model is still fitted
+    on all games: a Bo1 result says as much about the matchup."""
+    return g['src'] != 'ladder' or g['fmt'].endswith('bo3')
+
 def sides(meta, rows, reg, lo, hi, src=None):
-    """[(player, six key, Team, formes)] for every sheet of `reg` played between day lo and day hi (inclusive); src: 'ladder' /
-    'online' / None for both"""
+    """[(player, six key, Team, formes)] for every sheet of `reg` played between day lo and day hi (inclusive), Bo1 ladder games left
+    out; src: 'ladder' / 'online' / None for both"""
     out = []
     for g, (A, B, *_) in zip(meta, rows):
-        if g['reg'] != reg or not (lo <= day(g['t']) <= hi) or (src and g['src'] != src): continue
+        if g['reg'] != reg or not (lo <= day(g['t']) <= hi) or (src and g['src'] != src) or not bo3(g): continue
         out.append((g['p1'], tuple(sorted(A.sp)), A, formes(g['six1'], g['sets1'])))
         out.append((g['p2'], tuple(sorted(B.sp)), B, formes(g['six2'], g['sets2'])))
     return out

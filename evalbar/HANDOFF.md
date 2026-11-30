@@ -154,6 +154,12 @@ Fair play: this is for commentary on finished games and replays. Never frame it 
 - **Luck.** The planner scores each option on two random seeds, so values jitter. A bar should average over more seeds, or over the
   chance events themselves; ask Battle sim.
 - **Perish Song** games: the planner cannot play the trap; flag them rather than trust the bar there.
+- **Moves onto the partner.** The planner offers a move onto its own partner only for moves on its partner_target list
+  (native/champ/src/plan.rs), and Beat Up and Instruct are not on it in the bar's champ-battle-v39, so a Beat Up into the partner's Rage Fist
+  shows as "not in the table". To score one, run with `CHAMP_BIN=<repo>/native/champ/bin/champ-battle-v45` and `PARTNER_EXTRA=1`: Beat Up is
+  then offered onto a partner that knows Rage Fist, has Justified or Stamina, or holds Weakness Policy with Dark super effective, and
+  Instruct onto the partner always. Checked on the Stuttgart 2027 final (2026-11-30, the user approved the flag): every position without
+  the option came out identical to v39, and the ones with it rose 1 to 6 points. The bar and the bot still run without it.
 
 ## What to ask Battle sim for (it has offered)
 

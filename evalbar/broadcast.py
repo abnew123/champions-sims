@@ -141,7 +141,9 @@ def battle(lines):
         n = next((t for t, x in names if lo <= x < hi), None); p = next((v for v, x in pcts if lo <= x < hi), None)
         if n and p is not None: boxes[(sd, sl)] = (n, min(100, p))
     mid = [t.strip() for t, x, y, w, h in lines if 0.70 < y < 0.86 and 0.2 < x + w / 2 < 0.8]   # the text box sits at two heights
-    decision = any('choosing actions' in t for t in mid)
+    decision = any('choosing actions' in t or (16 < len(t) < 40 and difflib.SequenceMatcher(None, t.lower().strip(' •-'), 'trainers are choosing actions').ratio() > 0.8)
+                   for t in mid)                                        # misread on two frames running ("Traines are choding acions",
+                                                                        # "Trinevs are choogng acions": the Stuttgart 2027 final's G1 turn 1)
     text = next((t for t in mid if len(t) > 8 and (t.endswith('!') or t.endswith('!l') or t.endswith('...') or PERIOD.search(t)) and 'Trainer' != t), None)
     turn = next((int(m.group(1)) for t, x, y, w, h in lines for m in [re.fullmatch(r'Turn (\d+)', t.strip())] if m and x > 0.8 and y < 0.12), None)
     return boxes, decision, turn, text

@@ -634,6 +634,10 @@ and keep the outcome that matches the HP boxes: abilities like Stamina, item use
   plus the two finals, old reader against new: 28 games change, all at a forfeit; 3 gain a winner (none flips); the highlight lines after
   the forfeit go (one game had gained a false turn 3 from them), and the next game's lead abilities (Intimidate, Defiant, terrain) are now
   read, since the previous game had ended before its leads came in.
+- "Trainers are choosing actions" misread on two frames running ("Traines are choding acions", "Trinevs are choogng acions": the
+  Stuttgart 2027 final's G1 turn 1) ended the decision screen, and its return made a new, empty turn: turn 1's moves were read as turn 2.
+  A line of 17-39 letters within 0.8 of the phrase now counts as the decision screen. On the 170 saved games: 2 change, each losing an
+  empty turn (the other, Gdansk Day 2's M2 G2, also loses an Electric Terrain end that came a turn early).
 - Two messages alike but about different Pokemon, back to back with no blank frame ("The opposing Staraptor's perish count fell to 3!",
   then Sinistcha's), were read as one (the run splits only below 0.85 similarity): Reader.other_mon now splits them when both name a
   Pokemon, not the same one, and the names as read differ more than a misread (similarity under 0.8). On the four days it adds 11 lines and

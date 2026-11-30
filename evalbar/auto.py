@@ -18,7 +18,7 @@ The supervisor's log is evalbar/out/live/auto.log, its programs' output evalbar/
 import os, re, sys, json, time, signal, plistlib, threading, subprocess
 import common as C, procs as P, publish as PB
 CHANNEL = 'https://www.youtube.com/@PlayPokemon/streams'
-VGC = re.compile(r'^VGC Day \d+ \| \d{4} Pokémon .+ Championships$')
+VGC = re.compile(r'^VGC Day \d+ \| \d{4} (?:.+ )?Pokémon .+ Championships$')   # "2027 Pokémon Louisville Regional ...", "2027 Stuttgart Pokémon Regional ..."
 LIVE = os.path.join(C.HERE, 'out', 'live')
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36'
 LABEL = 'local.evalbar.auto'; AGENT = os.path.expanduser(f'~/Library/LaunchAgents/{LABEL}.plist')
@@ -32,7 +32,8 @@ def streams():
     """the channel's streams, newest first: [{'id', 'title', 'state': 'live', 'upcoming' or 'past'}]"""
     html = subprocess.run(['curl', '-sL', '--max-time', '30', '-A', UA, '-H', 'Accept-Language: en-US', CHANNEL], capture_output=True, text=True).stdout
     m = re.search(r'var ytInitialData = (\{.*?\});</script>', html, re.S)
-    if not m: raise RuntimeError('no video list on the channel page')
+    if not m: return streams_ytdlp()                                    # the page came without its data (every check from 11/25 to 11/30:
+                                                                        # Stuttgart's streams went unseen)
     out = []
     def texts(x, acc):
         if isinstance(x, dict):
@@ -54,6 +55,16 @@ def streams():
         elif isinstance(x, list):
             for y in x: walk(y)
     walk(json.loads(m.group(1)))
+    return out
+def streams_ytdlp():
+    """the same list from yt-dlp's reading of the channel (its live_status: is_live, is_upcoming, was_live)"""
+    r = subprocess.run(['yt-dlp', '--no-update', '--no-warnings', '--flat-playlist', '--playlist-end', '15', '--print', '%(id)s\t%(live_status)s\t%(title)s', CHANNEL],
+                       capture_output=True, text=True, timeout=120)
+    out = []
+    for l in r.stdout.splitlines():
+        p = l.split('\t', 2)
+        if len(p) == 3: out.append({'id': p[0], 'title': p[2], 'state': {'is_live': 'live', 'is_upcoming': 'upcoming'}.get(p[1], 'past')})
+    if not out: raise RuntimeError('no video list on the channel page or from yt-dlp')
     return out
 def busy_in(group):
     """cores busy in one process group"""

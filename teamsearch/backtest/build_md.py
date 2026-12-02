@@ -19,13 +19,11 @@ closest to M-D. Builds under backtest/md/:
   md_blind.json       how each new set was chosen; prior_zero.json: the new base species (TS_PRIOR_ZERO); cells_md.txt: grid ids
                       without one-on-one cells; dex_md.json: dexdump.js's output
 Learnsets:
-  - M-C species: Showdown's current Champions learnsets (learnsets_champions_upstream.ts; master on 2026-12-02 is the same file as
-    on Nov 6).
-  - M-D's new species aren't there yet (only Greninja is). They use their Gen 9 learnsets, as Showdown's Champions National Dex
-    does, cut to moves that some Champions species learns, or that in Gen 9 only M-D's new species learn (Dragon Energy, Magma
-    Storm, Mist Ball, Luster Purge, Thunder Cage, Order Up, Crush Grip).
-  - That misses Champions' own learnset changes (there Incineroar lacks Knock Off and U-turn, and Sneasler gains Fake Out), so a
-    blind set can carry a move M-D won't give it, or miss one it will.
+  - Showdown's M-D launch learnsets (md/showdown_md_2026-12-02.json, SD_MD) for every species they cover, the new ones included.
+    Before M-D went live (the run on v49n1, archived in md/run_v49n1/) M-C species used learnsets_champions_upstream.ts and the
+    new species their Gen 9 learnsets; that gave Heatran Eruption, Seviper Infestation and Regice Aurora Veil, which M-D lacks.
+  - Granbull and Porygon2 (Past on Showdown, on the user's list) keep their Gen 9 learnsets, cut to moves that some Champions
+    species learns, or that in Gen 9 only M-D's new species learn.
 Stats, types and abilities come from champions_data_full.json.
 Spreads: Smogon's September M-C stats (TS_MOVESET), else the nature's role default.
 Commander: no Tatsugiri + Dondozo pair is forced (the value net doesn't model Commander; Battle sim, 2026-12-02). Each set takes
@@ -44,8 +42,15 @@ SHEETS = os.path.join(ROOT, 'regionals', 'stuttgart_sets.json')
 MIN_PLAYERS, N_FIELD, MIN_USE = 3, 16, 0.03
 NEW = ['Granbull', 'Flygon', 'Zangoose', 'Seviper', 'Kecleon', 'Regirock', 'Regice', 'Registeel', 'Regigigas', 'Regieleki', 'Regidrago',
        'Latias', 'Latios', 'Porygon2', 'Heatran', 'Cryogonal', 'Cobalion', 'Terrakion', 'Virizion', 'Greninja', 'Flamigo', 'Dondozo',
-       'Tatsugiri', 'Tatsugiri-Droopy', 'Tatsugiri-Stretchy', 'Grafaiai']
-NEW_MEGA = ['Latias-Mega', 'Latios-Mega', 'Heatran-Mega', 'Tatsugiri-Curly-Mega', 'Tatsugiri-Droopy-Mega', 'Tatsugiri-Stretchy-Mega']
+       'Tatsugiri', 'Tatsugiri-Droopy', 'Tatsugiri-Stretchy', 'Grafaiai',
+       'Porygon-Z', 'Grumpig', 'Greninja-Bond']                 # legal on Showdown's M-D at launch (Battle sim, 2026-12-02), not on the user's list
+NEW_MEGA = ['Latias-Mega', 'Latios-Mega', 'Heatran-Mega', 'Tatsugiri-Curly-Mega', 'Tatsugiri-Droopy-Mega', 'Tatsugiri-Stretchy-Mega',
+            'Greninja-Mega']                                     # Greninjite: legal on Showdown's M-D at launch
+# Showdown's M-D launch data (play.pokemonshowdown.com/data/teambuilder-tables.js, its champions table, 2026-12-02 9:00 am ET):
+# learnsets, legal species, Past items and moves. It disagrees with the user's list on two species: Granbull and Porygon2 are Past
+# there, and Grumpig and Porygon-Z legal. The catalog takes both pairs (Granbull and Porygon2 on Gen 9 learnsets); md_pool.py keeps
+# the bots' teams to Showdown's list.
+SD_MD = os.path.join(HERE, 'md', 'showdown_md_2026-12-02.json')
 # hand-built sixes added to the field at ENTRY weight (selfplay.py reads md/inject.json at its next scoring step): pairs single swaps
 # can't reach. 'doodle' (the user, 2026-12-02: "Grafaiai doodle + regigas could be interesting as well, although probably more as a
 # meme"): Prankster Doodle copies a foe's ability onto Grafaiai and its partner, replacing Regigigas's Slow Start; with four of
@@ -58,13 +63,11 @@ ORB = {'Toxic Boost': 'Toxic Orb', 'Poison Heal': 'Toxic Orb', 'Quick Feet': 'To
        'Marvel Scale': 'Flame Orb'}
 CHOICE = {'Physical': 'Choice Band', 'Special': 'Choice Specs'}
 # hand-written sets (new='user'; climb.py TS_FORCE_ITEMS screens one swap to each a round): the user's asks (2026-12-02, after the
-# run started: "a rilla set with fake out / wood hammer / grassy glide / u turn", "maybe choice dragonite?"), and Eviolite Porygon2
-# (Team search's pick: Champions has Eviolite and Porygon2 is M-D's one Pokemon that can hold it to effect), and Adrenaline Orb
+# run started: "a rilla set with fake out / wood hammer / grassy glide / u turn", "maybe choice dragonite?"), and Adrenaline Orb
 # Kingambit (Team search's pick: Intimidate is on 64% of Stuttgart's sheets; against it Defiant gives +2 Attack and the Orb +1 Speed;
-# Stuttgart's most common Kingambit moves)
+# Stuttgart's most common Kingambit moves). Team search's Eviolite Porygon2 is gone: Eviolite is Past in Showdown's M-D data.
 USER_SETS = [dict(species='Rillaboom', item='Assault Vest', ability='Grassy Surge', nature='Adamant', moves=['Fake Out', 'Wood Hammer', 'Grassy Glide', 'U-turn']),
              dict(species='Dragonite', item='Choice Band', ability='Inner Focus', nature='Adamant', moves=['Extreme Speed', 'Scale Shot', 'Stomping Tantrum', 'Iron Head']),
-             dict(species='Porygon2', item='Eviolite', ability='Download', nature='Sassy', moves=['Trick Room', 'Tri Attack', 'Ice Beam', 'Recover']),
              dict(species='Kingambit', item='Adrenaline Orb', ability='Defiant', nature='Adamant', moves=['Kowtow Cleave', 'Sucker Punch', 'Swords Dance', 'Protect'])]
 NEW_ITEMS = ['Choice Band', 'Choice Specs', 'Assault Vest']
 forme = lambda s: L.battle_forme(s['species'], s['item'])
@@ -85,7 +88,10 @@ def sheets():
     return out
 
 def upstream():
-    """(Showdown's current Champions learnsets {species id: [move ids]}, every move id some Champions species learns)"""
+    """(Showdown's Champions learnsets {species id: [move ids]}, every move id some Champions species learns): its M-D launch
+    snapshot (SD_MD) when there is one, else the M-C file"""
+    if os.path.exists(SD_MD):
+        ls = json.load(open(SD_MD))['learnsets']; return ls, {x for v in ls.values() for x in v}
     s = open(os.path.join(HERE, 'learnsets_champions_upstream.ts')).read(); ls = {}
     for m in re.finditer(r'\n\t(\w+): \{\s*learnset: \{(.*?)\n\t\t\}', s, re.S): ls[m.group(1)] = re.findall(r'\n\t\t\t(\w+):', m.group(2))
     return ls, {x for v in ls.values() for x in v}
@@ -205,8 +211,9 @@ def main():
     names = sorted({forme(s) for s in sets} | {s['species'] for s in sets} | set(NEW) | {base_of(m) for m in NEW_MEGA})
     over = {}
     for n in names:
-        sid = L.idf(n.split('-Mega')[0])
+        sid = L.idf(n.split('-Mega')[0]); bid = L.idf((L.DEX['species'].get(sid) or {}).get('base') or '')
         if sid in LS: over[n] = LS[sid]
+        elif bid in LS: over[n] = LS[bid]                        # a forme Showdown files under its base species (Tatsugiri-Droopy)
     G9, OWN = gen9(NEW)                                          # the rest of M-D's: Gen 9 learnsets cut to Champions' moves and their own
     for n in NEW:
         if n not in over: over[n] = [m for m in G9[n] if m in ALL or m in OWN]

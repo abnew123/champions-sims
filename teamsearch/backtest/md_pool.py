@@ -7,7 +7,9 @@ Each field team gets round(N * its weight) slots, at least one when its weight i
   3. the team with one set changed to another catalog set of the same forme: the hand-written and M-D new-item sets first, then
      M-C's item clusters
 No near-duplicates: two teams with the same six Pokemon holding the same six items count as one. The item clause holds (no item
-twice), and each team has one forme per species. Slots a team can't fill go to the other teams by weight.
+twice), and each team has one forme per species. Every set is legal on Showdown's M-D (md/showdown_md_2026-12-02.json: the species,
+its item not Past, its moves in Showdown's Champions learnset), since the bots play there: the self-play's catalog also holds
+Granbull and Porygon2, which are on the user's list but Past on Showdown. Slots a team can't fill go to the other teams by weight.
 Written to bot/out/md_pool.json (git-ignored; Battle sim's bots read it) and backtest/md/md_pool.json. The shape matches
 bot/out/regional_pool.json: [{"name": "md <field team> #<k>", "sets": [six {species, item, ability, nature, evs (stat points), moves}]}].
 selfplay.py (SP_VER=md) reruns it after each scoring and climb step.
@@ -38,9 +40,13 @@ def main(n=100):
                 for c in r.get(key) or []:
                     if c['diff'] > 0 and c['out'] in r['team']:
                         swaps[r['start']].append((rank, -c['diff'], [c['into'] if g == c['out'] else g for g in r['team']]))
+    SD = json.load(open(os.path.join(MD, 'showdown_md_2026-12-02.json'))); LEG, PAST, LS = set(SD['legal_species']), set(SD['past_items']), SD['learnsets']
+    def legal(g):
+        s = G[g]; sid = L.idf(s['species']); ls = LS.get(sid) or LS.get(L.idf(base(g)))
+        return sid in LEG and L.idf(s['item'] or '') not in PAST and ls is not None and all(L.idf(m) in ls for m in s['moves'])
     def ok(team):
         its = [G[g]['item'] for g in team if G[g]['item']]
-        return len(set(its)) == len(its) and len({base(g) for g in team}) == 6
+        return len(set(its)) == len(its) and len({base(g) for g in team}) == 6 and all(map(legal, team))
     key = lambda team: frozenset((G[g]['species'], G[g]['item']) for g in team)
     field = sorted(S['field'].items(), key=lambda kv: -kv[1]['w'])
     def candidates(name, t):

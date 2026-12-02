@@ -130,6 +130,11 @@ SIMS = {
     # v49 (Battle sim, 2026-12-02, commit 9a090de): v48 plus Special Order, Mega Tatsugiri's M-D ability (the user: "Intrepid Sword but
     # special", +1 SpA once a battle; a Mega no longer Commands); identical to v48 elsewhere
     'v49n1': dict(bin='champ-battle-v49', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
+    # v50 (Battle sim, 2026-12-02, commit cfc5625): what Showdown changed at M-D's launch. Attacks at a commanding Tatsugiri go to the
+    # other foe; Special Order boosts on every entry (SPECIAL_ORDER_ONCE=1: v49's once a battle; the user is asked which the game does);
+    # Mega Heatran has Water Compaction (no Flash Fire); Flash Fire's boost under BALANCE_DEC2 carries through Mega Evolution only;
+    # Greninja-Bond, Porygon-Z and the rest of the newly legal species. M-C identical to v49
+    'v50n1': dict(bin='champ-battle-v50', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
 }
 def sim(): return os.environ.get('TS_SIM', 'v3')
 def out_tag(seed0, per_job): return f'{seed0}_{per_job}' if sim() == 'v3' else f'{sim()}_{seed0}_{per_job}'

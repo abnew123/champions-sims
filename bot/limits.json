@@ -61,5 +61,17 @@
       "EVAL_BUDGET_MS": "15000",
       "EVAL_MATRIX_MS": "25000"
     }
+  },
+  "back_engine": {
+    "gen9championsvgc2026regmdbo3": {
+      "beta": 1.4,
+      "seeds": 8,
+      "threads": 2
+    },
+    "gen9championsvgc2026regmd": {
+      "beta": 1.4,
+      "seeds": 8,
+      "threads": 2
+    }
   }
 }

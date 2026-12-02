@@ -91,7 +91,8 @@ def turn(msg):
     import spreads; spreads.FITTED = bool((json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('fitted_spreads') or {}).get(fmt or '', False))
     net_arm(msg, fmt, POS)
     if req.get('forceSwitch'): return {'choice': POS.replacement(req, msg['log'], msg['side'], team=(msg.get('team') or {}).get('sets')), 'note': 'replacement'}
-    specs, info = POS.build(msg['log'], req, msg['side'], topk=POS.back_row_k(fmt), team=(msg.get('team') or {}).get('sets'))
+    specs, info = POS.build(msg['log'], req, msg['side'], topk=POS.back_row_k(fmt), team=(msg.get('team') or {}).get('sets'),
+                            back=POS.back_engine_of(fmt), room=msg.get('room'))   # back: off unless limits.json back_engine has the format
     cap = json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('protect_chain_cap')
     choice, note, value = POS.decide(specs, req, msg['side'], log=msg['log'], cap=cap, fmt=fmt)
     # a lost game is forfeited rather than played out (the user: Protect-stalling a lost position is what would annoy people most):

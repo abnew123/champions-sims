@@ -65,11 +65,51 @@ def export(sets):
         ev = ' / '.join(f'{v} {STAT[i]}' for i, v in enumerate(x.get('evs') or []) if v)
         out.append('\n'.join([f"{x['species']} @ {x['item']}", f"Ability: {x['ability']}"] + ([f'EVs: {ev}'] if ev else []) + [f"{x['nature']} Nature"] + [f'- {m}' for m in x['moves']]))
     return '\n\n'.join(out)
-def build(log, request, side, topk=1, team=None):
+def build(log, request, side, topk=1, team=None, back=None, room=None):
     text = '\n'.join(log) if isinstance(log, list) else log
+    if back: return engine_back(text, request, side, topk, team, back, room)
     specs, info = BP.bot_position(text, request, side, topk=topk, team=export(team) if team else None, tag='bot')
     if not specs: raise RuntimeError('no position: ' + str(info.get('skip')))
     return specs, info
+# the back-row guess worked out by the engine (2026-12-02, the user: "working out commander is better (where tatsu naturally makes sense),
+# rather than an explicit flag to check. since tatsu and dondozo can both be played without each other"): each of the opponent's possible
+# back rows weighted by the replay statistics (live.hyps) x exp(beta x logit(the opponent's value with that back row)), the value from
+# the one-turn search at 8 rolls (the turn's own search settings are not used). So a back row that does something with its leads, like
+# Dondozo with Tatsugiri (Commander), rises without a rule for it. Fitted on 900 M-C Bo3 player-games at turn 1 (open sheets, the real
+# back row known; evalbar HANDOFF "Back-row guess by the engine"): held-out log loss of the real back row 1.598 -> 1.576 (bootstrap
+# gain +0.013 .. +0.040), its top guess right 32.4% -> 33.9%, beta 1.4. The values are kept per game by the opponent's four, so the six
+# turn-1 searches (about 6 s on 2 threads) are not repeated. limits.json "back_engine": {format: {"beta": 1.4, "seeds": 8, "threads": 2}};
+# off where it is not set
+BACK = {}
+def back_engine_of(fmt):
+    try: return (json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('back_engine') or {}).get(fmt or '') or None
+    except Exception: return None
+def engine_back(text, request, side, topk, team, cfg, room=None):
+    import math
+    specs, info = BP.bot_position(text, request, side, topk=10 ** 6, team=export(team) if team else None, tag='bot')
+    if not specs: raise RuntimeError('no position: ' + str(info.get('skip')))
+    if not info.get('need') or len(specs) < 2: return specs[:topk], info
+    beta = float(cfg.get('beta', 1.4)); four = lambda x: tuple(sorted(m['species'].split('-Mega')[0] for m in x['sides'][1]['mons']))
+    if room not in BACK and len(BACK) >= 50: BACK.pop(next(iter(BACK)))
+    seen = BACK.setdefault(room or '', {}); todo = [(w, x) for w, x in specs if four(x) not in seen]
+    if todo:
+        try:                                                                 # an engine failure leaves the statistics' guess
+            tag = fresh_tag('b', (request if isinstance(request, dict) else json.loads(request)).get('rqid', 0))
+            posf = os.path.join(OUT, tag + '.pos.jsonl'); outf = os.path.join(OUT, tag + '.eval.jsonl')
+            LV.positions(todo, posf); run_eval(posf, outf, int(cfg.get('threads', 2)), int(cfg.get('seeds', 8)))
+            rows = {r['name']: r for r in map(json.loads, open(outf)) if 'error' not in r and 'value' in r}
+            for w, x in todo:
+                r = rows.get(x['name'] + ' p1')
+                if r: seen[four(x)] = 1 - r['value']                        # the opponent's value: the bot is side 0
+        except Exception as e:
+            print('engine_back:', repr(e), file=sys.stderr)
+    lg = lambda p: math.log(max(p, 1e-4) / max(1 - p, 1e-4))
+    rw = [(w * math.exp(beta * lg(seen[four(x)])) if four(x) in seen else w, w, x) for w, x in specs]
+    rw.sort(key=lambda t: -t[0]); rw = rw[:topk]; tot = sum(t[0] for t in rw) or 1
+    hyp = {id(x): back for (_, x), (_, back) in zip(specs, info['hyp'])}
+    info = {**info, 'hyp': [(nw / tot, hyp[id(x)]) for nw, _, x in rw], 'prior': [(w, hyp[id(x)]) for _, w, x in rw],
+            'back_engine': {'beta': beta, 'evaluated': len(todo), 'values': {' '.join(k): round(v, 3) for k, v in seen.items()}}}
+    return [(nw / tot, x) for nw, _, x in rw], info
 def run_eval(posf, outf, threads=2, seeds=32, extra=None):
     """champ evalpos as the Eval bar's engine.run does it, but started through the bot's own link (CHAMP_BIN: battlesim-champ-bot), not
     the shared evalbar-champ link that every caller repoints to its own binary (2026-10-12: the bot could start the Eval bar's engine)"""

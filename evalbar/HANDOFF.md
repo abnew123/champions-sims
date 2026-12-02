@@ -339,6 +339,21 @@ fakes every decision of a saved game (preview, turns, replacements, with what th
 evalbar/botpos.py 400` built all 5,492 turns and 1,577 replacements of 400 saved games. replay.py now revives a Pokemon that Revival
 Blessing heals in the back.
 
+## Back-row guess by the engine (backfit.py, bot/position.py engine_back, 2026-12-02)
+
+The bot plans on one guess of the opponent's back row, and `recorded.back_weight` conditions only on the leads, from M-C replay rates:
+the M-D game-1 forfeits showed it guessing Dondozo + Whimsicott behind a Tatsugiri lead's team, which then played Commander. The user
+asked to work Commander out rather than add a rule, since Dondozo and Tatsugiri are both played without each other. So each possible back
+row is weighted by the statistics x exp(beta x logit(the opponent's value with that back row)), the value from the one-turn search at 8
+rolls; the static value does not see Commander, the search does (Dondozo + Tatsugiri was the opponent's best back row by about 25 points
+on every M-D Commander turn, Tatsugiri without Dondozo no better than others). Fitted on 900 M-C Bo3 player-games at turn 1 (open sheets,
+the real back row from the game, the other player as the game showed it; `python backfit.py build / eval / fit`): held-out log loss of the
+real back row 1.598 -> 1.576, gain +0.025 (bootstrap 5-95% +0.013 .. +0.040), top guess right 32.4% -> 33.9%, beta 1.4; the top guess
+changes in 30% of player-games. The statistics come from the same replays, which favours them. In the bot: limits.json `"back_engine":
+{format: {"beta": 1.4, "seeds": 8, "threads": 2}}`, off where unset; the values are kept per game by the opponent's four, so only the
+first turn pays (six searches, 4 to 13 s on 2 threads on a loaded Mac). On the five M-D Commander turns it changes the guess to the
+Commander pair every time. The eval bar's own pages (live.specs_for, three guesses per player) still use the statistics alone.
+
 ## The bot's games on the eval bar (live.py bot, 2026-10-11)
 
 `live.py bot <room> [threads] [port=8769]` follows a game of the Showdown bot from its own log (bot/out/<room>.log in the main checkout):

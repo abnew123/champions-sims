@@ -477,191 +477,218 @@
   ]
  },
  "sets": {
-  "Granbull#1": {
-   "forme": "Granbull",
+  "Grumpig#1": {
+   "forme": "Grumpig",
    "kind": "balanced",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Granbull",
+    "species": "Grumpig",
     "item": "Life Orb",
-    "ability": "Intimidate",
-    "nature": "Brave",
+    "ability": "Thick Fat",
+    "nature": "Timid",
     "evs": [
-     32,
-     32,
-     0,
-     0,
      2,
-     0
+     0,
+     0,
+     32,
+     0,
+     32
     ],
     "moves": [
      "Protect",
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide"
+     "Expanding Force",
+     "Hyper Voice",
+     "Trick Room"
     ],
     "regional_count": 0
    }
   },
-  "Granbull#2": {
-   "forme": "Granbull",
+  "Grumpig#2": {
+   "forme": "Grumpig",
    "kind": "balanced",
    "fallback": true,
    "new": "blind",
    "set": {
-    "species": "Granbull",
+    "species": "Grumpig",
     "item": "Focus Sash",
-    "ability": "Intimidate",
-    "nature": "Brave",
+    "ability": "Thick Fat",
+    "nature": "Timid",
     "evs": [
-     32,
-     32,
-     0,
-     0,
      2,
-     0
+     0,
+     0,
+     32,
+     0,
+     32
     ],
     "moves": [
      "Protect",
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide"
+     "Expanding Force",
+     "Hyper Voice",
+     "Trick Room"
     ],
     "regional_count": 0
    }
   },
-  "Granbull#3": {
-   "forme": "Granbull",
+  "Grumpig#3": {
+   "forme": "Grumpig",
    "kind": "balanced",
    "fallback": true,
    "new": "blind",
    "set": {
-    "species": "Granbull",
+    "species": "Grumpig",
     "item": "Leftovers",
-    "ability": "Intimidate",
-    "nature": "Brave",
+    "ability": "Thick Fat",
+    "nature": "Timid",
     "evs": [
-     32,
-     32,
-     0,
-     0,
      2,
-     0
+     0,
+     0,
+     32,
+     0,
+     32
     ],
     "moves": [
      "Protect",
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide"
+     "Expanding Force",
+     "Hyper Voice",
+     "Trick Room"
     ],
     "regional_count": 0
    }
   },
-  "Granbull#4": {
-   "forme": "Granbull",
-   "kind": "attacker",
+  "Grumpig#4": {
+   "forme": "Grumpig",
+   "kind": "offense",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Granbull",
-    "item": "Choice Band",
-    "ability": "Intimidate",
-    "nature": "Brave",
+    "species": "Grumpig",
+    "item": "Life Orb",
+    "ability": "Thick Fat",
+    "nature": "Timid",
     "evs": [
-     32,
-     32,
-     0,
-     0,
      2,
-     0
+     0,
+     0,
+     32,
+     0,
+     32
     ],
     "moves": [
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide",
-     "Earthquake"
+     "Protect",
+     "Expanding Force",
+     "Hyper Voice",
+     "Dazzling Gleam"
     ],
     "regional_count": 0
    }
   },
-  "Granbull#5": {
-   "forme": "Granbull",
+  "Grumpig#5": {
+   "forme": "Grumpig",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Grumpig",
+    "item": "Focus Sash",
+    "ability": "Thick Fat",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Expanding Force",
+     "Hyper Voice",
+     "Dazzling Gleam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grumpig#6": {
+   "forme": "Grumpig",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Grumpig",
+    "item": "Leftovers",
+    "ability": "Thick Fat",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Expanding Force",
+     "Hyper Voice",
+     "Dazzling Gleam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grumpig#7": {
+   "forme": "Grumpig",
    "kind": "attacker",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Granbull",
+    "species": "Grumpig",
+    "item": "Choice Specs",
+    "ability": "Thick Fat",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Expanding Force",
+     "Hyper Voice",
+     "Dazzling Gleam",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grumpig#8": {
+   "forme": "Grumpig",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Grumpig",
     "item": "Assault Vest",
-    "ability": "Intimidate",
-    "nature": "Brave",
+    "ability": "Thick Fat",
+    "nature": "Timid",
     "evs": [
-     32,
-     32,
-     0,
-     0,
      2,
-     0
+     0,
+     0,
+     32,
+     0,
+     32
     ],
     "moves": [
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide",
-     "Earthquake"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Granbull#6": {
-   "forme": "Granbull",
-   "kind": "balanced-orb",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Granbull",
-    "item": "Toxic Orb",
-    "ability": "Quick Feet",
-    "nature": "Brave",
-    "evs": [
-     32,
-     32,
-     0,
-     0,
-     2,
-     0
-    ],
-    "moves": [
-     "Protect",
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Granbull#7": {
-   "forme": "Granbull",
-   "kind": "attacker-orb",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Granbull",
-    "item": "Toxic Orb",
-    "ability": "Quick Feet",
-    "nature": "Brave",
-    "evs": [
-     32,
-     32,
-     0,
-     0,
-     2,
-     0
-    ],
-    "moves": [
-     "Close Combat",
-     "Play Rough",
-     "Rock Slide",
-     "Earthquake"
+     "Expanding Force",
+     "Hyper Voice",
+     "Dazzling Gleam",
+     "Earth Power"
     ],
     "regional_count": 0
    }
@@ -2745,16 +2772,16 @@
     "regional_count": 0
    }
   },
-  "Porygon2#10": {
-   "forme": "Porygon2",
+  "Porygon-Z#1": {
+   "forme": "Porygon-Z",
    "kind": "balanced",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Life Orb",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2765,23 +2792,23 @@
     ],
     "moves": [
      "Protect",
-     "Tera Blast",
-     "Psychic",
-     "Trick Room"
+     "Uproar",
+     "Trick Room",
+     "Psychic"
     ],
     "regional_count": 0
    }
   },
-  "Porygon2#11": {
-   "forme": "Porygon2",
+  "Porygon-Z#2": {
+   "forme": "Porygon-Z",
    "kind": "balanced",
    "fallback": true,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Focus Sash",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2792,23 +2819,23 @@
     ],
     "moves": [
      "Protect",
-     "Tera Blast",
-     "Psychic",
-     "Trick Room"
+     "Uproar",
+     "Trick Room",
+     "Psychic"
     ],
     "regional_count": 0
    }
   },
-  "Porygon2#12": {
-   "forme": "Porygon2",
+  "Porygon-Z#3": {
+   "forme": "Porygon-Z",
    "kind": "balanced",
    "fallback": true,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Leftovers",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2819,23 +2846,23 @@
     ],
     "moves": [
      "Protect",
-     "Tera Blast",
-     "Psychic",
-     "Trick Room"
+     "Uproar",
+     "Trick Room",
+     "Psychic"
     ],
     "regional_count": 0
    }
   },
-  "Porygon2#13": {
-   "forme": "Porygon2",
+  "Porygon-Z#4": {
+   "forme": "Porygon-Z",
    "kind": "offense",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Life Orb",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2846,23 +2873,23 @@
     ],
     "moves": [
      "Protect",
-     "Tera Blast",
+     "Uproar",
      "Psychic",
      "Ice Beam"
     ],
     "regional_count": 0
    }
   },
-  "Porygon2#14": {
-   "forme": "Porygon2",
+  "Porygon-Z#5": {
+   "forme": "Porygon-Z",
    "kind": "offense",
    "fallback": true,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Focus Sash",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2873,23 +2900,23 @@
     ],
     "moves": [
      "Protect",
-     "Tera Blast",
+     "Uproar",
      "Psychic",
      "Ice Beam"
     ],
     "regional_count": 0
    }
   },
-  "Porygon2#15": {
-   "forme": "Porygon2",
+  "Porygon-Z#6": {
+   "forme": "Porygon-Z",
    "kind": "offense",
    "fallback": true,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Leftovers",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2900,23 +2927,23 @@
     ],
     "moves": [
      "Protect",
-     "Tera Blast",
+     "Uproar",
      "Psychic",
      "Ice Beam"
     ],
     "regional_count": 0
    }
   },
-  "Porygon2#16": {
-   "forme": "Porygon2",
+  "Porygon-Z#7": {
+   "forme": "Porygon-Z",
    "kind": "attacker",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Choice Specs",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2926,7 +2953,7 @@
      32
     ],
     "moves": [
-     "Tera Blast",
+     "Uproar",
      "Psychic",
      "Ice Beam",
      "Shadow Ball"
@@ -2934,16 +2961,16 @@
     "regional_count": 0
    }
   },
-  "Porygon2#17": {
-   "forme": "Porygon2",
+  "Porygon-Z#8": {
+   "forme": "Porygon-Z",
    "kind": "attacker",
    "fallback": false,
    "new": "blind",
    "set": {
-    "species": "Porygon2",
+    "species": "Porygon-Z",
     "item": "Assault Vest",
-    "ability": "Download",
-    "nature": "Modest",
+    "ability": "Adaptability",
+    "nature": "Timid",
     "evs": [
      2,
      0,
@@ -2953,7 +2980,7 @@
      32
     ],
     "moves": [
-     "Tera Blast",
+     "Uproar",
      "Psychic",
      "Ice Beam",
      "Shadow Ball"
@@ -4820,438 +4847,6 @@
      "Double-Edge",
      "Throat Chop",
      "U-turn"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#1": {
-   "forme": "Porygon-Z",
-   "kind": "balanced",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Life Orb",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Uproar",
-     "Trick Room",
-     "Psychic"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#2": {
-   "forme": "Porygon-Z",
-   "kind": "balanced",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Focus Sash",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Uproar",
-     "Trick Room",
-     "Psychic"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#3": {
-   "forme": "Porygon-Z",
-   "kind": "balanced",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Leftovers",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Uproar",
-     "Trick Room",
-     "Psychic"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#4": {
-   "forme": "Porygon-Z",
-   "kind": "offense",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Life Orb",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Uproar",
-     "Psychic",
-     "Ice Beam"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#5": {
-   "forme": "Porygon-Z",
-   "kind": "offense",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Focus Sash",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Uproar",
-     "Psychic",
-     "Ice Beam"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#6": {
-   "forme": "Porygon-Z",
-   "kind": "offense",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Leftovers",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Uproar",
-     "Psychic",
-     "Ice Beam"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#7": {
-   "forme": "Porygon-Z",
-   "kind": "attacker",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Choice Specs",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Uproar",
-     "Psychic",
-     "Ice Beam",
-     "Shadow Ball"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Porygon-Z#8": {
-   "forme": "Porygon-Z",
-   "kind": "attacker",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Porygon-Z",
-    "item": "Assault Vest",
-    "ability": "Adaptability",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Uproar",
-     "Psychic",
-     "Ice Beam",
-     "Shadow Ball"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#1": {
-   "forme": "Grumpig",
-   "kind": "balanced",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Life Orb",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Expanding Force",
-     "Hyper Voice",
-     "Trick Room"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#2": {
-   "forme": "Grumpig",
-   "kind": "balanced",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Focus Sash",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Expanding Force",
-     "Hyper Voice",
-     "Trick Room"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#3": {
-   "forme": "Grumpig",
-   "kind": "balanced",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Leftovers",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Expanding Force",
-     "Hyper Voice",
-     "Trick Room"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#4": {
-   "forme": "Grumpig",
-   "kind": "offense",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Life Orb",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Expanding Force",
-     "Hyper Voice",
-     "Dazzling Gleam"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#5": {
-   "forme": "Grumpig",
-   "kind": "offense",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Focus Sash",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Expanding Force",
-     "Hyper Voice",
-     "Dazzling Gleam"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#6": {
-   "forme": "Grumpig",
-   "kind": "offense",
-   "fallback": true,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Leftovers",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Protect",
-     "Expanding Force",
-     "Hyper Voice",
-     "Dazzling Gleam"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#7": {
-   "forme": "Grumpig",
-   "kind": "attacker",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Choice Specs",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Expanding Force",
-     "Hyper Voice",
-     "Dazzling Gleam",
-     "Earth Power"
-    ],
-    "regional_count": 0
-   }
-  },
-  "Grumpig#8": {
-   "forme": "Grumpig",
-   "kind": "attacker",
-   "fallback": false,
-   "new": "blind",
-   "set": {
-    "species": "Grumpig",
-    "item": "Assault Vest",
-    "ability": "Thick Fat",
-    "nature": "Timid",
-    "evs": [
-     2,
-     0,
-     0,
-     32,
-     0,
-     32
-    ],
-    "moves": [
-     "Expanding Force",
-     "Hyper Voice",
-     "Dazzling Gleam",
-     "Earth Power"
     ],
     "regional_count": 0
    }

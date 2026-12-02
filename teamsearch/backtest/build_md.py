@@ -22,8 +22,8 @@ Learnsets:
   - Showdown's M-D launch learnsets (md/showdown_md_2026-12-02.json, SD_MD) for every species they cover, the new ones included.
     Before M-D went live (the run on v49n1, archived in md/run_v49n1/) M-C species used learnsets_champions_upstream.ts and the
     new species their Gen 9 learnsets; that gave Heatran Eruption, Seviper Infestation and Regice Aurora Veil, which M-D lacks.
-  - Granbull and Porygon2 (Past on Showdown, on the user's list) keep their Gen 9 learnsets, cut to moves that some Champions
-    species learns, or that in Gen 9 only M-D's new species learn.
+  - A new species Showdown has no learnset for would take its Gen 9 learnset, cut to moves that some Champions species learns, or
+    that in Gen 9 only M-D's new species learn (none now; Granbull and Porygon2 did, from 9:02 to 10:00 am on Dec 2).
 Stats, types and abilities come from champions_data_full.json.
 Spreads: Smogon's September M-C stats (TS_MOVESET), else the nature's role default.
 Commander: no Tatsugiri + Dondozo pair is forced (the value net doesn't model Commander; Battle sim, 2026-12-02). Each set takes
@@ -40,16 +40,16 @@ import build_mb as MB
 OUT = os.path.join(HERE, 'md')
 SHEETS = os.path.join(ROOT, 'regionals', 'stuttgart_sets.json')
 MIN_PLAYERS, N_FIELD, MIN_USE = 3, 16, 0.03
-NEW = ['Granbull', 'Flygon', 'Zangoose', 'Seviper', 'Kecleon', 'Regirock', 'Regice', 'Registeel', 'Regigigas', 'Regieleki', 'Regidrago',
-       'Latias', 'Latios', 'Porygon2', 'Heatran', 'Cryogonal', 'Cobalion', 'Terrakion', 'Virizion', 'Greninja', 'Flamigo', 'Dondozo',
-       'Tatsugiri', 'Tatsugiri-Droopy', 'Tatsugiri-Stretchy', 'Grafaiai',
-       'Porygon-Z', 'Grumpig', 'Greninja-Bond']                 # legal on Showdown's M-D at launch (Battle sim, 2026-12-02), not on the user's list
+# Grumpig and Porygon-Z, not Granbull and Porygon2 (the user, 2026-12-02, via Battle sim: "yeah I think showdown is probably right on
+# pokemon (grumpig over granbull and porygonz over porygon2)"); Greninja-Bond: legal on Showdown's M-D at launch
+NEW = ['Grumpig', 'Flygon', 'Zangoose', 'Seviper', 'Kecleon', 'Regirock', 'Regice', 'Registeel', 'Regigigas', 'Regieleki', 'Regidrago',
+       'Latias', 'Latios', 'Porygon-Z', 'Heatran', 'Cryogonal', 'Cobalion', 'Terrakion', 'Virizion', 'Greninja', 'Flamigo', 'Dondozo',
+       'Tatsugiri', 'Tatsugiri-Droopy', 'Tatsugiri-Stretchy', 'Grafaiai', 'Greninja-Bond']
 NEW_MEGA = ['Latias-Mega', 'Latios-Mega', 'Heatran-Mega', 'Tatsugiri-Curly-Mega', 'Tatsugiri-Droopy-Mega', 'Tatsugiri-Stretchy-Mega',
             'Greninja-Mega']                                     # Greninjite: legal on Showdown's M-D at launch
 # Showdown's M-D launch data (play.pokemonshowdown.com/data/teambuilder-tables.js, its champions table, 2026-12-02 9:00 am ET):
-# learnsets, legal species, Past items and moves. It disagrees with the user's list on two species: Granbull and Porygon2 are Past
-# there, and Grumpig and Porygon-Z legal. The catalog takes both pairs (Granbull and Porygon2 on Gen 9 learnsets); md_pool.py keeps
-# the bots' teams to Showdown's list.
+# learnsets, legal species, Past items and moves. It had Grumpig and Porygon-Z where the user's image read Granbull and Porygon2;
+# the user sided with Showdown. md_pool.py keeps the bots' teams to Showdown's list.
 SD_MD = os.path.join(HERE, 'md', 'showdown_md_2026-12-02.json')
 # hand-built sixes added to the field at ENTRY weight (selfplay.py reads md/inject.json at its next scoring step): pairs single swaps
 # can't reach. 'doodle' (the user, 2026-12-02: "Grafaiai doodle + regigas could be interesting as well, although probably more as a

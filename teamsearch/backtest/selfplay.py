@@ -23,7 +23,7 @@ the v2 run; outputs in backtest/v2/, climb files climb_bt2_*, round_bt2.log; clo
     about 6.6 effective teams (ETA 3: 4.0, 5: 2.1, 10: 2.7, after 77% on one team at step 2)
 M-D (SP_VER=md; the user, 2026-12-02: "some self play would be good", the day M-D's species and items were announced): v2's rules
 from Stuttgart's field (backtest/build_md.py: its 16 most common sixes, M-C's last regional before M-D), catalog md/md_swap_pool.json
-(Stuttgart's sets, blind sets for M-D's 29 new species and 7 new Megas, M-D's Choice Band / Specs and Assault Vest on M-C sets), every
+(Stuttgart's sets, blind sets for M-D's 27 new species and 7 new Megas, M-D's Choice Band / Specs and Assault Vest on M-C sets), every
 blind forme and every new item screened once a climb round (TS_FORCE_NEW, TS_FORCE_ITEMS); sim SP_SIM (v50n1: Battle sim's M-D
 binary with Showdown's M-D launch rules and the Dec 2 balance patch; the first run, on v49n1, is in md/run_v49n1/); after each step, backtest/md_pool.py refreshes the bots' M-D pool; Toxic Boost's multiplier TS_TOXIC_BOOST (the user: buffed; the caches are kept apart by it).
 Outputs in backtest/md/, climb files climb_md_*, round_md.log, caches cache_md*/; cloud/mac_selfplay_md.sh. No later data to compare

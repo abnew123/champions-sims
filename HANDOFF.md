@@ -1516,6 +1516,12 @@ registrations since its second version) and checks reachability of real logs in 
   turn_cases_*.jsonl, 69,600 TURN_OUT rows identical to v45; the rain confirmation starts (s40 BATTLE_EVAL=0, s8 BATTLE_EVAL=1 at
   budget 3000) play identically to v45. Test scripts: pssim/results/md_audit/v46_check (git-ignored: gen_v46_cases.js,
   coverage_v46.py, regress_mc/run.sh, regress_rain/run.sh). `bin/champ-battle-v46.sha256`, `src_battle_v46.tar.gz`. Not on the bot.
+  **Species re-check (Team search asked, same night)**: v42's candidate generator plus Heatran / Mega Heatran and Fire attackers into
+  Flash Fire (v46_check/gen_v46_species.js), 680 battles, 11,093 turns x 4 modes: exact apart from v42's deliberate Order Up rule
+  (under a Mega Tatsugiri the boost follows its form; Showdown's code gives Atk to all three Megas): 109-142 turns a mode, and a
+  throwaway build with Showdown's literal rule is exact on all of them. Ran: Mega Tatsugiri 880, Mega Heatran 572, Mega Latias 384,
+  Mega Latios 348, Commander 836, Order Up 9,131, Flash Fire boosts 374, Storm Drain 846, Power Construct 657. Exact against
+  Showdown's placeholder data for the "Future" Megas, not against M-D itself; the Dec 2 balance patch is not in v46.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

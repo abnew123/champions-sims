@@ -1609,6 +1609,12 @@ registrations since its second version) and checks reachability of real logs in 
   capped at +6. Note the species abilities in native/champions_data_full.json (the calc data) are not read anywhere: the engine and the
   planner take abilities from the engine data (Dex::load's override), so Mega Heatran's placeholder there changes nothing. Not on the bot.
   `bin/champ-battle-v51.sha256`, `src_battle_v51.tar.gz`.
+- **Bot decision files: fresh tags (2026-12-02, 1:30 pm; Eval bar's find).** A decision's files were bot/out/pos/t{rqid}_{5 random hex}
+  .pos/.eval.jsonl, and the folder keeps every decision (about 13,000 t5_ files), so a tag could name an earlier game's; evalpos resumes
+  (skips a position already named in its output, and every bot position is "bot t1 h0 p1"), so the bot read the old game's eval: its
+  slots did not match, "pass, pass" was refused and "default" sent, and the old value was logged (2722872748 T1). 195 move decisions and
+  2 replacements since Nov 20 had an eval older than their position file. bot/position.py fresh_tag() takes a tag only when neither file
+  exists and reserves it by creating the .pos file exclusively. In the clients from their restart after the fix.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

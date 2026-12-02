@@ -227,8 +227,10 @@ def run_round(mode):
         act = sorted(plan); off = rnd + int(os.environ.get('TS_FORCE_OFFSET', 0)); cap = int(os.environ.get('TS_FORCE_MAX', 8))
         fm = sorted({q['forme'] for q in POOL if q.get('blind')})
         item_new = {q['gid'] for q in POOL if q.get('new') == 'item'} if os.environ.get('TS_FORCE_ITEMS') == '1' else set()
-        fm += sorted({'item:' + GRID[g]['item'] for g in item_new}); fm = fm[off % len(fm):] + fm[:off % len(fm)]
-        hit = lambda x, f: (x[2] in item_new and GRID[x[2]]['item'] == f[5:]) if f.startswith('item:') else forme(x[2]) == f
+        fm += sorted({'item:' + GRID[g]['item'] for g in item_new})
+        if os.environ.get('TS_FORCE_ITEMS') == '1': fm += sorted('set:' + q['gid'] for q in POOL if q.get('new') == 'user')   # hand-written sets
+        fm = fm[off % len(fm):] + fm[:off % len(fm)]
+        hit = lambda x, f: (x[2] in item_new and GRID[x[2]]['item'] == f[5:]) if f.startswith('item:') else x[2] == f[4:] if f.startswith('set:') else forme(x[2]) == f
         for k, f in enumerate(fm):
             for j in range(len(act)):                                   # the next start that has a swap to this forme (or item)
                 p = plan[act[(k + off + j) % len(act)]]; have = {key_s(x[3]) for x in p['top'] + p['rand'] + p['forced']}

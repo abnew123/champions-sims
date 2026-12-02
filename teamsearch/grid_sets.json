@@ -99974,5 +99974,110 @@
 "Rock Slide"
 ],
 "regional_count": 0
+},
+"Rillaboom#190": {
+"species": "Rillaboom",
+"item": "Assault Vest",
+"ability": "Grassy Surge",
+"nature": "Adamant",
+"evs": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"moves": [
+"Fake Out",
+"Wood Hammer",
+"Grassy Glide",
+"U-turn"
+],
+"regional_count": 0
+},
+"Dragonite#17": {
+"species": "Dragonite",
+"item": "Choice Band",
+"ability": "Inner Focus",
+"nature": "Adamant",
+"evs": [
+7,
+32,
+0,
+0,
+0,
+27
+],
+"moves": [
+"Extreme Speed",
+"Scale Shot",
+"Stomping Tantrum",
+"Iron Head"
+],
+"regional_count": 0
+},
+"Porygon2#9": {
+"species": "Porygon2",
+"item": "Eviolite",
+"ability": "Download",
+"nature": "Sassy",
+"evs": [
+32,
+0,
+2,
+0,
+32,
+0
+],
+"moves": [
+"Trick Room",
+"Tri Attack",
+"Ice Beam",
+"Recover"
+],
+"regional_count": 0
+},
+"Archaludon#74": {
+"species": "Archaludon",
+"item": "Leftovers",
+"ability": "Stamina",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Protect",
+"Snarl",
+"Draco Meteor",
+"Electro Shot"
+],
+"regional_count": 0
+},
+"Kingambit#71": {
+"species": "Kingambit",
+"item": "Adrenaline Orb",
+"ability": "Defiant",
+"nature": "Adamant",
+"evs": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"moves": [
+"Kowtow Cleave",
+"Sucker Punch",
+"Swords Dance",
+"Protect"
+],
+"regional_count": 0
 }
 }

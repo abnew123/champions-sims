@@ -6011,6 +6011,114 @@
     ],
     "regional_count": 0
    }
+  },
+  "Rillaboom#190": {
+   "forme": "Rillaboom",
+   "kind": "hand-written",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "U-turn"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dragonite#17": {
+   "forme": "Dragonite",
+   "kind": "hand-written",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Dragonite",
+    "item": "Choice Band",
+    "ability": "Inner Focus",
+    "nature": "Adamant",
+    "evs": [
+     7,
+     32,
+     0,
+     0,
+     0,
+     27
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Scale Shot",
+     "Stomping Tantrum",
+     "Iron Head"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#9": {
+   "forme": "Porygon2",
+   "kind": "hand-written",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Porygon2",
+    "item": "Eviolite",
+    "ability": "Download",
+    "nature": "Sassy",
+    "evs": [
+     32,
+     0,
+     2,
+     0,
+     32,
+     0
+    ],
+    "moves": [
+     "Trick Room",
+     "Tri Attack",
+     "Ice Beam",
+     "Recover"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kingambit#71": {
+   "forme": "Kingambit",
+   "kind": "hand-written",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Kingambit",
+    "item": "Adrenaline Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Swords Dance",
+     "Protect"
+    ],
+    "regional_count": 0
+   }
   }
  }
 }

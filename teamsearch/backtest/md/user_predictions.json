@@ -1,10 +1,18 @@
 {
- "about": "The user's M-D predictions, given 2026-12-02 about 3 am ET, before the M-C to M-D self-play played a game (pre-registered: compare with sp_pred_<i>.json and, later, with real M-D usage). The catalog gives each a fair test: Assault Vest Rillaboom and Archaludon, Choice Band Basculegion and Choice Specs Sylveon are new-item sets, and Heatran and Mega Heatran have blind sets (Heat Wave on the Protect sets).",
+ "about": "The user's M-D predictions, given 2026-12-02 about 3 am ET, before the M-C to M-D self-play played a game (pre-registered: compare with sp_pred_<i>.json and, later, with real M-D usage). The catalog gives each a fair test: Assault Vest Rillaboom and Archaludon, Choice Band Basculegion and Choice Specs Sylveon are new-item sets, and Heatran and Mega Heatran have blind sets (Heat Wave on the Protect sets). The hand-written sets (sets_to_test, team_search_picks) joined the catalog at 3:17 am, during iteration 1's field scoring, before any climb.",
  "predictions": [
   "Rillaboom and Archaludon with Assault Vest will be strong on some teams",
   "Basculegion may try its Choice item",
   "Sylveon may try its Choice item",
   "Heatran and Mega Heatran will both be good"
  ],
- "toxic_boost": "2x, to match Guts (the user)"
+ "toxic_boost": "2x, to match Guts (the user)",
+ "sets_to_test": [
+  "Rillaboom: Fake Out / Wood Hammer / Grassy Glide / U-turn (the user; in the run as Assault Vest, Rillaboom#190)",
+  "Choice Dragonite (the user; in the run as Choice Band Inner Focus: Extreme Speed / Scale Shot / Stomping Tantrum / Iron Head, Dragonite#17)"
+ ],
+ "team_search_picks": [
+  "Eviolite Porygon2 (Trick Room / Tri Attack / Ice Beam / Recover, Porygon2#9)",
+  "Adrenaline Orb Kingambit (Defiant; Kowtow Cleave / Sucker Punch / Swords Dance / Protect, Kingambit#71)"
+ ]
 }

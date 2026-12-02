@@ -2644,5 +2644,41 @@
   "fallback": false,
   "one_item": false,
   "new": "item"
+ },
+ {
+  "forme": "Rillaboom",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Rillaboom#190",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Dragonite",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dragonite#17",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#9",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Kingambit",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Kingambit#71",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
  }
 ]

@@ -13,7 +13,8 @@ closest to M-D. Builds under backtest/md/:
                           status moves and at least two attacks. Each status move is swapped for its best further attack, and the
                           item for Choice Band / Specs (by the set's attacking side) and for Assault Vest
                       blind entries carry blind=True and new='blind' (climb.py TS_FORCE_NEW screens one swap to each blind forme a
-                      round). Item entries carry new='item' (TS_FORCE_ITEMS screens one swap to each new item a round).
+                      round). Item entries carry new='item' (TS_FORCE_ITEMS screens one swap to each new item a round), and
+                      USER_SETS new='user' (TS_FORCE_ITEMS screens one swap to each a round).
   md_blind.json       how each new set was chosen; prior_zero.json: the new base species (TS_PRIOR_ZERO); cells_md.txt: grid ids
                       without one-on-one cells; dex_md.json: dexdump.js's output
 Learnsets:
@@ -48,6 +49,15 @@ base_of = lambda m: m.replace('-Curly', '').rsplit('-Mega', 1)[0]
 ORB = {'Toxic Boost': 'Toxic Orb', 'Poison Heal': 'Toxic Orb', 'Quick Feet': 'Toxic Orb', 'Guts': 'Flame Orb', 'Flare Boost': 'Flame Orb',
        'Marvel Scale': 'Flame Orb'}
 CHOICE = {'Physical': 'Choice Band', 'Special': 'Choice Specs'}
+# hand-written sets (new='user'; climb.py TS_FORCE_ITEMS screens one swap to each a round): the user's asks (2026-12-02, after the
+# run started: "a rilla set with fake out / wood hammer / grassy glide / u turn", "maybe choice dragonite?"), and Eviolite Porygon2
+# (Team search's pick: Champions has Eviolite and Porygon2 is M-D's one Pokemon that can hold it to effect), and Adrenaline Orb
+# Kingambit (Team search's pick: Intimidate is on 64% of Stuttgart's sheets; against it Defiant gives +2 Attack and the Orb +1 Speed;
+# Stuttgart's most common Kingambit moves)
+USER_SETS = [dict(species='Rillaboom', item='Assault Vest', ability='Grassy Surge', nature='Adamant', moves=['Fake Out', 'Wood Hammer', 'Grassy Glide', 'U-turn']),
+             dict(species='Dragonite', item='Choice Band', ability='Inner Focus', nature='Adamant', moves=['Extreme Speed', 'Scale Shot', 'Stomping Tantrum', 'Iron Head']),
+             dict(species='Porygon2', item='Eviolite', ability='Download', nature='Sassy', moves=['Trick Room', 'Tri Attack', 'Ice Beam', 'Recover']),
+             dict(species='Kingambit', item='Adrenaline Orb', ability='Defiant', nature='Adamant', moves=['Kowtow Cleave', 'Sucker Punch', 'Swords Dance', 'Protect'])]
 NEW_ITEMS = ['Choice Band', 'Choice Specs', 'Assault Vest']
 forme = lambda s: L.battle_forme(s['species'], s['item'])
 # HP-scaled attacks (Eruption, Water Spout, Dragon Energy) stay out of blind2's Protect sets (they move after taking hits; the user,
@@ -244,6 +254,7 @@ def main():
     nblind = len(swap) - nb
     for fm, f in mains:
         for v in item_variants(f, dd.get(fm) or dd.get(f['species']), intim): add(v, fm, 'item ' + v['item'], False, 'item', False)
+    for u in USER_SETS: add(u, u['species'], 'hand-written', False, 'user', False)
     # starting field
     six_players = collections.defaultdict(set)
     for pid, six in SH.items(): six_players[frozenset(forme(s) for s in six)].add(pid)
@@ -251,23 +262,26 @@ def main():
     for six, ps in sorted(six_players.items(), key=lambda t: (-len(t[1]), sorted(t[0]))):
         if len(field) == N_FIELD or len(ps) < MIN_PLAYERS: break
         cnt = collections.defaultdict(collections.Counter)
-        for pid in ps:
+        for pid in sorted(ps):                                      # sorted: ties go to the earliest sheet, not to set order
             for s in SH[pid]: cnt[forme(s)][json.dumps(s, sort_keys=True)] += 1
         team = [B.full(json.loads(cnt[fm].most_common(1)[0][0])) for fm in sorted(six)]
         if not all(B.runnable(f) for f in team): print('  field six skipped (engine):', sorted(six)); continue
         field[f"mc{len(field) + 1}"] = dict(gids=[gid_of(f, gid, nper) for f in team], players=len(ps), share=len(ps) / nplay, species=[forme(f) for f in team])
+    if os.path.exists(os.path.join(OUT, 'sp_state.json')): field = json.load(open(os.path.join(OUT, 'md_field.json')))
     has = lambda g: all(os.path.exists(os.path.join(TS, 'mx', 'out', t, g.replace('/', '_') + '.json')) for t in ('tr', 'notr'))
     need = sorted({x['gid'] for x in swap} | {g for t in field.values() for g in t['gids']}); miss = [g for g in need if not has(g)]
     print(f"catalog: {nb} Stuttgart sets ({len({x['forme'] for x in swap[:nb]})} formes) + {nblind} blind sets for "
-          f"{len({x['forme'] for x in swap[nb:nb + nblind]})} new formes + {len(swap) - nb - nblind} new-item sets on M-C formes; "
+          f"{len({x['forme'] for x in swap[nb:nb + nblind]})} new formes + {sum(x.get('new') == 'item' for x in swap)} new-item sets on M-C formes"
+          f" + {sum(x.get('new') == 'user' for x in swap)} hand-written; "
           f"field {len(field)} sixes ({100 * sum(t['share'] for t in field.values()):.1f}% of Stuttgart's sheets); {len(miss)} sets need cells")
     for n, t in field.items(): print(f"  {n} {100 * t['share']:4.1f}%  " + ', '.join(t['species']))
     if os.environ.get('DRY') == '1':
         for g, w in why.items(): print(f"  {w['new']:5} {w['forme']:22} {w['kind']:18} {B.G[g]['item']:14} {B.G[g]['ability']:13} {B.G[g]['nature']:8} {', '.join(B.G[g]['moves'])}")
         print('DRY=1: nothing written'); return
-    json.dump(B.G, open(B.GPATH, 'w'), indent=0)
+    json.dump(B.G, open(B.GPATH + '.tmp', 'w'), indent=0); os.replace(B.GPATH + '.tmp', B.GPATH)      # a running self-play reads it
     json.dump(swap, open(os.path.join(OUT, 'md_swap_pool.json'), 'w'), indent=1)
-    json.dump(field, open(os.path.join(OUT, 'md_field.json'), 'w'), indent=1)
+    if os.path.exists(os.path.join(OUT, 'sp_state.json')): print('field kept: md_field.json is the running self-play\'s start (sp_state.json)')
+    else: json.dump(field, open(os.path.join(OUT, 'md_field.json'), 'w'), indent=1)
     json.dump(dict(priors={m: round(x, 3) for m, x in sorted(p.items(), key=lambda t: -t[1])}, items={r: c.most_common(8) for r, c in items.items()},
                    sets={g: dict(why[g], set=B.G[g]) for g in why}), open(os.path.join(OUT, 'md_blind.json'), 'w'), indent=1, ensure_ascii=False)
     json.dump(sorted({L.DEX['species'][L.idf(x)]['name'] for x in NEW}), open(os.path.join(OUT, 'prior_zero.json'), 'w'), ensure_ascii=False)

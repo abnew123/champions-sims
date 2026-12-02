@@ -93,6 +93,8 @@ pub fn cbi(dex: &Dex, prefix: &'static str, ev: &str) -> Cb {
 /// 95% / 20% flinch, Screech / Metal Sound / Steel Wing / Frost Breath 100% (the move data, patched in Dex::load), Flash Fire's boost
 /// a status of its own that Mega Evolution (or any ability change) keeps (handlers/abilities.rs, conditions.rs), Stalwart's moves
 /// through Substitute (abilities.rs: the bypasssub flag, so not screens); unset or anything else, Showdown's rules (the bot's)
+/// SPECIAL_ORDER_ONCE=1: Special Order boosts once a battle (v49's reading of the user's "Intrepid Sword but special"); default as Showdown, every start
+pub fn special_order_once() -> bool { static F: OnceLock<bool> = OnceLock::new(); *F.get_or_init(|| std::env::var("SPECIAL_ORDER_ONCE").as_deref() == Ok("1")) }
 pub fn balance_dec2() -> bool { static F: OnceLock<bool> = OnceLock::new(); *F.get_or_init(|| std::env::var("BALANCE_DEC2").as_deref() == Ok("1")) }
 /// TOXIC_BOOST=<x> (v47): Toxic Boost's multiplier on physical moves while poisoned; default 1.5 as on Showdown (M-D buffs it, by how much
 /// is not confirmed yet)
@@ -294,8 +296,8 @@ fn flag_of(v: &Value, f: &str) -> bool { v.get("flags").and_then(|x| x.get(f)).m
 impl Dex {
     pub fn load(path: &str) -> Dex {
         let mut v: Value = serde_json::from_str(&std::fs::read_to_string(path).expect("engine data")).expect("parse engine data");
-        // Regulation M-D's Mega Tatsugiri ability (the user, 2026-12-02): Special Order, Intrepid Sword with SpA (+1 once a battle, on
-        // entering or Mega Evolving). Showdown's "Future" data still has Commander / Storm Drain for the three Megas; no other species has it
+        // Regulation M-D's Mega Tatsugiri ability (the user, 2026-12-02): Special Order, +1 SpA on entering or Mega Evolving (handlers/batch13.rs).
+        // The engine data (exported before M-D) still has Commander / Storm Drain for the three Megas; no other species has it
         if let Some(ab) = v["abilities"].as_object_mut() {
             ab.entry("specialorder").or_insert_with(|| serde_json::json!({"name": "Special Order", "id": "specialorder", "fullname": "ability: Special Order",
                 "effectType": "Ability", "exists": true, "num": 10001, "gen": 9, "isNonstandard": null, "noCopy": false, "affectsFainted": false,
@@ -303,6 +305,12 @@ impl Dex {
         }
         for k in ["tatsugiricurlymega", "tatsugiridroopymega", "tatsugiristretchymega"] {
             if let Some(sp) = v["species"].get_mut(k) { sp["abilities"] = serde_json::json!({"0": "Special Order"}); }
+        }
+        // Showdown's M-D launch (2026-12-02): Mega Heatran's ability is Water Compaction (a3f2e8a), and Greninjite Mega Evolves Greninja-Bond
+        // too (0f3a631); the engine data predates both
+        if let Some(sp) = v["species"].get_mut("heatranmega") { sp["abilities"] = serde_json::json!({"0": "Water Compaction"}); }
+        if let Some(ms) = v["items"].get_mut("greninjite").and_then(|x| x.get_mut("megaStone")).and_then(|x| x.as_object_mut()) {
+            ms.insert("Greninja-Bond".into(), Value::from("Greninja-Mega"));
         }
         if balance_dec2() {
             let mv = v["moves"].as_object_mut().expect("moves");

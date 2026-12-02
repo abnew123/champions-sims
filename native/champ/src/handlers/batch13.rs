@@ -44,10 +44,12 @@ pub fn register(r: &mut Reg) {
         let t = a.t(); let (hp, mx) = (b.p(t).hp as i64, b.p(t).maxhp as i64);
         let r_ = hp * 4096 / mx; let bp = (120 * (100 * r_) + 2048 - 1) / 4096 / 100;
         RV::N(if bp == 0 { 1.0 } else { bp as f64 }) });
-    // Special Order (Mega Tatsugiri in M-D, v49; the user: Intrepid Sword but special): +1 SpA the first time it starts, once a battle
+    // Special Order (Mega Tatsugiri in M-D; the user: Intrepid Sword but special): +1 SpA each time it starts, as Showdown's data/abilities.ts
+    // (a3f2e8a, live with M-D); v49 made it once a battle like Intrepid Sword, which SPECIAL_ORDER_ONCE=1 keeps
     h!(r, Ability, "specialorder", "onStart", |b, a| {
-        let m = a.t(); if b.p(m).special_order_boost { return RV::Undef; }
-        b.pm(m).special_order_boost = true; b.boost(vec![(2, 1)], Some(m), None, None, false, false); RV::Undef });
+        let m = a.t(); let once = crate::dex::special_order_once();
+        if once && b.p(m).special_order_boost { return RV::Undef; }
+        if once { b.pm(m).special_order_boost = true; } b.boost(vec![(2, 1)], Some(m), None, None, false, false); RV::Undef });
     // Covet: as Thief (batch9), Normal type
     h!(r, Move, "covet", "onAfterHit", |b, a| {
         let (t, s) = (a.t(), a.s()); let e = a.src_eff;

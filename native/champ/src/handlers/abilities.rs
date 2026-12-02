@@ -254,7 +254,8 @@ pub fn register(r: &mut Reg) {
     h!(r, Ability, "flashfire", "onTryHit", |b, a| {
         let (t, s, am) = (a.t(), a.s(), a.am());
         if t != s && b.am(am).mtype == "Fire" { b.amm(am).accuracy = None; b.add_volatile(t, "flashfire", None, None); return RV::Null; } RV::Undef });
-    h!(r, Ability, "flashfire", "onEnd", |b, a| { if crate::dex::balance_dec2() { return RV::Undef; } let m = a.t(); b.remove_volatile(m, "flashfire"); RV::Undef });
+    // Dec 2 patch as Showdown's Champions mod has it (d5a4a8f): the boost stays only when the holder is now a Mega (it Mega Evolved)
+    h!(r, Ability, "flashfire", "onEnd", |b, a| { let m = a.t(); if crate::dex::balance_dec2() && b.dex.species.get(b.p(m).species).map(|s| s.is_mega).unwrap_or(false) { return RV::Undef; } b.remove_volatile(m, "flashfire"); RV::Undef });
     h!(r, Ability, "voltabsorb", "onTryHit", |b, a| { let (t, s) = (a.t(), a.s()); if t != s && b.am(a.am()).mtype == "Electric" { let d = b.p(t).base_maxhp as f64 / 4.0; b.heal(d, None, None, None); return RV::Null; } RV::Undef });
     h!(r, Ability, "lightningrod", "onTryHit", |b, a| { let (t, s) = (a.t(), a.s()); if t != s && b.am(a.am()).mtype == "Electric" { b.boost(vec![(2, 1)], None, None, None, false, false); return RV::Null; } RV::Undef });
     h!(r, Ability, "lightningrod", "onAnyRedirectTarget", |b, a| {

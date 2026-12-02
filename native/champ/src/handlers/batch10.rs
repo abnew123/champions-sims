@@ -27,7 +27,7 @@ impl Battle {
         RV::S(old)
     }
     /// pokemon.setType(type) (not enforced): Arceus and Silvally keep theirs (as batch9's set_type)
-    fn set_type_one(&mut self, m: MonRef, t: Id) -> bool {
+    pub(crate) fn set_type_one(&mut self, m: MonRef, t: Id) -> bool {
         let num = self.dex.species.get(self.p(m).species).map(|s| s.num).unwrap_or(0);
         if num == 493 || num == 773 || t == "Stellar" { return false; }
         let p = self.pm(m); p.types = vec![t]; p.added_type = ""; true

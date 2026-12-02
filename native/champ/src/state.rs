@@ -51,11 +51,12 @@ pub struct Pokemon {
     pub used_item_this_turn: bool, pub ate_berry: bool, pub item_knocked_off: bool,
     pub move_slots: Vec<MoveSlot>, pub base_move_slots: Vec<MoveSlot>, pub position: u8, pub is_active: bool, pub fainted: bool, pub faint_queued: bool,
     pub active_turns: i64, pub active_move_actions: i64, pub weighthg: i64, pub speed: f64,
-    pub last_move: Option<Id>, pub last_move_target_loc: Option<i64>, pub last_move_used: Option<Id>, pub move_this_turn: Id,
+    pub last_move: Option<Id>, pub last_move_target_loc: Option<i64>, pub last_move_used: Option<Id>, pub last_move_used_type: Option<Id>, pub move_this_turn: Id,
     pub move_this_turn_result: Tri, pub move_last_turn_result: Tri, pub last_damage: i64, pub hurt_this_turn: Option<i64>, pub times_attacked: i64,
     pub attacked_by: Vec<Attack>, pub stats_raised_this_turn: bool, pub stats_lowered_this_turn: bool, pub switch_flag: Option<Id>, pub force_switch_flag: bool,
     /// Special Order's once-a-battle +1 SpA has fired (as Showdown's swordBoost for Intrepid Sword; kept across switches, v49)
     pub special_order_boost: bool,
+    pub bond_triggered: bool,
     pub newly_switched: bool, pub syrup_triggered: bool, pub being_called_back: bool, pub can_mega_evo: Option<Id>, pub transformed: bool,
     /// Showdown's canMegaEvo === false: its side has Mega Evolved (can_mega_evo is None for that and for "can't"; Power Construct tells
     /// them apart, 2026-11-06)
@@ -153,7 +154,7 @@ fn mon(v: &Value, side: u8) -> Pokemon {
         position: v["position"].as_u64().unwrap() as u8, is_active: v["isActive"].as_bool().unwrap(), fainted: v["fainted"].as_bool().unwrap(),
         faint_queued: v["faintQueued"].as_bool().unwrap_or(false), active_turns: v["activeTurns"].as_i64().unwrap_or(0),
         active_move_actions: v["activeMoveActions"].as_i64().unwrap_or(0), weighthg: v["weighthg"].as_i64().unwrap_or(1), speed: v["speed"].as_f64().unwrap_or(0.0),
-        last_move: v["lastMove"].as_str().filter(|x| !x.is_empty()).map(id), last_move_target_loc: v["lastMoveTargetLoc"].as_i64(), last_move_used: None,
+        last_move: v["lastMove"].as_str().filter(|x| !x.is_empty()).map(id), last_move_target_loc: v["lastMoveTargetLoc"].as_i64(), last_move_used: v["lastMoveUsed"]["id"].as_str().filter(|x| !x.is_empty()).map(id), last_move_used_type: v["lastMoveUsed"]["type"].as_str().map(id),
         move_this_turn: s("moveThisTurn"), move_this_turn_result: tri(&v["moveThisTurnResult"]), move_last_turn_result: tri(&v["moveLastTurnResult"]),
         last_damage: v["lastDamage"].as_i64().unwrap_or(0), hurt_this_turn: v["hurtThisTurn"].as_i64(), times_attacked: v["timesAttacked"].as_i64().unwrap_or(0),
         attacked_by: v["attackedBy"].as_array().map(|a| a.iter().map(|x| Attack { source: sv(&x["source"]).mon().unwrap_or((0, 0)), damage: x["damage"].as_i64().unwrap_or(0),
@@ -161,7 +162,7 @@ fn mon(v: &Value, side: u8) -> Pokemon {
             numeric: x["numeric"].as_bool().unwrap_or(true) }).collect()).unwrap_or_default(),
         stats_raised_this_turn: v["statsRaisedThisTurn"].as_bool().unwrap_or(false), stats_lowered_this_turn: v["statsLoweredThisTurn"].as_bool().unwrap_or(false),
         switch_flag: match &v["switchFlag"] { Value::String(x) => Some(id(x)), Value::Bool(true) => Some(id("true")), _ => None },
-        force_switch_flag: v["forceSwitchFlag"].as_bool().unwrap_or(false), special_order_boost: v["specialOrderBoost"].as_bool().unwrap_or(false), newly_switched: v["newlySwitched"].as_bool().unwrap_or(false), syrup_triggered: v["syrupTriggered"].as_bool().unwrap_or(false),
+        force_switch_flag: v["forceSwitchFlag"].as_bool().unwrap_or(false), special_order_boost: v["specialOrderBoost"].as_bool().unwrap_or(false), bond_triggered: v["bondTriggered"].as_bool().unwrap_or(false), newly_switched: v["newlySwitched"].as_bool().unwrap_or(false), syrup_triggered: v["syrupTriggered"].as_bool().unwrap_or(false),
         being_called_back: v["beingCalledBack"].as_bool().unwrap_or(false), can_mega_evo: v["canMegaEvo"].as_str().map(|x| id(&to_id(x))), mega_spent: v["canMegaEvo"] == Value::Bool(false),
         transformed: v["transformed"].as_bool().unwrap_or(false), trapped: truthy_json(&v["trapped"]), maybe_trapped: v["maybeTrapped"].as_bool().unwrap_or(false),
         maybe_disabled: v["maybeDisabled"].as_bool().unwrap_or(false), maybe_locked: v["maybeLocked"].as_bool().unwrap_or(false), skip_before_switch_out: false,

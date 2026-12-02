@@ -1569,6 +1569,36 @@ registrations since its second version) and checks reachability of real logs in 
   **Bot engine (3:37 am, bots stopped):** `battlesim-champ29-bot` -> `champ-bot-2026-12-02` (a copy of v49; it was
   `champ-bot-2026-11-05`, v41). `champ evalpos` with the bot's settings (bot/position.py and run_eval) on the bot's 12 last saved
   positions: identical to v41's output except value_se in the last floating-point digit.
+- **Bots restarted on M-D (2026-12-02, 8:45 am; the user: "let's restart once reg m-d comes out"; Showdown listed M-D at 8:39 am).**
+  Bo3 `gen9championsvgc2026regmdbo3` (limits.json "format"), Bo1 `--format gen9championsvgc2026regmd --tag bo1 --secondary`; teams 1:1
+  from the M-C regional pool and Team search's bot/out/md_pool.json (experiment.json by_format "pools"). bot/position.py now sets
+  BALANCE_DEC2=1 and TOXIC_BOOST=2: Showdown's champions mod got the Dec 2 patch (d5a4a8f) and Toxic Boost x2 (a3f2e8a) with M-D.
+  bot/out/watch_exp.sh reports M-D games (its owner-listener check is off: the listener was found stopped and logs in as the user's own
+  account); bot/out/battery_guard.sh pauses the bots on battery at 30% or less.
+- **champ-battle-v50 (2026-12-02, 8:57 am) = v49 + what Showdown's M-D launch changed** (commits 273d6e7 .. fa76963, read from the
+  source; building that Showdown here was not allowed, so the checks use the local npm Showdown plus Showdown's own new tests):
+  - Commander (Champions mod getTarget / getRandomTarget, fa76963): a commanding Tatsugiri counts as an empty slot, so attacks aimed at
+    it go to the other foe (src/sim.rs). Showdown's new test rebuilt (v50_check/commander_case.js): Dragon Darts + a Stalwart Tackle
+    into Tatsugiri all land on Dondozo (3 hits, Tatsugiri at full HP); the old Showdown makes them miss.
+  - Special Order boosts SpA every time it starts, as Showdown's data/abilities.ts (no once-a-battle flag); `SPECIAL_ORDER_ONCE=1`
+    keeps v49's once-a-battle reading of the user's "Intrepid Sword but special" (identical to v49 on v49's 80 Special Order cases).
+  - Mega Heatran's ability is Water Compaction (Showdown's pokedex, a3f2e8a); Greninjite Mega Evolves Greninja-Bond (0f3a631):
+    both as Dex::load overrides.
+  - Flash Fire under BALANCE_DEC2 as Showdown's champions mod: the boost survives the ability ending only when the holder is now a Mega,
+    and boosts Fire moves while it has Flash Fire or is a Mega (v47 kept it for everyone).
+  - Newly legal species: Greninja-Bond (Battle Bond, both callbacks, `bondTriggered`), Porygon-Z (Conversion 2, reading the target's
+    lastMoveUsed type, now exported by export_state.js and tracked after ModifyType); and the callbacks `champ missing` still listed for
+    species legal in Showdown's M-D data: Axe Kick (Medicham), Aftermath / Stench / Corrosive Gas (Garbodor and others), Forewarn
+    (Musharna), Run Away (Thievul; the Champions mod's never-trapped version), Stuff Cheeks (Swalot). Left: Magnetic Flux (Ampharos,
+    Toxtricity-Low-Key) and Teatime (Polteageist). `champ missing`: 759 -> 747.
+  **Checks** (pssim/results/md_audit/v50_check, git-ignored): 600 battles (gen_v50_cases.js: Greninja-Bond, Porygon-Z, Garbodor,
+  Musharna, Thievul, Medicham, Swalot with real M-C sheets), 8,871 turns x 4 modes exact against Showdown, 0 unsupported (Battle Bond
+  boosts on 1,676 turn-modes, Conversion 2 used on 629 turns, Axe Kick misses with crash damage on 217, Corrosive Gas 463, Forewarn 435,
+  Stuff Cheeks 318, Aftermath 78). The 69,600 M-C turn rows, flags off and BALANCE_DEC2=1: identical to v49. v47's balance-patch cases
+  (BALANCE_DEC2=1, 22,360 rows): 622 change, all explained: 567 with a Mega Heatran (Water Compaction, so no Fire immunity), 55 Flash
+  Fire rows on non-Megas, which now match Showdown. evalpos with the bot's settings on 18 saved bot positions (M-D ones included):
+  identical to v49. **On the bot from 8:57 am:** `battlesim-champ29-bot` -> `champ-bot-2026-12-02b` (v50). `bin/champ-battle-v50.sha256`,
+  `src_battle_v50.tar.gz`.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

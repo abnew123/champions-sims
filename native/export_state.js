@@ -28,7 +28,9 @@ const mon = (p, o = {}) => ({...(o.v43 ? {gender: p.gender || ''} : {}), species
                                       ...(o.v43 ? {numeric: typeof a.damageValue === 'number'} : {})})),   // getLastDamagedBy's filter (v43)
   statsRaisedThisTurn: !!p.statsRaisedThisTurn, statsLoweredThisTurn: !!p.statsLoweredThisTurn, switchFlag: p.switchFlag || false, forceSwitchFlag: !!p.forceSwitchFlag,
   newlySwitched: !!p.newlySwitched, syrupTriggered: !!p.syrupTriggered, beingCalledBack: !!p.beingCalledBack, canMegaEvo: p.canMegaEvo || null, transformed: !!p.transformed,
-  trapped: p.trapped || false, maybeTrapped: !!p.maybeTrapped, maybeDisabled: !!p.maybeDisabled, maybeLocked: !!p.maybeLocked});
+  trapped: p.trapped || false, maybeTrapped: !!p.maybeTrapped, maybeDisabled: !!p.maybeDisabled, maybeLocked: !!p.maybeLocked,
+  // v50 (2026-12-02, M-D): Battle Bond's once-a-battle flag and the last move used with its type (Conversion 2); older engines ignore both
+  bondTriggered: !!p.bondTriggered, lastMoveUsed: p.lastMoveUsed ? {id: p.lastMoveUsed.id, type: p.lastMoveUsed.type} : null});
 // opts.v43 (2026-11-07, champ-battle-v43): also each Pokemon's gender (Cute Charm, Attract, Rivalry), battle.lastMove's id (Copycat) and
 // whether each attackedBy entry's damage was a number (Comeuppance: getLastDamagedBy skips status moves).
 // Off by default, so the states other tools build (the eval bar's and the bot's positions) are unchanged; older engines ignore both.

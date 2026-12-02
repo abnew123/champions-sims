@@ -502,7 +502,7 @@ impl Battle {
         let p = self.pm(m);
         p.volatiles.clear();
         if include_switch_flags { p.switch_flag = None; p.force_switch_flag = false; }
-        p.last_move = None; p.last_move_used = None; p.move_this_turn = ""; p.move_last_turn_result = Tri::Undef; p.move_this_turn_result = Tri::Undef;
+        p.last_move = None; p.last_move_used = None; p.last_move_used_type = None; p.move_this_turn = ""; p.move_last_turn_result = Tri::Undef; p.move_this_turn_result = Tri::Undef;
         p.last_damage = 0; p.attacked_by.clear(); p.hurt_this_turn = None; p.newly_switched = true; p.being_called_back = false; p.times_attacked = 0;
         p.ability_state.del("started"); p.item_state.del("started");
         let bs = p.base_species; self.set_species(m, bs);
@@ -599,24 +599,29 @@ impl Battle {
         if ["self", "all", "allySide", "allyTeam", "adjacentAllyOrSelf"].contains(&t) { return Some(m); }
         if t == "adjacentAlly" { let a = self.adjacent_allies(m); return if a.is_empty() { None } else { let i = self.prng.sample_idx(a.len()); Some(a[i]) }; }
         let foes = self.foes(m);
-        if !foes.is_empty() { let i = self.prng.sample_idx(foes.len()); return Some(foes[i]); }
-        self.sides[1 - m.0 as usize].active[0].map(|i| (1 - m.0, i))
+        if foes.is_empty() { return self.sides[1 - m.0 as usize].active[0].map(|i| (1 - m.0, i)); }
+        // Champions mod (Showdown fa76963, live 2026-12-02 with M-D): a commanding Tatsugiri is never a random target
+        let f: Vec<MonRef> = foes.iter().copied().filter(|x| !self.has_vol(*x, "commanding")).collect();
+        if f.is_empty() { return self.sides[1 - m.0 as usize].active[0].map(|i| (1 - m.0, i)); }   // Showdown would throw (sample of [])
+        let i = self.prng.sample_idx(f.len()); Some(f[i])
     }
     pub fn get_target(&mut self, m: MonRef, am: usize, loc: i64, original: Option<MonRef>) -> Option<MonRef> {
         let mv = self.am(am).clone();
         let tracks = mv.tracks_target || self.has_ability(m, "stalwart") || self.has_ability(m, "propellertail");
-        if tracks { if let Some(o) = original { if self.p(o).is_active { return Some(o); } } }
+        // Champions mod getTarget (Showdown fa76963): a commanding Tatsugiri counts as an empty slot, so attacks at it go to another foe
+        if tracks { if let Some(o) = original { if self.p(o).is_active && !self.has_vol(o, "commanding") { return Some(o); } } }
         if mv.smart_target.unwrap_or(false) {
             let cur = self.get_at_loc(m, loc);
-            return match cur { Some(c) if !self.p(c).fainted => Some(c), _ => self.get_random_target(m, am) };
+            return match cur { Some(c) if !self.p(c).fainted && !self.has_vol(c, "commanding") => Some(c), _ => self.get_random_target(m, am) };
         }
         let self_loc = self.get_loc_of(m, m);
         if ["adjacentAlly", "any", "normal"].contains(&mv.target) && loc == self_loc && find(&self.p(m).volatiles, "twoturnmove").is_none() { return None; }
         if mv.target != "randomNormal" && self.valid_target_loc(loc, m, mv.target) {
             let t = self.get_at_loc(m, loc);
             if let Some(t) = t {
-                if self.p(t).fainted && self.is_ally(t, m) { return Some(if mv.target == "adjacentAllyOrSelf" { m } else { t }); }
-                if !self.p(t).fainted { return Some(t); }
+                let gone = self.p(t).fainted || self.has_vol(t, "commanding");
+                if gone && self.is_ally(t, m) { return Some(if mv.target == "adjacentAllyOrSelf" { m } else { t }); }
+                if !gone { return Some(t); }
             }
         }
         self.get_random_target(m, am)
@@ -727,7 +732,7 @@ impl Battle {
     fn use_move_inner(&mut self, am: usize, m: MonRef, target: Option<MonRef>, source_effect: Option<Eff>) -> RV {
         let mut target = target;
         let source_effect = source_effect.or(self.effect.filter(|e| !e.id.is_empty()));
-        self.pm(m).last_move_used = Some(self.am(am).id);
+        self.pm(m).last_move_used = Some(self.am(am).id); self.pm(m).last_move_used_type = Some(self.am(am).mtype);
         if let Some(a) = self.active_move { let (pr, pb) = (self.am(a).priority, self.am(a).prankster_boosted); let x = self.amm(am); x.priority = pr; if !x.has_bounced { x.prankster_boosted = pb; } }
         let base_target = self.am(am).target;
         let mid = self.am(am).id; let e = Eff::mv(mid, am);
@@ -745,6 +750,7 @@ impl Battle {
         if base_target != self.am(am).target { target = self.get_random_target(m, am); }
         let r1 = self.run_event("ModifyType", Tgt::Mon(m), target, Some(e), RV::S(id("$move")), false, false);
         let r2 = self.run_event("ModifyMove", Tgt::Mon(m), target, Some(e), RV::S(id("$move")), false, false);
+        self.pm(m).last_move_used_type = Some(self.am(am).mtype);   // lastMoveUsed is the ActiveMove itself: its type after ModifyType (Conversion 2)
         if base_target != self.am(am).target { target = self.get_random_target(m, am); }
         if !r1.truthy() || !r2.truthy() || self.p(m).fainted { return RV::B(false); }
         if self.logging {

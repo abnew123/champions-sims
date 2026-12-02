@@ -1566,6 +1566,9 @@ registrations since its second version) and checks reachability of real logs in 
   games: identical to v48. `bin/champ-battle-v49.sha256`, `src_battle_v49.tar.gz`. The user approved the latest build for the bots
   ("engine build wise, whatever the latest is works"); they restart on it when M-D is on Showdown, flags off until Showdown ships the
   patch and the Toxic Boost buff.
+  **Bot engine (3:37 am, bots stopped):** `battlesim-champ29-bot` -> `champ-bot-2026-12-02` (a copy of v49; it was
+  `champ-bot-2026-11-05`, v41). `champ evalpos` with the bot's settings (bot/position.py and run_eval) on the bot's 12 last saved
+  positions: identical to v41's output except value_se in the last floating-point digit.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

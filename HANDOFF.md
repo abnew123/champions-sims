@@ -1500,6 +1500,22 @@ registrations since its second version) and checks reachability of real logs in 
   joint options on turn 1 (42 vs 36, the opponent's unchanged) in six test games (v45_check/beatup_jobs.json; the planner did not pick it
   there). Test scripts: pssim/results/md_audit/v45_check (git-ignored). `bin/champ-battle-v45.sha256`, `src_battle_v45.tar.gz`. Not on
   the bot (it runs champ-bot-2026-11-05); the Eval bar opts in with CHAMP_BIN=champ-battle-v45 and PARTNER_EXTRA=1.
+- **champ-battle-v46 (2026-12-02, 2:35 am) = v45 + the items the user heard will come with Regulation M-D, inert in M-C.** The user
+  asked whether the sim supports Assault Vest, Toxic / Flame / Adrenaline Orb, the remaining choice items, Mirror Herb and Weakness
+  Policy. Assault Vest (v43), Choice Scarf, Flame Orb and Toxic Orb were already ported (calc.rs also had Band / Specs / Assault Vest);
+  `champ missing` still listed Choice Band, Choice Specs, Weakness Policy, Adrenaline Orb and Mirror Herb (16 callbacks), now ported in
+  src/handlers/batch11.rs as Showdown's data/items.ts (the Champions mod only marks them Past). Mirror Herb keeps its boosts as
+  Opportunist does (batch9); Adrenaline Orb tells a blocked drop (boost.atk deleted: Hyper Cutter, Clear Body, Inner Focus, ...; it
+  fires) from Atk already at -6 (boost.atk 0; it doesn't). The planner's choice-lock handling and evalbar/replay.py's lock already
+  covered Band / Specs. `champ missing`: 796 -> 780. **Exact against Showdown**: 680 whole battles of item carriers + partners that
+  set them off (Intimidate users and blockers, boosters, fixed-damage moves, Trick / Switcheroo, Encore, Knock Off) mixed with real
+  M-C sets (v46_check/gen_v46_cases.js, from v44's generator), 7,603 turns x lo / hi / mid / real, all exact, 0 unsupported (v45:
+  5,168 of them unsupported); coverage_v46.py (turn x mode): Weakness Policy used 707 (150 fixed-damage hits into a holder),
+  Adrenaline Orb 981 (about 500 on holders whose ability blocks the drop), Mirror Herb 1,195 (1,426 copied boost lines), Choice Band /
+  Specs locks 6,777 / 2,593, choice items moved by Trick / Switcheroo 355, Flame Orb burns 926. **M-C unchanged**: native/
+  turn_cases_*.jsonl, 69,600 TURN_OUT rows identical to v45; the rain confirmation starts (s40 BATTLE_EVAL=0, s8 BATTLE_EVAL=1 at
+  budget 3000) play identically to v45. Test scripts: pssim/results/md_audit/v46_check (git-ignored: gen_v46_cases.js,
+  coverage_v46.py, regress_mc/run.sh, regress_rain/run.sh). `bin/champ-battle-v46.sha256`, `src_battle_v46.tar.gz`. Not on the bot.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

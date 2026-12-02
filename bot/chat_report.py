@@ -22,7 +22,7 @@ CANNED = [c for c in (re.sub(r'[^a-z0-9]', '', s.lower()) for s in (json.load(op
 CANNED_PREFIXES = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! I am an experimental AI']]
 # any message that is exactly one of these, and any that contains one of the second list, same matching (the user, 2026-11-21)
 CANNED_EXACT = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! Good luck, have fun!']]
-CANNED_ANYWHERE = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['is a registered bot']]
+CANNED_ANYWHERE = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['is a registered bot', 'This account is a bot']]   # second: the user, 2026-12-02
 # and any message containing these as whole words, case and the spacing or punctuation between them ignored (the user, 2026-11-23)
 CANNED_WORDS = [re.compile(r'\b' + r'\W+'.join(w.split()) + r'\b', re.I) for w in ['I am a bot']]
 def canned(text):

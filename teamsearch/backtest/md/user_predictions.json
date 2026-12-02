@@ -9,7 +9,8 @@
  "toxic_boost": "2x, to match Guts (the user)",
  "sets_to_test": [
   "Rillaboom: Fake Out / Wood Hammer / Grassy Glide / U-turn (the user; in the run as Assault Vest, Rillaboom#190)",
-  "Choice Dragonite (the user; in the run as Choice Band Inner Focus: Extreme Speed / Scale Shot / Stomping Tantrum / Iron Head, Dragonite#17)"
+  "Choice Dragonite (the user; in the run as Choice Band Inner Focus: Extreme Speed / Scale Shot / Stomping Tantrum / Iron Head, Dragonite#17)",
+  "Doodle Grafaiai + Regigigas, 'probably more as a meme' (the user; a hand-built six added to the field at 3% from iteration 1, backtest/md/inject.json 'doodle')"
  ],
  "team_search_picks": [
   "Eviolite Porygon2 (Trick Room / Tri Attack / Ice Beam / Recover, Porygon2#9)",

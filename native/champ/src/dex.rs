@@ -294,6 +294,16 @@ fn flag_of(v: &Value, f: &str) -> bool { v.get("flags").and_then(|x| x.get(f)).m
 impl Dex {
     pub fn load(path: &str) -> Dex {
         let mut v: Value = serde_json::from_str(&std::fs::read_to_string(path).expect("engine data")).expect("parse engine data");
+        // Regulation M-D's Mega Tatsugiri ability (the user, 2026-12-02): Special Order, Intrepid Sword with SpA (+1 once a battle, on
+        // entering or Mega Evolving). Showdown's "Future" data still has Commander / Storm Drain for the three Megas; no other species has it
+        if let Some(ab) = v["abilities"].as_object_mut() {
+            ab.entry("specialorder").or_insert_with(|| serde_json::json!({"name": "Special Order", "id": "specialorder", "fullname": "ability: Special Order",
+                "effectType": "Ability", "exists": true, "num": 10001, "gen": 9, "isNonstandard": null, "noCopy": false, "affectsFainted": false,
+                "sourceEffect": "", "suppressWeather": false, "flags": {}, "rating": 4, "cbs": {"onStart": {}}, "fns": []}));
+        }
+        for k in ["tatsugiricurlymega", "tatsugiridroopymega", "tatsugiristretchymega"] {
+            if let Some(sp) = v["species"].get_mut(k) { sp["abilities"] = serde_json::json!({"0": "Special Order"}); }
+        }
         if balance_dec2() {
             let mv = v["moves"].as_object_mut().expect("moves");
             for (k, acc) in [("rockslide", 95), ("screech", 100), ("metalsound", 100), ("steelwing", 100), ("frostbreath", 100)] {

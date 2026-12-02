@@ -1553,6 +1553,19 @@ registrations since its second version) and checks reachability of real logs in 
   Crush Grip 1,146, Covet 4,625 with 837 steals, Rattled Spe boosts 2,856); v47's batch-12 cases (flags off) and BALANCE_DEC2 targeted
   cases (on), the 69,600 M-C turn rows (off and on) and the rain confirmation games: identical to v47. `bin/champ-battle-v48.sha256`,
   `src_battle_v48.tar.gz`. Not on the bot.
+- **champ-battle-v49 (2026-12-02, 3:30 am) = v48 + Special Order** (the user: Mega Tatsugiri's M-D ability, "Intrepid Sword but
+  special"): +1 SpA the first time the holder's ability starts, once a battle (a `specialOrderBoost` flag on the Pokemon, as Intrepid
+  Sword's `swordBoost`; src/handlers/batch13.rs, src/state.rs). Showdown's Champions data still gives the three Mega Tatsugiri forms
+  Commander (a placeholder), so Dex::load adds a `specialorder` ability and sets those forms' ability to it (src/dex.rs); as a Mega it
+  can no longer Command, which also makes the Order Up difference noted at v45 moot. Unconditional (not behind a flag): the bot and the
+  pssim Showdown data will need the same once Showdown ships it.
+  **Checks** (v49_check, git-ignored): v48's species cases on v49 differ from v48 only on the turns a Tatsugiri Mega Evolves (864 rows:
+  +1 SpA and the ability; Showdown still says Commander there, as expected). Once a battle (so_cases.jsonl, 80 cases): 36 of 40 not
+  yet boosted get +1, 38 of 40 already boosted don't; the 6 others all explained (another Tatsugiri Mega Evolving, fainting,
+  Whirlwind, Showdown's placeholder Commander). The 69,600 M-C turn rows (flags off and BALANCE_DEC2=1) and the rain confirmation
+  games: identical to v48. `bin/champ-battle-v49.sha256`, `src_battle_v49.tar.gz`. The user approved the latest build for the bots
+  ("engine build wise, whatever the latest is works"); they restart on it when M-D is on Showdown, flags off until Showdown ships the
+  patch and the Toxic Boost buff.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

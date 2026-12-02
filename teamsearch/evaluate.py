@@ -26,6 +26,12 @@ V26_ENV = {'BATTLE_ANTICIPATE': '1', 'DP2': '1', 'RACE': '1', 'RACE_TIES': 'avg'
            'EG_MEGA_TIE': '0', 'CALC_DATA': '../native/champions_data_full.json'}
 V41_ENV = dict(V26_ENV, EG_VNET='../bot/value/vnet_h64_search_acc.json', VNET_PERISH='1', VNET_PROGRESS='1', PERISH_DOOM='1',
                TR_HEAD='../bot/value/trhead_v41.json')
+def water_compaction_job(j):
+    """True unless the job's eight sets are known to hold no Water Compaction Pokemon (Palossand, Sandygast, a Heatran holding
+    Heatranite): v51's PARTNER_WATERCOMP only adds options next to one, so without one a v51n1 game is v50n1's (Battle sim, 2026-12-02)"""
+    sets = (j.get('mine') or []) + (j.get('theirs') or [])
+    if not (j.get('mine') and j.get('theirs')): return True
+    return any(s.get('ability') == 'Water Compaction' or s.get('item') == 'Heatranite' or s.get('species') in ('Palossand', 'Sandygast') for s in sets)
 SIMS = {
     'v3': dict(bin='champ-battle-v3', eg='egvalue5.json', env={'BATTLE_ANTICIPATE': '1'}),
     'v8': dict(bin='champ-battle-v8', eg='egvalue7.json',
@@ -138,6 +144,11 @@ SIMS = {
     # Beat Up at a partner the hits help, and Instruct. No set in the M-D catalog or field had either move before then, so the games
     # already cached under v50n1 are unchanged by it
     'v50n1': dict(bin='champ-battle-v50', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1', PARTNER_EXTRA='1')),
+    # v51 (Battle sim, 2026-12-02, commit 18c01c1): PARTNER_WATERCOMP=1 offers damaging Water moves against a partner with Water
+    # Compaction or a Heatranite holder (a content creator's "activate your own Mega Heatran's ability", shared by the user); flag off,
+    # byte-identical to v50. cache_as: a game with no Water Compaction Pokemon is v50n1's game, so it keeps v50n1's cache key
+    'v51n1': dict(bin='champ-battle-v51', eg='egvalue9_sym2.json', grid=False, seedkey=True, cache_as=('v50n1', water_compaction_job),
+                  env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1', PARTNER_EXTRA='1', PARTNER_WATERCOMP='1')),
 }
 def sim(): return os.environ.get('TS_SIM', 'v3')
 def out_tag(seed0, per_job): return f'{seed0}_{per_job}' if sim() == 'v3' else f'{sim()}_{seed0}_{per_job}'
@@ -231,7 +242,8 @@ def run_jobs(gids, jobs, per_job, seed0, threads, label, extra=None):
         return run_jobs_raw(gids, jobs, per_job, seed0, threads, label, extra)
     import gamecache as GC
     ed = (extra or {}).get('TS_ENGINE_DATA', os.environ.get('TS_ENGINE_DATA', '../native/engine_data_spot.json'))
-    keys = [GC.key(sim(), ed, seed0, per_job, j) for j in jobs]; first = {}
+    ca = SIMS[sim()].get('cache_as')                       # (setup, needs_own(job)): a job the setups play alike keeps that setup's key
+    keys = [GC.key(ca[0] if ca and not ca[1](j) else sim(), ed, seed0, per_job, j) for j in jobs]; first = {}
     for i, k in enumerate(keys): first.setdefault(k, i)
     have = GC.get_many(path, list(first)); mine, wait = [], {}
     with _PLOCK:

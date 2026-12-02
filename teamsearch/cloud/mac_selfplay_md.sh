@@ -3,7 +3,7 @@
 # were announced):
 #   1. backtest/build_md.py: Stuttgart's field and sets, blind sets for M-D's new species and Megas, and M-D's new items on M-C sets
 #   2. one-on-one cells for the sets that lack them
-#   3. waits for the sim's binary (SP_SIM, default v50n1: Battle sim's champ-battle-v50, Showdown's M-D launch rules, with the Dec 2 balance patch)
+#   3. waits for the sim's binary (SP_SIM, default v51n1: Battle sim's champ-battle-v51, Showdown's M-D launch rules, with the Dec 2 balance patch)
 #   4. backtest/selfplay.py run with SP_VER=md (outputs in backtest/md/)
 # Every process runs as teamsearch-<program>. Progress cards come from backtest/md/selfplay.log and the climbs' round_md.log.
 # A relaunch resumes (backtest/md/sp_state.json, the game cache). "prep" stops after the cells. It stops at the first failure,
@@ -14,7 +14,7 @@ cd "$(dirname "$0")/.."
 export TS_PARALLEL=1 TS_THREADS=4 TS_PREFILTER_PROCS=4 NPROC=4
 export PYTHONPATH="$(../.venv/bin/python3 -c 'import site; print(site.getsitepackages()[0])'):$PWD"
 export TS_PROC_EXE=$PWD/bin/teamsearch-py TS_MOVESET=$PWD/../regionals/smogon_mc_2026-09_moveset.txt
-PY=$PWD/bin/teamsearch-py; mkdir -p backtest/md; LOG=backtest/md/selfplay.log; SIM=${SP_SIM:-v50n1}
+PY=$PWD/bin/teamsearch-py; mkdir -p backtest/md; LOG=backtest/md/selfplay.log; SIM=${SP_SIM:-v51n1}
 fail() { echo "$(date -u '+%m-%d %H:%M UTC'): $1 failed (exit $2)" >> $LOG; exit $2; }
 if [ ! -f backtest/md/md_swap_pool.json ]; then
   echo "$(date '+%I:%M %p') $SIM M-D: building the field (Stuttgart), the blind sets and the new-item sets" >> $LOG

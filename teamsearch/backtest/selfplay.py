@@ -24,8 +24,8 @@ the v2 run; outputs in backtest/v2/, climb files climb_bt2_*, round_bt2.log; clo
 M-D (SP_VER=md; the user, 2026-12-02: "some self play would be good", the day M-D's species and items were announced): v2's rules
 from Stuttgart's field (backtest/build_md.py: its 16 most common sixes, M-C's last regional before M-D), catalog md/md_swap_pool.json
 (Stuttgart's sets, blind sets for M-D's 27 new species and 7 new Megas, M-D's Choice Band / Specs and Assault Vest on M-C sets), every
-blind forme and every new item screened once a climb round (TS_FORCE_NEW, TS_FORCE_ITEMS); sim SP_SIM (v50n1: Battle sim's M-D
-binary with Showdown's M-D launch rules and the Dec 2 balance patch; the first run, on v49n1, is in md/run_v49n1/); after each step, backtest/md_pool.py refreshes the bots' M-D pool; Toxic Boost's multiplier TS_TOXIC_BOOST (the user: buffed; the caches are kept apart by it).
+blind forme and every new item screened once a climb round (TS_FORCE_NEW, TS_FORCE_ITEMS); sim SP_SIM (v51n1: Battle sim's M-D
+binary with Showdown's M-D launch rules, the Dec 2 balance patch, Beat Up and Water moves at a partner; from 1 pm Dec 2, v50n1 before; the first run, on v49n1, is in md/run_v49n1/); after each step, backtest/md_pool.py refreshes the bots' M-D pool; Toxic Boost's multiplier TS_TOXIC_BOOST (the user: buffed; the caches are kept apart by it).
 Outputs in backtest/md/, climb files climb_md_*, round_md.log, caches cache_md*/; cloud/mac_selfplay_md.sh. No later data to compare
 with: sp_pred_<i>.json is the forecast.
 """
@@ -41,7 +41,7 @@ ST = os.path.join(OUT, 'sp_state.json'); LOG = os.path.join(OUT, 'selfplay.log')
 A = lambda *p: os.path.join(OUT, *p)                                 # this version's outputs
 I = lambda *p: os.path.join(OUT if MD else HERE, *p)                 # inputs (v1 and v2 share M-B's; md has its own, build_md.py)
 CB = 'climb_md' if MD else 'climb_bt2' if V2 else 'climb_bt'; RLOG = 'round_md.log' if MD else 'round_bt2.log' if V2 else 'round_bt.log'
-SIM = os.environ.get('SP_SIM', 'v50n1') if MD else 'v41n1'; TAG = SIM + (' M-D' if MD else ' v2' if V2 else '')
+SIM = os.environ.get('SP_SIM', 'v51n1') if MD else 'v41n1'; TAG = SIM + (' M-D' if MD else ' v2' if V2 else '')
 CACHE = 'cache_md' + (f"_tb{os.environ['TS_TOXIC_BOOST']}" if os.environ.get('TS_TOXIC_BOOST') else '')     # games differ by Toxic Boost's multiplier
 if MD:      # M-C to M-D (the user, 2026-12-02, "some self play would be good"): Stuttgart's field, M-D's new species and items
     ENV = dict(TS_SIM=SIM, TS_OPP='pool', TS_POOL_FIELD='1', TS_MOVESET=os.path.join(os.path.dirname(TS), 'regionals', 'smogon_mc_2026-09_moveset.txt'),

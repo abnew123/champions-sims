@@ -1522,7 +1522,7 @@ registrations since its second version) and checks reachability of real logs in 
   throwaway build with Showdown's literal rule is exact on all of them. Ran: Mega Tatsugiri 880, Mega Heatran 572, Mega Latias 384,
   Mega Latios 348, Commander 836, Order Up 9,131, Flash Fire boosts 374, Storm Drain 846, Power Construct 657. Exact against
   Showdown's placeholder data for the "Future" Megas, not against M-D itself; the Dec 2 balance patch is not in v46.
-- **champ-battle-v47 (2026-12-02, 3 am) = v46 + M-D's other new species + the Dec 2 balance patch behind `BALANCE_DEC2=1` + Toxic
+- **champ-battle-v47 (2026-12-02, 2:55 am) = v46 + M-D's other new species + the Dec 2 balance patch behind `BALANCE_DEC2=1` + Toxic
   Boost's multiplier as `TOXIC_BOOST=<x>`.** The user (via Team search): Regieleki, Regidrago and Grafaiai are new in M-D too, and
   "Toxic Boost is now buffed"; Team search's M-C to M-D self-play wants the patch. **Batch 12** (src/handlers/batch12.rs): Transistor,
   Dragon's Maw, Dragon Energy (Past in M-C's data), Lock-On / Mind Reader (the lockon volatile's onSourceInvulnerability /
@@ -1543,7 +1543,7 @@ registrations since its second version) and checks reachability of real logs in 
   Stalwart through a Substitute 59, Rock Slide 17 (dec2_targeted.py). TOXIC_BOOST=2 changes 915 rows of the batch-12 cases, all with
   a poisoned Toxic Boost Zangoose. `bin/champ-battle-v47.sha256`, `src_battle_v47.tar.gz`. Not on the bot (flags off is what the bot
   would need until Showdown ships the patch).
-- **champ-battle-v48 (2026-12-02, 3:30 am) = v47 + the last gaps on the full M-D species list** (the user's image, in memory md-hold:
+- **champ-battle-v48 (2026-12-02, 3:05 am) = v47 + the last gaps on the full M-D species list** (the user's image, in memory md-hold:
   every listed species' abilities and legal learnset moves run against `champ missing`). Batch 13 (src/handlers/batch13.rs): Rattled
   (Granbull), Slow Start and Crush Grip (Regigigas; Crush Grip is Past in M-C's data, as Dragon Energy was), Covet (legal: Granbull,
   Latias); calc.rs has Crush Grip. Battle Bond left out: only Greninja-Bond / -Ash (Past) can use it. `champ missing`: 768 -> 759.

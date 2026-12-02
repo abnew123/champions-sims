@@ -117,6 +117,13 @@ SIMS = {
     # v42 / v41. Genders (Cute Charm, Attract, Rivalry) come from starts built by battle_starts.js since Nov 7; older starts read genderless.
     'v43': dict(bin='champ-battle-v43', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV)),
     'v43n1': dict(bin='champ-battle-v43', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1')),
+    # M-D (Battle sim, 2026-12-02: keep v43n1's setup and swap the binary). v46: the M-D items (Choice Band / Specs, Weakness Policy,
+    # Adrenaline Orb, Mirror Herb), the candidate species and Megas exact against Showdown's placeholder data. v47: Transistor,
+    # Dragon's Maw / Dragon Energy, Lock-On, Mind Reader, Snore, and the Dec 2 balance patch behind BALANCE_DEC2 (Rock Slide 95% / 20%
+    # flinch; Screech, Metal Sound, Steel Wing, Frost Breath 100%; Flash Fire through Mega Evolution; Stalwart through Substitute).
+    # M-C games are unchanged without the flag. Toxic Boost's multiplier: TS_TOXIC_BOOST (sim_env), else the engine's 1.5.
+    'v46n1': dict(bin='champ-battle-v46', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1')),
+    'v47n1': dict(bin='champ-battle-v47', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
 }
 def sim(): return os.environ.get('TS_SIM', 'v3')
 def out_tag(seed0, per_job): return f'{seed0}_{per_job}' if sim() == 'v3' else f'{sim()}_{seed0}_{per_job}'
@@ -132,6 +139,7 @@ def sim_env():
     e = dict(SIMS[sim()]['env']); e['EG_VALUE'] = os.environ.get('TS_EG_VALUE', os.path.join(PS, SIMS[sim()]['eg']))
     if SIMS[sim()].get('eg_b'): e['EG_VALUE_B'] = os.path.join(PS, SIMS[sim()]['eg_b'])
     if 'TS_ANTICIPATE' in os.environ: e['BATTLE_ANTICIPATE'] = os.environ['TS_ANTICIPATE']
+    if 'TS_TOXIC_BOOST' in os.environ: e['TOXIC_BOOST'] = os.environ['TS_TOXIC_BOOST']           # M-D's buffed Toxic Boost (v47)
     return e
 
 # Perish trap from real data (TS_PERISH=real; user, 2026-10-05; table from perish_stock.py): its 6 jobs are skipped and the

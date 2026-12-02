@@ -222,12 +222,17 @@ def run_round(mode):
         # see Fake Out, Follow Me or terrain). Each catalog forme marked blind gets one screened swap per round: its best swap by the
         # pre-filter on one start, the starts taking turns (round and TS_FORCE_OFFSET rotate which start gets which forme), at most
         # TS_FORCE_MAX (8) a start: every forme in a round with 5 starts, fewer in later rounds with fewer starts left
+        # TS_FORCE_ITEMS=1 (M-C to M-D self-play, 2026-12-02): also one screened swap to each new item the catalog's new='item' sets
+        # carry (M-D's Choice Band / Specs and Assault Vest on M-C formes), the best such swap by the pre-filter, taking turns the same way
         act = sorted(plan); off = rnd + int(os.environ.get('TS_FORCE_OFFSET', 0)); cap = int(os.environ.get('TS_FORCE_MAX', 8))
-        fm = sorted({q['forme'] for q in POOL if q.get('blind')}); fm = fm[off % len(fm):] + fm[:off % len(fm)]
+        fm = sorted({q['forme'] for q in POOL if q.get('blind')})
+        item_new = {q['gid'] for q in POOL if q.get('new') == 'item'} if os.environ.get('TS_FORCE_ITEMS') == '1' else set()
+        fm += sorted({'item:' + GRID[g]['item'] for g in item_new}); fm = fm[off % len(fm):] + fm[:off % len(fm)]
+        hit = lambda x, f: (x[2] in item_new and GRID[x[2]]['item'] == f[5:]) if f.startswith('item:') else forme(x[2]) == f
         for k, f in enumerate(fm):
-            for j in range(len(act)):                                   # the next start that has a swap to this forme
+            for j in range(len(act)):                                   # the next start that has a swap to this forme (or item)
                 p = plan[act[(k + off + j) % len(act)]]; have = {key_s(x[3]) for x in p['top'] + p['rand'] + p['forced']}
-                x = next((x for x in p['order'] if forme(x[2]) == f), None)
+                x = next((x for x in p['order'] if hit(x, f)), None)
                 if x is None or len(p['forced']) >= cap: continue
                 if key_s(x[3]) not in have: p['forced'].append(x)
                 break

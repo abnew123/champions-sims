@@ -21,21 +21,35 @@ the v2 run; outputs in backtest/v2/, climb files climb_bt2_*, round_bt2.log; clo
     put 40% on one team (mb4), so the run was stopped a minute in and ETA set on iteration 1's self-play matrix alone, with no M-C
     data: fitness sd there is 7 points, so a team one sd above the mean grows x1.16 a step, and 4 steps without new teams leave
     about 6.6 effective teams (ETA 3: 4.0, 5: 2.1, 10: 2.7, after 77% on one team at step 2)
+M-D (SP_VER=md; the user, 2026-12-02: "some self play would be good", the day M-D's species and items were announced): v2's rules
+from Stuttgart's field (backtest/build_md.py: its 16 most common sixes, M-C's last regional before M-D), catalog md/md_swap_pool.json
+(Stuttgart's sets, blind sets for M-D's 26 new species and 6 new Megas, M-D's Choice Band / Specs and Assault Vest on M-C sets), every
+blind forme and every new item screened once a climb round (TS_FORCE_NEW, TS_FORCE_ITEMS); sim SP_SIM (v47n1: Battle sim's M-D
+binary with the Dec 2 balance patch); Toxic Boost's multiplier TS_TOXIC_BOOST (the user: buffed; the caches are kept apart by it).
+Outputs in backtest/md/, climb files climb_md_*, round_md.log, caches cache_md*/; cloud/mac_selfplay_md.sh. No later data to compare
+with: sp_pred_<i>.json is the forecast.
 """
 import json, os, sys, time, subprocess, shutil, collections
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); TS = os.path.dirname(HERE)
 ITERS, STARTS, ROUNDS, BATCHES = (int(os.environ.get(k, d)) for k, d in (('SP_ITERS', 4), ('SP_STARTS', 5), ('SP_ROUNDS', 2), ('SP_BATCHES', 2)))
-VER = os.environ.get('SP_VER', '1'); V2 = VER == '2'
+VER = os.environ.get('SP_VER', '1'); MD = VER == 'md'; V2 = VER == '2' or MD
 BETA, W_MIN, N_MAX = float(os.environ.get('SP_BETA', 20)), 0.005 if V2 else 0.01, 20
 DYN = os.environ.get('SP_DYN', 'replicator' if V2 else 'qre'); ETA, ENTRY = float(os.environ.get('SP_ETA', 2)), float(os.environ.get('SP_ENTRY', 0.03))
-OUT = os.path.join(HERE, 'v2') if V2 else HERE; os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(HERE, 'md' if MD else 'v2' if V2 else ''); os.makedirs(OUT, exist_ok=True)
 ST = os.path.join(OUT, 'sp_state.json'); LOG = os.path.join(OUT, 'selfplay.log')
 A = lambda *p: os.path.join(OUT, *p)                                 # this version's outputs
-I = lambda *p: os.path.join(HERE, *p)                                # inputs shared by the versions
-CB = 'climb_bt2' if V2 else 'climb_bt'; TAG = 'v41n1' + (' v2' if V2 else '')
-ENV = dict(TS_SIM='v41n1', TS_OPP='pool', TS_POOL_FIELD='1', TS_MOVESET=I('smogon_mb_2026-08_moveset.txt'), TS_PRIOR_ZERO=I('prior_zero.json'),
-           TS_SWAP_POOL=I('mb_swap_pool_v2.json' if V2 else 'mb_swap_pool.json'), TS_PREFILTER='pool', TS_GAME_CACHE=os.path.join(TS, 'cache_bt', 'games.sqlite'))
+I = lambda *p: os.path.join(OUT if MD else HERE, *p)                 # inputs (v1 and v2 share M-B's; md has its own, build_md.py)
+CB = 'climb_md' if MD else 'climb_bt2' if V2 else 'climb_bt'; RLOG = 'round_md.log' if MD else 'round_bt2.log' if V2 else 'round_bt.log'
+SIM = os.environ.get('SP_SIM', 'v47n1') if MD else 'v41n1'; TAG = SIM + (' M-D' if MD else ' v2' if V2 else '')
+CACHE = 'cache_md' + (f"_tb{os.environ['TS_TOXIC_BOOST']}" if os.environ.get('TS_TOXIC_BOOST') else '')     # games differ by Toxic Boost's multiplier
+if MD:      # M-C to M-D (the user, 2026-12-02, "some self play would be good"): Stuttgart's field, M-D's new species and items
+    ENV = dict(TS_SIM=SIM, TS_OPP='pool', TS_POOL_FIELD='1', TS_MOVESET=os.path.join(os.path.dirname(TS), 'regionals', 'smogon_mc_2026-09_moveset.txt'),
+               TS_PRIOR_ZERO=I('prior_zero.json'), TS_SWAP_POOL=I('md_swap_pool.json'), TS_PREFILTER='pool',
+               TS_GAME_CACHE=os.path.join(TS, CACHE, 'games.sqlite'), TS_FORCE_ITEMS='1')
+else:
+    ENV = dict(TS_SIM='v41n1', TS_OPP='pool', TS_POOL_FIELD='1', TS_MOVESET=I('smogon_mb_2026-08_moveset.txt'), TS_PRIOR_ZERO=I('prior_zero.json'),
+               TS_SWAP_POOL=I('mb_swap_pool_v2.json' if V2 else 'mb_swap_pool.json'), TS_PREFILTER='pool', TS_GAME_CACHE=os.path.join(TS, 'cache_bt', 'games.sqlite'))
 DROP = ('TS_BRING_MODE', 'TS_PERISH', 'TS_POOL_WEIGHT', 'TS_BATTLE_BIN', 'TS_ARCH_LOCK', 'TS_POOL_BY_PLAYER', 'TS_INDEX', 'TS_STARTS')
 
 def say(s):
@@ -93,18 +107,18 @@ def replicator(M, w, eta):
 def climbs(i, field):
     """the top STARTS teams climb against the field; returns {start: final gids} for starts that moved"""
     sys.path.insert(0, TS); import climb as C
-    top = sorted(field, key=lambda n: -field[n]['w'])[:STARTS]; d = f'bt{VER if V2 else ""}_start_{i}'
+    top = sorted(field, key=lambda n: -field[n]['w'])[:STARTS]; d = f'md_start_{i}' if MD else f'bt{VER if V2 else ""}_start_{i}'
     os.makedirs(os.path.join(TS, 'teams', d), exist_ok=True)
     json.dump({n: dict(event='selfplay', place=None, rating=None, arch=C.arch_of(field[n]['gids']), pid=None, gids=field[n]['gids']) for n in top},
               open(os.path.join(TS, 'teams', d, 'index.json'), 'w'), indent=1)
     e = env(i); e.update(TS_INDEX=f'teams/{d}/index.json', TS_STATE=f'{CB}_state.json', TS_LOG=f'{CB}_log.jsonl',
-                         TS_PROGRESS=f'{CB}_progress.json', TS_CACHE_DIR=os.path.join(TS, 'cache_bt', *(['v2'] if V2 else []), f'iter{i}'))
+                         TS_PROGRESS=f'{CB}_progress.json', TS_CACHE_DIR=os.path.join(TS, CACHE if MD else 'cache_bt', *(['v2'] if V2 and not MD else []), f'iter{i}'))
     if V2: e.update(TS_FORCE_NEW='1', TS_FORCE_OFFSET=str(i), TS_LEARN_HIST=':'.join(A(f'iter{j}', f'{CB}_log.jsonl') for j in range(1, i)))
     os.makedirs(e['TS_CACHE_DIR'], exist_ok=True)
     for r in range(ROUNDS):
         st = json.load(open(os.path.join(TS, f'{CB}_state.json'))) if os.path.exists(os.path.join(TS, f'{CB}_state.json')) else None
         if st and all(t['done'] for t in st['teams'].values()): break
-        with open(os.path.join(TS, f"round_bt{'2' if V2 else ''}.log"), 'a') as lg:
+        with open(os.path.join(TS, RLOG), 'a') as lg:
             lg.write(f"--- self-play iteration {i}, climb round {r + 1}, {time.strftime('%m-%d %I:%M %p')}\n"); lg.flush()
             subprocess.run([os.path.join(TS, 'bin', 'teamsearch-py'), 'climb.py', 'round', 'thorough', CB], cwd=TS, env=e, stdout=lg, stderr=subprocess.STDOUT, check=True)
     st = json.load(open(os.path.join(TS, f'{CB}_state.json')))
@@ -125,15 +139,16 @@ def run():
     sys.path.insert(0, TS); import climb as C
     if os.path.exists(ST): S = json.load(open(ST))
     else:
-        mb = json.load(open(I('mb_field.json'))); pool = json.load(open(I('mb_pool.json')))['entries']; tot = sum(t['share'] for t in mb.values())
+        mb = json.load(open(I('md_field.json' if MD else 'mb_field.json'))); tot = sum(t['share'] for t in mb.values())
+        pool = [] if MD else json.load(open(I('mb_pool.json')))['entries']          # Stuttgart's sheets show no brings: the first search sets them
         field = {}
         for n, t in mb.items():
             sp = {C.GRID[g]['species'] for g in t['gids']}
             br = collections.Counter(tuple(e['bring']) for e in pool if {s['species'] for s in e['six']} == sp).most_common(1)
-            field[n] = dict(gids=t['gids'], w=t['share'] / tot, origin='M-B', bring=list(br[0][0]) if br else [C.GRID[g]['species'] for g in t['gids'][:4]])
+            field[n] = dict(gids=t['gids'], w=t['share'] / tot, origin='Stuttgart' if MD else 'M-B', bring=list(br[0][0]) if br else [C.GRID[g]['species'] for g in t['gids'][:4]])
         S = dict(iter=0, step='score', field=field)
         json.dump(S, open(ST, 'w'), indent=1); predict(0, field)
-        say(f"{TAG}: self-play backtest from {len(field)} M-B sixes; {ITERS} iterations, {STARTS} climbs x {ROUNDS} rounds each, "
+        say(f"{TAG}: self-play from {len(field)} {'Stuttgart (M-C)' if MD else 'M-B'} sixes; {ITERS} iterations, {STARTS} climbs x {ROUNDS} rounds each, "
             + (f"replicator weights (eta {ETA:g}, entry {100 * ENTRY:g}%)" if DYN == 'replicator' else f"beta {BETA:g}"))
     while S['iter'] < ITERS:
         i = S['iter'] + 1; field = S['field']
@@ -163,7 +178,7 @@ def run():
                 for t in field.values(): t['w'] /= tot
             say(f"iteration {i}: {len(moved)} climbs moved: " + '; '.join(f"{n} -> " + ', '.join(C.forme(x) for x in g) for n, g in moved.items()))
             S.update(iter=i, step='score', field=field); json.dump(S, open(ST, 'w'), indent=1)
-    say('self-play backtest finished')
+    say('self-play finished' if MD else 'self-play backtest finished')
 
 if __name__ == '__main__':
     if sys.argv[1:2] == ['score']: score(int(sys.argv[2]))

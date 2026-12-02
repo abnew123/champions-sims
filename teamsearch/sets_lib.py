@@ -39,7 +39,8 @@ NATURES = DEX['natures']
 def battle_forme(species, item):
     """name of the forme it fights as (Mega forme for a Mega Stone holder)"""
     ms = (DEX['items'].get(idf(item or ''), {}) or {}).get('megaStone') or {}
-    if ms: return next(iter(ms.values()))
+    if ms:                                  # a stone several formes share (Tatsugirinite, Meowsticite) names each its own Mega
+        return ms.get(DEX['species'].get(idf(species), {}).get('name', species)) or next(iter(ms.values()))
     return DEX['species'].get(idf(species), {}).get('name', species)      # (a few species aren't in the engine data)
 
 def fill_spread(species, item, nature, moves):

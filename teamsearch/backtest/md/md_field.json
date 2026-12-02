@@ -1,0 +1,322 @@
+{
+ "mc1": {
+  "gids": [
+   "Basculegion#53",
+   "M-Floette#22",
+   "Incineroar#5",
+   "Rillaboom#5",
+   "M-Salamence#1",
+   "Sneasler#5"
+  ],
+  "players": 37,
+  "share": 0.03775510204081633,
+  "species": [
+   "Basculegion",
+   "Floette-Mega",
+   "Incineroar",
+   "Rillaboom",
+   "Salamence-Mega",
+   "Sneasler"
+  ]
+ },
+ "mc2": {
+  "gids": [
+   "Arcanine-H#3",
+   "Gholdengo#2",
+   "Milotic#6",
+   "M-Raichu Y#1",
+   "Rillaboom#1",
+   "M-Staraptor#1"
+  ],
+  "players": 36,
+  "share": 0.036734693877551024,
+  "species": [
+   "Arcanine-Hisui",
+   "Gholdengo",
+   "Milotic",
+   "Raichu-Mega-Y",
+   "Rillaboom",
+   "Staraptor-Mega"
+  ]
+ },
+ "mc3": {
+  "gids": [
+   "Excadrill#1",
+   "Gholdengo#2",
+   "Milotic#7",
+   "Sinistcha#31",
+   "M-Staraptor#1",
+   "M-Tyranitar#3"
+  ],
+  "players": 35,
+  "share": 0.03571428571428571,
+  "species": [
+   "Excadrill",
+   "Gholdengo",
+   "Milotic",
+   "Sinistcha",
+   "Staraptor-Mega",
+   "Tyranitar-Mega"
+  ]
+ },
+ "mc4": {
+  "gids": [
+   "Archaludon#5",
+   "Basculegion-F#1",
+   "M-Golisopod#5",
+   "Pelipper#26",
+   "M-Raichu X#3",
+   "Sneasler#104"
+  ],
+  "players": 30,
+  "share": 0.030612244897959183,
+  "species": [
+   "Archaludon",
+   "Basculegion-F",
+   "Golisopod-Mega",
+   "Pelipper",
+   "Raichu-Mega-X",
+   "Sneasler"
+  ]
+ },
+ "mc5": {
+  "gids": [
+   "Arcanine-H#1",
+   "Gholdengo#2",
+   "Primarina#1",
+   "M-Raichu Y#1",
+   "Rillaboom#1",
+   "M-Staraptor#1"
+  ],
+  "players": 26,
+  "share": 0.026530612244897958,
+  "species": [
+   "Arcanine-Hisui",
+   "Gholdengo",
+   "Primarina",
+   "Raichu-Mega-Y",
+   "Rillaboom",
+   "Staraptor-Mega"
+  ]
+ },
+ "mc6": {
+  "gids": [
+   "Basculegion#16",
+   "M-Charizard Y#1",
+   "Kingambit#2",
+   "M-Salamence#7",
+   "Sneasler#99",
+   "Whimsicott#1"
+  ],
+  "players": 25,
+  "share": 0.025510204081632654,
+  "species": [
+   "Basculegion",
+   "Charizard-Mega-Y",
+   "Kingambit",
+   "Salamence-Mega",
+   "Sneasler",
+   "Whimsicott"
+  ]
+ },
+ "mc7": {
+  "gids": [
+   "Basculegion#1",
+   "M-Floette#1",
+   "Incineroar#1",
+   "M-Raichu Y#1",
+   "Rillaboom#5",
+   "Volcarona#135"
+  ],
+  "players": 24,
+  "share": 0.024489795918367346,
+  "species": [
+   "Basculegion",
+   "Floette-Mega",
+   "Incineroar",
+   "Raichu-Mega-Y",
+   "Rillaboom",
+   "Volcarona"
+  ]
+ },
+ "mc8": {
+  "gids": [
+   "M-Camerupt#1",
+   "Farigiraf#68",
+   "Incineroar#197",
+   "M-Raichu Y#1",
+   "Rillaboom#34",
+   "Sylveon#8"
+  ],
+  "players": 24,
+  "share": 0.024489795918367346,
+  "species": [
+   "Camerupt-Mega",
+   "Farigiraf",
+   "Incineroar",
+   "Raichu-Mega-Y",
+   "Rillaboom",
+   "Sylveon"
+  ]
+ },
+ "mc9": {
+  "gids": [
+   "M-Delphox#1",
+   "M-Floette#1",
+   "Incineroar#1",
+   "Kingambit#1",
+   "Sinistcha#1",
+   "Sneasler#3"
+  ],
+  "players": 21,
+  "share": 0.02142857142857143,
+  "species": [
+   "Delphox-Mega",
+   "Floette-Mega",
+   "Incineroar",
+   "Kingambit",
+   "Sinistcha",
+   "Sneasler"
+  ]
+ },
+ "mc10": {
+  "gids": [
+   "Basculegion#3",
+   "M-Froslass#2",
+   "Kingambit#1",
+   "M-Salamence#1",
+   "Sneasler#5",
+   "Volcarona#14"
+  ],
+  "players": 18,
+  "share": 0.018367346938775512,
+  "species": [
+   "Basculegion",
+   "Froslass-Mega",
+   "Kingambit",
+   "Salamence-Mega",
+   "Sneasler",
+   "Volcarona"
+  ]
+ },
+ "mc11": {
+  "gids": [
+   "Basculegion#3",
+   "M-Charizard Y#1",
+   "M-Floette#3",
+   "Garchomp#3",
+   "Kingambit#28",
+   "Whimsicott#1"
+  ],
+  "players": 17,
+  "share": 0.017346938775510204,
+  "species": [
+   "Basculegion",
+   "Charizard-Mega-Y",
+   "Floette-Mega",
+   "Garchomp",
+   "Kingambit",
+   "Whimsicott"
+  ]
+ },
+ "mc12": {
+  "gids": [
+   "M-Camerupt#1",
+   "Farigiraf#2",
+   "Incineroar#201",
+   "Primarina#1",
+   "M-Raichu Y#1",
+   "Rillaboom#34"
+  ],
+  "players": 17,
+  "share": 0.017346938775510204,
+  "species": [
+   "Camerupt-Mega",
+   "Farigiraf",
+   "Incineroar",
+   "Primarina",
+   "Raichu-Mega-Y",
+   "Rillaboom"
+  ]
+ },
+ "mc13": {
+  "gids": [
+   "Excadrill#1",
+   "Milotic#154",
+   "M-Salamence#1",
+   "Sinistcha#73",
+   "Sneasler#73",
+   "M-Tyranitar#3"
+  ],
+  "players": 10,
+  "share": 0.01020408163265306,
+  "species": [
+   "Excadrill",
+   "Milotic",
+   "Salamence-Mega",
+   "Sinistcha",
+   "Sneasler",
+   "Tyranitar-Mega"
+  ]
+ },
+ "mc14": {
+  "gids": [
+   "Archaludon#50",
+   "M-Gengar#1",
+   "Incineroar#40",
+   "Politoed#74",
+   "Rillaboom#189",
+   "M-Swampert#2"
+  ],
+  "players": 9,
+  "share": 0.009183673469387756,
+  "species": [
+   "Archaludon",
+   "Gengar-Mega",
+   "Incineroar",
+   "Politoed",
+   "Rillaboom",
+   "Swampert-Mega"
+  ]
+ },
+ "mc15": {
+  "gids": [
+   "Arcanine-H#1",
+   "Gholdengo#2",
+   "Milotic#6",
+   "M-Raichu Y#1",
+   "Rillaboom#1",
+   "M-Salamence#1"
+  ],
+  "players": 8,
+  "share": 0.00816326530612245,
+  "species": [
+   "Arcanine-Hisui",
+   "Gholdengo",
+   "Milotic",
+   "Raichu-Mega-Y",
+   "Rillaboom",
+   "Salamence-Mega"
+  ]
+ },
+ "mc16": {
+  "gids": [
+   "Arcanine-H#1",
+   "Kingambit#1",
+   "M-Raichu Y#1",
+   "Rillaboom#2",
+   "M-Salamence#1",
+   "Sneasler#12"
+  ],
+  "players": 8,
+  "share": 0.00816326530612245,
+  "species": [
+   "Arcanine-Hisui",
+   "Kingambit",
+   "Raichu-Mega-Y",
+   "Rillaboom",
+   "Salamence-Mega",
+   "Sneasler"
+  ]
+ }
+}

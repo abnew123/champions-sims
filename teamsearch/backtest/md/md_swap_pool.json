@@ -1,0 +1,2504 @@
+[
+ {
+  "forme": "Rillaboom",
+  "use": 47.4,
+  "cluster_share": 54,
+  "gid": "Rillaboom#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Rillaboom",
+  "use": 47.4,
+  "cluster_share": 37,
+  "gid": "Rillaboom#5",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Sneasler",
+  "use": 40.2,
+  "cluster_share": 58,
+  "gid": "Sneasler#5",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Sneasler",
+  "use": 40.2,
+  "cluster_share": 12,
+  "gid": "Sneasler#3",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Sneasler",
+  "use": 40.2,
+  "cluster_share": 11,
+  "gid": "Sneasler#4",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Sneasler",
+  "use": 40.2,
+  "cluster_share": 9,
+  "gid": "Sneasler#104",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Sneasler",
+  "use": 40.2,
+  "cluster_share": 8,
+  "gid": "Sneasler#1",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Incineroar",
+  "use": 32.8,
+  "cluster_share": 68,
+  "gid": "Incineroar#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Incineroar",
+  "use": 32.8,
+  "cluster_share": 14,
+  "gid": "Incineroar#24",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Incineroar",
+  "use": 32.8,
+  "cluster_share": 8,
+  "gid": "Incineroar#197",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Incineroar",
+  "use": 32.8,
+  "cluster_share": 7,
+  "gid": "Incineroar#198",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Kingambit",
+  "use": 30.7,
+  "cluster_share": 43,
+  "gid": "Kingambit#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Kingambit",
+  "use": 30.7,
+  "cluster_share": 32,
+  "gid": "Kingambit#2",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Kingambit",
+  "use": 30.7,
+  "cluster_share": 13,
+  "gid": "Kingambit#5",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Kingambit",
+  "use": 30.7,
+  "cluster_share": 8,
+  "gid": "Kingambit#3",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Basculegion",
+  "use": 25.9,
+  "cluster_share": 33,
+  "gid": "Basculegion#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Basculegion",
+  "use": 25.9,
+  "cluster_share": 22,
+  "gid": "Basculegion#53",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Basculegion",
+  "use": 25.9,
+  "cluster_share": 22,
+  "gid": "Basculegion#3",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Basculegion",
+  "use": 25.9,
+  "cluster_share": 20,
+  "gid": "Basculegion#16",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Raichu-Mega-Y",
+  "use": 25.0,
+  "cluster_share": 100,
+  "gid": "M-Raichu Y#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Salamence-Mega",
+  "use": 19.3,
+  "cluster_share": 100,
+  "gid": "M-Salamence#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Charizard-Mega-Y",
+  "use": 19.2,
+  "cluster_share": 100,
+  "gid": "M-Charizard Y#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Milotic",
+  "use": 17.3,
+  "cluster_share": 53,
+  "gid": "Milotic#6",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Milotic",
+  "use": 17.3,
+  "cluster_share": 34,
+  "gid": "Milotic#7",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Milotic",
+  "use": 17.3,
+  "cluster_share": 8,
+  "gid": "Milotic#154",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Floette-Mega",
+  "use": 16.9,
+  "cluster_share": 100,
+  "gid": "M-Floette#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Gholdengo",
+  "use": 16.8,
+  "cluster_share": 96,
+  "gid": "Gholdengo#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Staraptor-Mega",
+  "use": 16.5,
+  "cluster_share": 100,
+  "gid": "M-Staraptor#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Farigiraf",
+  "use": 15.7,
+  "cluster_share": 86,
+  "gid": "Farigiraf#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Garchomp",
+  "use": 14.7,
+  "cluster_share": 51,
+  "gid": "Garchomp#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Garchomp",
+  "use": 14.7,
+  "cluster_share": 43,
+  "gid": "Garchomp#18",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Archaludon",
+  "use": 14.5,
+  "cluster_share": 96,
+  "gid": "Archaludon#5",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Whimsicott",
+  "use": 13.2,
+  "cluster_share": 82,
+  "gid": "Whimsicott#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Arcanine-Hisui",
+  "use": 12.8,
+  "cluster_share": 98,
+  "gid": "Arcanine-H#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Volcarona",
+  "use": 11.7,
+  "cluster_share": 31,
+  "gid": "Volcarona#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Volcarona",
+  "use": 11.7,
+  "cluster_share": 23,
+  "gid": "Volcarona#14",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Volcarona",
+  "use": 11.7,
+  "cluster_share": 22,
+  "gid": "Volcarona#135",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Volcarona",
+  "use": 11.7,
+  "cluster_share": 12,
+  "gid": "Volcarona#7",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Volcarona",
+  "use": 11.7,
+  "cluster_share": 9,
+  "gid": "Volcarona#52",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Pelipper",
+  "use": 11.3,
+  "cluster_share": 34,
+  "gid": "Pelipper#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Pelipper",
+  "use": 11.3,
+  "cluster_share": 32,
+  "gid": "Pelipper#26",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Pelipper",
+  "use": 11.3,
+  "cluster_share": 28,
+  "gid": "Pelipper#4",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Froslass-Mega",
+  "use": 10.7,
+  "cluster_share": 100,
+  "gid": "M-Froslass#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Sinistcha",
+  "use": 9.8,
+  "cluster_share": 40,
+  "gid": "Sinistcha#31",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Sinistcha",
+  "use": 9.8,
+  "cluster_share": 28,
+  "gid": "Sinistcha#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Sinistcha",
+  "use": 9.8,
+  "cluster_share": 10,
+  "gid": "Sinistcha#2",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Sinistcha",
+  "use": 9.8,
+  "cluster_share": 8,
+  "gid": "Sinistcha#21",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Sinistcha",
+  "use": 9.8,
+  "cluster_share": 7,
+  "gid": "Sinistcha#73",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Sinistcha",
+  "use": 9.8,
+  "cluster_share": 5,
+  "gid": "Sinistcha#55",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Indeedee-F",
+  "use": 9.8,
+  "cluster_share": 60,
+  "gid": "Indeedee-F#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Indeedee-F",
+  "use": 9.8,
+  "cluster_share": 20,
+  "gid": "Indeedee-F#3",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Indeedee-F",
+  "use": 9.8,
+  "cluster_share": 14,
+  "gid": "Indeedee-F#5",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Indeedee-F",
+  "use": 9.8,
+  "cluster_share": 5,
+  "gid": "Indeedee-F#52",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Tyranitar-Mega",
+  "use": 9.3,
+  "cluster_share": 100,
+  "gid": "M-Tyranitar#3",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Primarina",
+  "use": 9.0,
+  "cluster_share": 81,
+  "gid": "Primarina#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Excadrill",
+  "use": 8.7,
+  "cluster_share": 99,
+  "gid": "Excadrill#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Sylveon",
+  "use": 8.1,
+  "cluster_share": 97,
+  "gid": "Sylveon#8",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Garchomp-Mega-Z",
+  "use": 7.7,
+  "cluster_share": 100,
+  "gid": "M-Garchomp Z#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Golisopod-Mega",
+  "use": 6.8,
+  "cluster_share": 100,
+  "gid": "M-Golisopod#5",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Grimmsnarl",
+  "use": 6.0,
+  "cluster_share": 100,
+  "gid": "Grimmsnarl#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Delphox-Mega",
+  "use": 5.7,
+  "cluster_share": 100,
+  "gid": "M-Delphox#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Camerupt-Mega",
+  "use": 5.7,
+  "cluster_share": 100,
+  "gid": "M-Camerupt#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Dragonite-Mega",
+  "use": 5.4,
+  "cluster_share": 100,
+  "gid": "M-Dragonite#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Raichu-Mega-X",
+  "use": 5.3,
+  "cluster_share": 100,
+  "gid": "M-Raichu X#3",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Venusaur",
+  "use": 5.3,
+  "cluster_share": 69,
+  "gid": "Venusaur#1",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Venusaur",
+  "use": 5.3,
+  "cluster_share": 23,
+  "gid": "Venusaur#2",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Gardevoir-Mega",
+  "use": 4.0,
+  "cluster_share": 100,
+  "gid": "M-Gardevoir#18",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Gengar-Mega",
+  "use": 4.0,
+  "cluster_share": 100,
+  "gid": "M-Gengar#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Politoed",
+  "use": 3.8,
+  "cluster_share": 49,
+  "gid": "Politoed#2",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Politoed",
+  "use": 3.8,
+  "cluster_share": 32,
+  "gid": "Politoed#74",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Politoed",
+  "use": 3.8,
+  "cluster_share": 14,
+  "gid": "Politoed#5",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Basculegion-F",
+  "use": 3.5,
+  "cluster_share": 97,
+  "gid": "Basculegion-F#1",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Swampert-Mega",
+  "use": 3.4,
+  "cluster_share": 100,
+  "gid": "M-Swampert#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Armarouge",
+  "use": 3.2,
+  "cluster_share": 48,
+  "gid": "Armarouge#71",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Armarouge",
+  "use": 3.2,
+  "cluster_share": 26,
+  "gid": "Armarouge#3",
+  "fallback": false,
+  "one_item": false
+ },
+ {
+  "forme": "Armarouge",
+  "use": 3.2,
+  "cluster_share": 10,
+  "gid": "Armarouge#60",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Armarouge",
+  "use": 3.2,
+  "cluster_share": 6,
+  "gid": "Armarouge#2",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Armarouge",
+  "use": 3.2,
+  "cluster_share": 6,
+  "gid": "Armarouge#18",
+  "fallback": true,
+  "one_item": false
+ },
+ {
+  "forme": "Glimmora-Mega",
+  "use": 3.1,
+  "cluster_share": 100,
+  "gid": "M-Glimmora#2",
+  "fallback": false,
+  "one_item": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#6",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Granbull",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Granbull#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flygon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flygon#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#6",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Zangoose",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Zangoose#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Seviper",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Seviper#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Kecleon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Kecleon#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Kecleon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Kecleon#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Kecleon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Kecleon#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Kecleon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Kecleon#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Kecleon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Kecleon#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regirock",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regirock#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regirock",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regirock#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regirock",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regirock#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regirock",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regirock#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regirock",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regirock#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regice",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regice#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Registeel",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Registeel#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Registeel",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Registeel#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Registeel",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Registeel#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Registeel",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Registeel#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Registeel",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Registeel#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regigigas",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regigigas#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regieleki",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regieleki#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regieleki",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regieleki#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regieleki",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regieleki#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regieleki",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regieleki#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regieleki",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regieleki#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regidrago",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regidrago#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regidrago",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regidrago#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regidrago",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regidrago#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regidrago",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regidrago#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Regidrago",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Regidrago#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latias#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Latios#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Porygon2",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Porygon2#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Heatran",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Heatran#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Heatran",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Heatran#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Heatran",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Heatran#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Heatran",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Heatran#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Heatran",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Heatran#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cryogonal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cryogonal#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cobalion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cobalion#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cobalion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cobalion#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cobalion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cobalion#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cobalion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cobalion#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Cobalion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Cobalion#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Terrakion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Terrakion#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Terrakion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Terrakion#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Terrakion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Terrakion#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Terrakion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Terrakion#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Terrakion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Terrakion#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Virizion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Virizion#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Virizion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Virizion#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Virizion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Virizion#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Virizion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Virizion#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Virizion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Virizion#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Greninja",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Greninja#3",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Greninja",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Greninja#4",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Greninja",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Greninja#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Greninja",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Greninja#6",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Greninja",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Greninja#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#5",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#6",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#7",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Flamigo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Flamigo#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Dondozo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dondozo#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Dondozo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dondozo#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Dondozo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dondozo#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Dondozo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dondozo#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Dondozo",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dondozo#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Droopy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Droopy#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Droopy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Droopy#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Droopy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Droopy#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Droopy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Droopy#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Droopy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Droopy#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Stretchy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Stretchy#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Stretchy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Stretchy#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Stretchy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Stretchy#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Stretchy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Stretchy#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Stretchy",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tatsugiri-Stretchy#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Grafaiai",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Grafaiai#1",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Grafaiai",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Grafaiai#2",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Grafaiai",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Grafaiai#3",
+  "fallback": true,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Grafaiai",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Grafaiai#4",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Grafaiai",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Grafaiai#5",
+  "fallback": false,
+  "one_item": false,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Latias#1",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latias-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Latias#2",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Latios#1",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Latios-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Latios#2",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Heatran-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Heatran#1",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Curly-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Tatsugiri-Curly#1",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Droopy-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Tatsugiri-Droopy#1",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Tatsugiri-Stretchy-Mega",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "M-Tatsugiri-Stretchy#1",
+  "fallback": false,
+  "one_item": true,
+  "new": "blind",
+  "blind": true
+ },
+ {
+  "forme": "Rillaboom",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Rillaboom#187",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Rillaboom",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Rillaboom#188",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Sneasler",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Sneasler#225",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Sneasler",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Sneasler#226",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Incineroar",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Incineroar#199",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Incineroar",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Incineroar#200",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Basculegion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Basculegion#58",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Basculegion",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Basculegion#59",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Garchomp",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Garchomp#84",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Garchomp",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Garchomp#85",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Archaludon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Archaludon#72",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Archaludon",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Archaludon#73",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Arcanine-Hisui",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Arcanine-H#40",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Arcanine-Hisui",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Arcanine-H#41",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Excadrill",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Excadrill#27",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Excadrill",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Excadrill#28",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Politoed",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Politoed#75",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Politoed",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Politoed#76",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Basculegion-F",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Basculegion-F#8",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ },
+ {
+  "forme": "Basculegion-F",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Basculegion-F#9",
+  "fallback": false,
+  "one_item": false,
+  "new": "item"
+ }
+]

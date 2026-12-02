@@ -1,0 +1,5584 @@
+{
+ "priors": {
+  "Make It Rain": 1.0,
+  "Matcha Gotcha": 1.0,
+  "Follow Me": 1.0,
+  "Armor Cannon": 1.0,
+  "Clanging Scales": 1.0,
+  "Kowtow Cleave": 0.993,
+  "Electro Shot": 0.993,
+  "Spiky Shield": 0.982,
+  "Parting Shot": 0.982,
+  "Water Spout": 0.964,
+  "Spirit Break": 0.949,
+  "Wood Hammer": 0.923,
+  "Last Respects": 0.883,
+  "Aurora Veil": 0.86,
+  "Sleep Powder": 0.816,
+  "Zap Cannon": 0.811,
+  "Moonblast": 0.769,
+  "Fake Out": 0.767,
+  "Rage Powder": 0.737,
+  "Tailwind": 0.714,
+  "Protect": 0.69,
+  "Sucker Punch": 0.674,
+  "Grassy Glide": 0.67,
+  "Wave Crash": 0.669,
+  "Detect": 0.658,
+  "Extreme Speed": 0.626,
+  "Clangorous Soul": 0.615,
+  "Dire Claw": 0.579,
+  "Brave Bird": 0.528,
+  "Close Combat": 0.517,
+  "Strength Sap": 0.485,
+  "Quiver Dance": 0.48,
+  "Flare Blitz": 0.468,
+  "Infestation": 0.462,
+  "Aqua Jet": 0.453,
+  "High Horsepower": 0.452,
+  "Wide Guard": 0.45,
+  "Trick Room": 0.445,
+  "Coil": 0.419,
+  "Struggle Bug": 0.403,
+  "Draco Meteor": 0.39,
+  "Shell Smash": 0.382,
+  "Eruption": 0.381,
+  "Expanding Force": 0.347,
+  "Weather Ball": 0.324,
+  "Darkest Lariat": 0.299,
+  "Scald": 0.294,
+  "Heat Wave": 0.292,
+  "Head Smash": 0.283,
+  "Hyper Voice": 0.282,
+  "Rage Fist": 0.273,
+  "Rock Slide": 0.241,
+  "Perish Song": 0.24,
+  "Freeze-Dry": 0.24,
+  "Aura Sphere": 0.224,
+  "Storm Throw": 0.222,
+  "Hypnosis": 0.217,
+  "Ancient Power": 0.2,
+  "Encore": 0.198,
+  "Sludge Bomb": 0.194,
+  "Calm Mind": 0.193,
+  "Power Gem": 0.192,
+  "Psychic": 0.188,
+  "Shadow Ball": 0.188,
+  "Earth Power": 0.185,
+  "Volt Tackle": 0.171,
+  "Volt Switch": 0.17,
+  "Light of Ruin": 0.169,
+  "Muddy Water": 0.162,
+  "Gunk Shot": 0.156,
+  "Hurricane": 0.153,
+  "Dragon Pulse": 0.147,
+  "Iron Head": 0.145,
+  "Dragon Claw": 0.14,
+  "Ice Beam": 0.139,
+  "Flip Turn": 0.138,
+  "Psycho Cut": 0.13,
+  "Ice Shard": 0.129,
+  "Nasty Plot": 0.124,
+  "Leech Life": 0.121,
+  "Yawn": 0.117,
+  "Super Fang": 0.115,
+  "Shadow Sneak": 0.111,
+  "Throat Chop": 0.108,
+  "U-turn": 0.1,
+  "Blizzard": 0.097,
+  "Dazzling Gleam": 0.091,
+  "Knock Off": 0.09,
+  "Helping Hand": 0.087,
+  "Fiery Dance": 0.087,
+  "Icy Wind": 0.084,
+  "Focus Blast": 0.082,
+  "Ice Punch": 0.08,
+  "Snarl": 0.079,
+  "Twin Beam": 0.078,
+  "Swords Dance": 0.076,
+  "Overheat": 0.075,
+  "Drill Run": 0.072,
+  "Low Kick": 0.071,
+  "Dragon Dance": 0.07,
+  "Leaf Storm": 0.069,
+  "Liquidation": 0.068,
+  "Stomping Tantrum": 0.065,
+  "Draining Kiss": 0.061,
+  "Thunderbolt": 0.059,
+  "Solar Beam": 0.058,
+  "Flamethrower": 0.058,
+  "Flash Cannon": 0.058,
+  "Earthquake": 0.056,
+  "Feint": 0.054,
+  "Coaching": 0.052,
+  "Recover": 0.049,
+  "Roost": 0.047,
+  "Poison Jab": 0.044,
+  "Bullet Punch": 0.043,
+  "Entrainment": 0.042,
+  "Giga Drain": 0.041,
+  "Icicle Crash": 0.041,
+  "Dual Wingbeat": 0.04,
+  "Reflect": 0.04,
+  "Meteor Mash": 0.04,
+  "Quick Guard": 0.038,
+  "Life Dew": 0.036,
+  "Mystical Fire": 0.035,
+  "Bug Buzz": 0.035,
+  "Light Screen": 0.032,
+  "Triple Axel": 0.03,
+  "Psyshock": 0.029,
+  "Will-O-Wisp": 0.029,
+  "Poltergeist": 0.028,
+  "Pollen Puff": 0.028,
+  "Quick Attack": 0.026,
+  "Terrain Pulse": 0.026,
+  "Imprison": 0.026,
+  "Dark Pulse": 0.025,
+  "Heal Pulse": 0.024,
+  "Phantom Force": 0.023,
+  "Soak": 0.022,
+  "Discharge": 0.022,
+  "Power Whip": 0.021,
+  "Rock Tomb": 0.021,
+  "Charm": 0.021,
+  "Electroweb": 0.019,
+  "Toxic": 0.017,
+  "Psychic Fangs": 0.017,
+  "Trick": 0.017,
+  "Body Press": 0.016,
+  "Icicle Spear": 0.015,
+  "Taunt": 0.013,
+  "Play Rough": 0.013,
+  "Ally Switch": 0.013,
+  "Psychic Noise": 0.012,
+  "Heavy Slam": 0.011,
+  "Beat Up": 0.011,
+  "Energy Ball": 0.011,
+  "Baton Pass": 0.011,
+  "Fissure": 0.011,
+  "Pin Missile": 0.011,
+  "Superpower": 0.01,
+  "Rising Voltage": 0.009,
+  "Roar": 0.009,
+  "Clear Smog": 0.009,
+  "Drain Punch": 0.008,
+  "Night Slash": 0.008,
+  "Gravity": 0.008,
+  "Foul Play": 0.008,
+  "Howl": 0.007,
+  "Leech Seed": 0.007,
+  "Haze": 0.007,
+  "Cotton Guard": 0.007,
+  "Disable": 0.007,
+  "Hyper Beam": 0.007,
+  "Rapid Spin": 0.007,
+  "Ice Spinner": 0.007,
+  "Shadow Claw": 0.007,
+  "Nuzzle": 0.007,
+  "Hard Press": 0.006,
+  "Drum Beating": 0.006,
+  "Sunny Day": 0.006,
+  "Feather Dance": 0.006,
+  "Acrobatics": 0.006,
+  "Scale Shot": 0.006,
+  "Tickle": 0.006,
+  "Vacuum Wave": 0.006,
+  "Bulk Up": 0.005,
+  "Stone Edge": 0.005,
+  "Ice Fang": 0.005,
+  "Scorching Sands": 0.005,
+  "Sing": 0.005,
+  "Hydro Pump": 0.005,
+  "Air Slash": 0.005,
+  "Stockpile": 0.005,
+  "Fire Blast": 0.005,
+  "Future Sight": 0.005,
+  "Psych Up": 0.004,
+  "X-Scissor": 0.004,
+  "Petal Blizzard": 0.004,
+  "Water Pulse": 0.004,
+  "Fake Tears": 0.004,
+  "Synthesis": 0.004,
+  "Blaze Kick": 0.004,
+  "Upper Hand": 0.004,
+  "Rain Dance": 0.003,
+  "Breaking Swipe": 0.003,
+  "Hammer Arm": 0.003,
+  "Waterfall": 0.003,
+  "Smack Down": 0.003,
+  "Power Trip": 0.003,
+  "Thunder Punch": 0.003,
+  "Brick Break": 0.003,
+  "Double-Edge": 0.002,
+  "Rock Blast": 0.002,
+  "Skitter Smack": 0.002,
+  "Fire Punch": 0.002,
+  "Low Sweep": 0.002,
+  "Substitute": 0.002,
+  "Boomburst": 0.002,
+  "Wild Charge": 0.002,
+  "Fling": 0.002,
+  "Blast Burn": 0.002,
+  "Outrage": 0.002,
+  "Sludge Wave": 0.001,
+  "Grass Knot": 0.001,
+  "Steel Beam": 0.001,
+  "Stored Power": 0.001,
+  "Worry Seed": 0.001,
+  "Hex": 0.001,
+  "Surf": 0.001,
+  "Grassy Terrain": 0.001,
+  "Alluring Voice": 0.001,
+  "Crunch": 0.001,
+  "Endure": 0.001,
+  "Safeguard": 0.001,
+  "Thunder": 0.001,
+  "Focus Energy": 0.001,
+  "Fire Fang": 0.001,
+  "Iron Defense": 0.001,
+  "Bulldoze": 0.001,
+  "Stealth Rock": 0.001,
+  "Thunder Wave": 0.001,
+  "Zen Headbutt": 0.001,
+  "Assurance": 0.001,
+  "Bite": 0.001,
+  "Endeavor": 0.0,
+  "Body Slam": 0.0,
+  "Aqua Ring": 0.0,
+  "Aqua Tail": 0.0,
+  "Attract": 0.0,
+  "Avalanche": 0.0,
+  "Brutal Swing": 0.0,
+  "Chilling Water": 0.0,
+  "Confuse Ray": 0.0,
+  "Dive": 0.0,
+  "Dragon Cheer": 0.0,
+  "Dragon Tail": 0.0,
+  "Facade": 0.0,
+  "Flail": 0.0,
+  "Giga Impact": 0.0,
+  "Iron Tail": 0.0,
+  "Mirror Coat": 0.0,
+  "Mud Shot": 0.0,
+  "Rest": 0.0,
+  "Round": 0.0,
+  "Sleep Talk": 0.0,
+  "Snore": 0.0,
+  "Whirlpool": 0.0,
+  "Wrap": 0.0,
+  "Aerial Ace": 0.0,
+  "Curse": 0.0,
+  "Dig": 0.0,
+  "Focus Punch": 0.0,
+  "Lash Out": 0.0,
+  "Mega Kick": 0.0,
+  "Mud-Slap": 0.0,
+  "Payback": 0.0,
+  "Sandstorm": 0.0,
+  "Sand Tomb": 0.0,
+  "Scary Face": 0.0,
+  "Screech": 0.0,
+  "Spite": 0.0,
+  "Swagger": 0.0,
+  "Thrash": 0.0,
+  "Thunder Fang": 0.0,
+  "Uproar": 0.0,
+  "Charge Beam": 0.0,
+  "Electro Ball": 0.0,
+  "Memento": 0.0,
+  "Metal Sound": 0.0,
+  "Night Shade": 0.0,
+  "Shadow Punch": 0.0,
+  "Thief": 0.0,
+  "Agility": 0.0,
+  "Air Cutter": 0.0,
+  "Double Team": 0.0,
+  "Final Gambit": 0.0,
+  "Fly": 0.0,
+  "Sky Attack": 0.0,
+  "Steel Wing": 0.0,
+  "Whirlwind": 0.0,
+  "Crush Claw": 0.0,
+  "Horn Drill": 0.0,
+  "Megahorn": 0.0,
+  "Slash": 0.0,
+  "Smart Strike": 0.0,
+  "Pain Split": 0.0,
+  "Stun Spore": 0.0,
+  "Charge": 0.0,
+  "Eerie Impulse": 0.0,
+  "Electric Terrain": 0.0,
+  "Reversal": 0.0,
+  "Sweet Kiss": 0.0,
+  "Trailblaze": 0.0,
+  "Wish": 0.0,
+  "Bullet Seed": 0.0,
+  "Double Hit": 0.0,
+  "Frenzy Plant": 0.0,
+  "Growth": 0.0,
+  "Noble Roar": 0.0,
+  "Seed Bomb": 0.0,
+  "Solar Blade": 0.0,
+  "Amnesia": 0.0,
+  "Bug Bite": 0.0,
+  "Fire Spin": 0.0,
+  "Flame Charge": 0.0,
+  "Lunge": 0.0,
+  "Morning Sun": 0.0,
+  "Pounce": 0.0,
+  "String Shot": 0.0,
+  "Burning Jealousy": 0.0,
+  "Cross Chop": 0.0,
+  "Heat Crash": 0.0,
+  "Temper Flare": 0.0,
+  "Dragon Rush": 0.0,
+  "Spikes": 0.0,
+  "After You": 0.0,
+  "Covet": 0.0,
+  "Heal Bell": 0.0,
+  "Misty Terrain": 0.0,
+  "Petal Dance": 0.0,
+  "Skill Swap": 0.0,
+  "Copycat": 0.0,
+  "Tearful Look": 0.0,
+  "Magic Room": 0.0,
+  "Psychic Terrain": 0.0,
+  "Role Play": 0.0,
+  "Switcheroo": 0.0,
+  "Wonder Room": 0.0,
+  "Acid Spray": 0.0,
+  "Counter": 0.0,
+  "Toxic Spikes": 0.0,
+  "Venoshock": 0.0,
+  "Guillotine": 0.0,
+  "Mean Look": 0.0,
+  "Metal Burst": 0.0,
+  "Torment": 0.0,
+  "Baby-Doll Eyes": 0.0,
+  "Last Resort": 0.0,
+  "Misty Explosion": 0.0,
+  "Guard Swap": 0.0,
+  "Power Swap": 0.0,
+  "Lava Plume": 0.0,
+  "Self-Destruct": 0.0,
+  "Spit Up": 0.0,
+  "Swallow": 0.0,
+  "Destiny Bond": 0.0,
+  "Healing Wish": 0.0,
+  "Extrasensory": 0.0,
+  "Inferno": 0.0,
+  "Tail Slap": 0.0,
+  "Cotton Spore": 0.0,
+  "Poison Powder": 0.0,
+  "Snowscape": 0.0,
+  "Guard Split": 0.0,
+  "Burn Up": 0.0,
+  "Raging Fury": 0.0,
+  "Hydro Cannon": 0.0,
+  "Sparkling Aria": 0.0,
+  "Block": 0.0,
+  "Frost Breath": 0.0,
+  "Acid Armor": 0.0,
+  "Explosion": 0.0,
+  "Meteor Beam": 0.0,
+  "Mortal Spin": 0.0,
+  "Rock Polish": 0.0,
+  "Belly Drum": 0.0,
+  "Gyro Ball": 0.0,
+  "First Impression": 0.0,
+  "Razor Shell": 0.0,
+  "Ingrain": 0.0,
+  "Sweet Scent": 0.0,
+  "Tri Attack": 0.0,
+  "Defog": 0.0,
+  "Bounce": 0.0,
+  "High Jump Kick": 0.0,
+  "Dynamic Punch": 0.0,
+  "Seismic Toss": 0.0,
+  "Cosmic Power": 0.0,
+  "Corrosive Gas": 0.0,
+  "Reflect Type": 0.0,
+  "Flatter": 0.0,
+  "Circle Throw": 0.0,
+  "Power Split": 0.0,
+  "Drill Peck": 0.0,
+  "Pluck": 0.0,
+  "Cross Poison": 0.0
+ },
+ "items": {
+  "support": [
+   [
+    "Sitrus Berry",
+    253
+   ],
+   [
+    "Focus Sash",
+    149
+   ],
+   [
+    "Rocky Helmet",
+    110
+   ],
+   [
+    "Leftovers",
+    83
+   ],
+   [
+    "Light Clay",
+    66
+   ],
+   [
+    "Colbur Berry",
+    54
+   ],
+   [
+    "Fairy Feather",
+    45
+   ],
+   [
+    "Damp Rock",
+    27
+   ]
+  ],
+  "offense": [
+   [
+    "Life Orb",
+    680
+   ],
+   [
+    "Focus Sash",
+    507
+   ],
+   [
+    "Leftovers",
+    301
+   ],
+   [
+    "White Herb",
+    259
+   ],
+   [
+    "Sitrus Berry",
+    256
+   ],
+   [
+    "Miracle Seed",
+    250
+   ],
+   [
+    "Choice Scarf",
+    219
+   ],
+   [
+    "Chople Berry",
+    150
+   ]
+  ]
+ },
+ "sets": {
+  "Granbull#1": {
+   "forme": "Granbull",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Life Orb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Granbull#2": {
+   "forme": "Granbull",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Focus Sash",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Granbull#3": {
+   "forme": "Granbull",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Leftovers",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Granbull#4": {
+   "forme": "Granbull",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Granbull#5": {
+   "forme": "Granbull",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Granbull#6": {
+   "forme": "Granbull",
+   "kind": "balanced-orb",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Toxic Orb",
+    "ability": "Quick Feet",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Granbull#7": {
+   "forme": "Granbull",
+   "kind": "attacker-orb",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Granbull",
+    "item": "Toxic Orb",
+    "ability": "Quick Feet",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Close Combat",
+     "Play Rough",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#1": {
+   "forme": "Flygon",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#2": {
+   "forme": "Flygon",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#3": {
+   "forme": "Flygon",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#4": {
+   "forme": "Flygon",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Earth Power",
+     "Heat Wave"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#5": {
+   "forme": "Flygon",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Earth Power",
+     "Heat Wave"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#6": {
+   "forme": "Flygon",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Earth Power",
+     "Heat Wave"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#7": {
+   "forme": "Flygon",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Choice Specs",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Earth Power",
+     "Heat Wave",
+     "Boomburst"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flygon#8": {
+   "forme": "Flygon",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flygon",
+    "item": "Assault Vest",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Earth Power",
+     "Heat Wave",
+     "Boomburst"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#1": {
+   "forme": "Zangoose",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Life Orb",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#2": {
+   "forme": "Zangoose",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Focus Sash",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#3": {
+   "forme": "Zangoose",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Leftovers",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#4": {
+   "forme": "Zangoose",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Choice Band",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide",
+     "Gunk Shot"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#5": {
+   "forme": "Zangoose",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Assault Vest",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide",
+     "Gunk Shot"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#6": {
+   "forme": "Zangoose",
+   "kind": "balanced-orb",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Toxic Orb",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Zangoose#7": {
+   "forme": "Zangoose",
+   "kind": "attacker-orb",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Zangoose",
+    "item": "Toxic Orb",
+    "ability": "Toxic Boost",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Double-Edge",
+     "Rock Slide",
+     "Gunk Shot"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#1": {
+   "forme": "Seviper",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Life Orb",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Bomb",
+     "Infestation",
+     "Coil"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#2": {
+   "forme": "Seviper",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Focus Sash",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Bomb",
+     "Infestation",
+     "Coil"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#3": {
+   "forme": "Seviper",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Leftovers",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Bomb",
+     "Infestation",
+     "Coil"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#4": {
+   "forme": "Seviper",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Life Orb",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Bomb",
+     "Infestation",
+     "Flamethrower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#5": {
+   "forme": "Seviper",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Focus Sash",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Bomb",
+     "Infestation",
+     "Flamethrower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#6": {
+   "forme": "Seviper",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Leftovers",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Bomb",
+     "Infestation",
+     "Flamethrower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#7": {
+   "forme": "Seviper",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Choice Specs",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Sludge Bomb",
+     "Infestation",
+     "Flamethrower",
+     "Dark Pulse"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Seviper#8": {
+   "forme": "Seviper",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Seviper",
+    "item": "Assault Vest",
+    "ability": "Shed Skin",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Sludge Bomb",
+     "Infestation",
+     "Flamethrower",
+     "Dark Pulse"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kecleon#1": {
+   "forme": "Kecleon",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Kecleon",
+    "item": "Black Glasses",
+    "ability": "Protean",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Sucker Punch",
+     "Protect",
+     "Foul Play"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kecleon#2": {
+   "forme": "Kecleon",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Kecleon",
+    "item": "Life Orb",
+    "ability": "Protean",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Sucker Punch",
+     "Protect",
+     "Foul Play"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kecleon#3": {
+   "forme": "Kecleon",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Kecleon",
+    "item": "Focus Sash",
+    "ability": "Protean",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Sucker Punch",
+     "Protect",
+     "Foul Play"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kecleon#4": {
+   "forme": "Kecleon",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Kecleon",
+    "item": "Choice Band",
+    "ability": "Protean",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Sucker Punch",
+     "Foul Play",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kecleon#5": {
+   "forme": "Kecleon",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Kecleon",
+    "item": "Assault Vest",
+    "ability": "Protean",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Sucker Punch",
+     "Foul Play",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regirock#1": {
+   "forme": "Regirock",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regirock",
+    "item": "Life Orb",
+    "ability": "Sturdy",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Rock Slide",
+     "Earthquake",
+     "Superpower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regirock#2": {
+   "forme": "Regirock",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regirock",
+    "item": "Focus Sash",
+    "ability": "Sturdy",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Rock Slide",
+     "Earthquake",
+     "Superpower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regirock#3": {
+   "forme": "Regirock",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regirock",
+    "item": "Leftovers",
+    "ability": "Sturdy",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Rock Slide",
+     "Earthquake",
+     "Superpower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regirock#4": {
+   "forme": "Regirock",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regirock",
+    "item": "Choice Band",
+    "ability": "Sturdy",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Rock Slide",
+     "Earthquake",
+     "Superpower",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regirock#5": {
+   "forme": "Regirock",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regirock",
+    "item": "Assault Vest",
+    "ability": "Sturdy",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Rock Slide",
+     "Earthquake",
+     "Superpower",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#1": {
+   "forme": "Regice",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Life Orb",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Aurora Veil",
+     "Protect",
+     "Ice Beam",
+     "Thunderbolt"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#2": {
+   "forme": "Regice",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Focus Sash",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Aurora Veil",
+     "Protect",
+     "Ice Beam",
+     "Thunderbolt"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#3": {
+   "forme": "Regice",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Leftovers",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Aurora Veil",
+     "Protect",
+     "Ice Beam",
+     "Thunderbolt"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#4": {
+   "forme": "Regice",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Life Orb",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Thunderbolt",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#5": {
+   "forme": "Regice",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Focus Sash",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Thunderbolt",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#6": {
+   "forme": "Regice",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Leftovers",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Thunderbolt",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#7": {
+   "forme": "Regice",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Choice Specs",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Ice Beam",
+     "Thunderbolt",
+     "Flash Cannon",
+     "Ancient Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regice#8": {
+   "forme": "Regice",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regice",
+    "item": "Assault Vest",
+    "ability": "Clear Body",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Ice Beam",
+     "Thunderbolt",
+     "Flash Cannon",
+     "Ancient Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Registeel#1": {
+   "forme": "Registeel",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Registeel",
+    "item": "Life Orb",
+    "ability": "Clear Body",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Steel Roller",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Registeel#2": {
+   "forme": "Registeel",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Registeel",
+    "item": "Focus Sash",
+    "ability": "Clear Body",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Steel Roller",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Registeel#3": {
+   "forme": "Registeel",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Registeel",
+    "item": "Leftovers",
+    "ability": "Clear Body",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Steel Roller",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Registeel#4": {
+   "forme": "Registeel",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Registeel",
+    "item": "Choice Band",
+    "ability": "Clear Body",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Steel Roller",
+     "Rock Slide",
+     "Earthquake",
+     "Superpower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Registeel#5": {
+   "forme": "Registeel",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Registeel",
+    "item": "Assault Vest",
+    "ability": "Clear Body",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Steel Roller",
+     "Rock Slide",
+     "Earthquake",
+     "Superpower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#1": {
+   "forme": "Regigigas",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Life Orb",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "High Horsepower",
+     "Double-Edge",
+     "Wide Guard"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#2": {
+   "forme": "Regigigas",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Focus Sash",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "High Horsepower",
+     "Double-Edge",
+     "Wide Guard"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#3": {
+   "forme": "Regigigas",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Leftovers",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "High Horsepower",
+     "Double-Edge",
+     "Wide Guard"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#4": {
+   "forme": "Regigigas",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Life Orb",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "High Horsepower",
+     "Double-Edge",
+     "Darkest Lariat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#5": {
+   "forme": "Regigigas",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Focus Sash",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "High Horsepower",
+     "Double-Edge",
+     "Darkest Lariat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#6": {
+   "forme": "Regigigas",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Leftovers",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "High Horsepower",
+     "Double-Edge",
+     "Darkest Lariat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#7": {
+   "forme": "Regigigas",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Choice Band",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Double-Edge",
+     "Darkest Lariat",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regigigas#8": {
+   "forme": "Regigigas",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regigigas",
+    "item": "Assault Vest",
+    "ability": "Slow Start",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Double-Edge",
+     "Darkest Lariat",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regieleki#1": {
+   "forme": "Regieleki",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regieleki",
+    "item": "Life Orb",
+    "ability": "Transistor",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Supercell Slam",
+     "Extreme Speed",
+     "Body Slam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regieleki#2": {
+   "forme": "Regieleki",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regieleki",
+    "item": "Focus Sash",
+    "ability": "Transistor",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Supercell Slam",
+     "Extreme Speed",
+     "Body Slam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regieleki#3": {
+   "forme": "Regieleki",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regieleki",
+    "item": "Leftovers",
+    "ability": "Transistor",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Supercell Slam",
+     "Extreme Speed",
+     "Body Slam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regieleki#4": {
+   "forme": "Regieleki",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regieleki",
+    "item": "Choice Band",
+    "ability": "Transistor",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Supercell Slam",
+     "Extreme Speed",
+     "Body Slam",
+     "Acrobatics"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regieleki#5": {
+   "forme": "Regieleki",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regieleki",
+    "item": "Assault Vest",
+    "ability": "Transistor",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Supercell Slam",
+     "Extreme Speed",
+     "Body Slam",
+     "Acrobatics"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regidrago#1": {
+   "forme": "Regidrago",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regidrago",
+    "item": "Life Orb",
+    "ability": "Dragon's Maw",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dragon Energy",
+     "Ancient Power",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regidrago#2": {
+   "forme": "Regidrago",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regidrago",
+    "item": "Focus Sash",
+    "ability": "Dragon's Maw",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dragon Energy",
+     "Ancient Power",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regidrago#3": {
+   "forme": "Regidrago",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Regidrago",
+    "item": "Leftovers",
+    "ability": "Dragon's Maw",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dragon Energy",
+     "Ancient Power",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regidrago#4": {
+   "forme": "Regidrago",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regidrago",
+    "item": "Choice Specs",
+    "ability": "Dragon's Maw",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Energy",
+     "Ancient Power",
+     "Earth Power",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Regidrago#5": {
+   "forme": "Regidrago",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Regidrago",
+    "item": "Assault Vest",
+    "ability": "Dragon's Maw",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Energy",
+     "Ancient Power",
+     "Earth Power",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#1": {
+   "forme": "Latias",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Mist Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#2": {
+   "forme": "Latias",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Mist Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#3": {
+   "forme": "Latias",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Mist Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#4": {
+   "forme": "Latias",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Mist Ball",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#5": {
+   "forme": "Latias",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Mist Ball",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#6": {
+   "forme": "Latias",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Mist Ball",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#7": {
+   "forme": "Latias",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Choice Specs",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Mist Ball",
+     "Aura Sphere",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latias#8": {
+   "forme": "Latias",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Assault Vest",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Mist Ball",
+     "Aura Sphere",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#1": {
+   "forme": "Latios",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Luster Purge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#2": {
+   "forme": "Latios",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Luster Purge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#3": {
+   "forme": "Latios",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Luster Purge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#4": {
+   "forme": "Latios",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Luster Purge",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#5": {
+   "forme": "Latios",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Luster Purge",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#6": {
+   "forme": "Latios",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Luster Purge",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#7": {
+   "forme": "Latios",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Choice Specs",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Luster Purge",
+     "Aura Sphere",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Latios#8": {
+   "forme": "Latios",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Assault Vest",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Luster Purge",
+     "Aura Sphere",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#1": {
+   "forme": "Porygon2",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Life Orb",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Tri Attack",
+     "Psychic",
+     "Trick Room"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#2": {
+   "forme": "Porygon2",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Focus Sash",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Tri Attack",
+     "Psychic",
+     "Trick Room"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#3": {
+   "forme": "Porygon2",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Leftovers",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Tri Attack",
+     "Psychic",
+     "Trick Room"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#4": {
+   "forme": "Porygon2",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Life Orb",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Tri Attack",
+     "Psychic",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#5": {
+   "forme": "Porygon2",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Focus Sash",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Tri Attack",
+     "Psychic",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#6": {
+   "forme": "Porygon2",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Leftovers",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Tri Attack",
+     "Psychic",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#7": {
+   "forme": "Porygon2",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Choice Specs",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tri Attack",
+     "Psychic",
+     "Ice Beam",
+     "Shadow Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Porygon2#8": {
+   "forme": "Porygon2",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Porygon2",
+    "item": "Assault Vest",
+    "ability": "Download",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tri Attack",
+     "Psychic",
+     "Ice Beam",
+     "Shadow Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Heatran#1": {
+   "forme": "Heatran",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Heatran",
+    "item": "Life Orb",
+    "ability": "Flash Fire",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Protect",
+     "Earth Power",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Heatran#2": {
+   "forme": "Heatran",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Heatran",
+    "item": "Focus Sash",
+    "ability": "Flash Fire",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Protect",
+     "Earth Power",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Heatran#3": {
+   "forme": "Heatran",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Heatran",
+    "item": "Leftovers",
+    "ability": "Flash Fire",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Protect",
+     "Earth Power",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Heatran#4": {
+   "forme": "Heatran",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Heatran",
+    "item": "Choice Specs",
+    "ability": "Flash Fire",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Earth Power",
+     "Flash Cannon",
+     "Power Gem"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Heatran#5": {
+   "forme": "Heatran",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Heatran",
+    "item": "Assault Vest",
+    "ability": "Flash Fire",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Earth Power",
+     "Flash Cannon",
+     "Power Gem"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#1": {
+   "forme": "Cryogonal",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Aurora Veil",
+     "Protect",
+     "Ice Beam",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#2": {
+   "forme": "Cryogonal",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Aurora Veil",
+     "Protect",
+     "Ice Beam",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#3": {
+   "forme": "Cryogonal",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Aurora Veil",
+     "Protect",
+     "Ice Beam",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#4": {
+   "forme": "Cryogonal",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Life Orb",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Flash Cannon",
+     "Ancient Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#5": {
+   "forme": "Cryogonal",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Focus Sash",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Flash Cannon",
+     "Ancient Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#6": {
+   "forme": "Cryogonal",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Leftovers",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Flash Cannon",
+     "Ancient Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#7": {
+   "forme": "Cryogonal",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Choice Specs",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Ice Beam",
+     "Flash Cannon",
+     "Ancient Power",
+     "Solar Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cryogonal#8": {
+   "forme": "Cryogonal",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cryogonal",
+    "item": "Assault Vest",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Ice Beam",
+     "Flash Cannon",
+     "Ancient Power",
+     "Solar Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cobalion#1": {
+   "forme": "Cobalion",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cobalion",
+    "item": "Black Belt",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Iron Head",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cobalion#2": {
+   "forme": "Cobalion",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Cobalion",
+    "item": "Life Orb",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Iron Head",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cobalion#3": {
+   "forme": "Cobalion",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Cobalion",
+    "item": "Focus Sash",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Iron Head",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cobalion#4": {
+   "forme": "Cobalion",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cobalion",
+    "item": "Choice Band",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Iron Head",
+     "Upper Hand",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Cobalion#5": {
+   "forme": "Cobalion",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Cobalion",
+    "item": "Assault Vest",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Iron Head",
+     "Upper Hand",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Terrakion#1": {
+   "forme": "Terrakion",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Terrakion",
+    "item": "Life Orb",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Rock Slide",
+     "High Horsepower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Terrakion#2": {
+   "forme": "Terrakion",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Terrakion",
+    "item": "Focus Sash",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Rock Slide",
+     "High Horsepower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Terrakion#3": {
+   "forme": "Terrakion",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Terrakion",
+    "item": "Leftovers",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Rock Slide",
+     "High Horsepower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Terrakion#4": {
+   "forme": "Terrakion",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Terrakion",
+    "item": "Choice Band",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Rock Slide",
+     "High Horsepower",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Terrakion#5": {
+   "forme": "Terrakion",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Terrakion",
+    "item": "Assault Vest",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Rock Slide",
+     "High Horsepower",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Virizion#1": {
+   "forme": "Virizion",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Virizion",
+    "item": "Black Belt",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Grassy Glide",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Virizion#2": {
+   "forme": "Virizion",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Virizion",
+    "item": "Life Orb",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Grassy Glide",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Virizion#3": {
+   "forme": "Virizion",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Virizion",
+    "item": "Focus Sash",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Protect",
+     "Grassy Glide",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Virizion#4": {
+   "forme": "Virizion",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Virizion",
+    "item": "Choice Band",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Grassy Glide",
+     "Upper Hand",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Virizion#5": {
+   "forme": "Virizion",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Virizion",
+    "item": "Assault Vest",
+    "ability": "Justified",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Grassy Glide",
+     "Upper Hand",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Greninja#3": {
+   "forme": "Greninja",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Greninja",
+    "item": "Life Orb",
+    "ability": "Protean",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Wave",
+     "Ice Beam",
+     "Surf"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Greninja#4": {
+   "forme": "Greninja",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Greninja",
+    "item": "Focus Sash",
+    "ability": "Protean",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Wave",
+     "Ice Beam",
+     "Surf"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Greninja#5": {
+   "forme": "Greninja",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Greninja",
+    "item": "Leftovers",
+    "ability": "Protean",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Sludge Wave",
+     "Ice Beam",
+     "Surf"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Greninja#6": {
+   "forme": "Greninja",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Greninja",
+    "item": "Choice Specs",
+    "ability": "Protean",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Sludge Wave",
+     "Ice Beam",
+     "Extrasensory",
+     "Surf"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Greninja#7": {
+   "forme": "Greninja",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Greninja",
+    "item": "Assault Vest",
+    "ability": "Protean",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Sludge Wave",
+     "Ice Beam",
+     "Extrasensory",
+     "Surf"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#1": {
+   "forme": "Flamigo",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Life Orb",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#2": {
+   "forme": "Flamigo",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Focus Sash",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#3": {
+   "forme": "Flamigo",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Leftovers",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#4": {
+   "forme": "Flamigo",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Life Orb",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Brave Bird",
+     "Close Combat",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#5": {
+   "forme": "Flamigo",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Focus Sash",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Brave Bird",
+     "Close Combat",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#6": {
+   "forme": "Flamigo",
+   "kind": "offense",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Leftovers",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Brave Bird",
+     "Close Combat",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#7": {
+   "forme": "Flamigo",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Choice Band",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Upper Hand",
+     "Throat Chop"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Flamigo#8": {
+   "forme": "Flamigo",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Flamigo",
+    "item": "Assault Vest",
+    "ability": "Scrappy",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Upper Hand",
+     "Throat Chop"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dondozo#1": {
+   "forme": "Dondozo",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Dondozo",
+    "item": "Life Orb",
+    "ability": "Unaware",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wave Crash",
+     "Protect",
+     "Order Up",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dondozo#2": {
+   "forme": "Dondozo",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Dondozo",
+    "item": "Focus Sash",
+    "ability": "Unaware",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wave Crash",
+     "Protect",
+     "Order Up",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dondozo#3": {
+   "forme": "Dondozo",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Dondozo",
+    "item": "Leftovers",
+    "ability": "Unaware",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wave Crash",
+     "Protect",
+     "Order Up",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dondozo#4": {
+   "forme": "Dondozo",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Dondozo",
+    "item": "Choice Band",
+    "ability": "Unaware",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wave Crash",
+     "Order Up",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dondozo#5": {
+   "forme": "Dondozo",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Dondozo",
+    "item": "Assault Vest",
+    "ability": "Unaware",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wave Crash",
+     "Order Up",
+     "Rock Slide",
+     "Earthquake"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri#1": {
+   "forme": "Tatsugiri",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri",
+    "item": "Life Orb",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri#2": {
+   "forme": "Tatsugiri",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri",
+    "item": "Focus Sash",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri#3": {
+   "forme": "Tatsugiri",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri",
+    "item": "Leftovers",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri#4": {
+   "forme": "Tatsugiri",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri",
+    "item": "Choice Specs",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Muddy Water",
+     "Icy Wind",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri#5": {
+   "forme": "Tatsugiri",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri",
+    "item": "Assault Vest",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Muddy Water",
+     "Icy Wind",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Droopy#1": {
+   "forme": "Tatsugiri-Droopy",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Droopy",
+    "item": "Life Orb",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Droopy#2": {
+   "forme": "Tatsugiri-Droopy",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Droopy",
+    "item": "Focus Sash",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Droopy#3": {
+   "forme": "Tatsugiri-Droopy",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Droopy",
+    "item": "Leftovers",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Droopy#4": {
+   "forme": "Tatsugiri-Droopy",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Droopy",
+    "item": "Choice Specs",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Muddy Water",
+     "Icy Wind",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Droopy#5": {
+   "forme": "Tatsugiri-Droopy",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Droopy",
+    "item": "Assault Vest",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Muddy Water",
+     "Icy Wind",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Stretchy#1": {
+   "forme": "Tatsugiri-Stretchy",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Stretchy",
+    "item": "Life Orb",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Stretchy#2": {
+   "forme": "Tatsugiri-Stretchy",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Stretchy",
+    "item": "Focus Sash",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Stretchy#3": {
+   "forme": "Tatsugiri-Stretchy",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Stretchy",
+    "item": "Leftovers",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Stretchy#4": {
+   "forme": "Tatsugiri-Stretchy",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Stretchy",
+    "item": "Choice Specs",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Muddy Water",
+     "Icy Wind",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tatsugiri-Stretchy#5": {
+   "forme": "Tatsugiri-Stretchy",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Stretchy",
+    "item": "Assault Vest",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Muddy Water",
+     "Icy Wind",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grafaiai#1": {
+   "forme": "Grafaiai",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Grafaiai",
+    "item": "Life Orb",
+    "ability": "Prankster",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Gunk Shot",
+     "Double-Edge",
+     "Throat Chop"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grafaiai#2": {
+   "forme": "Grafaiai",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Grafaiai",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Gunk Shot",
+     "Double-Edge",
+     "Throat Chop"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grafaiai#3": {
+   "forme": "Grafaiai",
+   "kind": "balanced",
+   "fallback": true,
+   "new": "blind",
+   "set": {
+    "species": "Grafaiai",
+    "item": "Leftovers",
+    "ability": "Prankster",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Gunk Shot",
+     "Double-Edge",
+     "Throat Chop"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grafaiai#4": {
+   "forme": "Grafaiai",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Grafaiai",
+    "item": "Choice Band",
+    "ability": "Prankster",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Gunk Shot",
+     "Double-Edge",
+     "Throat Chop",
+     "U-turn"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Grafaiai#5": {
+   "forme": "Grafaiai",
+   "kind": "attacker",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Grafaiai",
+    "item": "Assault Vest",
+    "ability": "Prankster",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Gunk Shot",
+     "Double-Edge",
+     "Throat Chop",
+     "U-turn"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Latias#1": {
+   "forme": "Latias-Mega",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Latiasite",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Mist Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Latias#2": {
+   "forme": "Latias-Mega",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latias",
+    "item": "Latiasite",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Mist Ball",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Latios#1": {
+   "forme": "Latios-Mega",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Latiosite",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Draco Meteor",
+     "Protect",
+     "Luster Purge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Latios#2": {
+   "forme": "Latios-Mega",
+   "kind": "offense",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Latios",
+    "item": "Latiosite",
+    "ability": "Levitate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Draco Meteor",
+     "Luster Purge",
+     "Aura Sphere"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Heatran#1": {
+   "forme": "Heatran-Mega",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Heatran",
+    "item": "Heatranite",
+    "ability": "Flash Fire",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Protect",
+     "Earth Power",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Tatsugiri-Curly#1": {
+   "forme": "Tatsugiri-Curly-Mega",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri",
+    "item": "Tatsugirinite",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Tatsugiri-Droopy#1": {
+   "forme": "Tatsugiri-Droopy-Mega",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Droopy",
+    "item": "Tatsugirinite",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "M-Tatsugiri-Stretchy#1": {
+   "forme": "Tatsugiri-Stretchy-Mega",
+   "kind": "balanced",
+   "fallback": false,
+   "new": "blind",
+   "set": {
+    "species": "Tatsugiri-Stretchy",
+    "item": "Tatsugirinite",
+    "ability": "Storm Drain",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Protect",
+     "Muddy Water",
+     "Icy Wind"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Rillaboom#187": {
+   "forme": "Rillaboom",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Rillaboom#188": {
+   "forme": "Rillaboom",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Sneasler#225": {
+   "forme": "Sneasler",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Sneasler",
+    "item": "Choice Band",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Sneasler#226": {
+   "forme": "Sneasler",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Sneasler",
+    "item": "Assault Vest",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Incineroar#199": {
+   "forme": "Incineroar",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Incineroar#200": {
+   "forme": "Incineroar",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Incineroar",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Basculegion#58": {
+   "forme": "Basculegion",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Basculegion",
+    "item": "Choice Band",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Basculegion#59": {
+   "forme": "Basculegion",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Basculegion",
+    "item": "Assault Vest",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Garchomp#84": {
+   "forme": "Garchomp",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Garchomp",
+    "item": "Choice Band",
+    "ability": "Rough Skin",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Stomping Tantrum",
+     "Earthquake",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Garchomp#85": {
+   "forme": "Garchomp",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Garchomp",
+    "item": "Assault Vest",
+    "ability": "Rough Skin",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Stomping Tantrum",
+     "Earthquake",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Archaludon#72": {
+   "forme": "Archaludon",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Archaludon",
+    "item": "Choice Specs",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Archaludon#73": {
+   "forme": "Archaludon",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Archaludon",
+    "item": "Assault Vest",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Flash Cannon"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Arcanine-H#40": {
+   "forme": "Arcanine-Hisui",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Arcanine-Hisui",
+    "item": "Choice Band",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Arcanine-H#41": {
+   "forme": "Arcanine-Hisui",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Arcanine-Hisui",
+    "item": "Assault Vest",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Excadrill#27": {
+   "forme": "Excadrill",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Excadrill",
+    "item": "Choice Band",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Iron Head",
+     "Rock Slide",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Excadrill#28": {
+   "forme": "Excadrill",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Excadrill",
+    "item": "Assault Vest",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Iron Head",
+     "Rock Slide",
+     "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Politoed#75": {
+   "forme": "Politoed",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Politoed",
+    "item": "Choice Specs",
+    "ability": "Drizzle",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     30,
+     0,
+     4
+    ],
+    "moves": [
+     "Weather Ball",
+     "Muddy Water",
+     "Ice Beam",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Politoed#76": {
+   "forme": "Politoed",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Politoed",
+    "item": "Assault Vest",
+    "ability": "Drizzle",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     30,
+     0,
+     4
+    ],
+    "moves": [
+     "Weather Ball",
+     "Muddy Water",
+     "Ice Beam",
+     "Earth Power"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Basculegion-F#8": {
+   "forme": "Basculegion-F",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Basculegion-F",
+    "item": "Choice Specs",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Muddy Water",
+     "Ice Beam",
+     "Shadow Ball",
+     "Uproar"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Basculegion-F#9": {
+   "forme": "Basculegion-F",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Basculegion-F",
+    "item": "Assault Vest",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Muddy Water",
+     "Ice Beam",
+     "Shadow Ball",
+     "Uproar"
+    ],
+    "regional_count": 0
+   }
+  }
+ }
+}

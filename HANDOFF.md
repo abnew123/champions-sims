@@ -1599,6 +1599,16 @@ registrations since its second version) and checks reachability of real logs in 
   Fire rows on non-Megas, which now match Showdown. evalpos with the bot's settings on 18 saved bot positions (M-D ones included):
   identical to v49. **On the bot from 8:57 am:** `battlesim-champ29-bot` -> `champ-bot-2026-12-02b` (v50). `bin/champ-battle-v50.sha256`,
   `src_battle_v50.tar.gz`.
+- **champ-battle-v51 (2026-12-02, 1:05 pm) = v50 + damaging Water moves aimed at a Water Compaction partner, behind
+  `PARTNER_WATERCOMP=1` (Team search's ask, for Mega Heatran in M-D).** plan.rs `partner_target`: a damaging Water move (by its data type)
+  is also offered against the partner when the partner has Water Compaction or its Mega Evolution has it (a Heatran holding Heatranite).
+  Unset (the default), the options are v50's. **Checked**: flag off, six test games (Greninja's Water Shuriken + Heatranite Heatran lead,
+  pssim/results/md_audit/v51_check, git-ignored) are identical to v50's; flag on, Greninja gets "Water Shuriken -> ally" on turn 1 (138
+  joint options vs 124; the opponent's 68 unchanged; the planner did not pick it in those six games). The mechanic against Showdown
+  (watercomp_case.js: Palossand, and Mega Heatran with Showdown's new ability patched into the local dex): 3 of 3 exact, +2 Def a hit,
+  capped at +6. Note the species abilities in native/champions_data_full.json (the calc data) are not read anywhere: the engine and the
+  planner take abilities from the engine data (Dex::load's override), so Mega Heatran's placeholder there changes nothing. Not on the bot.
+  `bin/champ-battle-v51.sha256`, `src_battle_v51.tar.gz`.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

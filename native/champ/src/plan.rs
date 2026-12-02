@@ -942,9 +942,17 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
             ab == "justified" || ab == "stamina" || p.move_slots.iter().any(|x| x.id == "ragefist") || (p.item == "weaknesspolicy" && dark_se)
         }
         "instruct" if partner_extra() => true,
+        // PARTNER_WATERCOMP=1 (Team search, 2026-12-02, for Mega Heatran's Water Compaction in M-D): a damaging Water move into a
+        // partner with Water Compaction (+2 Def a hit; Water Shuriken's hits each count), or one whose Mega Evolution has it
+        _ if partner_watercomp() && { let mv = &b.dex.mv(mid).tmpl; mv.mtype == "Water" && mv.category != "Status" } => {
+            ab == "watercompaction" || p.can_mega_evo.and_then(|sp| b.dex.species.get(sp))
+                .and_then(|x| x.abilities.iter().find(|(k, _)| *k == "0").map(|x| x.1)).map(|n| n == "watercompaction").unwrap_or(false)
+        }
         _ => false,
     }
 }
+/// PARTNER_WATERCOMP=1: damaging Water moves also aimed at a Water Compaction partner (partner_target); unset or anything else, not
+fn partner_watercomp() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_WATERCOMP").as_deref() == Ok("1")) }
 /// PARTNER_EXTRA=1: Beat Up and Instruct also aimed at the partner (partner_target); unset or anything else, not
 fn partner_extra() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_EXTRA").as_deref() == Ok("1")) }
 /// EG_MEGA_ALWAYS=1 (or both): both sides keep the old rule; =0 / =1 as a side number: only that side does (head-to-head tests)

@@ -6,8 +6,74 @@
    "M-Salamence#1",
    "Sneasler#5",
    "Grafaiai#6",
-   "Regigigas#17"
+   "Regigigas#18"
   ],
   "origin": "hand-built: Doodle Grafaiai + Regigigas (the user)"
+ },
+ "commander": {
+  "gids": [
+   "Incineroar#5",
+   "Rillaboom#5",
+   "M-Salamence#1",
+   "Sneasler#5",
+   "Dondozo#6",
+   "Tatsugiri#6"
+  ],
+  "origin": "hand-built from a content creator's M-D prediction (shared by the user): Dondozo + Tatsugiri (Commander)"
+ },
+ "dozo-poison": {
+  "gids": [
+   "M-Floette#1",
+   "Incineroar#1",
+   "Kingambit#1",
+   "Sinistcha#1",
+   "Dondozo#7",
+   "Glimmora#15"
+  ],
+  "origin": "hand-built from a content creator's M-D prediction (shared by the user): Dondozo + Mortal Spin Glimmora (poison both foes, stall with Dondozo)"
+ },
+ "tailwind-regidrago": {
+  "gids": [
+   "M-Charizard Y#1",
+   "M-Salamence#7",
+   "Sneasler#99",
+   "Whimsicott#1",
+   "Gholdengo#2",
+   "Regidrago#9"
+  ],
+  "origin": "hand-built from a content creator's M-D prediction (shared by the user): Tailwind Whimsicott + Gholdengo + Choice Specs Regidrago"
+ },
+ "heatran-water": {
+  "gids": [
+   "Incineroar#1",
+   "Kingambit#1",
+   "Sinistcha#1",
+   "M-Heatran#3",
+   "Greninja#8",
+   "Basculegion#1"
+  ],
+  "origin": "hand-built from a content creator's M-D prediction (shared by the user): Mega Heatran (Water Compaction) + Greninja's Surf; Scarf Flip Turn Basculegion and Sinistcha"
+ },
+ "beatup-terrakion": {
+  "gids": [
+   "Basculegion#3",
+   "M-Charizard Y#3",
+   "M-Floette#3",
+   "Garchomp#3",
+   "Whimsicott#10",
+   "Terrakion#11"
+  ],
+  "origin": "hand-built from a content creator's M-D prediction (shared by the user): Beat Up Whimsicott + Justified Terrakion"
+ },
+ "gigas-skillswap": {
+  "gids": [
+   "Incineroar#5",
+   "Rillaboom#5",
+   "M-Salamence#1",
+   "Sneasler#5",
+   "Regigigas#18",
+   "M-Starmie#7"
+  ],
+  "origin": "hand-built from a content creator's M-D prediction (shared by the user): Regigigas + Skill Swap Mega Starmie (Huge Power for Slow Start)"
  }
 }

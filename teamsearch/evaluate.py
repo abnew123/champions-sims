@@ -134,7 +134,10 @@ SIMS = {
     # other foe; Special Order boosts on every entry (SPECIAL_ORDER_ONCE=1: v49's once a battle; the user is asked which the game does);
     # Mega Heatran has Water Compaction (no Flash Fire); Flash Fire's boost under BALANCE_DEC2 carries through Mega Evolution only;
     # Greninja-Bond, Porygon-Z and the rest of the newly legal species. M-C identical to v49
-    'v50n1': dict(bin='champ-battle-v50', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
+    # PARTNER_EXTRA=1 (Battle sim's v45 flag, added 2026-12-02 12:40 pm for the M-D self-play's Beat Up Whimsicott + Justified Terrakion six):
+    # Beat Up at a partner the hits help, and Instruct. No set in the M-D catalog or field had either move before then, so the games
+    # already cached under v50n1 are unchanged by it
+    'v50n1': dict(bin='champ-battle-v50', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1', PARTNER_EXTRA='1')),
 }
 def sim(): return os.environ.get('TS_SIM', 'v3')
 def out_tag(seed0, per_job): return f'{seed0}_{per_job}' if sim() == 'v3' else f'{sim()}_{seed0}_{per_job}'

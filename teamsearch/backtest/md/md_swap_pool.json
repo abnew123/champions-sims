@@ -2741,5 +2741,68 @@
   "fallback": false,
   "one_item": false,
   "new": "user"
+ },
+ {
+  "forme": "Dragapult",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dragapult#36",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Dragapult",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dragapult#37",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Typhlosion-Hisui",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Typhlosion-Hisui#15",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Torkoal",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Torkoal#39",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Tyranitar",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Tyranitar#27",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Dragonite",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Dragonite#18",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
+ },
+ {
+  "forme": "Annihilape",
+  "use": 0.0,
+  "cluster_share": 50,
+  "gid": "Annihilape#46",
+  "fallback": false,
+  "one_item": false,
+  "new": "user"
  }
 ]

@@ -13,7 +13,51 @@
   "Doodle Grafaiai + Regigigas, 'probably more as a meme' (the user; a hand-built six added to the field at 3% from iteration 1, backtest/md/inject.json 'doodle')"
  ],
  "team_search_picks": [
-  "Eviolite Porygon2 (Trick Room / Tri Attack / Ice Beam / Recover, Porygon2#9)",
+  "Eviolite Porygon2 (Trick Room / Tri Attack / Ice Beam / Recover, Porygon2#9) — dropped Dec 2: Showdown has Porygon2 and Eviolite as Past, and the user sided with Showdown on the species",
   "Adrenaline Orb Kingambit (Defiant; Kowtow Cleave / Sucker Punch / Swords Dance / Protect, Kingambit#71)"
- ]
+ ],
+ "creator_predictions": {
+  "source": "a content creator's M-D slides, shared by the user on 2026-12-02 (about 11 am and 12:30 pm); recorded before any M-D results",
+  "item_holders": {
+   "Choice Band": [
+    "Basculegion",
+    "Garchomp",
+    "Arcanine-Hisui",
+    "Dragonite",
+    "Sneasler",
+    "Dragapult"
+   ],
+   "Choice Specs": [
+    "Gholdengo",
+    "Regidrago",
+    "Regieleki (likely; the sprite is small)",
+    "Typhlosion-Hisui",
+    "Sylveon",
+    "Torkoal",
+    "Latios",
+    "Dragapult"
+   ],
+   "Assault Vest": [
+    "Rillaboom",
+    "Kingambit",
+    "Tyranitar",
+    "Dragonite",
+    "Annihilape",
+    "Incineroar",
+    "Archaludon"
+   ]
+  },
+  "strategies": [
+   "Dondozo + Tatsugiri (Commander): sweeps teams with no clear answer; lack of Tera and new Megas like Mega Raichu Y make Dondozo harder to use",
+   "Dondozo + poison: spread poison (Mortal Spin Glimmora), stall with Dondozo, alone or with Tatsugiri",
+   "Tailwind + Regidrago hyper offense: Tailwind and fast spread damage; Regidrago slots into existing Whimsicott teams",
+   "Activating your own Mega Heatran's ability (Water Compaction): a Water attacker partner (Greninja); also Scarf Flip Turn Basculegion into Sinistcha",
+   "Beat Up Whimsicott + Justified Terrakion: +4 Attack at once",
+   "Cancel your own Regigigas's Slow Start: Mega Hawlucha, Skill Swap Mega Starmie, Grafaiai, Simple Beam users; inconsistent but scary in Bo1"
+  ],
+  "tested_as": {
+   "item holders not already in the catalog": "build_md.py PRED_SETS (Dragapult Band and Specs, Typhlosion-Hisui, Torkoal Specs; Tyranitar, Dragonite, Annihilape Vest)",
+   "strategies": "build_md.py INJECT sixes commander, dozo-poison, tailwind-regidrago, heatran-water, beatup-terrakion, gigas-skillswap (Mega Hawlucha and Simple Beam not built)"
+  }
+ }
 }

@@ -101675,5 +101675,383 @@
 "Surf"
 ],
 "regional_count": 0
+},
+"Dragapult#36": {
+"species": "Dragapult",
+"item": "Choice Band",
+"ability": "Clear Body",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Dragon Darts",
+"Phantom Force",
+"U-turn",
+"Sucker Punch"
+],
+"regional_count": 0
+},
+"Dragapult#37": {
+"species": "Dragapult",
+"item": "Choice Specs",
+"ability": "Clear Body",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Draco Meteor",
+"Shadow Ball",
+"Thunderbolt",
+"Flamethrower"
+],
+"regional_count": 0
+},
+"Dragalge#4": {
+"species": "Dragalge",
+"item": "Choice Specs",
+"ability": "Adaptability",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Sludge Bomb",
+"Draco Meteor",
+"Dragon Pulse",
+"Focus Blast"
+],
+"regional_count": 0
+},
+"Typhlosion-Hisui#15": {
+"species": "Typhlosion-Hisui",
+"item": "Choice Specs",
+"ability": "Blaze",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Eruption",
+"Shadow Ball",
+"Heat Wave",
+"Overheat"
+],
+"regional_count": 0
+},
+"Torkoal#39": {
+"species": "Torkoal",
+"item": "Choice Specs",
+"ability": "Drought",
+"nature": "Quiet",
+"evs": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"moves": [
+"Eruption",
+"Heat Wave",
+"Earth Power",
+"Weather Ball"
+],
+"regional_count": 0
+},
+"Tyranitar#27": {
+"species": "Tyranitar",
+"item": "Assault Vest",
+"ability": "Sand Stream",
+"nature": "Adamant",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Rock Slide",
+"Knock Off",
+"Low Kick",
+"High Horsepower"
+],
+"regional_count": 0
+},
+"Dragonite#18": {
+"species": "Dragonite",
+"item": "Assault Vest",
+"ability": "Multiscale",
+"nature": "Adamant",
+"evs": [
+7,
+32,
+0,
+0,
+0,
+27
+],
+"moves": [
+"Extreme Speed",
+"Scale Shot",
+"Stomping Tantrum",
+"Fire Punch"
+],
+"regional_count": 0
+},
+"Annihilape#46": {
+"species": "Annihilape",
+"item": "Assault Vest",
+"ability": "Defiant",
+"nature": "Adamant",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Rage Fist",
+"Drain Punch",
+"Ice Punch",
+"Rock Slide"
+],
+"regional_count": 0
+},
+"Regigigas#18": {
+"species": "Regigigas",
+"item": "Leftovers",
+"ability": "Slow Start",
+"nature": "Adamant",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Crush Grip",
+"Knock Off",
+"Drain Punch",
+"Protect"
+],
+"regional_count": 0
+},
+"Dondozo#6": {
+"species": "Dondozo",
+"item": "Leftovers",
+"ability": "Unaware",
+"nature": "Adamant",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Order Up",
+"Wave Crash",
+"Earthquake",
+"Protect"
+],
+"regional_count": 0
+},
+"Tatsugiri#6": {
+"species": "Tatsugiri",
+"item": "Focus Sash",
+"ability": "Commander",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Draco Meteor",
+"Muddy Water",
+"Icy Wind",
+"Protect"
+],
+"regional_count": 0
+},
+"Dondozo#7": {
+"species": "Dondozo",
+"item": "Leftovers",
+"ability": "Unaware",
+"nature": "Impish",
+"evs": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"moves": [
+"Wave Crash",
+"Body Press",
+"Curse",
+"Protect"
+],
+"regional_count": 0
+},
+"Glimmora#15": {
+"species": "Glimmora",
+"item": "Focus Sash",
+"ability": "Toxic Debris",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Mortal Spin",
+"Power Gem",
+"Earth Power",
+"Protect"
+],
+"regional_count": 0
+},
+"Regidrago#9": {
+"species": "Regidrago",
+"item": "Choice Specs",
+"ability": "Dragon's Maw",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Dragon Energy",
+"Draco Meteor",
+"Earth Power",
+"Dragon Pulse"
+],
+"regional_count": 0
+},
+"M-Heatran#3": {
+"species": "Heatran",
+"item": "Heatranite",
+"ability": "Flash Fire",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Heat Wave",
+"Earth Power",
+"Body Press",
+"Protect"
+],
+"regional_count": 0
+},
+"Greninja#8": {
+"species": "Greninja",
+"item": "Mystic Water",
+"ability": "Protean",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Surf",
+"Water Shuriken",
+"Dark Pulse",
+"Protect"
+],
+"regional_count": 0
+},
+"Terrakion#11": {
+"species": "Terrakion",
+"item": "Sitrus Berry",
+"ability": "Justified",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Close Combat",
+"Rock Slide",
+"High Horsepower",
+"Protect"
+],
+"regional_count": 0
+},
+"M-Starmie#7": {
+"species": "Starmie",
+"item": "Starminite",
+"ability": "Natural Cure",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Skill Swap",
+"Hydro Pump",
+"Psychic",
+"Protect"
+],
+"regional_count": 0
 }
 }

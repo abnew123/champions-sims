@@ -6281,6 +6281,195 @@
     ],
     "regional_count": 0
    }
+  },
+  "Dragapult#36": {
+   "forme": "Dragapult",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Dragapult",
+    "item": "Choice Band",
+    "ability": "Clear Body",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Darts",
+     "Phantom Force",
+     "U-turn",
+     "Sucker Punch"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dragapult#37": {
+   "forme": "Dragapult",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Dragapult",
+    "item": "Choice Specs",
+    "ability": "Clear Body",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Draco Meteor",
+     "Shadow Ball",
+     "Thunderbolt",
+     "Flamethrower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Typhlosion-Hisui#15": {
+   "forme": "Typhlosion-Hisui",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Typhlosion-Hisui",
+    "item": "Choice Specs",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Eruption",
+     "Shadow Ball",
+     "Heat Wave",
+     "Overheat"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Torkoal#39": {
+   "forme": "Torkoal",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Torkoal",
+    "item": "Choice Specs",
+    "ability": "Drought",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Eruption",
+     "Heat Wave",
+     "Earth Power",
+     "Weather Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Tyranitar#27": {
+   "forme": "Tyranitar",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Tyranitar",
+    "item": "Assault Vest",
+    "ability": "Sand Stream",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Rock Slide",
+     "Knock Off",
+     "Low Kick",
+     "High Horsepower"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Dragonite#18": {
+   "forme": "Dragonite",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Dragonite",
+    "item": "Assault Vest",
+    "ability": "Multiscale",
+    "nature": "Adamant",
+    "evs": [
+     7,
+     32,
+     0,
+     0,
+     0,
+     27
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Scale Shot",
+     "Stomping Tantrum",
+     "Fire Punch"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Annihilape#46": {
+   "forme": "Annihilape",
+   "kind": "predicted holder",
+   "fallback": false,
+   "new": "user",
+   "set": {
+    "species": "Annihilape",
+    "item": "Assault Vest",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Rage Fist",
+     "Drain Punch",
+     "Ice Punch",
+     "Rock Slide"
+    ],
+    "regional_count": 0
+   }
   }
  }
 }

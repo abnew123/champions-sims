@@ -37,6 +37,7 @@ import sets_lib as L
 import build_lowelo_starts as B
 from build_meta_candidates import gid_of
 import build_mb as MB
+B.UNPORTED = B.UNPORTED - {'Beat Up'}                              # ported in champ-battle v29 (Showdown-exact); the list there predates it
 OUT = os.path.join(HERE, 'md')
 SHEETS = os.path.join(ROOT, 'regionals', 'stuttgart_sets.json')
 MIN_PLAYERS, N_FIELD, MIN_USE = 3, 16, 0.03
@@ -55,9 +56,33 @@ SD_MD = os.path.join(HERE, 'md', 'showdown_md_2026-12-02.json')
 # can't reach. 'doodle' (the user, 2026-12-02: "Grafaiai doodle + regigas could be interesting as well, although probably more as a
 # meme"): Prankster Doodle copies a foe's ability onto Grafaiai and its partner, replacing Regigigas's Slow Start; with four of
 # Stuttgart's most common six (mc1 without Basculegion and Mega Floette)
+# The rest (2026-12-02, about 12:30 pm): a content creator's M-D strategy predictions (images the user shared, "he has some strategy
+# predictions as well"), one six each on the field team nearest its idea; a string in 'add' is a grid id. The planner plays Commander
+# as the engine does (the value net doesn't model it), Skill Swap at its partner always, and Beat Up at a Justified partner with
+# PARTNER_EXTRA=1 (on in v50n1). Water into its own Mega Heatran (Water Compaction) comes only from spread moves like Surf.
+# 'doodle''s Regigigas held Life Orb beside mc1's Life Orb Rillaboom until then (item clause); it holds Leftovers now.
+_P = 'hand-built from a content creator\'s M-D prediction (shared by the user): '
 INJECT = {'doodle': dict(base='mc1', drop=['Basculegion', 'Floette-Mega'], origin='hand-built: Doodle Grafaiai + Regigigas (the user)',
                          add=[dict(species='Grafaiai', item='Focus Sash', ability='Prankster', nature='Jolly', moves=['Doodle', 'Knock Off', 'Encore', 'Protect']),
-                              dict(species='Regigigas', item='Life Orb', ability='Slow Start', nature='Adamant', moves=['Crush Grip', 'Knock Off', 'Drain Punch', 'Protect'])])}
+                              dict(species='Regigigas', item='Leftovers', ability='Slow Start', nature='Adamant', moves=['Crush Grip', 'Knock Off', 'Drain Punch', 'Protect'])]),
+          'commander': dict(base='mc1', drop=['Basculegion', 'Floette-Mega'], origin=_P + 'Dondozo + Tatsugiri (Commander)',
+                            add=[dict(species='Dondozo', item='Leftovers', ability='Unaware', nature='Adamant', moves=['Order Up', 'Wave Crash', 'Earthquake', 'Protect']),
+                                 dict(species='Tatsugiri', item='Focus Sash', ability='Commander', nature='Modest', moves=['Draco Meteor', 'Muddy Water', 'Icy Wind', 'Protect'])]),
+          'dozo-poison': dict(base='mc9', drop=['Delphox-Mega', 'Sneasler'], origin=_P + 'Dondozo + Mortal Spin Glimmora (poison both foes, stall with Dondozo)',
+                              add=[dict(species='Dondozo', item='Leftovers', ability='Unaware', nature='Impish', moves=['Wave Crash', 'Body Press', 'Curse', 'Protect']),
+                                   dict(species='Glimmora', item='Focus Sash', ability='Toxic Debris', nature='Modest', moves=['Mortal Spin', 'Power Gem', 'Earth Power', 'Protect'])]),
+          'tailwind-regidrago': dict(base='mc6', drop=['Basculegion', 'Kingambit'], origin=_P + 'Tailwind Whimsicott + Gholdengo + Choice Specs Regidrago',
+                                     add=['Gholdengo#2', dict(species='Regidrago', item='Choice Specs', ability="Dragon's Maw", nature='Timid', moves=['Dragon Energy', 'Draco Meteor', 'Earth Power', 'Dragon Pulse'])]),
+          'heatran-water': dict(base='mc9', drop=['Delphox-Mega', 'Floette-Mega', 'Sneasler'], origin=_P + 'Mega Heatran (Water Compaction) + Greninja\'s Surf; Scarf Flip Turn Basculegion and Sinistcha',
+                                add=[dict(species='Heatran', item='Heatranite', ability='Flash Fire', nature='Modest', moves=['Heat Wave', 'Earth Power', 'Body Press', 'Protect']),
+                                     dict(species='Greninja', item='Mystic Water', ability='Protean', nature='Timid', moves=['Surf', 'Water Shuriken', 'Dark Pulse', 'Protect']),
+                                     'Basculegion#1']),
+          'beatup-terrakion': dict(base='mc11', drop=['Whimsicott', 'Kingambit'], origin=_P + 'Beat Up Whimsicott + Justified Terrakion',
+                                   add=[dict(species='Whimsicott', item='Focus Sash', ability='Prankster', nature='Timid', moves=['Beat Up', 'Tailwind', 'Moonblast', 'Protect']),
+                                        dict(species='Terrakion', item='Sitrus Berry', ability='Justified', nature='Jolly', moves=['Close Combat', 'Rock Slide', 'High Horsepower', 'Protect'])]),
+          'gigas-skillswap': dict(base='mc1', drop=['Basculegion', 'Floette-Mega'], origin=_P + 'Regigigas + Skill Swap Mega Starmie (Huge Power for Slow Start)',
+                                  add=[dict(species='Regigigas', item='Leftovers', ability='Slow Start', nature='Adamant', moves=['Crush Grip', 'Knock Off', 'Drain Punch', 'Protect']),
+                                       dict(species='Starmie', item='Starminite', ability='Natural Cure', nature='Timid', moves=['Skill Swap', 'Hydro Pump', 'Psychic', 'Protect'])])}
 base_of = lambda m: m.replace('-Curly', '').rsplit('-Mega', 1)[0]
 ORB = {'Toxic Boost': 'Toxic Orb', 'Poison Heal': 'Toxic Orb', 'Quick Feet': 'Toxic Orb', 'Guts': 'Flame Orb', 'Flare Boost': 'Flame Orb',
        'Marvel Scale': 'Flame Orb'}
@@ -69,6 +94,19 @@ CHOICE = {'Physical': 'Choice Band', 'Special': 'Choice Specs'}
 USER_SETS = [dict(species='Rillaboom', item='Assault Vest', ability='Grassy Surge', nature='Adamant', moves=['Fake Out', 'Wood Hammer', 'Grassy Glide', 'U-turn']),
              dict(species='Dragonite', item='Choice Band', ability='Inner Focus', nature='Adamant', moves=['Extreme Speed', 'Scale Shot', 'Stomping Tantrum', 'Iron Head']),
              dict(species='Kingambit', item='Adrenaline Orb', ability='Defiant', nature='Adamant', moves=['Kowtow Cleave', 'Sucker Punch', 'Swords Dance', 'Protect'])]
+# a content creator's prediction of M-D's new-item holders (an image the user shared, 2026-12-02: "an interesting prediction ... for
+# who might use the new items"), the holders not already in the catalog; tested like the hand-written sets (new='user'). Moves:
+# Stuttgart's most common for the species (Typhlosion-Hisui: Smogon's September M-C stats), minus status moves for the Vest.
+# Identified from the image: Choice Band Basculegion, Garchomp, Arcanine-Hisui, Dragonite, Sneasler, Dragapult; Choice Specs
+# Gholdengo, Regidrago, Regieleki (likely), Typhlosion-Hisui, Sylveon, Torkoal, Latios, Dragapult; Assault Vest Rillaboom,
+# Kingambit, Tyranitar, Dragonite, Annihilape, Incineroar, Archaludon. Regidrago, Regieleki and Latios have blind Choice sets.
+PRED_SETS = [dict(species='Dragapult', item='Choice Band', ability='Clear Body', nature='Jolly', moves=['Dragon Darts', 'Phantom Force', 'U-turn', 'Sucker Punch']),
+             dict(species='Dragapult', item='Choice Specs', ability='Clear Body', nature='Timid', moves=['Draco Meteor', 'Shadow Ball', 'Thunderbolt', 'Flamethrower']),
+             dict(species='Typhlosion-Hisui', item='Choice Specs', ability='Blaze', nature='Modest', moves=['Eruption', 'Shadow Ball', 'Heat Wave', 'Overheat']),
+             dict(species='Torkoal', item='Choice Specs', ability='Drought', nature='Quiet', moves=['Eruption', 'Heat Wave', 'Earth Power', 'Weather Ball']),
+             dict(species='Tyranitar', item='Assault Vest', ability='Sand Stream', nature='Adamant', moves=['Rock Slide', 'Knock Off', 'Low Kick', 'High Horsepower']),
+             dict(species='Dragonite', item='Assault Vest', ability='Multiscale', nature='Adamant', moves=['Extreme Speed', 'Scale Shot', 'Stomping Tantrum', 'Fire Punch']),
+             dict(species='Annihilape', item='Assault Vest', ability='Defiant', nature='Adamant', moves=['Rage Fist', 'Drain Punch', 'Ice Punch', 'Rock Slide'])]
 NEW_ITEMS = ['Choice Band', 'Choice Specs', 'Assault Vest']
 forme = lambda s: L.battle_forme(s['species'], s['item'])
 # HP-scaled attacks (Eruption, Water Spout, Dragon Energy) stay out of blind2's Protect sets (they move after taking hits; the user,
@@ -270,6 +308,7 @@ def main():
     for fm, f in mains:
         for v in item_variants(f, dd.get(fm) or dd.get(f['species']), intim): add(v, fm, 'item ' + v['item'], False, 'item', False)
     for u in USER_SETS: add(u, u['species'], 'hand-written', False, 'user', False)
+    for u in PRED_SETS: add(u, u['species'], 'predicted holder', False, 'user', False)
     # starting field
     six_players = collections.defaultdict(set)
     for pid, six in SH.items(): six_players[frozenset(forme(s) for s in six)].add(pid)
@@ -287,15 +326,18 @@ def main():
     need = sorted({x['gid'] for x in swap} | {g for t in field.values() for g in t['gids']}); miss = [g for g in need if not has(g)]
     print(f"catalog: {nb} Stuttgart sets ({len({x['forme'] for x in swap[:nb]})} formes) + {nblind} blind sets for "
           f"{len({x['forme'] for x in swap[nb:nb + nblind]})} new formes + {sum(x.get('new') == 'item' for x in swap)} new-item sets on M-C formes"
-          f" + {sum(x.get('new') == 'user' for x in swap)} hand-written; "
+          f" + {sum(x.get('new') == 'user' for x in swap)} hand-written or predicted; "
           f"field {len(field)} sixes ({100 * sum(t['share'] for t in field.values()):.1f}% of Stuttgart's sheets); {len(miss)} sets need cells")
     for n, t in field.items(): print(f"  {n} {100 * t['share']:4.1f}%  " + ', '.join(t['species']))
     inject = {}
     for n, t in INJECT.items():
-        fs = [B.full(a) for a in t['add']]
-        if not all(B.runnable(f) for f in fs): print('  inject skipped (engine):', n); continue
+        fs = [B.full(a) for a in t['add'] if not isinstance(a, str)]
+        if not all(B.runnable(f) for f in fs): print('  inject skipped (engine):', n, [f['species'] for f in fs if not B.runnable(f)]); continue
         keep = [g for g, fm in zip(field[t['base']]['gids'], field[t['base']]['species']) if fm not in t['drop']]
-        inject[n] = dict(gids=keep + [gid_of(f, gid, nper) for f in fs], origin=t['origin'])
+        it = iter(fs); gids = keep + [a if isinstance(a, str) else gid_of(next(it), gid, nper) for a in t['add']]
+        held = [B.G[g]['item'] for g in gids if B.G[g]['item']]; bases = {(L.DEX['species'].get(L.idf(B.G[g]['species'])) or {}).get('base') or B.G[g]['species'] for g in gids}
+        if len(gids) != 6 or len(set(held)) != len(held) or len(bases) != 6: print('  inject skipped (not a legal six):', n, gids); continue
+        inject[n] = dict(gids=gids, origin=t['origin'])
     need = sorted(set(need) | {g for t in inject.values() for g in t['gids']}); miss = [g for g in need if not has(g)]
     if os.environ.get('DRY') == '1':
         for g, w in why.items(): print(f"  {w['new']:5} {w['forme']:22} {w['kind']:18} {B.G[g]['item']:14} {B.G[g]['ability']:13} {B.G[g]['nature']:8} {', '.join(B.G[g]['moves'])}")

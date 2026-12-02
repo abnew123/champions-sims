@@ -1543,6 +1543,15 @@ registrations since its second version) and checks reachability of real logs in 
   Stalwart through a Substitute 59, Rock Slide 17 (dec2_targeted.py). TOXIC_BOOST=2 changes 915 rows of the batch-12 cases, all with
   a poisoned Toxic Boost Zangoose. `bin/champ-battle-v47.sha256`, `src_battle_v47.tar.gz`. Not on the bot (flags off is what the bot
   would need until Showdown ships the patch).
+- **champ-battle-v48 (2026-12-02, 3:30 am) = v47 + the last gaps on the full M-D species list** (the user's image, in memory md-hold:
+  every listed species' abilities and legal learnset moves run against `champ missing`). Batch 13 (src/handlers/batch13.rs): Rattled
+  (Granbull), Slow Start and Crush Grip (Regigigas; Crush Grip is Past in M-C's data, as Dragon Energy was), Covet (legal: Granbull,
+  Latias); calc.rs has Crush Grip. Battle Bond left out: only Greninja-Bond / -Ash (Past) can use it. `champ missing`: 768 -> 759.
+  **Checks** (v48_check, git-ignored): flags off, 680 battles (gen_v48_cases.js: Regigigas, Granbull against Intimidate and Dark / Bug /
+  Ghost attackers, Covet users), 11,108 turns x 4 modes exact against Showdown, 0 unsupported (Slow Start 4,235 starts / 1,318 run-outs,
+  Crush Grip 1,146, Covet 4,625 with 837 steals, Rattled Spe boosts 2,856); v47's batch-12 cases (flags off) and BALANCE_DEC2 targeted
+  cases (on), the 69,600 M-C turn rows (off and on) and the rain confirmation games: identical to v47. `bin/champ-battle-v48.sha256`,
+  `src_battle_v48.tar.gz`. Not on the bot.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

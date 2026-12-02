@@ -106,6 +106,7 @@ pub fn damage(d: &Data, a: &Mon, def: &Mon, id: &str, f: &Field, roll: i64, crit
     // base power (callbacks, then the BasePower event)
     let mut bp = act.bp;
     match id {
+        "crushgrip" => { let r = def.hp as i64 * 4096 / def.maxhp as i64; bp = ((120 * 100 * r + 2047) / 4096 / 100).max(1) }
         "eruption" | "waterspout" | "dragonenergy" => bp = (mv.base_power as f64 * a.hp as f64 / a.maxhp as f64) as i64,
         "lowkick" | "grassknot" => { let w = weight_hg(d, def); bp = if w >= 2000 { 120 } else if w >= 1000 { 100 } else if w >= 500 { 80 } else if w >= 250 { 60 } else if w >= 100 { 40 } else { 20 }; }
         "heavyslam" | "heatcrash" => { let (w, u) = (weight_hg(d, def), weight_hg(d, a)); bp = if u >= w * 5 { 120 } else if u >= w * 4 { 100 } else if u >= w * 3 { 80 } else if u >= w * 2 { 60 } else { 40 }; }

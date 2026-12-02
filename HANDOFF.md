@@ -1533,7 +1533,8 @@ registrations since its second version) and checks reachability of real logs in 
   Fire's boost a status of its own (the ability's onEnd no longer removes it, the condition no longer checks the ability: kept through
   Mega Evolution, and, as an assumption, through Gastro Acid / Skill Swap); Stalwart's moves get the bypasssub flag (through
   Substitute, not screens). **TOXIC_BOOST** (dex.rs toxic_boost_x, default 1.5 as on Showdown): the buff's size is unconfirmed
-  (search snippets of Bulbapedia say x2; its page refused the fetch; one report gives the name to Mega Tatsugiri's +1 SpA ability).
+  (search snippets of Bulbapedia say x2; its page refused the fetch; one report gives the name to Mega Tatsugiri's +1 SpA ability); the
+  user confirmed later that night: x2, matching Guts, so the in-game rules are `BALANCE_DEC2=1 TOXIC_BOOST=2`.
   **Checks** (pssim/results/md_audit/v47_check, git-ignored): flags off, 680 battles of the batch-12 carriers (gen_v47_cases.js),
   7,719 turns x 4 modes exact against Showdown, 0 unsupported (Transistor's holder's Electric moves 3,537, Dragon Energy 500, Lock-On /
   Mind Reader activations 1,171, Snore 1,465); v46's item and species cases, the 69,600 M-C turn rows and the rain confirmation games

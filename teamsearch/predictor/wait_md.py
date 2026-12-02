@@ -21,6 +21,6 @@ def md():
 t0 = time.time(); say("waiting for an M-D format on Showdown (checks every 10 minutes)")
 while True:
     f, why = md()
-    if f: say(f"M-D is on Showdown: {'; '.join(f)}"); break
+    if f: say(f"M-D is on Showdown: {'; '.join(f)} (format ids: {', '.join(re.sub(r'[^a-z0-9]', '', x.lower()) for x in f)})"); break
     if time.time() - t0 > 7 * 86400: say(f"wait md failed at {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}: no M-D format in 7 days"); break
     say(f"paused until M-D is listed: {why} (next check in 10 minutes)"); time.sleep(600)

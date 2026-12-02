@@ -260,6 +260,16 @@ function experimentTeam() {
       const all = JSON.parse(fs.readFileSync(ARG('--teams') || path.join(HERE, 'teams.json'))); const open = F.teams.filter(t => !rejected.includes(t));
       if (!open.length) return null; const name = open[Math.floor(Math.random() * open.length)]; return {...all.find(t => t.name === name), arm: 'sheet'};
     }
+    // "pools" (2026-12-02, the user: "I'd like to also try some random m-d teams based on what team search's findings are"): several
+    // pools, one drawn by weight each match, then a random team from it; the arm is the pool's (a pool missing or empty is skipped)
+    if (F.pools) {
+      const ps = F.pools.map(q => { let t = []; try { t = JSON.parse(fs.readFileSync(path.join(ROOT, q.pool))).filter(x => !rejected.includes(x.name)); } catch (e) {} return {...q, teams: t}; })
+        .filter(q => q.teams.length && (q.weight == null ? 1 : q.weight) > 0);
+      if (!ps.length) return null;
+      const w = ps.map(q => q.weight == null ? 1 : q.weight); let r = Math.random() * w.reduce((a, b) => a + b, 0), k = 0;
+      while (k < ps.length - 1 && r >= w[k]) { r -= w[k]; k++; }
+      return {...ps[k].teams[Math.floor(Math.random() * ps[k].teams.length)], arm: ps[k].arm || 'regional'};
+    }
     const pool = JSON.parse(fs.readFileSync(path.join(ROOT, F.pool))).filter(t => !rejected.includes(t.name));
     return {...pool[Math.floor(Math.random() * pool.length)], arm: 'regional'};
   }
@@ -376,6 +386,11 @@ async function handleRequest(room, R) {
     const rejected = fs.existsSync(path.join(OUT, 'rejected_teams.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'rejected_teams.json'))) : [];
     let cands = teams.map(t => ({...t, arm: 'sheet'}));
     try { const E = JSON.parse(fs.readFileSync(path.join(HERE, 'experiment.json'))); cands = cands.concat(JSON.parse(fs.readFileSync(path.join(ROOT, E.regional.pool))).map(t => ({...t, arm: 'regional'}))); } catch (e) {}
+    try {   // and every by_format pool (the M-D pool among them), each file once
+      const E = JSON.parse(fs.readFileSync(path.join(HERE, 'experiment.json'))); const seen = new Set([E.regional && E.regional.pool]);
+      for (const F of Object.values(E.by_format || {})) for (const q of (F.pools || [])) if (!seen.has(q.pool)) { seen.add(q.pool);
+        try { cands = cands.concat(JSON.parse(fs.readFileSync(path.join(ROOT, q.pool))).map(t => ({...t, arm: q.arm || 'regional'}))); } catch (e) {} }
+    } catch (e) {}
     cands = cands.filter(t => !rejected.includes(t.name));   // a team Showdown refused is never the one in play
     const sz = t => t.sets.length;   // the team holding every Pokemon the request lists (fewest extras first)
     // regional teams often share their six species: the request's items and moves pick the one in play (2026-10-13: f194 #4 was read as f192 #51)

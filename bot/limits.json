@@ -20,12 +20,16 @@
   "top_band_pause_hours": 6,
   "contempt": {
     "gen9championsvgc2026regmcbo3": 0.0,
-    "gen9championsvgc2026regmc": 0.0
+    "gen9championsvgc2026regmc": 0.0,
+    "gen9championsvgc2026regmdbo3": 0.0,
+    "gen9championsvgc2026regmd": 0.0
   },
   "bo1_setguess": true,
   "fitted_spreads": {
     "gen9championsvgc2026regmcbo3": true,
-    "gen9championsvgc2026regmc": false
+    "gen9championsvgc2026regmc": false,
+    "gen9championsvgc2026regmdbo3": true,
+    "gen9championsvgc2026regmd": false
   },
   "idle_timer_minutes": 5,
   "search": {
@@ -37,6 +41,20 @@
       "EVAL_MATRIX_MS": "25000"
     },
     "gen9championsvgc2026regmcbo3": {
+      "EVAL_BUDGET": "80000",
+      "EVAL_DEPTH": "2",
+      "EVAL_DEEP_K0": "2",
+      "EVAL_BUDGET_MS": "15000",
+      "EVAL_MATRIX_MS": "25000"
+    },
+    "gen9championsvgc2026regmdbo3": {
+      "EVAL_BUDGET": "80000",
+      "EVAL_DEPTH": "2",
+      "EVAL_DEEP_K0": "2",
+      "EVAL_BUDGET_MS": "15000",
+      "EVAL_MATRIX_MS": "25000"
+    },
+    "gen9championsvgc2026regmd": {
       "EVAL_BUDGET": "80000",
       "EVAL_DEPTH": "2",
       "EVAL_DEEP_K0": "2",

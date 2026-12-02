@@ -89,6 +89,14 @@ pub fn cbi(dex: &Dex, prefix: &'static str, ev: &str) -> Cb {
     CBI.with(|c| { if let Some(x) = c.borrow().get(&key) { return *x; }
         let v = dex.cb(cbn(prefix, ev)); c.borrow_mut().insert(key, v); v })
 }
+/// BALANCE_DEC2=1 (v47): the first Champions balance patch, live in game 2026-12-02 with Regulation M-D, not yet on Showdown: Rock Slide
+/// 95% / 20% flinch, Screech / Metal Sound / Steel Wing / Frost Breath 100% (the move data, patched in Dex::load), Flash Fire's boost
+/// a status of its own that Mega Evolution (or any ability change) keeps (handlers/abilities.rs, conditions.rs), Stalwart's moves
+/// through Substitute (abilities.rs: the bypasssub flag, so not screens); unset or anything else, Showdown's rules (the bot's)
+pub fn balance_dec2() -> bool { static F: OnceLock<bool> = OnceLock::new(); *F.get_or_init(|| std::env::var("BALANCE_DEC2").as_deref() == Ok("1")) }
+/// TOXIC_BOOST=<x> (v47): Toxic Boost's multiplier on physical moves while poisoned; default 1.5 as on Showdown (M-D buffs it, by how much
+/// is not confirmed yet)
+pub fn toxic_boost_x() -> f64 { static F: OnceLock<f64> = OnceLock::new(); *F.get_or_init(|| std::env::var("TOXIC_BOOST").ok().and_then(|x| x.parse().ok()).unwrap_or(1.5)) }
 pub fn to_id(s: &str) -> String { s.to_lowercase().chars().filter(|c| c.is_ascii_alphanumeric()).collect() }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -285,7 +293,19 @@ fn flag_of(v: &Value, f: &str) -> bool { v.get("flags").and_then(|x| x.get(f)).m
 
 impl Dex {
     pub fn load(path: &str) -> Dex {
-        let v: Value = serde_json::from_str(&std::fs::read_to_string(path).expect("engine data")).expect("parse engine data");
+        let mut v: Value = serde_json::from_str(&std::fs::read_to_string(path).expect("engine data")).expect("parse engine data");
+        if balance_dec2() {
+            let mv = v["moves"].as_object_mut().expect("moves");
+            for (k, acc) in [("rockslide", 95), ("screech", 100), ("metalsound", 100), ("steelwing", 100), ("frostbreath", 100)] {
+                if let Some(m) = mv.get_mut(k) { m["accuracy"] = Value::from(acc); }
+            }
+            if let Some(m) = mv.get_mut("rockslide") {
+                if let Some(x) = m.get_mut("secondary").filter(|x| x.is_object()) { x["chance"] = Value::from(20); }
+                if let Some(a) = m.get_mut("secondaries").and_then(|x| x.as_array_mut()) {
+                    for x in a { if x.get("volatileStatus").and_then(|y| y.as_str()) == Some("flinch") { x["chance"] = Value::from(20); } }
+                }
+            }
+        }
         let mut moves = FxMap::default();
         for (k, m) in v["moves"].as_object().unwrap() { moves.insert(id(k), MoveData { eff: parse_eff(m, EType::Move), tmpl: parse_move(m) }); }
         let items: FxMap<Id, EffData> = v["items"].as_object().unwrap().iter().map(|(k, x)| (id(k), parse_eff(x, EType::Item))).collect();

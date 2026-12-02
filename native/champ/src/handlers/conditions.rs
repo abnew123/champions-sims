@@ -321,8 +321,8 @@ pub fn register(r: &mut Reg) {
     h!(r, Cond, "glaiverush", "onBeforeMove", |b, a| { let m = a.t(); b.remove_volatile(m, "glaiverush"); RV::Undef });
     h!(r, Cond, "flashfire", "onStart", |b, a| { RV::Undef });
     h!(r, Cond, "flashfire", "onEnd", |b, a| { RV::Undef });
-    h!(r, Cond, "flashfire", "onModifyAtk", |b, a| { let m = a.t(); if b.am(a.am()).mtype == "Fire" && b.has_ability(m, "flashfire") { return b.cm(1.5, 1.0); } RV::Undef });
-    h!(r, Cond, "flashfire", "onModifySpA", |b, a| { let m = a.t(); if b.am(a.am()).mtype == "Fire" && b.has_ability(m, "flashfire") { return b.cm(1.5, 1.0); } RV::Undef });
+    h!(r, Cond, "flashfire", "onModifyAtk", |b, a| { let m = a.t(); if b.am(a.am()).mtype == "Fire" && (crate::dex::balance_dec2() || b.has_ability(m, "flashfire")) { return b.cm(1.5, 1.0); } RV::Undef });
+    h!(r, Cond, "flashfire", "onModifySpA", |b, a| { let m = a.t(); if b.am(a.am()).mtype == "Fire" && (crate::dex::balance_dec2() || b.has_ability(m, "flashfire")) { return b.cm(1.5, 1.0); } RV::Undef });
     h!(r, Cond, "unburden", "onModifySpe", |b, a| { let m = a.t(); if b.p(m).item.is_empty() && !b.ignoring_ability(m) { return b.cm(2.0, 1.0); } RV::Undef });
     h!(r, Cond, "substitute", "onStart", |b, a| {
         let m = a.t(); let hp = (b.p(m).maxhp as f64 / 4.0).floor(); b.es().set("hp", SV::N(hp));

@@ -254,7 +254,7 @@ pub fn register(r: &mut Reg) {
     h!(r, Ability, "flashfire", "onTryHit", |b, a| {
         let (t, s, am) = (a.t(), a.s(), a.am());
         if t != s && b.am(am).mtype == "Fire" { b.amm(am).accuracy = None; b.add_volatile(t, "flashfire", None, None); return RV::Null; } RV::Undef });
-    h!(r, Ability, "flashfire", "onEnd", |b, a| { let m = a.t(); b.remove_volatile(m, "flashfire"); RV::Undef });
+    h!(r, Ability, "flashfire", "onEnd", |b, a| { if crate::dex::balance_dec2() { return RV::Undef; } let m = a.t(); b.remove_volatile(m, "flashfire"); RV::Undef });
     h!(r, Ability, "voltabsorb", "onTryHit", |b, a| { let (t, s) = (a.t(), a.s()); if t != s && b.am(a.am()).mtype == "Electric" { let d = b.p(t).base_maxhp as f64 / 4.0; b.heal(d, None, None, None); return RV::Null; } RV::Undef });
     h!(r, Ability, "lightningrod", "onTryHit", |b, a| { let (t, s) = (a.t(), a.s()); if t != s && b.am(a.am()).mtype == "Electric" { b.boost(vec![(2, 1)], None, None, None, false, false); return RV::Null; } RV::Undef });
     h!(r, Ability, "lightningrod", "onAnyRedirectTarget", |b, a| {
@@ -289,7 +289,10 @@ pub fn register(r: &mut Reg) {
     h!(r, Ability, "compoundeyes", "onSourceModifyAccuracy", |b, a| { if let RV::N(_) = a.relay { return b.cm(5325.0, 4096.0); } RV::Undef });
     h!(r, Ability, "moldbreaker", "onModifyMove", |b, a| { let am = a.am(); b.amm(am).ignore_ability = true; RV::Undef });
     h!(r, Ability, "infiltrator", "onModifyMove", |b, a| { let am = a.am(); b.amm(am).infiltrates = true; RV::Undef });
-    h!(r, Ability, "stalwart", "onModifyMove", |b, a| { let am = a.am(); let t = b.am(am).target != "scripted"; b.amm(am).tracks_target = t; RV::Undef });
+    h!(r, Ability, "stalwart", "onModifyMove", |b, a| {
+        let am = a.am(); let t = b.am(am).target != "scripted"; b.amm(am).tracks_target = t;
+        if crate::dex::balance_dec2() && !b.am(am).flag("bypasssub") { b.amm(am).flags.push(crate::dex::id("bypasssub")); }   // Dec 2 patch: through Substitute
+        RV::Undef });
     h!(r, Ability, "scrappy", "onModifyMove", |b, a| {
         let am = a.am();
         match b.am(am).ignore_immunity.clone() {

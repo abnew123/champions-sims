@@ -26,6 +26,7 @@ pub mod batch8;
 pub mod batch9;
 pub mod batch10;
 pub mod batch11;
+pub mod batch12;
 
 pub fn build() -> Reg {
     let mut r: Reg = FxMap::default();
@@ -41,6 +42,7 @@ pub fn build() -> Reg {
     batch9::register(&mut r);
     batch10::register(&mut r);
     batch11::register(&mut r);
+    batch12::register(&mut r);
     r
 }
 

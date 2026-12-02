@@ -1522,6 +1522,27 @@ registrations since its second version) and checks reachability of real logs in 
   throwaway build with Showdown's literal rule is exact on all of them. Ran: Mega Tatsugiri 880, Mega Heatran 572, Mega Latias 384,
   Mega Latios 348, Commander 836, Order Up 9,131, Flash Fire boosts 374, Storm Drain 846, Power Construct 657. Exact against
   Showdown's placeholder data for the "Future" Megas, not against M-D itself; the Dec 2 balance patch is not in v46.
+- **champ-battle-v47 (2026-12-02, 3 am) = v46 + M-D's other new species + the Dec 2 balance patch behind `BALANCE_DEC2=1` + Toxic
+  Boost's multiplier as `TOXIC_BOOST=<x>`.** The user (via Team search): Regieleki, Regidrago and Grafaiai are new in M-D too, and
+  "Toxic Boost is now buffed"; Team search's M-C to M-D self-play wants the patch. **Batch 12** (src/handlers/batch12.rs): Transistor,
+  Dragon's Maw, Dragon Energy (Past in M-C's data), Lock-On / Mind Reader (the lockon volatile's onSourceInvulnerability /
+  onSourceAccuracy) and Snore (legal, on those learnsets); calc.rs has Transistor, Dragon's Maw, Dragon Energy and now Toxic Boost.
+  Grafaiai's abilities and Doodle were already in. `champ missing`: 780 -> 768. **BALANCE_DEC2=1** (dex.rs balance_dec2, off by
+  default because Showdown has not implemented the patch: its newest Champions commit is Dec 1): Rock Slide 95% / 20% flinch, Screech /
+  Metal Sound / Steel Wing / Frost Breath 100% (the move data, patched in Dex::load, so the planner's accuracy reads it too); Flash
+  Fire's boost a status of its own (the ability's onEnd no longer removes it, the condition no longer checks the ability: kept through
+  Mega Evolution, and, as an assumption, through Gastro Acid / Skill Swap); Stalwart's moves get the bypasssub flag (through
+  Substitute, not screens). **TOXIC_BOOST** (dex.rs toxic_boost_x, default 1.5 as on Showdown): the buff's size is unconfirmed
+  (search snippets of Bulbapedia say x2; its page refused the fetch; one report gives the name to Mega Tatsugiri's +1 SpA ability).
+  **Checks** (pssim/results/md_audit/v47_check, git-ignored): flags off, 680 battles of the batch-12 carriers (gen_v47_cases.js),
+  7,719 turns x 4 modes exact against Showdown, 0 unsupported (Transistor's holder's Electric moves 3,537, Dragon Energy 500, Lock-On /
+  Mind Reader activations 1,171, Snore 1,465); v46's item and species cases, the 69,600 M-C turn rows and the rain confirmation games
+  identical to v46. BALANCE_DEC2=1 on the M-C turn cases changes 65 rows, all Rock Slide (63) or Frost Breath (2)
+  (regress_mc/dec2_explain.py); on 450 targeted battles (gen_v47_dec2.js: Stalwart Archaludon vs Substitute users, Flash Fire Pokemon
+  that Mega Evolve or meet Gastro Acid / Skill Swap) 245 rows change, all explained: Flash Fire 169 (76 on a Mega Evolution turn),
+  Stalwart through a Substitute 59, Rock Slide 17 (dec2_targeted.py). TOXIC_BOOST=2 changes 915 rows of the batch-12 cases, all with
+  a poisoned Toxic Boost Zangoose. `bin/champ-battle-v47.sha256`, `src_battle_v47.tar.gz`. Not on the bot (flags off is what the bot
+  would need until Showdown ships the patch).
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

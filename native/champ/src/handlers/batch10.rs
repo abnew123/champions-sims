@@ -94,10 +94,10 @@ pub fn register(r: &mut Reg) {
         if def != 0 && def >= spd { b.boost(vec![(2, 1)], None, None, None, false, false); }
         else if spd != 0 { b.boost(vec![(0, 1)], None, None, None, false, false); }
         RV::Undef });
-    // Toxic Boost: physical moves x1.5 while poisoned
+    // Toxic Boost: physical moves x1.5 while poisoned (x TOXIC_BOOST, v47: M-D's buff once its size is known)
     h!(r, Ability, "toxicboost", "onBasePower", |b, a| {
         let m = a.t(); let st = b.p(m).status;
-        if (st == "psn" || st == "tox") && b.am(a.am()).category == "Physical" { return b.cm(1.5, 1.0); }
+        if (st == "psn" || st == "tox") && b.am(a.am()).category == "Physical" { return b.cm(crate::dex::toxic_boost_x(), 1.0); }
         RV::Undef });
     // Color Change: after a damaging move, the holder becomes the move's type
     h!(r, Ability, "colorchange", "onAfterMoveSecondary", |b, a| {

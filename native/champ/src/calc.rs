@@ -106,7 +106,7 @@ pub fn damage(d: &Data, a: &Mon, def: &Mon, id: &str, f: &Field, roll: i64, crit
     // base power (callbacks, then the BasePower event)
     let mut bp = act.bp;
     match id {
-        "eruption" | "waterspout" => bp = (mv.base_power as f64 * a.hp as f64 / a.maxhp as f64) as i64,
+        "eruption" | "waterspout" | "dragonenergy" => bp = (mv.base_power as f64 * a.hp as f64 / a.maxhp as f64) as i64,
         "lowkick" | "grassknot" => { let w = weight_hg(d, def); bp = if w >= 2000 { 120 } else if w >= 1000 { 100 } else if w >= 500 { 80 } else if w >= 250 { 60 } else if w >= 100 { 40 } else { 20 }; }
         "heavyslam" | "heatcrash" => { let (w, u) = (weight_hg(d, def), weight_hg(d, a)); bp = if u >= w * 5 { 120 } else if u >= w * 4 { 100 } else if u >= w * 3 { 80 } else if u >= w * 2 { 60 } else { 40 }; }
         "acrobatics" => if a.item.is_empty() { bp *= 2 },
@@ -121,6 +121,7 @@ pub fn damage(d: &Data, a: &Mon, def: &Mon, id: &str, f: &Field, roll: i64, crit
     let mut hs = vec![];
     let ap = |hook: &str| d.prio("ability", &a.ability, hook); let ip = |hook: &str| d.prio("item", &a.item, hook);
     match a.ability.as_str() {
+        "toxicboost" => if phys && (a.status == "psn" || a.status == "tox") { hs.push(H { prio: ap("onBasePower"), sub: 1, num: (crate::dex::toxic_boost_x() * 4096.0).floor() as i64, den: 4096, direct: false }) },
         "technician" => if bp <= 60 { hs.push(H { prio: 30.0, sub: 1, num: 3, den: 2, direct: false }) },
         "aerilate" | "pixilate" | "refrigerate" | "galvanize" | "dragonize" => if act.type_changer { hs.push(H { prio: 23.0, sub: 1, num: 4915, den: 4096, direct: false }) },
         "toughclaws" => if mv.flags.contains_key("contact") { hs.push(H { prio: 21.0, sub: 1, num: 5325, den: 4096, direct: false }) },
@@ -190,6 +191,8 @@ pub fn damage(d: &Data, a: &Mon, def: &Mon, id: &str, f: &Field, roll: i64, crit
         "solarpower" if ast == "spa" && f.weather == "sunnyday" => hs.push(H { prio: 5.0, sub: 1, num: 3, den: 2, direct: false }),
         "firemane" if act.mtype == "Fire" => hs.push(H { prio: 5.0, sub: 1, num: 3, den: 2, direct: false }),
         "waterbubble" if act.mtype == "Water" => hs.push(H { prio: 0.0, sub: 1, num: 2, den: 1, direct: false }),
+        "transistor" if act.mtype == "Electric" => hs.push(H { prio: 5.0, sub: 1, num: 5325, den: 4096, direct: false }),
+        "dragonsmaw" if act.mtype == "Dragon" => hs.push(H { prio: 5.0, sub: 1, num: 3, den: 2, direct: false }),
         _ => {}
     }
     match a.item.as_str() {

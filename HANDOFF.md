@@ -1599,7 +1599,7 @@ registrations since its second version) and checks reachability of real logs in 
   Fire rows on non-Megas, which now match Showdown. evalpos with the bot's settings on 18 saved bot positions (M-D ones included):
   identical to v49. **On the bot from 8:57 am:** `battlesim-champ29-bot` -> `champ-bot-2026-12-02b` (v50). `bin/champ-battle-v50.sha256`,
   `src_battle_v50.tar.gz`.
-- **champ-battle-v51 (2026-12-02, 1:05 pm) = v50 + damaging Water moves aimed at a Water Compaction partner, behind
+- **champ-battle-v51 (2026-12-02, 12:50 pm) = v50 + damaging Water moves aimed at a Water Compaction partner, behind
   `PARTNER_WATERCOMP=1` (Team search's ask, for Mega Heatran in M-D).** plan.rs `partner_target`: a damaging Water move (by its data type)
   is also offered against the partner when the partner has Water Compaction or its Mega Evolution has it (a Heatran holding Heatranite).
   Unset (the default), the options are v50's. **Checked**: flag off, six test games (Greninja's Water Shuriken + Heatranite Heatran lead,

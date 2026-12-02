@@ -156,8 +156,18 @@ def guesses_mix(hs, c):
     if res.status != 0: return None
     x = res.x[:n]; v = sum(p * (A @ y) for (p, _, _, _, y), A in zip(G, As))
     return [{'label': rows[i], 'w': float(x[i]), 'v': float(v[i])} for i in range(n) if x[i] > 1e-4]
+def fresh_tag(kind, rqid):
+    """a decision's file tag (kind t: a move, r: a replacement) whose .pos and .eval files don't exist yet (2026-12-02, Eval bar): bot/out/pos
+    keeps every decision, so a random tag could name an earlier game's files (195 move decisions since Nov 20), and evalpos skips a position
+    already in its output file (it resumes), so the bot read the old game's eval ("pass, pass" refused, "default" sent, its value logged).
+    The .pos file is created here to reserve the tag"""
+    while True:
+        tag = f"{kind}{rqid}_{random.randrange(1 << 20):05x}"
+        if os.path.exists(os.path.join(OUT, tag + '.eval.jsonl')): continue
+        try: os.close(os.open(os.path.join(OUT, tag + '.pos.jsonl'), os.O_CREAT | os.O_EXCL | os.O_WRONLY)); return tag
+        except FileExistsError: continue
 def decide(specs, request, side, threads=2, seeds=32, log=None, cap=None, fmt=None):
-    tag = f"t{request.get('rqid', 0)}_{random.randrange(1 << 20):05x}"
+    tag = fresh_tag('t', request.get('rqid', 0))
     posf = os.path.join(OUT, tag + '.pos.jsonl'); outf = os.path.join(OUT, tag + '.eval.jsonl')
     ps = LV.positions(specs, posf)
     c = contempt_of(fmt); multi = len(specs) > 1
@@ -284,7 +294,7 @@ def replacement(request, log, side, team=None, threads=2, seeds=32):
     cands = list(itertools.permutations(bench, min(len(slots), len(bench))))
     if not slots or not cands: return 'pass'
     if len(cands) == 1: return ', '.join(f'switch {team_index(request, sp)}' for sp in cands[0]) + (', pass' * (len(slots) - len(cands[0])))
-    tag = f"r{request.get('rqid', 0)}_{random.randrange(1 << 20):05x}"; exp = export(team) if team else None
+    tag = fresh_tag('r', request.get('rqid', 0)); exp = export(team) if team else None
     groups = []
     try:   # every candidate's positions (one per likely replacement of the opponent's), named apart, in one engine run
         for ci, cand in enumerate(cands):

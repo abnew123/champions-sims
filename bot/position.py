@@ -19,6 +19,8 @@ os.environ.setdefault('CHAMP_BIN', os.path.join(ROOT, 'native', 'champ', 'bin', 
 os.environ.setdefault('EG_VNET', os.path.join(ROOT, 'bot', 'value', 'vnet_h64_search_acc.json'))
 os.environ.setdefault('RACE_PRIO', '1'); os.environ.setdefault('FEATS22', '1')
 os.environ.setdefault('CHAMP_DATA', 'engine_data_full.json')
+os.environ.setdefault('BALANCE_DEC2', '1')   # Showdown's M-D (2026-12-02, 8:39 am) has the Dec 2 balance patch in the champions mod (Rock Slide 95/20, Flash Fire, Stalwart, ...)
+os.environ.setdefault('TOXIC_BOOST', '2')   # and Toxic Boost x2 (the user: "whatever the latest is works" for the engine)
 os.environ.setdefault('EG_MEGA_TIE', '0')
 os.environ.setdefault('EG_LAST_PROTECT', '0')   # our last Pokemon never Protects when it changes nothing (side 0 is the bot); the user, 2026-10-11
 os.environ.setdefault('EG_NO_DOUBLE_PROTECT', '0')   # and no Pokemon of ours Protects two turns running (the user, 2026-10-11; self-play -1.2 +- 0.7)

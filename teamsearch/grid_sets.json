@@ -100079,5 +100079,47 @@
 "Protect"
 ],
 "regional_count": 0
+},
+"Grafaiai#6": {
+"species": "Grafaiai",
+"item": "Focus Sash",
+"ability": "Prankster",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Doodle",
+"Knock Off",
+"Encore",
+"Protect"
+],
+"regional_count": 0
+},
+"Regigigas#17": {
+"species": "Regigigas",
+"item": "Life Orb",
+"ability": "Slow Start",
+"nature": "Adamant",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Crush Grip",
+"Knock Off",
+"Drain Punch",
+"Protect"
+],
+"regional_count": 0
 }
 }

@@ -153,6 +153,15 @@ def run():
     while S['iter'] < ITERS:
         i = S['iter'] + 1; field = S['field']
         if S['step'] == 'score':
+            inj = json.load(open(I('inject.json'))) if MD and os.path.exists(I('inject.json')) else {}
+            new = [n for n in inj if n not in S.setdefault('injected', []) and n not in field]
+            for n in new:                    # hand-built sixes (build_md.py INJECT) join at ENTRY weight, the rest rescaled, once each
+                field[n] = dict(gids=inj[n]['gids'], w=ENTRY, origin=inj[n]['origin'], bring=[C.GRID[g]['species'] for g in inj[n]['gids'][-2:] + inj[n]['gids'][:2]])
+                S['injected'].append(n)
+            if new:
+                tot = sum(t['w'] for t in field.values())
+                for t in field.values(): t['w'] /= tot
+                say(f"{TAG}: iteration {i}: added to the field at {100 * ENTRY:g}%: " + '; '.join(f"{n} ({inj[n]['origin']})" for n in new))
             field_files(i, field); say(f"{TAG}: iteration {i}: scoring {len(field)} field teams")
             with open(LOG, 'a') as lg:
                 subprocess.run([os.path.join(TS, 'bin', 'teamsearch-py'), os.path.abspath(__file__), 'score', str(i)], cwd=TS, env=env(i),

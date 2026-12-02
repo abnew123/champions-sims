@@ -15,6 +15,7 @@ closest to M-D. Builds under backtest/md/:
                       blind entries carry blind=True and new='blind' (climb.py TS_FORCE_NEW screens one swap to each blind forme a
                       round). Item entries carry new='item' (TS_FORCE_ITEMS screens one swap to each new item a round), and
                       USER_SETS new='user' (TS_FORCE_ITEMS screens one swap to each a round).
+  inject.json         hand-built sixes (INJECT) that selfplay.py adds to the field at its next scoring step
   md_blind.json       how each new set was chosen; prior_zero.json: the new base species (TS_PRIOR_ZERO); cells_md.txt: grid ids
                       without one-on-one cells; dex_md.json: dexdump.js's output
 Learnsets:
@@ -45,6 +46,13 @@ NEW = ['Granbull', 'Flygon', 'Zangoose', 'Seviper', 'Kecleon', 'Regirock', 'Regi
        'Latias', 'Latios', 'Porygon2', 'Heatran', 'Cryogonal', 'Cobalion', 'Terrakion', 'Virizion', 'Greninja', 'Flamigo', 'Dondozo',
        'Tatsugiri', 'Tatsugiri-Droopy', 'Tatsugiri-Stretchy', 'Grafaiai']
 NEW_MEGA = ['Latias-Mega', 'Latios-Mega', 'Heatran-Mega', 'Tatsugiri-Curly-Mega', 'Tatsugiri-Droopy-Mega', 'Tatsugiri-Stretchy-Mega']
+# hand-built sixes added to the field at ENTRY weight (selfplay.py reads md/inject.json at its next scoring step): pairs single swaps
+# can't reach. 'doodle' (the user, 2026-12-02: "Grafaiai doodle + regigas could be interesting as well, although probably more as a
+# meme"): Prankster Doodle copies a foe's ability onto Grafaiai and its partner, replacing Regigigas's Slow Start; with four of
+# Stuttgart's most common six (mc1 without Basculegion and Mega Floette)
+INJECT = {'doodle': dict(base='mc1', drop=['Basculegion', 'Floette-Mega'], origin='hand-built: Doodle Grafaiai + Regigigas (the user)',
+                         add=[dict(species='Grafaiai', item='Focus Sash', ability='Prankster', nature='Jolly', moves=['Doodle', 'Knock Off', 'Encore', 'Protect']),
+                              dict(species='Regigigas', item='Life Orb', ability='Slow Start', nature='Adamant', moves=['Crush Grip', 'Knock Off', 'Drain Punch', 'Protect'])])}
 base_of = lambda m: m.replace('-Curly', '').rsplit('-Mega', 1)[0]
 ORB = {'Toxic Boost': 'Toxic Orb', 'Poison Heal': 'Toxic Orb', 'Quick Feet': 'Toxic Orb', 'Guts': 'Flame Orb', 'Flare Boost': 'Flame Orb',
        'Marvel Scale': 'Flame Orb'}
@@ -275,6 +283,13 @@ def main():
           f" + {sum(x.get('new') == 'user' for x in swap)} hand-written; "
           f"field {len(field)} sixes ({100 * sum(t['share'] for t in field.values()):.1f}% of Stuttgart's sheets); {len(miss)} sets need cells")
     for n, t in field.items(): print(f"  {n} {100 * t['share']:4.1f}%  " + ', '.join(t['species']))
+    inject = {}
+    for n, t in INJECT.items():
+        fs = [B.full(a) for a in t['add']]
+        if not all(B.runnable(f) for f in fs): print('  inject skipped (engine):', n); continue
+        keep = [g for g, fm in zip(field[t['base']]['gids'], field[t['base']]['species']) if fm not in t['drop']]
+        inject[n] = dict(gids=keep + [gid_of(f, gid, nper) for f in fs], origin=t['origin'])
+    need = sorted(set(need) | {g for t in inject.values() for g in t['gids']}); miss = [g for g in need if not has(g)]
     if os.environ.get('DRY') == '1':
         for g, w in why.items(): print(f"  {w['new']:5} {w['forme']:22} {w['kind']:18} {B.G[g]['item']:14} {B.G[g]['ability']:13} {B.G[g]['nature']:8} {', '.join(B.G[g]['moves'])}")
         print('DRY=1: nothing written'); return
@@ -285,6 +300,7 @@ def main():
     json.dump(dict(priors={m: round(x, 3) for m, x in sorted(p.items(), key=lambda t: -t[1])}, items={r: c.most_common(8) for r, c in items.items()},
                    sets={g: dict(why[g], set=B.G[g]) for g in why}), open(os.path.join(OUT, 'md_blind.json'), 'w'), indent=1, ensure_ascii=False)
     json.dump(sorted({L.DEX['species'][L.idf(x)]['name'] for x in NEW}), open(os.path.join(OUT, 'prior_zero.json'), 'w'), ensure_ascii=False)
+    json.dump(inject, open(os.path.join(OUT, 'inject.json'), 'w'), indent=1)
     open(os.path.join(OUT, 'cells_md.txt'), 'w').write('\n'.join(miss) + ('\n' if miss else ''))
 
 if __name__ == '__main__': main()

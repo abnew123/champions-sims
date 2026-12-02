@@ -24,8 +24,8 @@ the v2 run; outputs in backtest/v2/, climb files climb_bt2_*, round_bt2.log; clo
 M-D (SP_VER=md; the user, 2026-12-02: "some self play would be good", the day M-D's species and items were announced): v2's rules
 from Stuttgart's field (backtest/build_md.py: its 16 most common sixes, M-C's last regional before M-D), catalog md/md_swap_pool.json
 (Stuttgart's sets, blind sets for M-D's 26 new species and 6 new Megas, M-D's Choice Band / Specs and Assault Vest on M-C sets), every
-blind forme and every new item screened once a climb round (TS_FORCE_NEW, TS_FORCE_ITEMS); sim SP_SIM (v48n1: Battle sim's M-D
-binary with the Dec 2 balance patch); Toxic Boost's multiplier TS_TOXIC_BOOST (the user: buffed; the caches are kept apart by it).
+blind forme and every new item screened once a climb round (TS_FORCE_NEW, TS_FORCE_ITEMS); sim SP_SIM (v49n1: Battle sim's M-D
+binary with the Dec 2 balance patch); after each step, backtest/md_pool.py refreshes the bots' M-D pool; Toxic Boost's multiplier TS_TOXIC_BOOST (the user: buffed; the caches are kept apart by it).
 Outputs in backtest/md/, climb files climb_md_*, round_md.log, caches cache_md*/; cloud/mac_selfplay_md.sh. No later data to compare
 with: sp_pred_<i>.json is the forecast.
 """
@@ -41,7 +41,7 @@ ST = os.path.join(OUT, 'sp_state.json'); LOG = os.path.join(OUT, 'selfplay.log')
 A = lambda *p: os.path.join(OUT, *p)                                 # this version's outputs
 I = lambda *p: os.path.join(OUT if MD else HERE, *p)                 # inputs (v1 and v2 share M-B's; md has its own, build_md.py)
 CB = 'climb_md' if MD else 'climb_bt2' if V2 else 'climb_bt'; RLOG = 'round_md.log' if MD else 'round_bt2.log' if V2 else 'round_bt.log'
-SIM = os.environ.get('SP_SIM', 'v48n1') if MD else 'v41n1'; TAG = SIM + (' M-D' if MD else ' v2' if V2 else '')
+SIM = os.environ.get('SP_SIM', 'v49n1') if MD else 'v41n1'; TAG = SIM + (' M-D' if MD else ' v2' if V2 else '')
 CACHE = 'cache_md' + (f"_tb{os.environ['TS_TOXIC_BOOST']}" if os.environ.get('TS_TOXIC_BOOST') else '')     # games differ by Toxic Boost's multiplier
 if MD:      # M-C to M-D (the user, 2026-12-02, "some self play would be good"): Stuttgart's field, M-D's new species and items
     ENV = dict(TS_SIM=SIM, TS_OPP='pool', TS_POOL_FIELD='1', TS_MOVESET=os.path.join(os.path.dirname(TS), 'regionals', 'smogon_mc_2026-09_moveset.txt'),
@@ -135,6 +135,13 @@ def predict(i, field):
     json.dump(dict(iteration=i, beta=BETA, dyn=DYN, eta=ETA if DYN == 'replicator' else None, field={n: dict(w=t['w'], species=[C.forme(g) for g in t['gids']], origin=t['origin']) for n, t in field.items()},
                    usage=dict(use.most_common())), open(A(f'sp_pred_{i}.json'), 'w'), indent=1)
 
+def bot_pool():
+    """M-D: refresh the bots' pool of M-D sixes from the current state (backtest/md_pool.py; Battle sim's bots read
+    bot/out/md_pool.json); a failure is logged, not fatal"""
+    if not MD: return
+    r = subprocess.run([os.path.join(TS, 'bin', 'teamsearch-py'), os.path.join(HERE, 'md_pool.py')], cwd=TS, capture_output=True, text=True)
+    say(r.stdout.strip() if r.returncode == 0 else f"md pool not refreshed (exit {r.returncode}): {r.stderr.strip()[-300:]}")
+
 def run():
     sys.path.insert(0, TS); import climb as C
     if os.path.exists(ST): S = json.load(open(ST))
@@ -175,7 +182,7 @@ def run():
             predict(i, field)
             say(f"iteration {i}: weights " + ', '.join(f"{n} {100 * t['w']:.0f}%" for n, t in sorted(field.items(), key=lambda kv: -kv[1]['w'])[:8])
                 + f"; {len(R['names']) - len(keep)} dropped")
-            S.update(step='climb', field=field); json.dump(S, open(ST, 'w'), indent=1)
+            S.update(step='climb', field=field); json.dump(S, open(ST, 'w'), indent=1); bot_pool()
         if S['step'] == 'climb':
             field_files(i, field)                                   # the climbs play the equilibrium field with its brings
             say(f"{TAG}: iteration {i}: climbs from {min(STARTS, len(field))} field teams")
@@ -186,7 +193,7 @@ def run():
                 tot = sum(t['w'] for t in field.values())
                 for t in field.values(): t['w'] /= tot
             say(f"iteration {i}: {len(moved)} climbs moved: " + '; '.join(f"{n} -> " + ', '.join(C.forme(x) for x in g) for n, g in moved.items()))
-            S.update(iter=i, step='score', field=field); json.dump(S, open(ST, 'w'), indent=1)
+            S.update(iter=i, step='score', field=field); json.dump(S, open(ST, 'w'), indent=1); bot_pool()
     say('self-play finished' if MD else 'self-play backtest finished')
 
 if __name__ == '__main__':

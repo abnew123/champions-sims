@@ -1,0 +1,12502 @@
+[
+ {
+  "name": "md mc1 #1",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #2",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Band",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #3",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #4",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #5",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Choice Band",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #6",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Assault Vest",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #7",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #8",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #9",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Assault Vest",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #10",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc1 #11",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Focus Sash",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Aqua Jet",
+     "Liquidation",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Moonblast",
+     "Draining Kiss",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Helping Hand",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #1",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Extreme Speed",
+     "Protect",
+     "Head Smash"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #2",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Choice Band",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #3",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Extreme Speed",
+     "Protect",
+     "Head Smash"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Choice Specs",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #4",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Extreme Speed",
+     "Protect",
+     "Head Smash"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #5",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Extreme Speed",
+     "Protect",
+     "Head Smash"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #6",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Assault Vest",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #7",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Extreme Speed",
+     "Protect",
+     "Head Smash"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Assault Vest",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc2 #8",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Extreme Speed",
+     "Protect",
+     "Head Smash"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #1",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #2",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Choice Band",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Iron Head",
+     "Rock Slide",
+     "Double-Edge"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #3",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Choice Specs",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #4",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #5",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Colbur Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Rage Powder",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #6",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Assault Vest",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Iron Head",
+     "Rock Slide",
+     "Double-Edge"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc3 #7",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Assault Vest",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Sitrus Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #1",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #2",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Choice Specs",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Flash Cannon"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #3",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Choice Specs",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Muddy Water",
+     "Ice Beam",
+     "Shadow Ball",
+     "Uproar"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #4",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Choice Specs",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Hurricane",
+     "Weather Ball",
+     "Muddy Water",
+     "Ice Beam"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #5",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Choice Band",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #6",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Assault Vest",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Flash Cannon"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #7",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Assault Vest",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Muddy Water",
+     "Ice Beam",
+     "Shadow Ball",
+     "Uproar"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #8",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Assault Vest",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Hurricane",
+     "Weather Ball",
+     "Muddy Water",
+     "Ice Beam"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #9",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Damp Rock",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Wide Guard",
+     "Helping Hand",
+     "Hurricane"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Assault Vest",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc4 #10",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Basculegion-F",
+    "item": "Focus Sash",
+    "ability": "Swift Swim",
+    "nature": "Modest",
+    "evs": [
+     0,
+     0,
+     0,
+     32,
+     2,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Ice Beam",
+     "Muddy Water",
+     "Shadow Ball"
+    ]
+   },
+   {
+    "species": "Golisopod",
+    "item": "Golisopite",
+    "ability": "Emergency Exit",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Leech Life",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Pelipper",
+    "item": "Sitrus Berry",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Weather Ball",
+     "Hurricane",
+     "Tailwind",
+     "Wide Guard"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite X",
+    "ability": "Lightning Rod",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Volt Switch",
+     "Feint",
+     "Volt Tackle"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Electric Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Poison Jab",
+     "Close Combat",
+     "Swords Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #1",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #2",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Choice Band",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #3",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Choice Specs",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #4",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Choice Specs",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Sparkling Aria",
+     "Energy Ball"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #5",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #6",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Assault Vest",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #7",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Assault Vest",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #8",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Assault Vest",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Sparkling Aria",
+     "Energy Ball"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc5 #9",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Staraptor",
+    "item": "Staraptite",
+    "ability": "Intimidate",
+    "nature": "Jolly",
+    "evs": [
+     29,
+     1,
+     0,
+     0,
+     4,
+     32
+    ],
+    "moves": [
+     "Brave Bird",
+     "Close Combat",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #1",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Aqua Jet",
+     "Wave Crash",
+     "Last Respects",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Low Kick",
+     "Kowtow Cleave",
+     "Sucker Punch"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Gunk Shot",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #2",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Band",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Low Kick",
+     "Kowtow Cleave",
+     "Sucker Punch"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Gunk Shot",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #3",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Aqua Jet",
+     "Wave Crash",
+     "Last Respects",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Choice Band",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Gunk Shot",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #4",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Aqua Jet",
+     "Wave Crash",
+     "Last Respects",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Low Kick",
+     "Kowtow Cleave",
+     "Sucker Punch"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Choice Band",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #5",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Assault Vest",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Low Kick",
+     "Kowtow Cleave",
+     "Sucker Punch"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Gunk Shot",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #6",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Aqua Jet",
+     "Wave Crash",
+     "Last Respects",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Assault Vest",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Gunk Shot",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #7",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Life Orb",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Aqua Jet",
+     "Wave Crash",
+     "Last Respects",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Low Kick",
+     "Kowtow Cleave",
+     "Sucker Punch"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Assault Vest",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc6 #8",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Modest",
+    "evs": [
+     28,
+     0,
+     13,
+     1,
+     0,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Weather Ball",
+     "Solar Beam",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Chople Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Iron Head",
+     "Low Kick",
+     "Kowtow Cleave",
+     "Sucker Punch"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Hyper Voice",
+     "Draco Meteor",
+     "Flamethrower"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Gunk Shot",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #1",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #2",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Band",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #3",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #4",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #5",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Choice Specs",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Giga Drain",
+     "Bug Buzz",
+     "Psychic"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #6",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Assault Vest",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #7",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Grassy Glide",
+     "Wood Hammer",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc7 #8",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flip Turn",
+     "Last Respects",
+     "Aqua Jet",
+     "Wave Crash"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Leftovers",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Struggle Bug",
+     "Heat Wave",
+     "Quiver Dance",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #1",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Calm Mind",
+     "Moonblast",
+     "Detect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #2",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Calm Mind",
+     "Moonblast",
+     "Detect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #3",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Calm Mind",
+     "Moonblast",
+     "Detect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #4",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Choice Specs",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Psychic",
+     "Shadow Ball"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #5",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Calm Mind",
+     "Moonblast",
+     "Detect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #6",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Calm Mind",
+     "Moonblast",
+     "Detect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #7",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Assault Vest",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Psychic",
+     "Shadow Ball"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc8 #8",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Calm",
+    "evs": [
+     29,
+     0,
+     14,
+     0,
+     23,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Sylveon",
+    "item": "Fairy Feather",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Calm Mind",
+     "Moonblast",
+     "Detect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc9 #1",
+  "sets": [
+   {
+    "species": "Delphox",
+    "item": "Delphoxite",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     9,
+     0,
+     14,
+     11,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Psychic",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Colbur Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Rage Powder",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Focus Sash",
+    "ability": "Poison Touch",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Poison Jab",
+     "Close Combat",
+     "Quick Guard"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc9 #2",
+  "sets": [
+   {
+    "species": "Delphox",
+    "item": "Delphoxite",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     9,
+     0,
+     14,
+     11,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Psychic",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Colbur Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Rage Powder",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Focus Sash",
+    "ability": "Poison Touch",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Poison Jab",
+     "Close Combat",
+     "Quick Guard"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc9 #3",
+  "sets": [
+   {
+    "species": "Delphox",
+    "item": "Delphoxite",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     9,
+     0,
+     14,
+     11,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Psychic",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Choice Band",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Colbur Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Rage Powder",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Focus Sash",
+    "ability": "Poison Touch",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Poison Jab",
+     "Close Combat",
+     "Quick Guard"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc9 #4",
+  "sets": [
+   {
+    "species": "Delphox",
+    "item": "Delphoxite",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     9,
+     0,
+     14,
+     11,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Psychic",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Rocky Helmet",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Focus Sash",
+    "ability": "Poison Touch",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Poison Jab",
+     "Close Combat",
+     "Quick Guard"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc9 #5",
+  "sets": [
+   {
+    "species": "Delphox",
+    "item": "Delphoxite",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     9,
+     0,
+     14,
+     11,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Psychic",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Sitrus Berry",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Colbur Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Rage Powder",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Choice Band",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc9 #6",
+  "sets": [
+   {
+    "species": "Delphox",
+    "item": "Delphoxite",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     9,
+     0,
+     14,
+     11,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Psychic",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Dazzling Gleam",
+     "Moonblast",
+     "Calm Mind"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Colbur Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Rage Powder",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Focus Sash",
+    "ability": "Poison Touch",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Poison Jab",
+     "Close Combat",
+     "Quick Guard"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc10 #1",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Froslass",
+    "item": "Froslassite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Blizzard",
+     "Shadow Ball",
+     "Aurora Veil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Focus Sash",
+    "ability": "Flame Body",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Overheat",
+     "Struggle Bug",
+     "Rage Powder",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc10 #2",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Band",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Froslass",
+    "item": "Froslassite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Blizzard",
+     "Shadow Ball",
+     "Aurora Veil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Focus Sash",
+    "ability": "Flame Body",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Overheat",
+     "Struggle Bug",
+     "Rage Powder",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc10 #3",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Froslass",
+    "item": "Froslassite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Blizzard",
+     "Shadow Ball",
+     "Aurora Veil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Choice Band",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Focus Sash",
+    "ability": "Flame Body",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Overheat",
+     "Struggle Bug",
+     "Rage Powder",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc10 #4",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Froslass",
+    "item": "Froslassite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Blizzard",
+     "Shadow Ball",
+     "Aurora Veil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Choice Band",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Fake Out",
+     "Upper Hand"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Focus Sash",
+    "ability": "Flame Body",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Overheat",
+     "Struggle Bug",
+     "Rage Powder",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc10 #5",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Froslass",
+    "item": "Froslassite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Blizzard",
+     "Shadow Ball",
+     "Aurora Veil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Fake Out",
+     "Dire Claw",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Volcarona",
+    "item": "Choice Specs",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Giga Drain",
+     "Bug Buzz",
+     "Psychic"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc11 #1",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Ancient Power",
+     "Weather Ball",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dazzling Gleam",
+     "Moonblast",
+     "Light of Ruin",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Garchomp",
+    "item": "Life Orb",
+    "ability": "Rough Skin",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Protect",
+     "Stomping Tantrum",
+     "Rock Slide"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Occa Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Iron Head",
+     "Sucker Punch",
+     "Low Kick"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc11 #2",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Choice Band",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Ancient Power",
+     "Weather Ball",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dazzling Gleam",
+     "Moonblast",
+     "Light of Ruin",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Garchomp",
+    "item": "Life Orb",
+    "ability": "Rough Skin",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Protect",
+     "Stomping Tantrum",
+     "Rock Slide"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Occa Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Iron Head",
+     "Sucker Punch",
+     "Low Kick"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc11 #3",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Ancient Power",
+     "Weather Ball",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dazzling Gleam",
+     "Moonblast",
+     "Light of Ruin",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Garchomp",
+    "item": "Choice Band",
+    "ability": "Rough Skin",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Stomping Tantrum",
+     "Earthquake",
+     "Rock Slide"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Occa Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Iron Head",
+     "Sucker Punch",
+     "Low Kick"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc11 #4",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Mystic Water",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Ancient Power",
+     "Weather Ball",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dazzling Gleam",
+     "Moonblast",
+     "Light of Ruin",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Garchomp",
+    "item": "Life Orb",
+    "ability": "Rough Skin",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Protect",
+     "Stomping Tantrum",
+     "Rock Slide"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Choice Band",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc11 #5",
+  "sets": [
+   {
+    "species": "Basculegion",
+    "item": "Assault Vest",
+    "ability": "Adaptability",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Wave Crash",
+     "Last Respects",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   },
+   {
+    "species": "Charizard",
+    "item": "Charizardite Y",
+    "ability": "Blaze",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Heat Wave",
+     "Ancient Power",
+     "Weather Ball",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Floette-Eternal",
+    "item": "Floettite",
+    "ability": "Flower Veil",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dazzling Gleam",
+     "Moonblast",
+     "Light of Ruin",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Garchomp",
+    "item": "Life Orb",
+    "ability": "Rough Skin",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Claw",
+     "Protect",
+     "Stomping Tantrum",
+     "Rock Slide"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Occa Berry",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Iron Head",
+     "Sucker Punch",
+     "Low Kick"
+    ]
+   },
+   {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc12 #1",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Bold",
+    "evs": [
+     27,
+     0,
+     20,
+     0,
+     19,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc12 #2",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Bold",
+    "evs": [
+     27,
+     0,
+     20,
+     0,
+     19,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc12 #3",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Bold",
+    "evs": [
+     27,
+     0,
+     20,
+     0,
+     19,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Choice Specs",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Sparkling Aria",
+     "Energy Ball"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc12 #4",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Bold",
+    "evs": [
+     27,
+     0,
+     20,
+     0,
+     19,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "White Herb",
+    "ability": "Intimidate",
+    "nature": "Brave",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Darkest Lariat",
+     "Fake Out",
+     "Parting Shot"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Choice Band",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "High Horsepower"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc12 #5",
+  "sets": [
+   {
+    "species": "Camerupt",
+    "item": "Cameruptite",
+    "ability": "Solid Rock",
+    "nature": "Quiet",
+    "evs": [
+     32,
+     0,
+     2,
+     32,
+     0,
+     0
+    ],
+    "moves": [
+     "Earth Power",
+     "Heat Wave",
+     "Ancient Power",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Farigiraf",
+    "item": "Sitrus Berry",
+    "ability": "Armor Tail",
+    "nature": "Bold",
+    "evs": [
+     27,
+     0,
+     20,
+     0,
+     19,
+     0
+    ],
+    "moves": [
+     "Psychic",
+     "Helping Hand",
+     "Trick Room",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Assault Vest",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Primarina",
+    "item": "Leftovers",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Calm Mind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Life Orb",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc13 #1",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Rindo Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Coba Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Gunk Shot",
+     "Protect",
+     "Close Combat",
+     "Coaching"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc13 #2",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Choice Band",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "High Horsepower",
+     "Iron Head",
+     "Rock Slide",
+     "Double-Edge"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Rindo Berry",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Scald",
+     "Ice Beam",
+     "Icy Wind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Coba Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Gunk Shot",
+     "Protect",
+     "Close Combat",
+     "Coaching"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc13 #3",
+  "sets": [
+   {
+    "species": "Excadrill",
+    "item": "Focus Sash",
+    "ability": "Sand Rush",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Iron Head",
+     "High Horsepower",
+     "Rock Slide",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sinistcha",
+    "item": "Coba Berry",
+    "ability": "Hospitality",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Matcha Gotcha",
+     "Strength Sap",
+     "Rage Powder",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Gunk Shot",
+     "Protect",
+     "Close Combat",
+     "Coaching"
+    ]
+   },
+   {
+    "species": "Tyranitar",
+    "item": "Tyranitarite",
+    "ability": "Sand Stream",
+    "nature": "Jolly",
+    "evs": [
+     17,
+     17,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Knock Off",
+     "Dragon Dance",
+     "Rock Slide",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc14 #1",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Protect",
+     "Draco Meteor",
+     "Snarl"
+    ]
+   },
+   {
+    "species": "Gengar",
+    "item": "Gengarite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     6,
+     0,
+     8,
+     20
+    ],
+    "moves": [
+     "Protect",
+     "Perish Song",
+     "Shadow Ball",
+     "Sludge Bomb"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Chople Berry",
+    "ability": "Intimidate",
+    "nature": "Relaxed",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Parting Shot",
+     "Fake Out",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Politoed",
+    "item": "Sitrus Berry",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Perish Song",
+     "Weather Ball",
+     "Hypnosis"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Occa Berry",
+    "ability": "Grassy Surge",
+    "nature": "Relaxed",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Grassy Glide",
+     "U-turn",
+     "Fake Out"
+    ]
+   },
+   {
+    "species": "Swampert",
+    "item": "Swampertite",
+    "ability": "Torrent",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Wave Crash",
+     "High Horsepower",
+     "Ice Punch"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc14 #2",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Choice Specs",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Dragon Pulse",
+     "Snarl",
+     "Flash Cannon"
+    ]
+   },
+   {
+    "species": "Gengar",
+    "item": "Gengarite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     6,
+     0,
+     8,
+     20
+    ],
+    "moves": [
+     "Protect",
+     "Perish Song",
+     "Shadow Ball",
+     "Sludge Bomb"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Chople Berry",
+    "ability": "Intimidate",
+    "nature": "Relaxed",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Parting Shot",
+     "Fake Out",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Politoed",
+    "item": "Sitrus Berry",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Perish Song",
+     "Weather Ball",
+     "Hypnosis"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Occa Berry",
+    "ability": "Grassy Surge",
+    "nature": "Relaxed",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Grassy Glide",
+     "U-turn",
+     "Fake Out"
+    ]
+   },
+   {
+    "species": "Swampert",
+    "item": "Swampertite",
+    "ability": "Torrent",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Wave Crash",
+     "High Horsepower",
+     "Ice Punch"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc14 #3",
+  "sets": [
+   {
+    "species": "Archaludon",
+    "item": "Leftovers",
+    "ability": "Stamina",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     1,
+     1,
+     21,
+     11
+    ],
+    "moves": [
+     "Electro Shot",
+     "Protect",
+     "Draco Meteor",
+     "Snarl"
+    ]
+   },
+   {
+    "species": "Gengar",
+    "item": "Gengarite",
+    "ability": "Cursed Body",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     6,
+     0,
+     8,
+     20
+    ],
+    "moves": [
+     "Protect",
+     "Perish Song",
+     "Shadow Ball",
+     "Sludge Bomb"
+    ]
+   },
+   {
+    "species": "Incineroar",
+    "item": "Choice Band",
+    "ability": "Intimidate",
+    "nature": "Careful",
+    "evs": [
+     32,
+     0,
+     14,
+     0,
+     20,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Flare Blitz",
+     "Throat Chop",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Politoed",
+    "item": "Sitrus Berry",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Perish Song",
+     "Weather Ball",
+     "Hypnosis"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Occa Berry",
+    "ability": "Grassy Surge",
+    "nature": "Relaxed",
+    "evs": [
+     32,
+     0,
+     32,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Protect",
+     "Grassy Glide",
+     "U-turn",
+     "Fake Out"
+    ]
+   },
+   {
+    "species": "Swampert",
+    "item": "Swampertite",
+    "ability": "Torrent",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Protect",
+     "Wave Crash",
+     "High Horsepower",
+     "Ice Punch"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc15 #1",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc15 #2",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Choice Band",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Gholdengo",
+    "item": "Life Orb",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Nasty Plot",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Milotic",
+    "item": "Leftovers",
+    "ability": "Competitive",
+    "nature": "Calm",
+    "evs": [
+     32,
+     0,
+     29,
+     0,
+     5,
+     0
+    ],
+    "moves": [
+     "Muddy Water",
+     "Hypnosis",
+     "Coil",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Wood Hammer",
+     "Grassy Glide",
+     "Fake Out",
+     "High Horsepower"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc16 #1",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Focus Sash",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Extreme Speed",
+     "Flare Blitz",
+     "Head Smash",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Grassy Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Acrobatics",
+     "Protect"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "md mc16 #2",
+  "sets": [
+   {
+    "species": "Arcanine-Hisui",
+    "item": "Choice Band",
+    "ability": "Rock Head",
+    "nature": "Jolly",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Close Combat"
+    ]
+   },
+   {
+    "species": "Kingambit",
+    "item": "Life Orb",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Swords Dance",
+     "Sucker Punch",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Fake Out",
+     "Focus Blast",
+     "Zap Cannon",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Rillaboom",
+    "item": "Miracle Seed",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Grassy Glide",
+     "Fake Out",
+     "U-turn",
+     "Wood Hammer"
+    ]
+   },
+   {
+    "species": "Salamence",
+    "item": "Salamencite",
+    "ability": "Intimidate",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Draco Meteor",
+     "Tailwind",
+     "Protect"
+    ]
+   },
+   {
+    "species": "Sneasler",
+    "item": "Grassy Seed",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Close Combat",
+     "Dire Claw",
+     "Acrobatics",
+     "Protect"
+    ]
+   }
+  ]
+ }
+]

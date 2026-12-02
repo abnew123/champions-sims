@@ -127,6 +127,9 @@ SIMS = {
     # v48 (Battle sim, 2026-12-02): v47 plus Slow Start, Crush Grip, Rattled and Covet: every ability and legal move on M-D's list
     # supported (Order Up under Mega Tatsugiri apart); identical to v47 elsewhere
     'v48n1': dict(bin='champ-battle-v48', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
+    # v49 (Battle sim, 2026-12-02, commit 9a090de): v48 plus Special Order, Mega Tatsugiri's M-D ability (the user: "Intrepid Sword but
+    # special", +1 SpA once a battle; a Mega no longer Commands); identical to v48 elsewhere
+    'v49n1': dict(bin='champ-battle-v49', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
 }
 def sim(): return os.environ.get('TS_SIM', 'v3')
 def out_tag(seed0, per_job): return f'{seed0}_{per_job}' if sim() == 'v3' else f'{sim()}_{seed0}_{per_job}'

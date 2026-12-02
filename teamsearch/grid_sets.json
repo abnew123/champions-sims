@@ -99323,5 +99323,656 @@
 "Fake Out"
 ],
 "regional_count": 0
+},
+"Regidrago#6": {
+"species": "Regidrago",
+"item": "Life Orb",
+"ability": "Dragon's Maw",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Draco Meteor",
+"Protect",
+"Earth Power",
+"Ancient Power"
+],
+"regional_count": 0
+},
+"Regidrago#7": {
+"species": "Regidrago",
+"item": "Focus Sash",
+"ability": "Dragon's Maw",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Draco Meteor",
+"Protect",
+"Earth Power",
+"Ancient Power"
+],
+"regional_count": 0
+},
+"Regidrago#8": {
+"species": "Regidrago",
+"item": "Leftovers",
+"ability": "Dragon's Maw",
+"nature": "Timid",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Draco Meteor",
+"Protect",
+"Earth Power",
+"Ancient Power"
+],
+"regional_count": 0
+},
+"Heatran#6": {
+"species": "Heatran",
+"item": "Life Orb",
+"ability": "Flash Fire",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Protect",
+"Heat Wave",
+"Flash Cannon",
+"Earth Power"
+],
+"regional_count": 0
+},
+"Heatran#7": {
+"species": "Heatran",
+"item": "Focus Sash",
+"ability": "Flash Fire",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Protect",
+"Heat Wave",
+"Flash Cannon",
+"Earth Power"
+],
+"regional_count": 0
+},
+"Heatran#8": {
+"species": "Heatran",
+"item": "Leftovers",
+"ability": "Flash Fire",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Protect",
+"Heat Wave",
+"Flash Cannon",
+"Earth Power"
+],
+"regional_count": 0
+},
+"M-Heatran#2": {
+"species": "Heatran",
+"item": "Heatranite",
+"ability": "Flash Fire",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Protect",
+"Heat Wave",
+"Flash Cannon",
+"Earth Power"
+],
+"regional_count": 0
+},
+"Kingambit#69": {
+"species": "Kingambit",
+"item": "Choice Band",
+"ability": "Defiant",
+"nature": "Adamant",
+"evs": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"moves": [
+"Kowtow Cleave",
+"Sucker Punch",
+"Iron Head",
+"Poison Jab"
+],
+"regional_count": 0
+},
+"Kingambit#70": {
+"species": "Kingambit",
+"item": "Assault Vest",
+"ability": "Defiant",
+"nature": "Adamant",
+"evs": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"moves": [
+"Kowtow Cleave",
+"Sucker Punch",
+"Iron Head",
+"Poison Jab"
+],
+"regional_count": 0
+},
+"Gholdengo#53": {
+"species": "Gholdengo",
+"item": "Choice Specs",
+"ability": "Good as Gold",
+"nature": "Modest",
+"evs": [
+17,
+0,
+0,
+17,
+0,
+32
+],
+"moves": [
+"Make It Rain",
+"Shadow Ball",
+"Dazzling Gleam",
+"Psychic"
+],
+"regional_count": 0
+},
+"Gholdengo#54": {
+"species": "Gholdengo",
+"item": "Assault Vest",
+"ability": "Good as Gold",
+"nature": "Modest",
+"evs": [
+17,
+0,
+0,
+17,
+0,
+32
+],
+"moves": [
+"Make It Rain",
+"Shadow Ball",
+"Dazzling Gleam",
+"Psychic"
+],
+"regional_count": 0
+},
+"Volcarona#136": {
+"species": "Volcarona",
+"item": "Choice Specs",
+"ability": "Flame Body",
+"nature": "Modest",
+"evs": [
+21,
+0,
+15,
+5,
+1,
+24
+],
+"moves": [
+"Heat Wave",
+"Giga Drain",
+"Bug Buzz",
+"Psychic"
+],
+"regional_count": 0
+},
+"Volcarona#137": {
+"species": "Volcarona",
+"item": "Assault Vest",
+"ability": "Flame Body",
+"nature": "Modest",
+"evs": [
+21,
+0,
+15,
+5,
+1,
+24
+],
+"moves": [
+"Heat Wave",
+"Giga Drain",
+"Bug Buzz",
+"Psychic"
+],
+"regional_count": 0
+},
+"Pelipper#100": {
+"species": "Pelipper",
+"item": "Choice Specs",
+"ability": "Drizzle",
+"nature": "Bold",
+"evs": [
+31,
+0,
+0,
+0,
+24,
+11
+],
+"moves": [
+"Hurricane",
+"Weather Ball",
+"Muddy Water",
+"Ice Beam"
+],
+"regional_count": 0
+},
+"Pelipper#101": {
+"species": "Pelipper",
+"item": "Assault Vest",
+"ability": "Drizzle",
+"nature": "Bold",
+"evs": [
+31,
+0,
+0,
+0,
+24,
+11
+],
+"moves": [
+"Hurricane",
+"Weather Ball",
+"Muddy Water",
+"Ice Beam"
+],
+"regional_count": 0
+},
+"Primarina#50": {
+"species": "Primarina",
+"item": "Choice Specs",
+"ability": "Liquid Voice",
+"nature": "Modest",
+"evs": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"moves": [
+"Hyper Voice",
+"Moonblast",
+"Sparkling Aria",
+"Energy Ball"
+],
+"regional_count": 0
+},
+"Primarina#51": {
+"species": "Primarina",
+"item": "Assault Vest",
+"ability": "Liquid Voice",
+"nature": "Modest",
+"evs": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"moves": [
+"Hyper Voice",
+"Moonblast",
+"Sparkling Aria",
+"Energy Ball"
+],
+"regional_count": 0
+},
+"Sylveon#54": {
+"species": "Sylveon",
+"item": "Choice Specs",
+"ability": "Pixilate",
+"nature": "Modest",
+"evs": [
+9,
+0,
+22,
+20,
+0,
+15
+],
+"moves": [
+"Hyper Voice",
+"Moonblast",
+"Psychic",
+"Shadow Ball"
+],
+"regional_count": 0
+},
+"Sylveon#55": {
+"species": "Sylveon",
+"item": "Assault Vest",
+"ability": "Pixilate",
+"nature": "Modest",
+"evs": [
+9,
+0,
+22,
+20,
+0,
+15
+],
+"moves": [
+"Hyper Voice",
+"Moonblast",
+"Psychic",
+"Shadow Ball"
+],
+"regional_count": 0
+},
+"Venusaur#37": {
+"species": "Venusaur",
+"item": "Choice Specs",
+"ability": "Chlorophyll",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Sludge Bomb",
+"Leaf Storm",
+"Earth Power",
+"Hyper Beam"
+],
+"regional_count": 0
+},
+"Venusaur#38": {
+"species": "Venusaur",
+"item": "Assault Vest",
+"ability": "Chlorophyll",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Sludge Bomb",
+"Leaf Storm",
+"Earth Power",
+"Hyper Beam"
+],
+"regional_count": 0
+},
+"Armarouge#72": {
+"species": "Armarouge",
+"item": "Choice Specs",
+"ability": "Weak Armor",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Armor Cannon",
+"Expanding Force",
+"Energy Ball",
+"Dragon Pulse"
+],
+"regional_count": 0
+},
+"Armarouge#73": {
+"species": "Armarouge",
+"item": "Assault Vest",
+"ability": "Weak Armor",
+"nature": "Modest",
+"evs": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"moves": [
+"Armor Cannon",
+"Expanding Force",
+"Energy Ball",
+"Dragon Pulse"
+],
+"regional_count": 0
+},
+"Regigigas#9": {
+"species": "Regigigas",
+"item": "Life Orb",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Protect",
+"Crush Grip",
+"High Horsepower",
+"Wide Guard"
+],
+"regional_count": 0
+},
+"Regigigas#10": {
+"species": "Regigigas",
+"item": "Focus Sash",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Protect",
+"Crush Grip",
+"High Horsepower",
+"Wide Guard"
+],
+"regional_count": 0
+},
+"Regigigas#11": {
+"species": "Regigigas",
+"item": "Leftovers",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Protect",
+"Crush Grip",
+"High Horsepower",
+"Wide Guard"
+],
+"regional_count": 0
+},
+"Regigigas#12": {
+"species": "Regigigas",
+"item": "Life Orb",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Protect",
+"Crush Grip",
+"High Horsepower",
+"Darkest Lariat"
+],
+"regional_count": 0
+},
+"Regigigas#13": {
+"species": "Regigigas",
+"item": "Focus Sash",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Protect",
+"Crush Grip",
+"High Horsepower",
+"Darkest Lariat"
+],
+"regional_count": 0
+},
+"Regigigas#14": {
+"species": "Regigigas",
+"item": "Leftovers",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Protect",
+"Crush Grip",
+"High Horsepower",
+"Darkest Lariat"
+],
+"regional_count": 0
+},
+"Regigigas#15": {
+"species": "Regigigas",
+"item": "Choice Band",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Crush Grip",
+"High Horsepower",
+"Darkest Lariat",
+"Rock Slide"
+],
+"regional_count": 0
+},
+"Regigigas#16": {
+"species": "Regigigas",
+"item": "Assault Vest",
+"ability": "Slow Start",
+"nature": "Jolly",
+"evs": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"moves": [
+"Crush Grip",
+"High Horsepower",
+"Darkest Lariat",
+"Rock Slide"
+],
+"regional_count": 0
 }
 }

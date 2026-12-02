@@ -1908,7 +1908,7 @@
     "regional_count": 0
    }
   },
-  "Regigigas#1": {
+  "Regigigas#9": {
    "forme": "Regigigas",
    "kind": "balanced",
    "fallback": false,
@@ -1928,14 +1928,14 @@
     ],
     "moves": [
      "Protect",
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Wide Guard"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#2": {
+  "Regigigas#10": {
    "forme": "Regigigas",
    "kind": "balanced",
    "fallback": true,
@@ -1955,14 +1955,14 @@
     ],
     "moves": [
      "Protect",
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Wide Guard"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#3": {
+  "Regigigas#11": {
    "forme": "Regigigas",
    "kind": "balanced",
    "fallback": true,
@@ -1982,14 +1982,14 @@
     ],
     "moves": [
      "Protect",
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Wide Guard"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#4": {
+  "Regigigas#12": {
    "forme": "Regigigas",
    "kind": "offense",
    "fallback": false,
@@ -2009,14 +2009,14 @@
     ],
     "moves": [
      "Protect",
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Darkest Lariat"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#5": {
+  "Regigigas#13": {
    "forme": "Regigigas",
    "kind": "offense",
    "fallback": true,
@@ -2036,14 +2036,14 @@
     ],
     "moves": [
      "Protect",
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Darkest Lariat"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#6": {
+  "Regigigas#14": {
    "forme": "Regigigas",
    "kind": "offense",
    "fallback": true,
@@ -2063,14 +2063,14 @@
     ],
     "moves": [
      "Protect",
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Darkest Lariat"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#7": {
+  "Regigigas#15": {
    "forme": "Regigigas",
    "kind": "attacker",
    "fallback": false,
@@ -2089,15 +2089,15 @@
      32
     ],
     "moves": [
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Darkest Lariat",
      "Rock Slide"
     ],
     "regional_count": 0
    }
   },
-  "Regigigas#8": {
+  "Regigigas#16": {
    "forme": "Regigigas",
    "kind": "attacker",
    "fallback": false,
@@ -2116,8 +2116,8 @@
      32
     ],
     "moves": [
+     "Crush Grip",
      "High Horsepower",
-     "Double-Edge",
      "Darkest Lariat",
      "Rock Slide"
     ],
@@ -2259,7 +2259,7 @@
     "regional_count": 0
    }
   },
-  "Regidrago#1": {
+  "Regidrago#6": {
    "forme": "Regidrago",
    "kind": "balanced",
    "fallback": false,
@@ -2278,15 +2278,15 @@
      32
     ],
     "moves": [
+     "Draco Meteor",
      "Protect",
-     "Dragon Energy",
-     "Ancient Power",
-     "Earth Power"
+     "Earth Power",
+     "Ancient Power"
     ],
     "regional_count": 0
    }
   },
-  "Regidrago#2": {
+  "Regidrago#7": {
    "forme": "Regidrago",
    "kind": "balanced",
    "fallback": true,
@@ -2305,15 +2305,15 @@
      32
     ],
     "moves": [
+     "Draco Meteor",
      "Protect",
-     "Dragon Energy",
-     "Ancient Power",
-     "Earth Power"
+     "Earth Power",
+     "Ancient Power"
     ],
     "regional_count": 0
    }
   },
-  "Regidrago#3": {
+  "Regidrago#8": {
    "forme": "Regidrago",
    "kind": "balanced",
    "fallback": true,
@@ -2332,10 +2332,10 @@
      32
     ],
     "moves": [
+     "Draco Meteor",
      "Protect",
-     "Dragon Energy",
-     "Ancient Power",
-     "Earth Power"
+     "Earth Power",
+     "Ancient Power"
     ],
     "regional_count": 0
    }
@@ -3042,7 +3042,7 @@
     "regional_count": 0
    }
   },
-  "Heatran#1": {
+  "Heatran#6": {
    "forme": "Heatran",
    "kind": "balanced",
    "fallback": false,
@@ -3061,15 +3061,15 @@
      32
     ],
     "moves": [
-     "Eruption",
      "Protect",
-     "Earth Power",
-     "Flash Cannon"
+     "Heat Wave",
+     "Flash Cannon",
+     "Earth Power"
     ],
     "regional_count": 0
    }
   },
-  "Heatran#2": {
+  "Heatran#7": {
    "forme": "Heatran",
    "kind": "balanced",
    "fallback": true,
@@ -3088,15 +3088,15 @@
      32
     ],
     "moves": [
-     "Eruption",
      "Protect",
-     "Earth Power",
-     "Flash Cannon"
+     "Heat Wave",
+     "Flash Cannon",
+     "Earth Power"
     ],
     "regional_count": 0
    }
   },
-  "Heatran#3": {
+  "Heatran#8": {
    "forme": "Heatran",
    "kind": "balanced",
    "fallback": true,
@@ -3115,10 +3115,10 @@
      32
     ],
     "moves": [
-     "Eruption",
      "Protect",
-     "Earth Power",
-     "Flash Cannon"
+     "Heat Wave",
+     "Flash Cannon",
+     "Earth Power"
     ],
     "regional_count": 0
    }
@@ -4932,7 +4932,7 @@
     "regional_count": 0
    }
   },
-  "M-Heatran#1": {
+  "M-Heatran#2": {
    "forme": "Heatran-Mega",
    "kind": "balanced",
    "fallback": false,
@@ -4951,10 +4951,10 @@
      32
     ],
     "moves": [
-     "Eruption",
      "Protect",
-     "Earth Power",
-     "Flash Cannon"
+     "Heat Wave",
+     "Flash Cannon",
+     "Earth Power"
     ],
     "regional_count": 0
    }
@@ -5202,6 +5202,60 @@
     "regional_count": 0
    }
   },
+  "Kingambit#69": {
+   "forme": "Kingambit",
+   "kind": "item Choice Band",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Kingambit",
+    "item": "Choice Band",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Kingambit#70": {
+   "forme": "Kingambit",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Kingambit",
+    "item": "Assault Vest",
+    "ability": "Defiant",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Kowtow Cleave",
+     "Sucker Punch",
+     "Iron Head",
+     "Poison Jab"
+    ],
+    "regional_count": 0
+   }
+  },
   "Basculegion#58": {
    "forme": "Basculegion",
    "kind": "item Choice Band",
@@ -5252,6 +5306,60 @@
      "Last Respects",
      "Aqua Jet",
      "Flip Turn"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Gholdengo#53": {
+   "forme": "Gholdengo",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Gholdengo",
+    "item": "Choice Specs",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Gholdengo#54": {
+   "forme": "Gholdengo",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Gholdengo",
+    "item": "Assault Vest",
+    "ability": "Good as Gold",
+    "nature": "Modest",
+    "evs": [
+     17,
+     0,
+     0,
+     17,
+     0,
+     32
+    ],
+    "moves": [
+     "Make It Rain",
+     "Shadow Ball",
+     "Dazzling Gleam",
+     "Psychic"
     ],
     "regional_count": 0
    }
@@ -5418,6 +5526,168 @@
     "regional_count": 0
    }
   },
+  "Volcarona#136": {
+   "forme": "Volcarona",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Volcarona",
+    "item": "Choice Specs",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Giga Drain",
+     "Bug Buzz",
+     "Psychic"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Volcarona#137": {
+   "forme": "Volcarona",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Volcarona",
+    "item": "Assault Vest",
+    "ability": "Flame Body",
+    "nature": "Modest",
+    "evs": [
+     21,
+     0,
+     15,
+     5,
+     1,
+     24
+    ],
+    "moves": [
+     "Heat Wave",
+     "Giga Drain",
+     "Bug Buzz",
+     "Psychic"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Pelipper#100": {
+   "forme": "Pelipper",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Pelipper",
+    "item": "Choice Specs",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Hurricane",
+     "Weather Ball",
+     "Muddy Water",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Pelipper#101": {
+   "forme": "Pelipper",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Pelipper",
+    "item": "Assault Vest",
+    "ability": "Drizzle",
+    "nature": "Bold",
+    "evs": [
+     31,
+     0,
+     0,
+     0,
+     24,
+     11
+    ],
+    "moves": [
+     "Hurricane",
+     "Weather Ball",
+     "Muddy Water",
+     "Ice Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Primarina#50": {
+   "forme": "Primarina",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Primarina",
+    "item": "Choice Specs",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Sparkling Aria",
+     "Energy Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Primarina#51": {
+   "forme": "Primarina",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Primarina",
+    "item": "Assault Vest",
+    "ability": "Liquid Voice",
+    "nature": "Modest",
+    "evs": [
+     32,
+     0,
+     0,
+     32,
+     2,
+     0
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Sparkling Aria",
+     "Energy Ball"
+    ],
+    "regional_count": 0
+   }
+  },
   "Excadrill#27": {
    "forme": "Excadrill",
    "kind": "item Choice Band",
@@ -5468,6 +5738,114 @@
      "Iron Head",
      "Rock Slide",
      "Double-Edge"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Sylveon#54": {
+   "forme": "Sylveon",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Sylveon",
+    "item": "Choice Specs",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Psychic",
+     "Shadow Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Sylveon#55": {
+   "forme": "Sylveon",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Sylveon",
+    "item": "Assault Vest",
+    "ability": "Pixilate",
+    "nature": "Modest",
+    "evs": [
+     9,
+     0,
+     22,
+     20,
+     0,
+     15
+    ],
+    "moves": [
+     "Hyper Voice",
+     "Moonblast",
+     "Psychic",
+     "Shadow Ball"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Venusaur#37": {
+   "forme": "Venusaur",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Venusaur",
+    "item": "Choice Specs",
+    "ability": "Chlorophyll",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Sludge Bomb",
+     "Leaf Storm",
+     "Earth Power",
+     "Hyper Beam"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Venusaur#38": {
+   "forme": "Venusaur",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Venusaur",
+    "item": "Assault Vest",
+    "ability": "Chlorophyll",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Sludge Bomb",
+     "Leaf Storm",
+     "Earth Power",
+     "Hyper Beam"
     ],
     "regional_count": 0
    }
@@ -5576,6 +5954,60 @@
      "Ice Beam",
      "Shadow Ball",
      "Uproar"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Armarouge#72": {
+   "forme": "Armarouge",
+   "kind": "item Choice Specs",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Armarouge",
+    "item": "Choice Specs",
+    "ability": "Weak Armor",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Armor Cannon",
+     "Expanding Force",
+     "Energy Ball",
+     "Dragon Pulse"
+    ],
+    "regional_count": 0
+   }
+  },
+  "Armarouge#73": {
+   "forme": "Armarouge",
+   "kind": "item Assault Vest",
+   "fallback": false,
+   "new": "item",
+   "set": {
+    "species": "Armarouge",
+    "item": "Assault Vest",
+    "ability": "Weak Armor",
+    "nature": "Modest",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Armor Cannon",
+     "Expanding Force",
+     "Energy Ball",
+     "Dragon Pulse"
     ],
     "regional_count": 0
    }

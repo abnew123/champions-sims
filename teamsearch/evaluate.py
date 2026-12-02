@@ -124,6 +124,9 @@ SIMS = {
     # M-C games are unchanged without the flag. Toxic Boost's multiplier: TS_TOXIC_BOOST (sim_env), else the engine's 1.5.
     'v46n1': dict(bin='champ-battle-v46', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1')),
     'v47n1': dict(bin='champ-battle-v47', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
+    # v48 (Battle sim, 2026-12-02): v47 plus Slow Start, Crush Grip, Rattled and Covet: every ability and legal move on M-D's list
+    # supported (Order Up under Mega Tatsugiri apart); identical to v47 elsewhere
+    'v48n1': dict(bin='champ-battle-v48', eg='egvalue9_sym2.json', grid=False, seedkey=True, env=dict(V41_ENV, BATTLE_NS='1', BALANCE_DEC2='1')),
 }
 def sim(): return os.environ.get('TS_SIM', 'v3')
 def out_tag(seed0, per_job): return f'{seed0}_{per_job}' if sim() == 'v3' else f'{sim()}_{seed0}_{per_job}'

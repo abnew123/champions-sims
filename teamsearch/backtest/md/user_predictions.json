@@ -1,0 +1,10 @@
+{
+ "about": "The user's M-D predictions, given 2026-12-02 about 3 am ET, before the M-C to M-D self-play played a game (pre-registered: compare with sp_pred_<i>.json and, later, with real M-D usage). The catalog gives each a fair test: Assault Vest Rillaboom and Archaludon, Choice Band Basculegion and Choice Specs Sylveon are new-item sets, and Heatran and Mega Heatran have blind sets (Heat Wave on the Protect sets).",
+ "predictions": [
+  "Rillaboom and Archaludon with Assault Vest will be strong on some teams",
+  "Basculegion may try its Choice item",
+  "Sylveon may try its Choice item",
+  "Heatran and Mega Heatran will both be good"
+ ],
+ "toxic_boost": "2x, to match Guts (the user)"
+}

@@ -9,9 +9,9 @@ closest to M-D. Builds under backtest/md/:
                           v2 sets (blind2: 'balanced', 'offense'), plus an 'attacker' kind (four attacks, Choice Band / Specs or
                           Assault Vest, M-D's new items); a species with Toxic Boost, Guts, Poison Heal, Flare Boost, Quick Feet or
                           Marvel Scale also gets its sets with that ability and the matching Orb
-                        - M-D's new items on M-C formes: each catalog forme's main set, if it has no Mega Stone and at most one
-                          status move. That move is swapped for its best further attack, and the item for Choice Band / Specs (by
-                          the set's attacking side) and for Assault Vest
+                        - M-D's new items on M-C formes: each catalog forme's main set, if it has no Mega Stone, at most two
+                          status moves and at least two attacks. Each status move is swapped for its best further attack, and the
+                          item for Choice Band / Specs (by the set's attacking side) and for Assault Vest
                       blind entries carry blind=True and new='blind' (climb.py TS_FORCE_NEW screens one swap to each blind forme a
                       round). Item entries carry new='item' (TS_FORCE_ITEMS screens one swap to each new item a round).
   md_blind.json       how each new set was chosen; prior_zero.json: the new base species (TS_PRIOR_ZERO); cells_md.txt: grid ids
@@ -50,6 +50,11 @@ ORB = {'Toxic Boost': 'Toxic Orb', 'Poison Heal': 'Toxic Orb', 'Quick Feet': 'To
 CHOICE = {'Physical': 'Choice Band', 'Special': 'Choice Specs'}
 NEW_ITEMS = ['Choice Band', 'Choice Specs', 'Assault Vest']
 forme = lambda s: L.battle_forme(s['species'], s['item'])
+# HP-scaled attacks (Eruption, Water Spout, Dragon Energy) stay out of blind2's Protect sets (they move after taking hits; the user,
+# 2026-12-02, expects Heatran to be good, and Eruption, popular through Mega Camerupt, crowded out Heat Wave); the all-attack kind
+# keeps them (the Choice Specs set that leads with one)
+HP_SCALED = {'Eruption', 'Water Spout', 'Dragon Energy'}
+_value2 = MB.value2
 cat_of = lambda m: (L.DEX['moves'].get(L.idf(m)) or {}).get('category', 'Status')
 
 def sheets():
@@ -107,7 +112,7 @@ def attacker(d, base_d, p, intim):
     if d['requiredItem']: return []
     mv = attack_pool(d); ab = d['abilities']
     ability = max(ab, key=lambda a: (ab[a] or 0, -list(ab).index(a)))
-    V = {m: MB.value2(m, x, d, ability, intim) for m, x in mv.items()}; V = {m: v for m, v in V.items() if v}
+    V = {m: _value2(m, x, d, ability, intim) for m, x in mv.items()}; V = {m: v for m, v in V.items() if v}
     def best3(cat):
         out, keys = [], set()
         for m in sorted((m for m in V if mv[m]['cat'] == cat), key=lambda m: -V[m][0]):
@@ -146,21 +151,23 @@ def orbs(d, sets):
     return out
 
 def item_variants(f, d, intim):
-    """M-D's new items on an M-C set (B.full): no Mega Stone and at most one status move, which gives way to its best further
-    attack on the set's attacking side (a new slot type); then Choice Band / Specs and Assault Vest"""
+    """M-D's new items on an M-C set (B.full): no Mega Stone, at least two attacks; each status move (at most two) gives way to its
+    best further attack on the set's attacking side (a new slot type); then Choice Band / Specs and Assault Vest. (Two status moves
+    allowed from 2026-12-02, the user expecting Choice Sylveon: Calm Mind / Detect / Hyper Voice / Moonblast)"""
     if (L.DEX['items'].get(L.idf(f['item'] or ''), {}) or {}).get('megaStone') or not d: return []
     status = [m for m in f['moves'] if cat_of(m) == 'Status']; atk = [m for m in f['moves'] if cat_of(m) != 'Status']
-    if len(status) > 1 or not atk: return []
+    if len(status) > 2 or len(atk) < 2: return []
     n = collections.Counter(cat_of(m) for m in atk)
     cat = max(('Physical', 'Special'), key=lambda c: (n[c], d['stats']['atk' if c == 'Physical' else 'spa']))
     moves = list(atk)
     if status:
         mv = attack_pool(d)
-        V = {m: MB.value2(m, x, d, f['ability'], intim) for m, x in mv.items() if x['cat'] == cat}; V = {m: v for m, v in V.items() if v}
+        V = {m: _value2(m, x, d, f['ability'], intim) for m, x in mv.items() if x['cat'] == cat}; V = {m: v for m, v in V.items() if v}
         keys = {V[m][1] for m in atk if m in V} | {((L.DEX['moves'].get(L.idf(m)) or {}).get('type'), False) for m in atk}
-        rep = [m for m in sorted(V, key=lambda m: -V[m][0]) if m not in moves and V[m][1] not in keys]
-        if not rep: return []
-        moves.append(rep[0])
+        for m in sorted(V, key=lambda m: -V[m][0]):
+            if len(moves) == 4: break
+            if m not in moves and V[m][1] not in keys: moves.append(m); keys.add(V[m][1])
+        if len(moves) < 4: return []
     return [dict(species=f['species'], item=it, ability=f['ability'], nature=f['nature'], moves=moves) for it in (CHOICE[cat], 'Assault Vest')
             if it != f['item']]
 
@@ -187,6 +194,8 @@ def main():
         if n not in over: over[n] = [m for m in G9[n] if m in ALL or m in OWN]
     dd = dexdump(names, over)
     for n in NEW: dd[n] = champions_d(n, dd.get(n))              # Champions' own types, stats and abilities
+    if 'Crush Grip' in dd['Regigigas']['moves']:                 # power by the target's HP: valued at its full 120 (Battle sim, v48)
+        dd['Regigigas']['moves']['Crush Grip'] = dict(dd['Regigigas']['moves']['Crush Grip'], bp=120)
     for m in NEW_MEGA: dd[m] = champions_d(m, None, dd[base_of(m)])
     p, items = MB.priors(sets, dd)
     q, intim = MB.intimidate_rate(full)
@@ -228,7 +237,9 @@ def main():
         d = dd.get(name)
         if not d or not d.get('moves'): print('no data for', name); continue
         base_d = dd.get(base_of(name)) if name in NEW_MEGA else None
-        ss = MB.blind2(name, d, base_d, p, items, intim); ss += attacker(d, base_d, p, intim); ss += orbs(d, ss)
+        ex = MB.EXCLUDE; MB.EXCLUDE = ex | HP_SCALED                    # blind2 reads EXCLUDE from build_mb's namespace
+        ss = MB.blind2(name, d, base_d, p, items, intim); MB.EXCLUDE = ex
+        ss += attacker(d, base_d, p, intim); ss += orbs(d, ss)
         for s in ss: add(s, name, s['kind'], s['fallback'], 'blind', bool(d['requiredItem']))
     nblind = len(swap) - nb
     for fm, f in mains:

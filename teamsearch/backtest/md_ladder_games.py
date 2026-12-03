@@ -9,7 +9,7 @@ result that differs from the scored one is counted). Per Pokemon of mine, from t
   - fainted, turn fainted, fainted before using a move, fainted "without doing anything" (no damage dealt, no Tailwind set, no
     Encore or Trick landed), and who knocked it out
   - items used up (Focus Sash, White Herb), Charizard's Mega turn, Whimsicott's Tailwind turns, turn-1 moves of the lead
-  bin/teamsearch-py backtest/md_ladder_games.py [team (sure-hit; raichu: md_ladder_raichu.py's)]  -> backtest/md/ladder_test/games_<team>.json and games_<team>.txt,
+  bin/teamsearch-py backtest/md_ladder_games.py [team (sure-hit; raichu: md_ladder_raichu.py's; basculegion etc.: md_ladder_swap.py's)]  -> backtest/md/ladder_test/games_<team>.json and games_<team>.txt,
                                                                      log backtest/md/ladder_games.log
 """
 import os, sys, re, json, glob, time, hashlib, threading, collections
@@ -151,11 +151,17 @@ def report(A, variants, order):
     return '\n'.join(out)
 
 NAME = sys.argv[1] if len(sys.argv) > 1 else 'sure-hit'
+SWAPS = {'basculegion': 'Basculegion', 'kingambit': 'Kingambit', 'incineroar': 'Incineroar', 'heatran': 'Heatran'}
 def main():
     if NAME == 'raichu': import md_ladder_raichu                # adds the Raichu-Y set and six to T
+    if NAME in SWAPS:                                        # md_ladder_swap.py: the Raichu six with Gholdengo replaced
+        import md_ladder_swap as SW; T.TEAMS[NAME] = [f'rd/{SWAPS[NAME]}' if g == 'rd/Gholdengo' else g for g in SW.BASE]
     gids = T.TEAMS[NAME]; by_sp = {T.SETS[g]['species']: g for g in gids}
     sp = lambda bb: {k: ([by_sp[s] for s in l], [by_sp[s] for s in b]) for k, (l, b) in bb.items()}
-    if NAME == 'raichu':                                     # md_ladder_raichu.py's six and brings
+    if NAME in SWAPS:
+        sw = json.load(open(os.path.join(T.OUT, 'swap_result.json')))[SWAPS[NAME]]
+        var = {'forced lead': sp(sw['forced']['brings']), 'free brings': sp(sw['free']['brings'])}
+    elif NAME == 'raichu':                                   # md_ladder_raichu.py's six and brings
         rr = json.load(open(os.path.join(T.OUT, 'raichu_result.json')))
         var = {'forced lead': sp(rr['brings']['raichu forced']), 'free brings': sp(rr['brings']['raichu free'])}
     else:
@@ -166,7 +172,7 @@ def main():
     for vr, b in var.items():
         jobs, rows, mism = replay(NAME, vr, b); summary[vr] = dict(games=len(rows), mismatched=mism, won=sum(r['rows'][0]['v'] for r in rows) / len(rows))
         for j, r in zip(jobs, rows): parse(j, r, A, vr)
-    order = ['Regidrago', 'Whimsicott', 'Raichu' if NAME == 'raichu' else 'Charizard', 'Gholdengo', 'Rillaboom', 'Sneasler']
+    order = ['Regidrago', 'Whimsicott', 'Charizard' if NAME == 'sure-hit' else 'Raichu', SWAPS.get(NAME, 'Gholdengo'), 'Rillaboom', 'Sneasler']
     txt = '\n'.join(f"{vr}: {s['games']} games, won {100 * s['won']:.1f}% ({s['mismatched']} replays differ from the scored game)" for vr, s in summary.items()) + report(A, list(var), order)
     base = os.path.join(T.OUT, f'games_{NAME}')
     open(base + '.txt', 'w').write(txt + '\n')

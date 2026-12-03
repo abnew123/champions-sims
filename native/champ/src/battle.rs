@@ -74,6 +74,8 @@ pub struct Battle {
     /// battle.lastMove's id, kept across turns (last_move above is an ActiveMove slot, cleared with them at the end of a turn); Copycat
     /// reads it (2026-11-07)
     pub last_move_id: Option<Id>,
+    /// EXACT_ACC (crate::exact): the accuracy outcomes forced on this play of a turn; None everywhere else
+    pub acc_force: Option<Box<crate::exact::AccForce>>,
 }
 
 /// up to four pokemon refs without allocating (derefs to a slice)

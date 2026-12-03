@@ -62,6 +62,12 @@ impl<'a> Cells<'a> {
         let (mut s, mut c) = self.acc.get(&(i, j)).copied().unwrap_or((0.0, 0));
         if c >= n { return s / c as f64; }
         while c < n {
+            if crate::exact::exact_acc()[0] {
+                let (cfg, uns) = (self.cfg, &mut self.uns); let mut v = 0.0;
+                self.sims += crate::exact::turn_branches(self.b, self.cs[c], [self.msw[i], self.tsw[j]], |x, w, _| {
+                    resolve_switches(x, cfg, None); for u in &x.unsupported { if !uns.contains(u) { uns.push(u.clone()); } } v += w * value(x, cfg); });
+                s += v; *self.sq.entry((i, j)).or_insert(0.0) += v * v; c += 1; continue;
+            }
             let mut x = self.b.clone(); x.prng = Prng::gen5(self.cs[c]); x.run_turn([self.msw[i], self.tsw[j]]); resolve_switches(&mut x, self.cfg, None);
             let v = value(&mut x, self.cfg); s += v; *self.sq.entry((i, j)).or_insert(0.0) += v * v;
             for u in &x.unsupported { if !self.uns.contains(u) { self.uns.push(u.clone()); } }

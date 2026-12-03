@@ -130,7 +130,9 @@ pub(crate) fn resolve_switches_forced(b: &mut Battle, cfg: &Cfg, forced: &mut [s
 fn one_turn(b: &Battle, cfg: &Cfg, mine: &[[PChoice; 2]], theirs: &[[PChoice; 2]], cseeds: &[[u16; 4]]) -> Vec<Vec<f64>> {
     mine.iter().map(|r| theirs.iter().map(|c| {
         let mut s = 0.0;
-        for cs in cseeds { let mut x = b.clone(); x.prng = Prng::gen5(*cs); x.run_turn([*r, *c]); resolve_switches(&mut x, cfg, None); s += value(&mut x, cfg); }
+        for cs in cseeds {
+            if crate::exact::exact_acc()[0] { crate::exact::turn_branches(b, *cs, [*r, *c], |x, w, _| { resolve_switches(x, cfg, None); s += w * value(x, cfg); }); continue; }
+            let mut x = b.clone(); x.prng = Prng::gen5(*cs); x.run_turn([*r, *c]); resolve_switches(&mut x, cfg, None); s += value(&mut x, cfg); }
         s / cseeds.len() as f64 }).collect()).collect()
 }
 /// the planner's game from here on (both sides on the one-turn equilibrium, as play_game) with forced replacements resolved

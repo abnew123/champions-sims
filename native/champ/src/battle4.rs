@@ -205,7 +205,17 @@ fn play(start: &Battle, cfg: &Cfg, mut rng: f64, key: u64, keep_log: bool, st_jo
         let mut cell2 = |i: usize, j: usize, b: &Battle| -> (f64, f64) {
             *cache.entry((i, j)).or_insert_with(|| {
                 let mut s = (0.0, 0.0);
-                for (k, c) in cs.iter().enumerate() { let mut x = b.clone(); x.prng = Prng::gen5(*c); x.run_turn([msw[i], tsw[j]]); resolve_switches(&mut x, cfg, None); let v = value2(&mut x, cfg); if k < nss[0] { s.0 += v.0; } if k < nss[1] { s.1 += v.1; } }
+                let ex = crate::exact::exact_acc();
+                for (k, c) in cs.iter().enumerate() {
+                    if (ex[0] && k < nss[0]) || (ex[1] && k < nss[1]) {
+                        // EXACT_ACC (crate::exact): a side with it on takes the accuracy outcomes weighted, the other the unforced play
+                        crate::exact::turn_branches(b, *c, [msw[i], tsw[j]], |x, w, nat| {
+                            resolve_switches(x, cfg, None); let v = value2(x, cfg);
+                            if k < nss[0] { if ex[0] { s.0 += w * v.0; } else if nat { s.0 += v.0; } }
+                            if k < nss[1] { if ex[1] { s.1 += w * v.1; } else if nat { s.1 += v.1; } } });
+                        continue;
+                    }
+                    let mut x = b.clone(); x.prng = Prng::gen5(*c); x.run_turn([msw[i], tsw[j]]); resolve_switches(&mut x, cfg, None); let v = value2(&mut x, cfg); if k < nss[0] { s.0 += v.0; } if k < nss[1] { s.1 += v.1; } }
                 (s.0 / nss[0] as f64, s.1 / nss[1] as f64) })
         };
         // BATTLE_FULLSW=1 (champ-battle-v21): one full matrix game, both sides' switches in both sides' matrices (the one-layer model
@@ -504,6 +514,10 @@ fn play(start: &Battle, cfg: &Cfg, mut rng: f64, key: u64, keep_log: bool, st_jo
                     let (mix, tot): (Vec<f64>, f64) = if s == 0 { (y.clone(), y.iter().sum()) } else { (x.clone(), x.iter().sum()) };
                     let mut val = |row: usize| -> f64 { let mut v = 0.0; for (c, w) in mix.iter().enumerate() { if *w > 1e-4 { v += w * if s == 0 { cell2(row, c, &b).0 } else { 1.0 - cell2(c, row, &b).1 }; } } v / tot.max(1e-9) };
                     let (v_no, v_mega) = (val(mine_i), val(ti));
+                    // the other side's options in its mix (weight > 1%), each with both values (champ-battle-v53)
+                    let cols: Vec<Value> = mix.iter().enumerate().filter(|(_, w)| **w > 0.01).map(|(c, w)| {
+                        let (a, z) = if s == 0 { (cell2(mine_i, c, &b).0, cell2(ti, c, &b).0) } else { (1.0 - cell2(c, mine_i, &b).1, 1.0 - cell2(c, ti, &b).1) };
+                        json!([label(&b, 1 - s, &their[c]), *w / tot.max(1e-9), a, z]) }).collect();
                     // outcomes against the sampled reply, 8 seeds, both ways
                     let mut actives: Vec<MonRef> = vec![]; for sd in 0..2u8 { for kk in 0..2 { if let Some(q) = b.sides[sd as usize].active[kk] { actives.push((sd, q)); } } }
                     let names: Vec<String> = actives.iter().map(|q| b.dex.species.get(b.p(*q).species).map(|x| x.name.to_string()).unwrap_or_default()).collect();
@@ -524,7 +538,7 @@ fn play(start: &Battle, cfg: &Cfg, mut rng: f64, key: u64, keep_log: bool, st_jo
                     let rec = json!({"job": st_job, "g": st_g, "turn": turn, "side": s, "species": names[(s as usize) * 2 + k], "move": b.dex.mv(mid).tmpl.name, "label": label(&b, s, &ch),
                         "reply": label(&b, 1 - s, &their[their_j]), "tr": find(&b.field.pseudo, "trickroom").and_then(|x| x.duration).unwrap_or(0),
                         "ability_now": b.p(m).ability, "mega_ability": mega_ab, "types_now": b.p(m).types.clone(), "mega_types": mega_types,
-                        "v_no_mega": v_no, "v_mega": v_mega, "gap": v_mega - v_no, "weight_no_mega": if s == 0 { x[mine_i] } else { y[mine_i] }, "weight_mega": if s == 0 { x[ti] } else { y[ti] },
+                        "v_no_mega": v_no, "v_mega": v_mega, "gap": v_mega - v_no, "cols": cols, "weight_no_mega": if s == 0 { x[mine_i] } else { y[mine_i] }, "weight_mega": if s == 0 { x[ti] } else { y[ti] },
                         "outcome_no_mega": run(ch), "outcome_mega": run(twin)});
                     if let Ok(mut f) = std::fs::OpenOptions::new().create(true).append(true).open(&path) { use std::io::Write; let _ = writeln!(f, "{}", rec); }
                 }

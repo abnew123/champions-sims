@@ -19,7 +19,7 @@ pub fn new_battle(dex: &'static Dex, reg: &'static crate::handlers::Reg, pre: &V
              faint_queue: vec![], amoves: vec![], active_move: None, active_pokemon: None, active_target: None, effect: None, effect_state: SLoc::Nil,
              event: None, event_depth: 0, temp: vec![], log: vec![], logging: std::env::var("LOG").is_ok(), mid_turn: false, request_switch: false,
              last_successful_move_this_turn: None, last_move: None, unsupported: vec![], quick_claw_roll: false, eff_type: "", nevents: 0, nfind: 0, speed_order: vec![],
-             last_move_id: l.last_move }
+             last_move_id: l.last_move, acc_force: None }
 }
 /// "move 2 1 mega, switch 3" -> per active slot: move (request index, target loc, mega) / switch (team position) / pass
 pub fn parse_choice(s: &str) -> [PChoice; 2] {

@@ -922,7 +922,8 @@ impl Battle {
         if *acc == RV::B(true) { return true; }
         let mut p = acc.num();
         if Self::miss_double() == Some(m.0) { p = (2.0 * p - 100.0).max(0.0); }
-        let hit = self.prng.chance(p as i64, 100);
+        let mut hit = self.prng.chance(p as i64, 100);
+        if let Some(af) = self.acc_force.as_mut() { hit = af.check(p as i64, hit); }
         if miss_stats() { let mid = self.am(am).id; let mut g = MISS_STATS.lock().unwrap(); let e = g.entry((m.0, mid)); e.0 += 1; if !hit { e.1 += 1; } }
         hit
     }

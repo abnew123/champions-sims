@@ -1627,6 +1627,27 @@ registrations since its second version) and checks reachability of real logs in 
   Blast is right, and the flag removes it. The proposed fix instead: score accuracy exactly in the search (hit and miss weighted by the
   hit chance, not the few seeds). Team search is checking first how many of the 105 early Zap Cannons / Focus Blasts had an Electric
   attacker that Lightning Rod could matter against (the user: "Let's have team search run the check").
+- **champ-battle-v53 (2026-12-03, 5:15 pm) = v52 + `EXACT_ACC` (the user's yes to scoring accuracy exactly).** native/champ/src/exact.rs:
+  a cell's turn is played once per outcome of each accuracy check that can go either way (forced hit, forced miss), weighted by the hit
+  chance, instead of trusting the seeds. sim.rs roll_accuracy still takes the PRNG draw when forced, so the rest of the turn draws the
+  same numbers wherever the outcomes agree; exactly one branch is the unforced play. `EXACT_ACC=1` both sides, `s0` / `s1` one side;
+  `EXACT_ACC_P` (default 85: only checks at most this likely to hit branch) and `EXACT_ACC_MAX` (default 3 checks a turn, so at most
+  8 plays). In the self-play planner (battle4 cell2: a side with it off takes the unforced play), the bot's evaluator (evalpos root
+  cells, deep.rs static rolls; deep rolls search the unforced play and are paired with its static value, Cell.nat) and spot one_turn.
+  The Mega audit (`BATTLE_MEGA_AUDIT`) now also logs each reply in the other side's mix with both values ("cols"). **Checked**: flag off,
+  the first 40 games of the Raichu-Y run (v51n1 env, Toxic Boost 2x, one thread) byte-identical to v51. Flag on, all 933 starts of that
+  run (pssim/results/exactacc, git-ignored; 2 threads, so paired by start, not move for move): Raichu's moves before its Mega Focus Blast
+  16 -> 11, Zap Cannon 32 -> 30, their misses 14 -> 10, mean result 0.586 -> 0.597 (within noise), engine time +13%. With an Electric
+  attacker only in the opponent's back the early attacks fell 12 -> 2; with none left they stayed (19 -> 20). **Why so little: it was
+  mostly not accuracy.** Replaying those games with the Mega audit, the planner's own values had the unevolved attack ahead of its Mega
+  twin against the opponent's mix every time, flag off and on alike: (1) Lightning Rod against Regieleki and other Electric attackers;
+  (2) No Guard works both ways: a Mega Raichu-Y is always hit by the opponent's Magma Storm, Blizzard, Electroweb (job 921: Mega Heatran's
+  Magma Storm KOs it in 7 of 8 rolls after the Mega, 4 of 8 unevolved); (3) the largest gaps, on turn 1 against Farigiraf's Trick Room,
+  are other luck on Team search's one roll a cell: Zap Cannon paralyses Farigiraf before Trick Room (-7 priority) and full paralysis is
+  1 in 8, and the Mega's No Guard skips the accuracy draw, so the Mega and unevolved cells play the turn on different random numbers. At
+  `BATTLE_NS=16` Raichu Mega Evolves on turn 1 in all five such games checked (jobs 554, 805, 918, 921, 932), flag off and on. So the
+  user's point holds (staying unevolved can be right), and what remains is single-roll luck in general, not accuracy in particular.
+  Not on the bot. `bin/champ-battle-v53.sha256`, `src_battle_v53.tar.gz`.
 - **Bot decision files: fresh tags (2026-12-02, 1:30 pm; Eval bar's find).** A decision's files were bot/out/pos/t{rqid}_{5 random hex}
   .pos/.eval.jsonl, and the folder keeps every decision (about 13,000 t5_ files), so a tag could name an earlier game's; evalpos resumes
   (skips a position already named in its output, and every bot position is "bot t1 h0 p1"), so the bot read the old game's eval: its

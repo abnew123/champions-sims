@@ -38,7 +38,9 @@ impl Stats {
     fn err_ms(&self, p: &Params) -> f64 { (self.err_sq + 5.0 * p.sd0 * p.sd0) / (self.err_n as f64 + 5.0) }
     pub fn rms_correction(&self) -> f64 { if self.err_n == 0 { 0.0 } else { (self.err_sq / self.err_n as f64).sqrt() } }
 }
-struct Cell { st: Vec<f64>, sum: f64, sq: f64, deep: Vec<Deep> }
+/// st: the static rolls' values (with EXACT_ACC, each the weighted mean over its accuracy outcomes); nat: the same rolls' unforced
+/// plays, which are the positions deepen() searches, so the corrections d.v - nat[q] pair each child with its own static value
+struct Cell { st: Vec<f64>, nat: Vec<f64>, sum: f64, sq: f64, deep: Vec<Deep> }
 /// a deep roll: the child's value; node None when the child position is over or has no choices (its static value is then exact)
 struct Deep { v: f64, node: Option<Box<Node>> }
 /// EVAL_DEEP_K0 (default 0, 2026-10-14, the user: steady the decisions with depth): a cell's mean correction counts K / (K + k0) of
@@ -49,7 +51,7 @@ impl Cell {
         let ms = self.sum / self.st.len().max(1) as f64;
         if self.deep.is_empty() { return ms; }
         let k = self.deep.len() as f64;
-        ms + k / (k + deep_k0()) * self.deep.iter().enumerate().map(|(q, d)| d.v - self.st[q]).sum::<f64>() / k
+        ms + k / (k + deep_k0()) * self.deep.iter().enumerate().map(|(q, d)| d.v - self.nat[q]).sum::<f64>() / k
     }
     fn var_st(&self) -> f64 { let n = self.st.len() as f64; if n < 2.0 { 0.0 } else { ((self.sq - self.sum * self.sum / n) / (n - 1.0)).max(0.0) } }
     fn var_err(&self) -> Option<f64> {
@@ -88,9 +90,16 @@ impl Node {
     }
     fn roll(&mut self, cfg: &Cfg, i: usize, j: usize, st: &mut Stats) {
         let k = self.cells.get(&(i, j)).map(|c| c.st.len()).unwrap_or(0);
-        let mut x = self.after(cfg, i, j, k, st); let v = value(&mut x, cfg); st.sims += 1;
-        let c = self.cells.entry((i, j)).or_insert(Cell { st: vec![], sum: 0.0, sq: 0.0, deep: vec![] });
-        c.st.push(v); c.sum += v; c.sq += v * v;
+        let (v, nv) = if crate::exact::exact_acc()[0] {
+            let (mut v, mut nv) = (0.0, 0.0);
+            st.sims += crate::exact::turn_branches(&self.b, seed4(self.key ^ ((k as u64) << 52)), [self.msw[i], self.tsw[j]], |x, w, nat| {
+                resolve_switches(x, cfg, None);
+                for u in &x.unsupported { if !st.uns.contains(u) { st.uns.push(u.clone()); } }
+                let y = value(x, cfg); v += w * y; if nat { nv = y; } });
+            (v, nv)
+        } else { let mut x = self.after(cfg, i, j, k, st); let v = value(&mut x, cfg); st.sims += 1; (v, v) };
+        let c = self.cells.entry((i, j)).or_insert(Cell { st: vec![], nat: vec![], sum: 0.0, sq: 0.0, deep: vec![] });
+        c.st.push(v); c.nat.push(nv); c.sum += v; c.sq += v * v;
     }
     fn get(&mut self, cfg: &Cfg, i: usize, j: usize, st: &mut Stats) -> f64 {
         while self.cells.get(&(i, j)).map(|c| c.st.len()).unwrap_or(0) < self.base { self.roll(cfg, i, j, st); }
@@ -100,7 +109,7 @@ impl Node {
     fn deepen(&mut self, cfg: &Cfg, i: usize, j: usize, p: &Params, st: &mut Stats) {
         let k = self.cells.get(&(i, j)).map(|c| c.deep.len()).unwrap_or(0);
         while self.cells.get(&(i, j)).map(|c| c.st.len()).unwrap_or(0) <= k { self.roll(cfg, i, j, st); }
-        let s_k = self.cells[&(i, j)].st[k];
+        let s_k = self.cells[&(i, j)].nat[k];
         let child = self.after(cfg, i, j, k, st);
         let before = st.sims;
         let ck = mix64(self.key ^ ((i as u64) << 44) ^ ((j as u64) << 24) ^ (k as u64) ^ 0xDEE9);

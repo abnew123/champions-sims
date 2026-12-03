@@ -50,7 +50,8 @@ function damage(atk, foeSet, roll) {
   if (atk.hp) us.hp = Math.floor(us.maxhp * atk.hp);                                               // e.g. Dragon Energy at half HP
   if (atk.noItem) us.item = '';                                                                    // e.g. Acrobatics after White Herb
   const mv = dex.moves.get(atk.move); const tgt = ['normal', 'any', 'adjacentFoe'].includes(mv.target) ? ' 1' : '';
-  const c1 = `move ${atk.slot + 1}${tgt}${us.canMegaEvo ? ' mega' : ''}, move 1`, c2 = `move 1${them.canMegaEvo ? ' mega' : ''}, move 1`;
+  const fmv = dex.moves.get(foeSet.moves[0]); const ft = ['normal', 'any', 'adjacentFoe'].includes(fmv.target) ? ' 1' : '';   // a foe attack (for Sucker Punch) aims at our attacker
+  const c1 = `move ${atk.slot + 1}${tgt}${us.canMegaEvo ? ' mega' : ''}, move 1`, c2 = `move 1${ft}${them.canMegaEvo ? ' mega' : ''}, move 1`;
   if (!b.choose('p1', c1) || !b.choose('p2', c2)) throw new Error(`bad choice ${c1} / ${c2}: ${b.sides.map(s => s.choice.error).join(' ')}`);
   return {dmg: got, maxhp: them.maxhp, form: them.species.name, ability: them.ability, weather: b.field.weather, terrain: b.field.terrain};
 }

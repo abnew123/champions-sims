@@ -1,7 +1,7 @@
 """The Raichu-Y Regidrago six with Gholdengo (Make It Rain: 95%, the six's last move that can miss) replaced, against M-D ladder teams
 (the user, 2026-12-03: "if it also seems to be with raichu I wonder if we can also replace it, given it's the final non 100% er").
 Candidates: the common partners of Regidrago + Whimsicott on the ladder, each with its most common all-100% ladder set and item not
-already on the six; spreads as md_ladder_test.py (the most common regional spread with the ladder's usual nature; Heatran, new in
+already on the six (no Flash Cannon Gholdengo: the user, "giving it a weaker move isn't going to help"); spreads as md_ladder_test.py (the most common regional spread with the ladder's usual nature; Heatran, new in
 M-D, the default for a +SpA nature).
 Each candidate six gets the bring searches of LT_MODES (free and/or forced: the Regidrago + Whimsicott lead) and is scored on the same
 entries and seeds as the Raichu six (its games come back from cache), paired: candidate minus the Raichu six with Gholdengo.
@@ -17,7 +17,6 @@ def say(s):
     with open(LOG, 'a') as f: f.write(f"{time.strftime('%I:%M %p')} {s}\n")
 
 CANDS = {
- 'Gholdengo-acc': T.S('Gholdengo', 'Choice Specs', 'Good as Gold', 'Modest', [17, 0, 0, 17, 0, 32], ['Shadow Ball', 'Flash Cannon', 'Power Gem', 'Trick']),
  'Basculegion':   T.S('Basculegion', 'Choice Scarf', 'Adaptability', 'Adamant', [2, 32, 0, 0, 0, 32], ['Last Respects', 'Wave Crash', 'Aqua Jet', 'Flip Turn']),
  'Kingambit':     T.S('Kingambit', 'Chople Berry', 'Defiant', 'Adamant', [32, 32, 0, 0, 2, 0], ['Sucker Punch', 'Kowtow Cleave', 'Iron Head', 'Protect']),
  'Incineroar':    T.S('Incineroar', 'Sitrus Berry', 'Intimidate', 'Careful', [32, 0, 14, 0, 20, 0], ['Fake Out', 'Flare Blitz', 'Parting Shot', 'Throat Chop']),

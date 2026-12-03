@@ -1628,9 +1628,10 @@ registrations since its second version) and checks reachability of real logs in 
   games, one per opponent and match, 166 at the start; species none has shown from Team search's md_pool.json; the brain rebuilds it when
   a day old) and then random_prior() (Showdown's gen9 random doubles sets, moves Champions has, Sitrus Berry, a neutral nature). The first
   failed decision of the 15 recent affected games now gives a position and a move in 14. Left: an open sheet naming Greninja-Bond while
-  the field shows Greninja is still "no set for Greninja" in evalbar/botpos.py (1 game in 245), and the engine has no Battle Bond. The Bo1
-  client from 2:49 pm runs detached (the terminal panel was at its tab limit, and closing the old client tabs would show their chat
-  echoes); its output is appended to bot/out/client_bo1.out, for the user to read.
+  the field shows Greninja gave "no set for Greninja" (1 game in 245): Eval bar's 8b940e9 (replay.parse_sheet keys it as Greninja),
+  in both clients from their 3:08 pm restart; the engine has no Battle Bond. Both clients run detached since then (nohup; the terminal
+  panel was at its tab limit, and closing the old client tabs would show their chat echoes); their output is appended to
+  bot/out/client_bo3.out and client_bo1.out, for the user to read. Stop one with kill on its pid (pgrep -f "node.*bot/client.js").
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

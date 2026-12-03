@@ -1,5 +1,5 @@
 #!/bin/bash
-# M-C to M-D self-play on the Mac, 4 cores (the user, 2026-12-02: "some self play would be good", the day M-D's species and items
+# M-C to M-D self-play on the Mac, SP_CORES cores (default 4; the user allowed 6 on 2026-12-03) (the user, 2026-12-02: "some self play would be good", the day M-D's species and items
 # were announced):
 #   1. backtest/build_md.py: Stuttgart's field and sets, blind sets for M-D's new species and Megas, and M-D's new items on M-C sets
 #   2. one-on-one cells for the sets that lack them
@@ -11,7 +11,7 @@
 # launch with TS_TOXIC_BOOST=2).
 #   usage, from the repo root: nohup teamsearch/bin/teamsearch-bash teamsearch/cloud/mac_selfplay_md.sh [prep] &
 cd "$(dirname "$0")/.."
-export TS_PARALLEL=1 TS_THREADS=4 TS_PREFILTER_PROCS=4 NPROC=4
+C=${SP_CORES:-4}; export TS_PARALLEL=1 TS_THREADS=$C TS_PREFILTER_PROCS=$C NPROC=$C
 export PYTHONPATH="$(../.venv/bin/python3 -c 'import site; print(site.getsitepackages()[0])'):$PWD"
 export TS_PROC_EXE=$PWD/bin/teamsearch-py TS_MOVESET=$PWD/../regionals/smogon_mc_2026-09_moveset.txt
 PY=$PWD/bin/teamsearch-py; mkdir -p backtest/md; LOG=backtest/md/selfplay.log; SIM=${SP_SIM:-v51n1}
@@ -23,7 +23,7 @@ fi
 ids=(); while IFS= read -r l; do [ -n "$l" ] && ids+=("$l"); done < backtest/md/cells_md.txt
 if [ ${#ids[@]} -gt 0 ]; then
   echo "$(date '+%I:%M %p') $SIM M-D: one-on-one cells for ${#ids[@]} sets" >> $LOG
-  for t in 0 1; do (cd mx && TR=$t NPROC=4 nice -n 10 $PY grid_pool.py "${ids[@]}" >> ../round_cells.log 2>&1) || fail cells $?; done
+  for t in 0 1; do (cd mx && TR=$t NPROC=$C nice -n 10 $PY grid_pool.py "${ids[@]}" >> ../round_cells.log 2>&1) || fail cells $?; done
   : > backtest/md/cells_md.txt
 fi
 [ "$1" = prep ] && exit 0

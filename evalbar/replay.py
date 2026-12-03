@@ -35,13 +35,18 @@ def disp(forme):
     if '-Mega' in forme:
         base, _, suf = forme.partition('-Mega'); return 'Mega ' + base + (' ' + suf.strip('-') if suf.strip('-') else '')
     return forme
+# a forme Showdown shows as its base species, at team preview and on the field: the sheet's entry is keyed and named as the log shows it
+# (Battle sim, 2026-12-03: a sheet with Greninja-Bond against a field Greninja gave the bot "no set for Greninja" and Showdown's default
+# all game). Battle Bond is one of Greninja's abilities in the engine data, so the set stays whole
+SHOWN = {'greninjabond': 'Greninja'}
 def parse_sheet(s):
     """team sheet line -> {species id: {'item', 'ability', 'moves', 'nature'}} with display names"""
     out = {}
     for blob in s.split(']'):
         f = blob.split('|')
         if len(f) < 6: continue
-        out[toid(f[1] or f[0])] = {'species': f[1] or f[0], 'item': camel(f[2]), 'ability': camel(f[3]), 'moves': [camel(m) for m in f[4].split(',') if m], 'nature': f[5]}
+        sp = SHOWN.get(toid(f[1] or f[0]), f[1] or f[0])
+        out[toid(sp)] = {'species': sp, 'item': camel(f[2]), 'ability': camel(f[3]), 'moves': [camel(m) for m in f[4].split(',') if m], 'nature': f[5]}
     return out
 class Mon:
     def __init__(s, side, species, sheet):

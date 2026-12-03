@@ -354,6 +354,21 @@ changes in 30% of player-games. The statistics come from the same replays, which
 first turn pays (six searches, 4 to 13 s on 2 threads on a loaded Mac). On the five M-D Commander turns it changes the guess to the
 Commander pair every time. The eval bar's own pages (live.specs_for, three guesses per player) still use the statistics alone.
 
+Bo1 after the switch-on (2026-12-03): 2 SE below rating expectation the first evening, then level. Measured as 100 x (won - Elo
+expectation) a game from games.jsonl's myRating / oppRating, since 4:26 pm Dec 2. Games with an empty "wc" are left out: they played
+Showdown's default all game, because no set existed for a species new in M-D (fixed in a8f294b). The user's rule: keep collecting, and
+if Bo1 falls 3 SE below expectation, remove its `back_engine` entry without asking. limits.json is read at every decision, so no restart
+is needed.
+
+## A forme Showdown shows as its base species (replay.parse_sheet SHOWN, 2026-12-03)
+
+Showdown shows Greninja-Bond as "Greninja" at team preview and on the field. A sheet that lists Greninja-Bond was keyed `greninjabond`,
+so `live.sets_for` and `replay.Mon` found no set for the field's Greninja. The bot got "no position: no set for Greninja" and played
+Showdown's default all game: one Bo1 M-D game, where bo1.inject's guess took the name from an M-D open sheet. Bo3 open sheets would do
+the same. `parse_sheet` now keys and names such an entry as the log shows it. Battle Bond is one of Greninja's abilities in the engine
+data, so the set stays whole. Checked on 40 M-D bot games (13 Bo1, 27 Bo3, every turn): positions identical. That game now builds
+every turn. The M-C replay cache has no Greninja-Bond sheet.
+
 ## The bot's games on the eval bar (live.py bot, 2026-10-11)
 
 `live.py bot <room> [threads] [port=8769]` follows a game of the Showdown bot from its own log (bot/out/<room>.log in the main checkout):

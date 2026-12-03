@@ -1622,6 +1622,11 @@ registrations since its second version) and checks reachability of real logs in 
   v51 run twice on the same 40 starts at 2 threads differed in 5 games (and 6 against the 1-thread run; the first difference is an
   opponent's choice on turn 1-2), so games that share a process thread something between them. Paired comparisons at several threads
   are paired by seed, not move for move. Not looked into yet. Not on the bot. `bin/champ-battle-v52.sha256`, `src_battle_v52.tar.gz`.
+  **Don't use MEGA_ACC (the user, same day):** there are real reasons to stay unevolved with a 50-70% move, e.g. Raichu in a 1v1
+  endgame against Regieleki after its Fake Out and a Protect: Lightning Rod absorbs Regieleki's Electric moves, so the unevolved Focus
+  Blast is right, and the flag removes it. The proposed fix instead: score accuracy exactly in the search (hit and miss weighted by the
+  hit chance, not the few seeds). Team search is checking first how many of the 105 early Zap Cannons / Focus Blasts had an Electric
+  attacker that Lightning Rod could matter against (the user: "Let's have team search run the check").
 - **Bot decision files: fresh tags (2026-12-02, 1:30 pm; Eval bar's find).** A decision's files were bot/out/pos/t{rqid}_{5 random hex}
   .pos/.eval.jsonl, and the folder keeps every decision (about 13,000 t5_ files), so a tag could name an earlier game's; evalpos resumes
   (skips a position already named in its output, and every bot position is "bot t1 h0 p1"), so the bot read the old game's eval: its

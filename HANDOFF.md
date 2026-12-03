@@ -1641,8 +1641,10 @@ registrations since its second version) and checks reachability of real logs in 
   attacker only in the opponent's back the early attacks fell 12 -> 2; with none left they stayed (19 -> 20). **Why so little: it was
   mostly not accuracy.** Replaying those games with the Mega audit, the planner's own values had the unevolved attack ahead of its Mega
   twin against the opponent's mix every time, flag off and on alike: (1) Lightning Rod against Regieleki and other Electric attackers;
-  (2) No Guard works both ways: a Mega Raichu-Y is always hit by the opponent's Magma Storm, Blizzard, Electroweb (job 921: Mega Heatran's
-  Magma Storm KOs it in 7 of 8 rolls after the Mega, 4 of 8 unevolved); (3) the largest gaps, on turn 1 against Farigiraf's Trick Room,
+  (2) rarely, No Guard working both ways (job 921: Mega Heatran's Magma Storm, 75%, KOs Raichu in 7 of 8 rolls after the Mega, 4 of 8
+  unevolved); over all 1,866 games (flag off and on) 68% of the opposing attacks on Raichu were sure hits and 10% 95%, and No Guard
+  would let through about 161 more opposing hits (0.09 a game) against about 1,911 it gives Raichu's own Zap Cannons and Focus Blasts,
+  so it matters only against the few low-accuracy attackers (Blizzard, Magma Storm, a mirror Raichu); (3) the largest gaps, on turn 1 against Farigiraf's Trick Room,
   are other luck on Team search's one roll a cell: Zap Cannon paralyses Farigiraf before Trick Room (-7 priority) and full paralysis is
   1 in 8, and the Mega's No Guard skips the accuracy draw, so the Mega and unevolved cells play the turn on different random numbers. At
   `BATTLE_NS=16` Raichu Mega Evolves on turn 1 in all five such games checked (jobs 554, 805, 918, 921, 932), flag off and on. So the

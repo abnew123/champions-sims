@@ -8,7 +8,7 @@ sheet picks, the position builder) works as with open sheets; spreads are then i
   reveals(lines, side) -> {species id: {'moves', 'item', 'ability'}}
   guess(species, rev) -> (species, item, ability, nature, moves)          (packed names, as sheets write them)
   inject(lines, side, my_sets=None) -> lines with |showteam| for side (guessed) and, given our sets, for us (known), if absent"""
-import os, re, json, sys
+import os, re, json, sys, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 toid = lambda s: re.sub(r'[^a-z0-9]', '', (s or '').lower())
 pack = lambda s: re.sub(r'[^A-Za-z0-9]', '', s or '')
@@ -17,6 +17,39 @@ def prior():
     global _P
     if _P is None: _P = json.load(open(os.path.join(ROOT, 'bot', 'out', 'set_prior.json')))
     return _P
+_MD = None
+def md_prior():
+    """the species prior() never saw (new in M-D: Heatran, Regidrago, Latios, ...; 2026-12-03: with no set for one the bot had no position
+    and played Showdown's default all game, in 79 of 245 Bo1 M-D games): bot/set_prior.py build_md, the opponents' sheets in the bot's own
+    M-D games, then Team search's M-D pool; rebuilt when a day old (read once per brain)"""
+    global _MD
+    if _MD is None:
+        f = os.path.join(ROOT, 'bot', 'out', 'set_prior_md.json')
+        try:
+            if not os.path.exists(f) or time.time() - os.path.getmtime(f) > 86400:
+                sys.path.insert(0, os.path.join(ROOT, 'bot')); import set_prior; set_prior.build_md()
+            _MD = json.load(open(f))
+        except Exception as e: sys.stderr.write(f'M-D set prior failed: {e!r}\n'); _MD = {}
+    return _MD
+_ENG = None
+def random_prior(species):
+    """the last resort, a species neither prior has (2026-12-03: Grafaiai, Registeel, Regirock, Grumpig, Porygon-Z, one or two Bo1 games
+    each): Showdown's gen9 random doubles sets, the moves Champions has (not isNonstandard in the engine's data), the first ability the
+    species has, Sitrus Berry, a neutral nature (spreads are inferred as usual)"""
+    global _ENG
+    try:
+        if _ENG is None:
+            _ENG = (json.load(open(os.path.join(ROOT, 'native', 'engine_data_full.json'))),
+                    json.load(open(os.path.join(ROOT, 'pssim', 'node_modules', 'pokemon-showdown', 'data', 'random-battles', 'gen9', 'doubles-sets.json'))))
+        D, R = _ENG; k = toid(base(species)); sp = D['species'].get(k); rs = (R.get(k) or {}).get('sets') or []
+        if not sp or not rs: return None
+        ok = lambda m: (D['moves'].get(toid(m)) or {}).get('exists') and not D['moves'][toid(m)].get('isNonstandard')
+        moves = list(dict.fromkeys(pack(m) for s in rs for m in s['movepool'] if ok(m)))
+        abil = list(sp['abilities'].values()); ab = next((a for s in rs for a in s.get('abilities', []) if a in abil), abil[0] if abil else '')
+        if not moves: return None
+        return {'species': sp['name'], 'n': 0, 'sets': [[1, ['SitrusBerry', pack(ab), 'Serious'], moves[:4]]], 'item': [['SitrusBerry', 1]],
+                'ability': [[pack(ab), 1]], 'nature': [['Serious', 1]], 'move': [[m, 1] for m in moves]}
+    except Exception as e: sys.stderr.write(f'random set for {species} failed: {e!r}\n'); return None
 def base(sp): return re.sub(r'-Mega(-[XYZ])?$', '', sp)
 def reveals(lines, side):
     """per opposing species (base species id): moves it used, its original item, its ability; 'mega' if it Mega Evolved"""
@@ -61,9 +94,10 @@ def use_setguess():
     try: return bool(json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('bo1_setguess'))
     except Exception: return False
 def guess(species, rev=None, teammates=None):
-    """the commonest whole set consistent with the reveals, else part by part; None if the species was never seen on a sheet. With
+    """the commonest whole set consistent with the reveals, else part by part; a species prior() never saw from md_prior(), then
+    random_prior(); None only if none of them has it. With
     bo1_setguess on and the other five known, the Eval bar's setguess.best_set (the team's other Pokemon count) comes first"""
-    P = prior().get(toid(species))
+    P = prior().get(toid(species)) or md_prior().get(toid(species)) or md_prior().get(toid(base(species))) or random_prior(species)
     rev = rev or {'moves': set(), 'item': None, 'ability': None}
     if teammates is not None and use_setguess():
         try:

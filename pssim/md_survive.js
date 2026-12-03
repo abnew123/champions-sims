@@ -45,8 +45,10 @@ function damage(atk, foeSet, roll) {
   b.setPlayer('p2', {name: 'Them', team: [foeSet, FILL, FILL, FILL]});
   b.choose('p1', 'team 1234'); b.choose('p2', 'team 1234');
   for (const p of b.sides[0].active) p.clearBoosts();                                              // undo their Intimidate
-  b.sides[0].totalFainted = atk.fainted;
+  b.sides[0].totalFainted = atk.fainted || 0;
   const us = b.sides[0].active[0], them = b.sides[1].active[0];
+  if (atk.hp) us.hp = Math.floor(us.maxhp * atk.hp);                                               // e.g. Dragon Energy at half HP
+  if (atk.noItem) us.item = '';                                                                    // e.g. Acrobatics after White Herb
   const mv = dex.moves.get(atk.move); const tgt = ['normal', 'any', 'adjacentFoe'].includes(mv.target) ? ' 1' : '';
   const c1 = `move ${atk.slot + 1}${tgt}${us.canMegaEvo ? ' mega' : ''}, move 1`, c2 = `move 1${them.canMegaEvo ? ' mega' : ''}, move 1`;
   if (!b.choose('p1', c1) || !b.choose('p2', c2)) throw new Error(`bad choice ${c1} / ${c2}: ${b.sides.map(s => s.choice.error).join(' ')}`);
@@ -67,6 +69,8 @@ for (const e of pool) {
   }
 }
 const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
+module.exports = {damage, MINE, FILL, forms, pool, top};
+if (require.main === module) {
 const rows = [];
 const list = top(Object.fromEntries(Object.entries(forms).map(([k, v]) => [k, v.n]))).filter(([, n]) => n / pool.length >= MINUSE);
 const t0 = Date.now();
@@ -112,3 +116,4 @@ for (const r of rows) {
 }
 fs.writeFileSync(OUT + '/survive.txt', L.join('\n') + '\n');
 console.log(L.join('\n')); console.error(`${list.length} forms, ${ATTACKS.length} attacks, ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+}

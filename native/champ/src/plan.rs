@@ -13,6 +13,8 @@ use std::collections::BTreeMap;
 
 const MAXTURN: usize = 15;
 const FOE_TARGETS: [&str; 3] = ["normal", "any", "adjacentFoe"];
+/// spread moves that hit the foes (MEGA_ACC's accuracy check for options with no chosen target)
+const FOE_SPREAD: [&str; 3] = ["allAdjacentFoes", "allAdjacent", "randomNormal"];
 const CHOOSABLE: [&str; 5] = ["normal", "any", "adjacentAlly", "adjacentAllyOrSelf", "adjacentFoe"];
 
 pub struct Cfg {
@@ -900,6 +902,7 @@ pub(crate) fn slot_options(b: &mut Battle, s: u8, i: usize) -> Vec<PChoice> {
                 if im_now && im_mega { continue; }
                 if mega && im_mega { base_only.push(PChoice::Move(k, t as i64 + 1, false)); continue; }   // it lands only without the Mega
                 if mega && im_now { mega_only.push((k, t as i64 + 1)); }                                // only with it: no plain copy
+                else if mega && mega_acc()[s as usize] && mega_hits_more(b, m, Some(*f), mid, mega_ab.as_deref()) { mega_only.push((k, t as i64 + 1)); }
                 out.push(PChoice::Move(k, t as i64 + 1, mega));
             }
             // the partner as the target (planner_issues 17, the user's scope, 2026-10-13): the moves players aim at their partner over
@@ -907,7 +910,10 @@ pub(crate) fn slot_options(b: &mut Battle, s: u8, i: usize) -> Vec<PChoice> {
             if let Some(a) = b.sides[s as usize].active[1 - i] { if !b.p((s, a)).fainted && partner_target(b, s, mid, (s, a)) { out.push(PChoice::Move(k, if i == 0 { -2 } else { -1 }, mega)); } }
         } else if target == "adjacentAlly" {
             if let Some(a) = b.sides[s as usize].active[1 - i] { if !b.p((s, a)).fainted { out.push(PChoice::Move(k, if i == 0 { -2 } else { -1 }, mega)); } }
-        } else { out.push(PChoice::Move(k, 0, mega)); }
+        } else {
+            if mega && mega_acc()[s as usize] && FOE_SPREAD.contains(&target) && mega_hits_more(b, m, None, mid, mega_ab.as_deref()) { mega_only.push((k, 0)); }
+            out.push(PChoice::Move(k, 0, mega));
+        }
     }
     // Mega choice (the user, 2026-10-10, through TR sheet: "always mega evolving feels wrong in general"): a stone holder's moves are
     // offered with and without the Mega Evolution, so it can keep its base ability or typing (Lightning Rod Raichu, Intimidate
@@ -955,6 +961,20 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
 fn partner_watercomp() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_WATERCOMP").as_deref() == Ok("1")) }
 /// PARTNER_EXTRA=1: Beat Up and Instruct also aimed at the partner (partner_target); unset or anything else, not
 fn partner_extra() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_EXTRA").as_deref() == Ok("1")) }
+/// MEGA_ACC=1 (v52; Team search, 2026-12-03: in 1,866 self-play games of the Mega Raichu-Y six, v51n1 used Zap Cannon 68 times and
+/// Focus Blast 37 times before Mega Evolving, so without No Guard, and 29 of Raichu's 30 misses were those): a move the Mega's ability
+/// makes surer to hit (No Guard, Compound Eyes, Victory Star) has only its Mega copy, as an immune target's plain copy is dropped. The
+/// plain copy looked as good as the Mega one whenever the search's few seeds happened to hit, and the mixed strategy then played it.
+/// Moves already sure to hit, and every other option, keep both copies. MEGA_ACC=1 both sides, s0 / s1 one side (head-to-heads).
+fn mega_acc() -> [bool; 2] { static F: std::sync::OnceLock<[bool; 2]> = std::sync::OnceLock::new(); *F.get_or_init(|| match std::env::var("MEGA_ACC").as_deref() { Ok("1") => [true, true], Ok("s0") => [true, false], Ok("s1") => [false, true], _ => [false, false] }) }
+/// d None: a spread move, judged with no particular target. The Mega's ability counts unless the current one is ignored (Neutralizing
+/// Gas, Gastro Acid: it would be after the Mega Evolution too)
+fn mega_hits_more(b: &Battle, a: MonRef, d: Option<MonRef>, mid: Id, mega_ab: Option<&str>) -> bool {
+    let Some(ab) = mega_ab else { return false };
+    if !["noguard", "compoundeyes", "victorystar"].contains(&ab) || b.p(a).ability == ab || b.ignoring_ability(a) { return false; }
+    let now = hit_chance_raw(b, a, d, mid);
+    now > 0.0 && now < 1.0
+}
 /// EG_MEGA_ALWAYS=1 (or both): both sides keep the old rule; =0 / =1 as a side number: only that side does (head-to-head tests)
 fn mega_always() -> [bool; 2] { static F: std::sync::OnceLock<[bool; 2]> = std::sync::OnceLock::new(); *F.get_or_init(|| match std::env::var("EG_MEGA_ALWAYS").as_deref() { Ok("s0") => [true, false], Ok("s1") => [false, true], Ok(_) => [true, true], Err(_) => [false, false] }) }
 /// DP2 (champ-battle-v8): the small option set for the second turn of the two-turn Protect check: the Pokemon's Protect (if it has one)

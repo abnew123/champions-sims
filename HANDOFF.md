@@ -1609,6 +1609,19 @@ registrations since its second version) and checks reachability of real logs in 
   capped at +6. Note the species abilities in native/champions_data_full.json (the calc data) are not read anywhere: the engine and the
   planner take abilities from the engine data (Dex::load's override), so Mega Heatran's placeholder there changes nothing. Not on the bot.
   `bin/champ-battle-v51.sha256`, `src_battle_v51.tar.gz`.
+- **champ-battle-v52 (2026-12-03, 4:40 pm) = v51 + `MEGA_ACC=1` (Team search's find).** In 1,866 self-play games of the Mega Raichu-Y
+  Regidrago six (teamsearch/backtest/md_ladder_games.py, runs/gameslog_v51n1_*), v51n1 used Zap Cannon 68 times and Focus Blast 37 times
+  before Mega Evolving (no No Guard), and 29 of Raichu's 30 misses were those. The Mega choice offers each move with and without the
+  Mega; on the few seeds the search plays, an unevolved Zap Cannon that happened to hit looked as good as the sure one, and the mixed
+  strategy played it. With the flag, a move the Mega's ability makes surer to hit (No Guard, Compound Eyes, Victory Star; plan.rs
+  mega_hits_more, against that target, or with no target for a spread move) has only its Mega copy, as a target immune before the Mega
+  already had; Fake Out, Protect and moves already sure to hit keep both copies (so Raichu can still keep Lightning Rod for a turn).
+  `MEGA_ACC=1` both sides, `s0` / `s1` one side. **Checked** on the first 40 games of that run (v51n1 env, Toxic Boost 2x), one thread:
+  flag off byte-identical to v51; flag on, Raichu's moves before its Mega Fake Out 7 / Protect 3 (v51: Fake Out 5, Focus Blast 3,
+  Protect 2), misses 3 -> 0, the 40 games' mean result unchanged (0.750). **The battle command is not reproducible with 2+ threads:**
+  v51 run twice on the same 40 starts at 2 threads differed in 5 games (and 6 against the 1-thread run; the first difference is an
+  opponent's choice on turn 1-2), so games that share a process thread something between them. Paired comparisons at several threads
+  are paired by seed, not move for move. Not looked into yet. Not on the bot. `bin/champ-battle-v52.sha256`, `src_battle_v52.tar.gz`.
 - **Bot decision files: fresh tags (2026-12-02, 1:30 pm; Eval bar's find).** A decision's files were bot/out/pos/t{rqid}_{5 random hex}
   .pos/.eval.jsonl, and the folder keeps every decision (about 13,000 t5_ files), so a tag could name an earlier game's; evalpos resumes
   (skips a position already named in its output, and every bot position is "bot t1 h0 p1"), so the bot read the old game's eval: its

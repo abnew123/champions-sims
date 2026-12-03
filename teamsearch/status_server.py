@@ -224,6 +224,7 @@ def cards():
                                  ('backtest/md/ladder_test.log', 'Regidrago six: sure-hit sets vs the usual ladder sets, against M-D ladder teams', 'regidrago test done'),
                                  ('backtest/md/ladder_lead.log', 'Regidrago six: Regidrago + Whimsicott lead forced vs free brings, against M-D ladder teams', 'lead test done'),
                                  ('backtest/md/ladder_games.log', 'Regidrago six: its ladder-test games replayed with logs, how each Pokémon plays', 'games analysis done'),
+                                 ('backtest/md/ladder_raichu.log', 'Regidrago six: Mega Raichu Y in place of Charizard-Y, against M-D ladder teams', 'raichu test done'),
                                  ('predictor/ladder_bots.log', 'Ladder bots: label bot accounts in the M-C ladder replays, then rescore the ladder source without them', 'ladder check finished')):
         c = step_card(C(logname), title, done, bool(CD))
         if c and (not pr or pr.get('phase') == 'done' or os.path.getmtime(C(logname)) > (pr.get('at') or 0)): cards.append(c)

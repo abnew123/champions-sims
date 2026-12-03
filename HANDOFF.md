@@ -1619,6 +1619,18 @@ registrations since its second version) and checks reachability of real logs in 
   76%, t14_e2c23 (Nov 21) 80%, t21_d618a (Nov 21) 36%; t29_6fd7b and t18_872bf were lost anyway (0.1%, 0.9%). So 3 M-C games were
   conceded on another game's value. bot/position.py fresh_tag() takes a tag only when neither file exists and reserves it by creating the
   .pos file exclusively. In both clients from their 1:28 pm restart.
+- **Bo1: set guesses for species new in M-D (2026-12-03, 2:49 pm; a8f294b).** bot/out/set_prior.json (open sheets from before M-D) has no
+  Heatran, Regidrago, Latios, Dondozo, Tatsugiri, Regieleki, Terrakion, Flamigo, Regigigas, Zangoose and others, so bo1.guess returned
+  None for them, botpos said "no position: no set for X", brain.turn raised and the client sent Showdown's default: every turn of 79 of
+  245 Bo1 M-D games (Dec 2 1 pm to Dec 3 2:45 pm; 12 of the last 13 lost; replacements were unaffected). Bo3 has open sheets and was not
+  affected. Spot such games by `|bot-choice|N|default` lines or an empty "wc" in games.jsonl. bo1.guess now falls back, only for species
+  set_prior.json lacks, to md_prior() (set_prior.py build_md -> bot/out/set_prior_md.json: the opponents' open sheets in the bot's own M-D
+  games, one per opponent and match, 166 at the start; species none has shown from Team search's md_pool.json; the brain rebuilds it when
+  a day old) and then random_prior() (Showdown's gen9 random doubles sets, moves Champions has, Sitrus Berry, a neutral nature). The first
+  failed decision of the 15 recent affected games now gives a position and a move in 14. Left: an open sheet naming Greninja-Bond while
+  the field shows Greninja is still "no set for Greninja" in evalbar/botpos.py (1 game in 245), and the engine has no Battle Bond. The Bo1
+  client from 2:49 pm runs detached (the terminal panel was at its tab limit, and closing the old client tabs would show their chat
+  echoes); its output is appended to bot/out/client_bo1.out, for the user to read.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

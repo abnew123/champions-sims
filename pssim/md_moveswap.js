@@ -7,14 +7,15 @@
 // States: Regidrago at full and half HP (Dragon Energy scales with HP: Dragon Pulse's job); Basculegion with 0 and 2 fainted allies.
 // Utility slots stay: Fake Out, Protect, Tailwind, Encore, Grassy Glide and Aqua Jet (priority). U-turn and Flip Turn are tested
 // but are pivots, so a swap there loses that.
-//  bin/teamsearch-node pssim/md_moveswap.js  -> teamsearch/backtest/md/ladder_test/moveswap.json and moveswap.txt
+//  [MD_TEAM=charizard] bin/teamsearch-node pssim/md_moveswap.js  -> teamsearch/backtest/md/ladder_test/moveswap[_charizard].json and .txt
 'use strict';
 const SV = require('./md_survive.js'); const {Dex} = require('pokemon-showdown'); const dex = Dex.mod('champions');
 const fs = require('fs'); const path = require('path');
 const OUT = path.join(__dirname, '../teamsearch/backtest/md/ladder_test');
 const SD = JSON.parse(fs.readFileSync(path.join(__dirname, '../teamsearch/backtest/md/showdown_md_2026-12-02.json')));
 const PAST = new Set(SD.past_moves); const CAP = 4;
-const SLOTS = {Raichu: ['Focus Blast'], Regidrago: ['Dragon Pulse', 'Earth Power'], Whimsicott: ['Moonblast'], Rillaboom: ['U-turn'],
+const SLOTS = {Raichu: ['Focus Blast'], Regidrago: ['Dragon Pulse', 'Earth Power'], Whimsicott: ['Moonblast'], Rillaboom: [],  // U-turn stays (the user: positioning, safer switch-ins, Perish traps)
+               Charizard: ['Weather Ball', 'Solar Beam'], Gholdengo: ['Shadow Ball', 'Power Gem'],
                Sneasler: ['Dire Claw'], Basculegion: ['Flip Turn']};
 const STATES = {Regidrago: [{hp: 1}, {hp: 0.5}], Basculegion: [{fainted: 0}, {fainted: 2}]};
 const NOGUARD = new Set(['Raichu']);
@@ -83,5 +84,5 @@ for (const me of SV.MINE) {
   }
   L.push('');
 }
-fs.writeFileSync(OUT + '/moveswap.json', JSON.stringify(res, null, 1)); fs.writeFileSync(OUT + '/moveswap.txt', L.join('\n') + '\n');
+fs.writeFileSync(OUT + `/moveswap${SV.SUF}.json`, JSON.stringify(res, null, 1)); fs.writeFileSync(OUT + `/moveswap${SV.SUF}.txt`, L.join('\n') + '\n');
 console.log(L.join('\n')); console.error(`${nb} turns, ${((Date.now() - t0) / 1000).toFixed(0)} s`);

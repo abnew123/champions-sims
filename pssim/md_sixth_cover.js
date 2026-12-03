@@ -11,8 +11,8 @@ const OUT = path.join(__dirname, '../teamsearch/backtest/md/ladder_test'); const
 const S = (species, item, ability, nature, evs, moves) => ({species, item, ability, nature, evs, moves});
 const CANDS = {
   'Gholdengo': [S('Gholdengo', 'Choice Specs', 'Good as Gold', 'Modest', [17, 0, 0, 17, 0, 32], ['Make It Rain', 'Shadow Ball', 'Power Gem', 'Trick']), [{}]],
-  'Basculegion (0 fainted)': [SV.MINE[5], [{fainted: 0}]],
-  'Basculegion (2 fainted)': [SV.MINE[5], [{fainted: 2}]],
+  'Basculegion (0 fainted)': [SV.RAICHU[5], [{fainted: 0}]],
+  'Basculegion (2 fainted)': [SV.RAICHU[5], [{fainted: 2}]],
   'Kingambit': [S('Kingambit', 'Chople Berry', 'Defiant', 'Adamant', [32, 32, 0, 0, 2, 0], ['Sucker Punch', 'Kowtow Cleave', 'Iron Head', 'Protect']), [{}]],
   'Incineroar': [S('Incineroar', 'Sitrus Berry', 'Intimidate', 'Careful', [32, 0, 14, 0, 20, 0], ['Fake Out', 'Flare Blitz', 'Parting Shot', 'Throat Chop']), [{}]],
   'Heatran': [S('Heatran', 'Leftovers', 'Flash Fire', 'Modest', [32, 0, 0, 32, 0, 2], ['Earth Power', 'Flash Cannon', 'Flamethrower', 'Protect']), [{}]],
@@ -48,7 +48,7 @@ function profile(me, states) {
 const score = pr => ({hits: FORMS.reduce((s, f) => s + W[f] * pr[f].h, 0), ohko: FORMS.reduce((s, f) => s + W[f] * (pr[f].h <= 1 ? 1 : 0), 0),
                       twohko: FORMS.reduce((s, f) => s + W[f] * (pr[f].h <= 2 ? 1 : 0), 0)});
 const t0 = Date.now();
-const five = Object.fromEntries(SV.MINE.filter(m => FIVE[m.species]).map(m => [m.species, profile(m, FIVE[m.species])]));
+const five = Object.fromEntries(SV.RAICHU.filter(m => FIVE[m.species]).map(m => [m.species, profile(m, FIVE[m.species])]));
 const cand = Object.fromEntries(Object.entries(CANDS).map(([k, [set, st]]) => [k, profile(set, st)]));
 const n2 = f => Object.values(five).filter(pr => pr[f].h <= 2).length;          // of the five others: how many 2HKO this foe
 const L = [`${FORMS.length} M-D ladder forms (2%+ of sheets), weighted by usage; hits to KO on the lowest roll (capped at ${CAP})`,

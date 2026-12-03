@@ -9,11 +9,12 @@
 'use strict';
 const T = require('./t1sim.js'); const {Battle, Dex} = require('pokemon-showdown'); const dex = Dex.mod('champions');
 const fs = require('fs'); const path = require('path');
+T.MEGA_ABILITY.heatranmega = 'Water Compaction';     // Showdown's M-D launch (live): Mega Heatran is Water Compaction; this package's data says Flash Fire
 const OUT = path.join(__dirname, '../teamsearch/backtest/md/ladder_test');
 const MINUSE = Number(process.argv[2] || 2) / 100;
 
 const S = (species, item, ability, nature, evs, moves) => ({species, item, ability, nature, evs, moves});
-const MINE = [
+const RAICHU = [
   S('Raichu', 'Raichunite Y', 'Lightning Rod', 'Timid', [32, 0, 11, 0, 0, 23], ['Zap Cannon', 'Focus Blast', 'Fake Out', 'Protect']),
   S('Regidrago', 'Life Orb', "Dragon's Maw", 'Timid', [2, 0, 0, 32, 0, 32], ['Dragon Energy', 'Dragon Pulse', 'Earth Power', 'Protect']),
   S('Whimsicott', 'Focus Sash', 'Prankster', 'Timid', [2, 0, 0, 32, 0, 32], ['Tailwind', 'Moonblast', 'Encore', 'Protect']),
@@ -21,6 +22,11 @@ const MINE = [
   S('Sneasler', 'White Herb', 'Unburden', 'Adamant', [2, 32, 0, 0, 0, 32], ['Fake Out', 'Close Combat', 'Dire Claw', 'Protect']),
   S('Basculegion', 'Choice Scarf', 'Adaptability', 'Adamant', [2, 32, 0, 0, 0, 32], ['Last Respects', 'Wave Crash', 'Aqua Jet', 'Flip Turn']),
 ];
+const S6 = RAICHU.filter(m => !['Raichu', 'Basculegion'].includes(m.species));
+const TEAMS = {raichu: RAICHU,                                                                     // MD_TEAM=charizard: the sure-hit Charizard-Y six of md_ladder_test.py
+  charizard: [S('Charizard', 'Charizardite Y', 'Blaze', 'Modest', [28, 0, 13, 1, 0, 24], ['Heat Wave', 'Weather Ball', 'Solar Beam', 'Protect']),
+              S('Gholdengo', 'Choice Specs', 'Good as Gold', 'Modest', [17, 0, 0, 17, 0, 32], ['Make It Rain', 'Shadow Ball', 'Power Gem', 'Trick']), ...S6]};
+const TEAM = process.env.MD_TEAM || 'raichu', MINE = TEAMS[TEAM], SUF = TEAM === 'raichu' ? '' : '_' + TEAM;
 const FILL = T.toSet({species: 'Blissey', item: '', ability: 'naturalcure', moves: ['splash'], nature: 'Bold', evs: [0, 0, 0, 0, 0, 0]});
 const SHIELD_ITEMS = new Set(['focussash']), SHIELD_ABIL = new Set(['sturdy', 'disguise', 'iceface']);
 
@@ -70,7 +76,7 @@ for (const e of pool) {
   }
 }
 const top = o => Object.entries(o).sort((a, b) => b[1] - a[1]);
-module.exports = {damage, MINE, FILL, forms, pool, top};
+module.exports = {damage, MINE, RAICHU, TEAM, SUF, FILL, forms, pool, top};
 if (require.main === module) {
 const rows = [];
 const list = top(Object.fromEntries(Object.entries(forms).map(([k, v]) => [k, v.n]))).filter(([, n]) => n / pool.length >= MINUSE);
@@ -99,7 +105,7 @@ for (const [form, n] of list) {
              twohko: Object.values(perMon).filter(h => h.pct[0] >= 50).length, hits});
 }
 rows.sort((a, b) => a.best.pct[1] - b.best.pct[1]);
-fs.writeFileSync(OUT + '/survive.json', JSON.stringify({note: 'see pssim/md_survive.js', sides: pool.length, rows}, null, 1));
+fs.writeFileSync(OUT + `/survive${SUF}.json`, JSON.stringify({note: 'see pssim/md_survive.js', sides: pool.length, rows}, null, 1));
 const r0 = x => x.toFixed(0);
 const L = [`${pool.length} M-D ladder sheets; forms on at least ${100 * MINUSE}% of them; most common set; easiest to survive first`,
   `best = our best unconditional hit (Last Respects at 0 fainted), lowest-highest roll; OHKO = our six that OHKO it on every roll / on some roll; 2HKO = our six that 2HKO on every roll`, ''];
@@ -115,6 +121,11 @@ for (const r of rows) {
     `${r0(r.best.pct[0])}-${r0(r.best.pct[1])}%  OHKO ${r.ohko_sure}/${r.ohko_some}  2HKO ${r.twohko}${lr}${notes.length ? '  [' + notes.join('; ') + ']' : ''}`);
   L.push('    ' + MINE.map(m => r.per_mon[m.species] ? `${m.species} ${r.per_mon[m.species].move} ${r0(r.per_mon[m.species].pct[0])}-${r0(r.per_mon[m.species].pct[1])}%` : `${m.species} none`).join(' | '));
 }
-fs.writeFileSync(OUT + '/survive.txt', L.join('\n') + '\n');
+const n2 = r => Object.values(r.per_mon).filter(h => h.pct[0] >= 50).length, wsum = l => l.reduce((t, r) => t + r.usage, 0) / wsum0, wsum0 = rows.reduce((t, r) => t + r.usage, 0);
+const none = rows.filter(r => n2(r) === 0), one = rows.filter(r => n2(r) === 1);
+L.push('', `team: ${MINE.map(m => m.species).join(', ')}; average number of the six that 2HKO a foe on every roll (usage-weighted): ${(rows.reduce((t, r) => t + r.usage * n2(r), 0) / wsum0).toFixed(2)}`,
+  `no one 2HKOs (${(100 * wsum(none)).toFixed(1)}% of the usage-weighted field): ${none.map(r => r.form).join(', ') || '-'}`,
+  `only one 2HKOs (${(100 * wsum(one)).toFixed(1)}%): ${one.map(r => `${r.form} (${Object.values(r.per_mon).find(h => h.pct[0] >= 50).mon})`).join(', ') || '-'}`);
+fs.writeFileSync(OUT + `/survive${SUF}.txt`, L.join('\n') + '\n');
 console.log(L.join('\n')); console.error(`${list.length} forms, ${ATTACKS.length} attacks, ${((Date.now() - t0) / 1000).toFixed(0)} s`);
 }

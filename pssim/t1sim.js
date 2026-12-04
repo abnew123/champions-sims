@@ -12,10 +12,34 @@ for (const [id, s] of Object.entries(JSON.parse(fs.readFileSync(__dirname + '/..
   const sp = dex.species.get(id);
   if (/mega/.test(id) && s.abilities && s.abilities['0'] && sp.exists && sp.abilities['0'] !== s.abilities['0']) MEGA_ABILITY[id] = s.abilities['0'];
 }
+// MD_RULES=1 (Battle sim, 2026-12-04; off by default): this Showdown predates Reg M-D, so turn one is played under the in-game M-D rules the
+// engine applies with BALANCE_DEC2=1: Rock Slide 95% / 20% flinch; Screech, Metal Sound, Steel Wing, Frost Breath 100%; Mega Heatran's
+// Water Compaction; Mega Tatsugiri's Special Order (+1 SpA as it Mega Evolves, and a Mega no longer Commands). Not covered, as they can
+// hardly come up on turn one: Toxic Boost x2, Flash Fire's boost through Mega Evolution, Stalwart through Substitute, and attacks aimed at
+// a commanding Tatsugiri going to the other foe.
+const MD_RULES = process.env.MD_RULES === '1';
+const isTatsuMega = id => /^tatsugiri.*mega$/.test(id);
+if (MD_RULES) {
+  MEGA_ABILITY.heatranmega = 'Water Compaction';
+  for (const id of Object.keys(MEGA_ABILITY)) if (isTatsuMega(id)) delete MEGA_ABILITY[id];
+  const ACC = {rockslide: 95, screech: 100, metalsound: 100, steelwing: 100, frostbreath: 100};
+  const gam = dex.getActiveMove.bind(dex);                       // the dex's moves are frozen; each use gets a fresh copy to change
+  dex.getActiveMove = (m) => { const a = gam(m);
+    if (ACC[a.id]) a.accuracy = ACC[a.id];
+    if (a.id === 'rockslide') {
+      const f = s => (s && s.volatileStatus === 'flinch') ? {...s, chance: 20} : s;
+      if (a.secondary) a.secondary = f(a.secondary); if (a.secondaries) a.secondaries = a.secondaries.map(f);
+    }
+    return a; };
+}
 function fixMegas(b) {
   const run = b.actions.runMegaEvo.bind(b.actions);
   b.actions.runMegaEvo = (p) => { const r = run(p); const ab = MEGA_ABILITY[p.species.id];
-    if (r && ab && dex.toID(ab) !== p.ability) { p.setAbility(ab, null, null, true); p.baseAbility = dex.toID(ab); } return r; };
+    if (r && ab && dex.toID(ab) !== p.ability) { p.setAbility(ab, null, null, true); p.baseAbility = dex.toID(ab); }
+    if (r && MD_RULES && isTatsuMega(p.species.id)) {            // Special Order (not in this Showdown): no ability effect but the boost
+      p.setAbility('noability', null, null, true); p.baseAbility = 'noability'; b.boost({spa: 1}, p, p);
+    }
+    return r; };
   return b;
 }
 const foes = JSON.parse(fs.readFileSync(__dirname + '/../foes.json'));
@@ -233,7 +257,7 @@ function run(B, seeds) {
     oppTeam: B.oppTeam.map(s => `${s.species} @ ${s.item} (${s.ability}) ${s.nature} [${s.moves.join(',')}] ${Object.values(s.evs).join('/')}`)};
 }
 function matchup(arch, pairIdx, myLead, myBack, seeds) { return run(build(arch, pairIdx, myLead, myBack), seeds); }
-module.exports = {matchup, build, run, myOptions, theirOptions, MY, OPP, oppSet, parseDist, runCell, toSet, feats, primary, fixMegas, MEGA_ABILITY};
+module.exports = {matchup, build, run, myOptions, theirOptions, MY, OPP, oppSet, parseDist, runCell, toSet, feats, primary, fixMegas, MEGA_ABILITY, MD_RULES};
 if (require.main === module) {
   const [arch, idx, l1, l2, b1, b2, nseed, out] = process.argv.slice(2);
   const seeds = Array.from({length: +nseed}, (_, k) => require('./seedmix.js')(k + 1));

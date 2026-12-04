@@ -1696,6 +1696,17 @@ registrations since its second version) and checks reachability of real logs in 
   |tier| line (bo1.reg_of) and passes reg='md' to SG.best_set for Reg M-D games. Same held-out test, whole set right: setguess M-D
   32.7%, the commonest M-D set 28.7%, the M-C model 19.8%. Live in both clients from the 11:41 pm restart, which also put dec48f3 and
   Eval bar's ec4f53f (Greninja-Bond in battlestate.hidden) live on the Python side.
+- **M-D sheet support (2026-12-04, 2 am; the new M-D sheet thread's questions for sheets/raichu-basculegion).** Focused case batch for the
+  Raichu-Y + Basculegion six (native/focus_sets_raichu-basculegion.json; `turn_cases_frb{,b,c}.jsonl`, git-ignored; c with
+  FOCUS=dragonsmaw,assaultvest): 3,100 cases x 4 modes on v53, **100% exact, 0 unsupported**; Mega Raichu-Y's Zap Cannon 173 / Focus
+  Blast 199 / Fake Out 194 (unevolved Zap Cannon 75, Focus Blast 97), Close Combat with White Herb + Unburden 131, Dire Claw 110, Last
+  Respects 49, Scarf Flip Turn 67, Dragon Energy 103, Dragon Pulse 237, Earth Power 220, Encore 63, Assault Vest Rillaboom 828 times.
+  pssim/t1sim.js gained **`MD_RULES=1`** (off by default; the local npm Showdown predates M-D): turn one under the engine's
+  BALANCE_DEC2 rules (Rock Slide 95% / 20% flinch, Screech / Metal Sound / Steel Wing / Frost Breath 100%, via a wrapped
+  dex.getActiveMove), Mega Heatran's Water Compaction and Mega Tatsugiri's Special Order (+1 SpA as it Mega Evolves, no Commander). Not
+  covered (hardly on turn one): Toxic Boost x2, Flash Fire through Mega, Stalwart through Substitute, Commander's new targeting.
+  Checked: Rock Slide 90.0% / 30.0% -> 95.0% / 19.6% over 3,000 uses; Mega Heatran +2 Def from Water Gun; Mega Tatsugiri +1 SpA; unset,
+  all as before. In the cached M-D replays Mega Tatsugiri is in 9% of games, Mega Heatran 14%, Rock Slide 14%.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

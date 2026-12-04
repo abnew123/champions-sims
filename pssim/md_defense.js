@@ -9,7 +9,8 @@
 //  Switch-ins (A): per type, the usage-weighted share of the ladder's hits of that type (each form's strongest move of that type) that
 //    take under half of our Pokémon's HP on the highest roll; Sucker Punch fails on a switch-in.
 //  Coverage into us (B): per ladder form, its best move into each of ours, hits to KO on the lowest roll (Whimsicott's Focus Sash
-//    stops a one-hit KO from a single hit); Sucker Punch scored with our Pokémon attacking.
+//    stops a one-hit KO from a single hit). Our Pokémon Tackle their own Blissey (so Sucker Punch works and nothing hits the attacker;
+//    Splash would be Struggle for Assault Vest Rillaboom, fixed Dec 3).
 //  bin/teamsearch-node pssim/md_defense.js  -> teamsearch/backtest/md/ladder_test/defense.json and defense.txt
 'use strict';
 process.env.MD_TEAM = 'charizard';
@@ -36,11 +37,11 @@ function hit(attacker, mv, mine, roll, theyAttack) {
     return d;
   };
   b.setPlayer('p1', {name: 'Them', team: [T.toSet({...attacker, moves: [mv]}), SV.FILL, SV.FILL, SV.FILL]});
-  b.setPlayer('p2', {name: 'Us', team: [T.toSet({...mine, moves: [theyAttack ? 'tackle' : 'splash']}), SV.FILL, SV.FILL, SV.FILL]});
+  b.setPlayer('p2', {name: 'Us', team: [T.toSet({...mine, moves: ['tackle']}), SV.FILL, SV.FILL, SV.FILL]});   // Tackle into our own Blissey: Assault Vest blocks Splash (Struggle)
   b.choose('p1', 'team 1234'); b.choose('p2', 'team 1234');
   const a = b.sides[0].active[0], us = b.sides[1].active[0];
   const tgt = m => ['normal', 'any', 'adjacentFoe'].includes(dex.moves.get(m).target) ? ' 1' : '';
-  const c1 = `move 1${tgt(mv)}${a.canMegaEvo ? ' mega' : ''}, move 1`, c2 = `move 1${theyAttack ? ' 1' : ''}${us.canMegaEvo ? ' mega' : ''}, move 1`;
+  const c1 = `move 1${tgt(mv)}${a.canMegaEvo ? ' mega' : ''}, move 1`, c2 = `move 1 -2${us.canMegaEvo ? ' mega' : ''}, move 1`; void theyAttack;
   if (!b.choose('p1', c1) || !b.choose('p2', c2)) throw new Error(`bad choice ${c1} / ${c2}`);
   return {dmg: got, n, type, maxhp: us.maxhp, form: a.species.name};
 }
@@ -64,7 +65,7 @@ for (const form of FORMS) {
     for (const [sp, mine] of Object.entries(OURS)) {
       const att = NEEDS_ATTACK.has(m.id);
       const lo = hit(SETS[form], mv, mine, 15, att), hi = hit(SETS[form], mv, mine, 0, att); nb += 2;
-      const sw = att ? hit(SETS[form], mv, mine, 0, false) : hi; if (att) nb++;
+      const sw = att ? {dmg: null} : hi;                                // Sucker Punch fails on a switch-in
       const pc = r => r.dmg == null ? null : 100 * r.dmg / r.maxhp;
       tab[form][mv][sp] = {lo: pc(lo), hi: pc(hi), n: hi.n, type: hi.type || lo.type || m.type, sw: pc(sw)};
     }

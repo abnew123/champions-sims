@@ -830,3 +830,17 @@ diff -ru package/dist/data/pokedex.js ../pssim/node_modules/pokemon-showdown/dis
      heightm: 2.3,
      weightkg: 148,
      color: "Gray",
+
+# 2026-12-03, on top of the items.js diff above: Greninjite's megaStone also lists Greninja-Bond (a Battle Bond Greninja), as live Showdown allows
+--- ../pssim/node_modules/pokemon-showdown/dist/data/mods/champions/items.js
++++ ../pssim/node_modules/pokemon-showdown/dist/data/mods/champions/items.js
+@@ -435,6 +435,9 @@
+   },
+   greninjite: {
+     inherit: true,
++    // a Battle Bond Greninja is the forme Greninja-Bond, and live Showdown lets it Mega Evolve (2026-12-03: 17 M-D replays where Battle
++    // Bond fired and the Greninja Mega Evolved later); canMegaEvo here looks the stone up by the exact forme name
++    megaStone: { "Greninja": "Greninja-Mega", "Greninja-Bond": "Greninja-Mega" },
+     isNonstandard: null
+   },
+   grepaberry: {

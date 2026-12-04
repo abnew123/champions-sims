@@ -1650,6 +1650,16 @@ registrations since its second version) and checks reachability of real logs in 
   `BATTLE_NS=16` Raichu Mega Evolves on turn 1 in all five such games checked (jobs 554, 805, 918, 921, 932), flag off and on. So the
   user's point holds (staying unevolved can be right), and what remains is single-roll luck in general, not accuracy in particular.
   Not on the bot. `bin/champ-battle-v53.sha256`, `src_battle_v53.tar.gz`.
+- **Greninja-Bond can Mega Evolve (2026-12-03, 11:45 pm; Eval bar's ask after ee30898).** Live Showdown lets a Battle Bond Greninja
+  (the forme Greninja-Bond) holding Greninjite Mega Evolve: 17 M-D replays in teamsearch/predictor/replays have Battle Bond fire and the
+  same Greninja Mega Evolve later (e.g. 2722939698). The local copy could not: the Champions mod's canMegaEvo (champions/scripts.js)
+  looks the stone up by the exact forme name, and Greninjite listed only "Greninja". Greninjite's megaStone now also lists
+  "Greninja-Bond" in pssim/engine_patch (and node_modules; the change is appended to champions-data.diff) and in
+  native/engine_data_full.json. The engine itself takes canMegaEvo from the position (it looks a stone up only after Power Construct),
+  so the Showdown copy is what matters: positions.js and every exported start read it. **Checked**: 60 Showdown battles
+  (gen_battle_cases.js, half the teams with a Battle Bond Greninja holding Greninjite), 837 turns, engine exact in all four luck modes,
+  3 of them a Greninja-Bond Mega Evolving with Battle Bond's boosts up. Nothing changes on the bot until Eval bar's battlestate.hidden
+  stops sending a Greninjite holder as plain Greninja.
 - **Bot decision files: fresh tags (2026-12-02, 1:30 pm; Eval bar's find).** A decision's files were bot/out/pos/t{rqid}_{5 random hex}
   .pos/.eval.jsonl, and the folder keeps every decision (about 13,000 t5_ files), so a tag could name an earlier game's; evalpos resumes
   (skips a position already named in its output, and every bot position is "bot t1 h0 p1"), so the bot read the old game's eval: its

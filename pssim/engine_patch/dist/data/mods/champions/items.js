@@ -435,6 +435,9 @@ const Items = {
   },
   greninjite: {
     inherit: true,
+    // a Battle Bond Greninja is the forme Greninja-Bond, and live Showdown lets it Mega Evolve (2026-12-03: 17 M-D replays where Battle
+    // Bond fired and the Greninja Mega Evolved later); canMegaEvo here looks the stone up by the exact forme name
+    megaStone: { "Greninja": "Greninja-Mega", "Greninja-Bond": "Greninja-Mega" },
     isNonstandard: null
   },
   grepaberry: {

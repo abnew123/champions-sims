@@ -14,7 +14,8 @@
 //    Assurance (the user, Dec 3: "it's not really an ohko in my eyes if the mon has to do damage to itself first via life orb")
 //  - one-shot chance per target = accuracy (from the engine: abilities, Wide Lens, weather, No Guard; one-hit KO moves 30%) x the
 //    chance the hit KOs over the 16 damage rolls; multi-hit moves: rolls independent per hit, 2-5 hit moves 35/35/15/15% (Skill Link
-//    5), Triple Axel / Population Bomb stop at the first miss; Whimsicott's Focus Sash needs 2+ hits. A target counts at over 50%.
+//    5), Triple Axel / Population Bomb stop at the first miss; Whimsicott's Focus Sash needs 2+ hits; Fickle Beam doubles 30% of the
+//    time (it doubled every time before Dec 4). A target counts at over 50%.
 //  - a set counts when four of its moves one-shot all six (Choice items allowed: each KO is its own turn 1)
 //  bin/teamsearch-node pssim/md_ohko_all.js [workers, default 6]  -> teamsearch/backtest/md/ladder_test/ohko_all.json and .txt
 'use strict';
@@ -58,7 +59,7 @@ function battle(att, mv, mine, roll, opt = {}) {          // opt.atk: set the at
   const b = T.fixMegas(new Battle({formatid: 'gen9championsdoublescustomgame', seed: [1, 2, 3, 4]}));
   b.randomizer = function (d) { return this.trunc(this.trunc(d * (100 - roll)) / 100); };
   let acc = 1, inAcc = false, info = null; const hits = [];
-  b.randomChance = (n, d) => { if (inAcc) acc = Math.min(acc, n / d); return true; };
+  b.randomChance = (n, d) => { if (inAcc) { acc = Math.min(acc, n / d); return true; } return opt.luck !== false; };   // opt.luck false: chance effects don't fire
   b.random = (m, n) => n === undefined ? 0 : n - 1;                                   // the most hits of a [a, b] range
   const smp = b.sample.bind(b); b.sample = a => a.length > 1 && a.every(x => typeof x === 'number') ? Math.max(...a) : smp(a);
   const ha = b.actions.hitStepAccuracy.bind(b.actions);
@@ -98,7 +99,10 @@ function pSum(byRoll, k, hp) {
 // one-shot chance (and the same with no Focus Sash): [p, praw, hiOK]
 function evalHit(att, mv, sp) { return evalDef(att, mv, OURS[sp]); }
 // the same into any defender set (Focus Sash or Sturdy at full HP need 2+ hits)
+const CHANCE = {ficklebeam: 0.3};                                                         // moves whose power hangs on a chance roll
 function evalDef(att, mv, mine, opt = {}) {
+  const ch = CHANCE[dex.toID(mv)];
+  if (ch && opt.luck === undefined) { const a = evalDef(att, mv, mine, {...opt, luck: true}), z = evalDef(att, mv, mine, {...opt, luck: false}); return [ch * a[0] + (1 - ch) * z[0], ch * a[1] + (1 - ch) * z[1], a[2]]; }
   const hi = battle(att, mv, mine, 0, opt); const n = hi.hits.length; const hp = hi.hp;
   if (!n || hi.hits.reduce((s, d) => s + d, 0) < hp) return [0, 0, false];
   const sash = mine.item === 'Focus Sash' || dex.toID(mine.ability) === 'sturdy';

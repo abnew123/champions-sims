@@ -219,7 +219,8 @@ WX_SPEED = {"swift_swim": "rain", "sand_rush": "sand", "chlorophyll": "sun"}   #
 # the M-D ladder's open team sheets, Dec 2-4 (pssim/md_survive.js forms): the most common item and ability, the attacks on most sheets,
 # the two most common natures. The sheets give no stat points, so the spreads are ASSUMED: 32 in the main attacking stat, and 32 in
 # Speed (Timid, Jolly) or HP (Modest, Adamant, Quiet), as md_survive.js. Base stats, types, weights and Mega abilities: Showdown's
-# Dex.mod('champions'), which keeps Flash Fire on Mega Heatran and Commander on Mega Tatsugiri (nothing one-on-one). Not modelled:
+# Dex.mod('champions'), except the Mega abilities live Showdown gave at M-D's launch (pssim/t1sim.js MD_RULES): Water Compaction on
+# Mega Heatran (+2 Def when a Water move hits it), Special Order on Mega Tatsugiri (+1 SpA as it comes in). Not modelled:
 # Justified (Terrakion), Unaware (Dondozo), Order Up's boost (it needs a Tatsugiri), Toxic Orb's poison damage on Zangoose.
 _MD_F = {
  "Heatran":           [["Fire","Steel"],[91,90,106,130,106,77],"Modest",[[32,0,0,32,0,2,"Modest"],[2,0,0,32,0,32,"Timid"]],"Life Orb",0],
@@ -259,7 +260,7 @@ _MD_TM = {
             M("Dual Wingbeat","Flying",40,"p",hits=2,contact=True)],
  "Latios":[M("Draco Meteor","Dragon",130,"s",drop={"spa":-2}),M("Luster Purge","Psychic",95,"s"),M("Aura Sphere","Fighting",80,"s",pulse=True)],
 }
-_MD_TABIL = {"Heatran":{"flash_fire"},"M-Heatran":{"flash_fire"},"Regidrago":{"dragons_maw"},"Regieleki":{"transistor"},
+_MD_TABIL = {"Heatran":{"flash_fire"},"M-Heatran":{"water_compaction"},"M-Tatsugiri-Curly":{"special_order"},"Regidrago":{"dragons_maw"},"Regieleki":{"transistor"},
              "Latias":{"levitate"},"M-Latias":{"levitate"},"Latios":{"levitate"},"Zangoose":{"toxic_boost"},
              "Ninetales-Alola":{"veil_up"},"Flamigo":{"scrappy"}}                    # Ninetales: Aurora Veil up, as Mega Froslass
 _MD_WEATHER = {"Ninetales-Alola":"snow"}
@@ -462,6 +463,8 @@ def apply_hit(att, dfn, mv, field, roll, log):
     if dealt > 0 and mv.get("contact") and "rough_skin" in dfn["ab"]: att["hp"] -= att["maxhp"] // 8
     if dealt > 0 and mv.get("contact") and dfn["item"] == "Rocky Helmet": att["hp"] -= att["maxhp"] // 6
     if dealt > 0 and dfn["hp"] > 0 and "stamina" in dfn["ab"]: dfn["stg"]["def"] = min(6, dfn["stg"]["def"] + 1)
+    if dealt > 0 and dfn["hp"] > 0 and "water_compaction" in dfn["ab"] and mtype(att, mv, field) == "Water":   # (M-D) Mega Heatran
+        dfn["stg"]["def"] = min(6, dfn["stg"]["def"] + 2)
     if dealt > 0 and dfn["hp"] > 0 and "thermal_exchange" in dfn["ab"] and mtype(att, mv, field) == "Fire":
         dfn["stg"]["atk"] = min(6, dfn["stg"]["atk"] + 1)
     if mv.get("tdrop") and dealt > 0 and dfn["hp"] > 0:
@@ -509,6 +512,7 @@ def entry(p, foe, field, mode_mine_first=False):
             foe["stg"]["atk"] = max(-6, foe["stg"]["atk"] - 1); foe["stg"]["spa"] = min(6, foe["stg"]["spa"] + 2)
         else: foe["stg"]["atk"] = max(-6, foe["stg"]["atk"] - 1)
         if field.get("mode") != "switch": white_herb(foe)                         # (switching in, the Intimidate hit my partner)
+    if "special_order" in p["ab"]: p["stg"]["spa"] = min(6, p["stg"]["spa"] + 1)   # (M-D) Mega Tatsugiri's Special Order: +1 SpA as it comes in
     if p["item"] == "Grassy Seed" and field["terrain"] == "grassy" and not p["item_used"]:
         p["stg"]["def"] += 1; p["item_used"] = True; p["seeded"] = True; p["item"] = "consumed"
     if p["item"] == "Psychic Seed" and field["terrain"] == "psychic" and not p["item_used"]:

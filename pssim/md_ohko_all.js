@@ -53,7 +53,7 @@ function jobs() {
 }
 
 // one turn: per-hit damage on our Pokémon (it takes 1 a hit so every hit lands), the accuracy, the multi-hit rule
-function battle(att, mv, mine, roll) {
+function battle(att, mv, mine, roll, opt = {}) {          // opt.atk: set the attacker's Attack stage after switch-in (e.g. -1 for an Intimidate)
   const b = T.fixMegas(new Battle({formatid: 'gen9championsdoublescustomgame', seed: [1, 2, 3, 4]}));
   b.randomizer = function (d) { return this.trunc(this.trunc(d * (100 - roll)) / 100); };
   let acc = 1, inAcc = false, info = null; const hits = [];
@@ -75,11 +75,12 @@ function battle(att, mv, mine, roll) {
   b.setPlayer('p1', {name: 'Them', team: [T.toSet({...att, moves: [mv]}), SV.FILL, SV.FILL, SV.FILL]});
   b.setPlayer('p2', {name: 'Us', team: [T.toSet({...mine, moves: ['tackle']}), SV.FILL, SV.FILL, SV.FILL]});   // into our own Blissey: Assault Vest blocks Splash (Struggle)
   b.choose('p1', 'team 1234'); b.choose('p2', 'team 1234');
+  if (opt.atk != null) b.sides[0].active[0].boosts.atk = opt.atk;
   const a = b.sides[0].active[0], us = b.sides[1].active[0];
   const tgt = ['normal', 'any', 'adjacentFoe'].includes(dex.moves.get(mv).target) ? ' 1' : '';
   const c1 = `move 1${tgt}${a.canMegaEvo ? ' mega' : ''}, move 1`, c2 = `move 1 -2${us.canMegaEvo ? ' mega' : ''}, move 1`; void att2;
-  if (!b.choose('p1', c1) || !b.choose('p2', c2)) return {hits: [], acc: 0, info: null, hp: us.maxhp};
-  return {hits, acc, info, hp: us.maxhp};
+  if (!b.choose('p1', c1) || !b.choose('p2', c2)) return {hits: [], acc: 0, info: null, hp: us.maxhp, spe: [a.storedStats.spe, us.storedStats.spe]};
+  return {hits, acc, info, hp: us.maxhp, spe: [a.storedStats.spe, us.storedStats.spe]};
 }
 
 // P(the first k hits add up to hp), each hit's roll independent: byRoll[r][i] = hit i's damage on roll r
@@ -93,18 +94,20 @@ function pSum(byRoll, k, hp) {
   return dist.get(hp) || 0;
 }
 // one-shot chance (and the same with no Focus Sash): [p, praw, hiOK]
-function evalHit(att, mv, sp) {
-  const mine = OURS[sp]; const hi = battle(att, mv, mine, 0); const n = hi.hits.length; const hp = hi.hp;
+function evalHit(att, mv, sp) { return evalDef(att, mv, OURS[sp]); }
+// the same into any defender set (Focus Sash or Sturdy at full HP need 2+ hits)
+function evalDef(att, mv, mine, opt = {}) {
+  const hi = battle(att, mv, mine, 0, opt); const n = hi.hits.length; const hp = hi.hp;
   if (!n || hi.hits.reduce((s, d) => s + d, 0) < hp) return [0, 0, false];
-  const sash = SASH.has(sp);
+  const sash = mine.item === 'Focus Sash' || dex.toID(mine.ability) === 'sturdy';
   if (n === 1) {
     let lo = 0, hiR = 15;                                                                  // largest roll index that still KOs (0 does)
-    if (battle(att, mv, mine, 15).hits[0] >= hp) lo = 15;
-    else { let a = 0, z = 15; while (z - a > 1) { const m = (a + z) >> 1; if ((battle(att, mv, mine, m).hits[0] || 0) >= hp) a = m; else z = m; } lo = a; }
+    if (battle(att, mv, mine, 15, opt).hits[0] >= hp) lo = 15;
+    else { let a = 0, z = 15; while (z - a > 1) { const m = (a + z) >> 1; if ((battle(att, mv, mine, m, opt).hits[0] || 0) >= hp) a = m; else z = m; } lo = a; }
     const p = hi.acc * (lo + 1) / 16; void hiR;
     return [sash ? 0 : p, p, true];
   }
-  const byRoll = [hi.hits]; for (let r = 1; r < 16; r++) { const h = battle(att, mv, mine, r).hits; while (h.length < n) h.push(0); byRoll.push(h); }
+  const byRoll = [hi.hits]; for (let r = 1; r < 16; r++) { const h = battle(att, mv, mine, r, opt).hits; while (h.length < n) h.push(0); byRoll.push(h); }
   const {mh, ma} = hi.info || {}; let kd;
   if (Array.isArray(mh) && mh[0] === 2 && mh[1] === 5) kd = {2: 0.35, 3: 0.35, 4: 0.15, 5: 0.15};
   else if (Array.isArray(mh)) { kd = {}; for (let k = mh[0]; k <= mh[1]; k++) kd[k] = 1 / (mh[1] - mh[0] + 1); }
@@ -165,7 +168,7 @@ if (process.argv[2] === 'worker') {
 // "Asterisk" moves, listed apart: Focus Punch (fails if the user is hit first) and moves that make the user faint.
 const RANDOM_TARGET = mv => dex.moves.get(mv).target === 'randomNormal';
 const ASTERISK = mv => { const m = dex.moves.get(mv); return m.id === 'focuspunch' || !!m.selfdestruct; };
-module.exports = {jobs, battle, evalHit, runJob, bestFour, OURS, TEAMS};
+module.exports = {jobs, battle, evalHit, evalDef, runJob, bestFour, OURS, TEAMS};
 if (require.main !== module) return;
 if (process.argv[2] === 'report') { finish(JSON.parse(fs.readFileSync(JOBS)), null); return; }    // re-read the saved results
 const W = +(process.argv[2] || 6); const J = jobs(); fs.mkdirSync(RUN, {recursive: true}); fs.writeFileSync(JOBS, JSON.stringify(J));

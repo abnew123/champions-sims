@@ -10,7 +10,8 @@
 //  - targets: the Raichu-Y six (Basculegion) and the sure-hit Charizard-Y six (Gholdengo) of md_survive.js, Megas Mega Evolved,
 //    Charizard's sun and Rillaboom's Grassy Terrain up when they're the target, a Blissey beside the target (spread moves take the
 //    spread cut); our Pokémon Tackle their own Blissey (Sucker Punch works; nothing hits the attacker); turn 1, nothing fainted, no boosts, no crits
-//    (always-crit moves still crit)
+//    (always-crit moves still crit). Damage our Pokémon does to itself before the hit (Regidrago's Life Orb recoil) doesn't double
+//    Assurance (the user, Dec 3: "it's not really an ohko in my eyes if the mon has to do damage to itself first via life orb")
 //  - one-shot chance per target = accuracy (from the engine: abilities, Wide Lens, weather, No Guard; one-hit KO moves 30%) x the
 //    chance the hit KOs over the 16 damage rolls; multi-hit moves: rolls independent per hit, 2-5 hit moves 35/35/15/15% (Skill Link
 //    5), Triple Axel / Population Bomb stop at the first miss; Whimsicott's Focus Sash needs 2+ hits. A target counts at over 50%.
@@ -67,6 +68,7 @@ function battle(att, mv, mine, roll, opt = {}) {          // opt.atk: set the at
   const gd = b.actions.getDamage.bind(b.actions);
   b.actions.getDamage = (src, tgt, move, sup) => {
     if (src.side === b.sides[0] && typeof move === 'object' && move.willCrit === undefined) move.willCrit = false;
+    if (src === b.sides[0].active[0] && tgt === b.sides[1].active[0] && !hits.length) tgt.hurtThisTurn = null;   // our own Life Orb recoil isn't being hurt (Assurance)
     const d = gd(src, tgt, move, sup);
     if (src === b.sides[0].active[0] && tgt === b.sides[1].active[0] && typeof d === 'number' && d > 0) { hits.push(d); return 1; }
     return d;

@@ -32,6 +32,7 @@ function hit(attacker, mv, mine, roll, theyAttack) {
   const gd = b.actions.getDamage.bind(b.actions);
   b.actions.getDamage = (src, tgt, move, sup) => {
     if (src.side === b.sides[0] && typeof move === 'object' && move.willCrit === undefined) move.willCrit = false;
+    if (src.side === b.sides[0] && tgt === b.sides[1].active[0] && !n) tgt.hurtThisTurn = null;   // our own Life Orb recoil isn't being hurt (Assurance)
     const d = gd(src, tgt, move, sup);
     if (src.side === b.sides[0] && tgt === b.sides[1].active[0] && typeof d === 'number') { got = (got || 0) + d; n++; }
     return d;

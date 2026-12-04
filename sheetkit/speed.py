@@ -15,9 +15,14 @@ sheet.json "speed" options (all optional):
   scarf   share: also list a Choice Scarf version (Speed x 1.5) of each listed Pokemon that holds one on at least this share of
           its sets (e.g. 0.2; default: off). Smogon gives items and spreads apart, so its Speeds are its listed spreads' x 1.5
   merge_faster  true: a Pokemon whose every common spread (5%+ of its sets) outspeeds your fastest gets one row, "<its slowest>+" (default: off)
+A sheet for a later regulation with its own pool (sheet.json "regulation", e.g. "M-D", and "pool"; Smogon has no stats for it yet) takes
+its Pokemon, their natures and items from the pool's open team sheets instead (pool_moveset; player-weighted). The sheets carry no Speed points: each forme and nature takes
+the most common Speed points of the M-C stats' spreads with that nature, else 32 for a +Speed or neutral nature and 0 for a -Speed one
+(M-C's most common: 93% and 46% of those spreads run 32, every -Speed one 0); natures on under 5% of a forme's sets are left out;
+speed.json lists the formes and natures whose points are assumed.
 Range rows (para_groups, merge_faster) carry a line with the Speeds a paralysed foe drops to and where they fall among your six.
 A speed.json with "hand": true was written by hand and is not overwritten (--force does)."""
-import re
+import re, collections
 from common import *
 from page import dex, idf, stats
 
@@ -56,6 +61,11 @@ GRID_NAMES = {'Arcanine-H': 'Arcanine-Hisui', 'M-Floette': 'Floette-Mega', 'M-Ga
 def smogon_name(threat):
     """a Matchups threat name ('M-Salamence') -> its name in the stats ('Salamence-Mega')"""
     return GRID_NAMES.get(threat) or (threat[2:] + '-Mega' if threat.startswith('M-') else threat)
+def grid_name(form):
+    """smogon_name's inverse: a forme ('Salamence-Mega', 'Garchomp-Mega-Z') -> its Matchups threat name ('M-Salamence', 'M-Garchomp Z')"""
+    inv = {v: k for k, v in GRID_NAMES.items()}
+    m = re.match(r'^(.*)-Mega(?:-([XYZ]))?$', form)
+    return inv.get(form) or (f"M-{m.group(1)}{' ' + m.group(2) if m.group(2) else ''}" if m else form)
 
 def tiers(species, spreads, keep=0):
     """[(Speed, label)] for one Pokemon: one entry per distinct Speed among its listed spreads (the `keep` most common, 0 = all)"""
@@ -122,10 +132,29 @@ def para_fold(rows, mine, theirs, n, usage, plain=shown):
     flush(None)
     return out
 
+def pool_moveset(sheet):
+    """moveset()'s shape from the sheet's pool (see the top), and the [forme, nature] pairs whose Speed points are assumed"""
+    import pool as POOL
+    MC = moveset(); N = dex()['natures']; out, assumed = {}, []
+    for form, f in POOL.forms(POOL.load(sheet)).items():
+        spreads = []
+        for nat, w in f['natures'].most_common():
+            if not nat or w < 0.05 * f['w']: continue                # a nature on under 5% of its sets is left out
+            seen = collections.Counter()
+            for n, pts, pct in MC.get(form, {}).get('spreads', []):
+                if n == nat: seen[pts[5]] += pct
+            if seen: sp = seen.most_common(1)[0][0]
+            else: sp = 0 if N[idf(nat)]['minus'] == 'spe' else 32; assumed.append([form, nat])
+            spreads.append((nat, [0, 0, 0, 0, 0, sp], 100 * w / f['w']))
+        out[form] = {'count': f['w'], 'spreads': spreads, 'items': {i: 100 * w / f['w'] for i, w in f['items'].items() if i}}
+    return out, assumed
+
 def build(sheet, out=None, force=False):
     out = out or sheet.p('speed.json')
     if os.path.exists(out) and rj(out).get('hand') and not force: sys.exit(f"{os.path.relpath(out, ROOT)} is hand-written (\"hand\": true); --force overwrites it")
-    c = sheet.cfg.get('speed', {}); MS = moveset(); D = dex()
+    c = sheet.cfg.get('speed', {}); D = dex()
+    import pool as POOL
+    MS, assumed = pool_moveset(sheet) if POOL.for_stats(sheet) else (moveset(), None)
     slow_first = c.get('order', 'slowest-first' if sheet.cfg.get('t1', {}).get('tr_credit') == 'slower-four' else 'fastest-first') == 'slowest-first'
     # mine
     mine = {}
@@ -172,6 +201,8 @@ def build(sheet, out=None, force=False):
     if below: rows.insert(0, exact(below[0]) if len(below) == 1 else [f"{below[-1]} or less", '', rest(below, 'slower'), ''])
     if above: rows.append(exact(above[0]) if len(above) == 1 and not any(k in merged for k, _ in out_of[above[0]]) else [f"{above[0]}+", '', rest(above, 'faster'), ''])
     if not slow_first: rows.reverse()
-    wj({'made': f"kit speed step from {os.path.basename(STATS)}", 'order': 'slowest-first' if slow_first else 'fastest-first', 'rows': rows}, out,
-       indent=1, ensure_ascii=False)
+    made = {'made': f"kit speed step from {os.path.basename(STATS)}"} if assumed is None else \
+        {'made': f"kit speed step from the sheet's pool ({os.path.relpath(sheet.w('pool.json'), ROOT)}), Speed points from {os.path.basename(STATS)}",
+         'assumed': [a for a in assumed if any(a[0] == k.split('|')[0] for k in keys)]}
+    wj({**made, 'order': 'slowest-first' if slow_first else 'fastest-first', 'rows': rows}, out, indent=1, ensure_ascii=False)
     print(f"{os.path.relpath(out, ROOT)}: {len(rows)} rows ({'slowest' if slow_first else 'fastest'} first), your six at {sorted(mine)}")

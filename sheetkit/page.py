@@ -171,7 +171,7 @@ def render(sheet, L=None, template=None):
                           f'{"Trick Room up" if tr else "No Trick Room"}</button>')
     h2 = text.get('speed_h2', 'Speed')
     slots = {
-        'TITLE': text['title'], 'SUB': text['sub'], 'THEME_NOTE': c['theme'].get('note', 'Layout: one reading column, sticky section bar'),
+        'TITLE': text['title'], 'SUB': text['sub'], 'REGULATION': c.get('regulation', 'M-C'), 'THEME_NOTE': c['theme'].get('note', 'Layout: one reading column, sticky section bar'),
         'THEME_LIGHT': theme_block(c['theme']['light']), 'THEME_DARK': theme_block(c['theme']['dark']),
         'NAV': '<!--JUMPLEADS--><a href="#leads">Leads</a><a href="#team">Team</a>' + ''.join(
             f'<a href="#{k}">{k.capitalize()}</a>' for k in ('coverage', 'matchups', 'speed') if have[k]),

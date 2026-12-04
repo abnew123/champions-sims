@@ -107,6 +107,25 @@ def load(sheet):
     if not os.path.exists(path(sheet)): sys.exit(f"no {os.path.relpath(path(sheet), ROOT)}: run `kit.py {sheet.slug} opponents` first")
     return rj(path(sheet))['entries']
 
+def for_stats(sheet):
+    """True when the sheet's usage (charts) and Speed tiers come from its pool: a sheet for a later regulation than M-C (sheet.json
+    "regulation"), which the op.gg usage and Smogon's M-C stats do not describe, with a pool; M-C sheets keep those"""
+    return bool(sheet.cfg.get('pool')) and sheet.cfg.get('regulation', 'M-C') != 'M-C'
+
+def forms(entries):
+    """{forme: {w, share, natures: {nature: weight}, items: {item: weight}}}, most used first: every Pokemon of every six under the forme
+    it battles as (a stone holder as its Mega, by the engine data's names); share is the % of the pool's weight whose six has it"""
+    from page import dex, idf
+    D = dex(); tot = sum(e['w'] for e in entries); out = {}
+    for e in entries:
+        for m in e['six']:
+            sp = D['species'].get(idf(m['species'])); name = sp['name'] if sp else m['species']
+            mega = (D['items'].get(idf(m.get('item') or ''), {}).get('megaStone') or {}).get(name)
+            f = out.setdefault(mega or name, {'w': 0, 'natures': collections.Counter(), 'items': collections.Counter()})
+            f['w'] += e['w']; f['natures'][m.get('nature') or ''] += e['w']; f['items'][m.get('item') or ''] += e['w']
+    for f in out.values(): f['share'] = 100 * f['w'] / tot
+    return dict(sorted(out.items(), key=lambda kv: -kv[1]['w']))
+
 def toid(x): return ''.join(c for c in x.lower() if c.isalnum())
 def in_group(e, group):                                          # as opp_pool.in_group
     if group == 'all': return True

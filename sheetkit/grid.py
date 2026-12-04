@@ -10,7 +10,12 @@ from page import dex, idf
 import procs
 
 def pool_of(sheet): return {n: {k: s[k] for k in ('species', 'item', 'ability', 'nature', 'evs', 'moves')} for n, s in sheet.team.items()}
-CODE = [os.path.join(ROOT, 'teamsearch', 'mx', 'matchup.py'), os.path.join(KIT, 'grid_worker.py')]
+CODE = [os.path.join(ROOT, 'teamsearch', 'mx', 'matchup.py'), os.path.join(ROOT, 'teamsearch', 'mx', 'grid_pool.py'), os.path.join(KIT, 'grid_worker.py')]
+def mx_env(sheet):
+    """the one-on-one code's format: sheet.json "regulation" (default "M-C"); any other sets MX_REG (M-D -> md: grid_pool.FOES gets
+    M-D's threats, Team search's switch)"""
+    r = sheet.cfg.get('regulation', 'M-C')
+    return {} if r == 'M-C' else {'MX_REG': r.lower().replace('-', '')}
 def code_tag():
     h = hashlib.sha1()
     for f in CODE: h.update(open(f, 'rb').read())
@@ -18,8 +23,8 @@ def code_tag():
 
 def cell_path(sheet, n, tr):
     """where one set's cells for one mode are kept; the name carries a hash of the set and of the code that computes the cells
-    (teamsearch/mx/matchup.py, grid_worker.py), so a changed set or a fix to that code gets new cells"""
-    tag = hashlib.sha1(json.dumps(pool_of(sheet)[n], sort_keys=True).encode()).hexdigest()[:8] + code_tag()
+    (teamsearch/mx/matchup.py and grid_pool.py, grid_worker.py), and the format, so a changed set, threat list or fix gets new cells"""
+    tag = hashlib.sha1(json.dumps(pool_of(sheet)[n], sort_keys=True).encode()).hexdigest()[:8] + code_tag() + ''.join(f'_{v}' for v in mx_env(sheet).values())
     return sheet.w('grid', 'cells', f"{'tr' if tr else 'notr'}_{idf(n)}_{tag}.json")
 
 def build(sheet, workers=1, quiet=False):
@@ -31,7 +36,7 @@ def build(sheet, workers=1, quiet=False):
         n, tr = job; out = cell_path(sheet, n, tr)
         if not os.path.exists(out):
             r = subprocess.run(['nice', '-n', '10', py, os.path.join(KIT, 'grid_worker.py'), n, out + '.tmp'], capture_output=True, text=True,
-                               env=dict(os.environ, **penv, TR='1' if tr else '0', POOL_FILE=os.path.join(d, 'pool.json')))
+                               env=dict(os.environ, **penv, **mx_env(sheet), TR='1' if tr else '0', POOL_FILE=os.path.join(d, 'pool.json')))
             if r.returncode: return n, tr, None, (r.stderr or r.stdout).strip().split('\n')[-1]
             os.replace(out + '.tmp', out)
         return n, tr, rj(out), None

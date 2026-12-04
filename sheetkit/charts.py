@@ -5,7 +5,9 @@
   Coverage  each attacker's hardest hit on each threat, worst gaps first
 
 Threats: sheet.json "threats" (names from the grid's 46), default the 29 with usage numbers (team-sheet.html.usage.json at the repo
-root: op.gg doubles usage, or a ladder rank as "#13"). Runs the grid step first if a set has no cells yet."""
+root: op.gg doubles usage, or a ladder rank as "#13"). A sheet for a later regulation with its own pool (sheet.json "regulation" and
+"pool", pool.for_stats) takes its usage from that pool instead: the % of its player-weighted teams with each forme (a stone holder as its Mega), and by default its 29 most used formes that
+have grid cells. Runs the grid step first if a set has no cells yet."""
 import concurrent.futures
 from common import *
 import grid as G
@@ -14,22 +16,32 @@ import procs
 USAGE = rj(os.path.join(ROOT, 'team-sheet.html.usage.json'))
 ITEMNOTE = {"Focus Sash": "Sash", "Chople": "Chople", "Colbur": "Colbur", "Sitrus": "Sitrus"}      # threat items a Coverage row names
 
+def usage_of(sheet):
+    """threat name -> its usage on the page: the sheet's pool (% of its weight) when it has one, else USAGE"""
+    import pool as POOL
+    if not POOL.for_stats(sheet): return USAGE
+    from speed import grid_name
+    return {grid_name(f): round(v['share'], 1) for f, v in POOL.forms(POOL.load(sheet)).items()}
+
 def build(sheet, workers=1, out=None):
-    G.build(sheet, workers, quiet=True)
-    threats = sheet.cfg.get('threats') or list(USAGE); d = sheet.w('charts'); os.makedirs(d, exist_ok=True)
+    G.build(sheet, workers, quiet=True); U = usage_of(sheet)
+    if sheet.cfg.get('threats'): threats = sheet.cfg['threats']
+    elif U is USAGE: threats = list(USAGE)
+    else: foes = set(rj(G.cell_path(sheet, sheet.names[0], 1))['cells']); threats = [f for f in U if f in foes][:29]
+    d = sheet.w('charts'); os.makedirs(d, exist_ok=True)
     boosted = sheet.cfg.get('cov_boosted') or []      # Coverage only: [{"name": "Sylveon", "stages": {"spa": 1}, "label": "+1 Sylveon"}], listed last in each row
     py, penv = procs.python(sheet, venv=True)
     def one(tr):
         tag = 'tr' if tr else 'notr'; job = os.path.join(d, f'job_{tag}.json'); res = os.path.join(d, f'res_{tag}.json')
         wj({'names': sheet.names, 'threats': threats, 'cells': {n: G.cell_path(sheet, n, tr) for n in sheet.names}, 'boosted': boosted}, job)
         r = subprocess.run(['nice', '-n', '10', py, os.path.join(KIT, 'charts_worker.py'), job, res], capture_output=True, text=True,
-                           env=dict(os.environ, **penv, TR='1' if tr else '0', POOL_FILE=sheet.w('grid', 'pool.json')))
+                           env=dict(os.environ, **penv, **G.mx_env(sheet), TR='1' if tr else '0', POOL_FILE=sheet.w('grid', 'pool.json')))
         if r.returncode: sys.exit(f"charts ({tag}) failed:\n{(r.stderr or r.stdout).strip()[-1500:]}")
         return tr, rj(res)
     with concurrent.futures.ThreadPoolExecutor(min(2, workers)) as ex: R = dict(ex.map(one, (1, 0)))
     cov, item = R[0]['cov'], R[0]['item']
     their = lambda f: THEIR_NAMES.get(f, f); mine = lambda n: sheet.my_names.get(n, n)
-    usage = lambda f: USAGE[f] if isinstance(USAGE.get(f), str) else (round(USAGE[f], 1) if USAGE.get(f) else 0)
+    usage = lambda f: U[f] if isinstance(U.get(f), str) else (round(U[f], 1) if U.get(f) else 0)
     attackers = [n for n in sheet.names if any(n in cov[f] for f in threats)]
     rows = []
     for f in threats:

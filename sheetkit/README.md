@@ -174,7 +174,8 @@ turn-one lines and game plans in order (log `work/all.log`), then `more.sh` the 
 | `t1.mega_choice` | `true`: a stone holder's turn-one options include each move without Mega Evolving (lines that Mega Evolve say so). Set it with the v24 setup, whose battles make the same choice |
 | `t1.exclude_moves` | Turn-one actions never to click, as `": <text>"` fragments of the action label |
 | `lines.short_moves`, `lines.rewrites` | How turn-one lines are written: shorter move names, and one move shown in place of another against one target |
-| `threats` | The rows of Coverage and Matchups: names from the grid's 46 threats. Default: the 29 with usage numbers (`team-sheet.html.usage.json`) |
+| `regulation` | `M-C` (default) or `M-D`: the page's header, and the one-on-one grid's threat list (`MX_REG=md` for Team search's M-D threats) |
+| `threats` | The rows of Coverage and Matchups: names from the grid's threats. Default: the 29 with usage numbers (`team-sheet.html.usage.json`); with a `pool` and a `regulation` other than M-C, the pool's 29 most used formes in the grid, its usage shown |
 | `matchups_default` | `tr` or `notr`: which Matchups grid shows first |
 | `speed.order`, `speed.top`, `speed.tiers`, `speed.range` | The Speed table: `fastest-first` or `slowest-first`; how many of the most-used Pokémon to list (30); how many Speeds per Pokémon (2); `[low, high]` outside which everything folds into one row |
 | `theme` | The page's ten colour tokens, light and dark |
@@ -197,7 +198,8 @@ turn-one lines and game plans in order (log `work/all.log`), then `more.sh` the 
 
 `charts` words each Matchups cell the way the first sheet's grid did: verdict, damage each way, who moves first, whether the win needs
 the item intact, and the move line where best play is not the obvious one. A Pokémon with no attacking move gets no column. `speed`
-labels each opposing Speed by nature and Speed points from Smogon's September 2026 Reg M-C spread stats; it is a starting point, so trim
+labels each opposing Speed by nature and Speed points from Smogon's September 2026 Reg M-C spread stats (with a `pool` and a later `regulation`: the pool's
+Pokémon, natures and items, Speed points from those stats or assumed; `speed.json` lists the assumed ones); it is a starting point, so trim
 it with the `speed` options until it shows what matters for your six. The starter `text.json` has prose for all three sections that is
 true of any team; add what is specific to yours (your own weather or terrain, a spout move, an item).
 

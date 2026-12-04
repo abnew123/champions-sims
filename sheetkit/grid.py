@@ -4,7 +4,7 @@
 The cells come from the Team search thread's generic one-on-one code (teamsearch/mx, used read-only). What it models and what it leaves
 out is listed in sheetkit/README.md ("The one-on-one grid"). About a minute of CPU for a six. Finished sets are kept (delete
 work/grid/cells/ to rebuild after changing a set)."""
-import concurrent.futures, hashlib
+import concurrent.futures, hashlib, functools
 from common import *
 from page import dex, idf
 import procs
@@ -16,7 +16,9 @@ def mx_env(sheet):
     M-D's threats, Team search's switch)"""
     r = sheet.cfg.get('regulation', 'M-C')
     return {} if r == 'M-C' else {'MX_REG': r.lower().replace('-', '')}
+@functools.lru_cache(None)
 def code_tag():
+    """once per run: the grid and the charts read the same cells even if that code is edited while they run"""
     h = hashlib.sha1()
     for f in CODE: h.update(open(f, 'rb').read())
     return h.hexdigest()[:6]

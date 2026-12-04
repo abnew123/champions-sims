@@ -20,7 +20,7 @@ def speed_word(mine, foe):
         t, b, nat, sps, item, u = M.F[foe]
         spd = [M.stats(b, nat, sp)[5] for sp in sps]
         if item == "Choice Scarf": spd = [x * 3 // 2 for x in spd]
-        if foe == "Sneasler": spd = [x * 2 for x in spd]                     # seeded in their Rillaboom's terrain
+        if foe == "Sneasler" and item == "Grassy Seed": spd = [x * 2 for x in spd]   # seeded in their Rillaboom's terrain (M-C; M-D's runs White Herb)
         wx = M.init_field(mine, foe, None)["weather"]                        # Swift Swim / Sand Rush / Chlorophyll in their weather
         if any(k in M.TABIL.get(foe, ()) and wx == w for k, w in M.WX_SPEED.items()): spd = [x * 2 for x in spd]
         if TRM: return min(spd)                                              # worst case under Trick Room: their slowest spread

@@ -1,0 +1,433 @@
+{
+ "source": "sheets/raichu-basculegion/work/pool.json (Showdown gen9championsvgc2026regmdbo3 sides with open team sheets, 2026-12-02 to 2026-12-31, one vote per player and card) grouped by sheets/raichu-basculegion/opponents/rules.json",
+ "teams": 903.0,
+ "in_a_core_group": 0.44,
+ "cards": [
+  {
+   "model": "Sun: Gholdengo + Regidrago + Whimsicott",
+   "key": "sun-gholdengo-regidrago-whimsicott",
+   "tab": "sun",
+   "label": "Gholdengo + Regidrago + Whimsicott",
+   "rule": {
+    "all": [
+     "Gholdengo",
+     "Regidrago",
+     "Whimsicott"
+    ],
+    "none": []
+   },
+   "share": 8.19,
+   "sides": 74.0,
+   "pairs_cover": 0.481
+  },
+  {
+   "model": "Sun: Regidrago + Whimsicott (no Gholdengo)",
+   "key": "sun-regidrago-whimsicott-no-gholdengo",
+   "tab": "sun",
+   "label": "Regidrago + Whimsicott (no Gholdengo)",
+   "rule": {
+    "all": [
+     "Regidrago",
+     "Whimsicott"
+    ],
+    "none": [
+     "Gholdengo"
+    ]
+   },
+   "share": 8.42,
+   "sides": 76.0,
+   "pairs_cover": 0.315
+  },
+  {
+   "model": "Snow: Froslass + Regieleki + Rillaboom + Sneasler",
+   "key": "snow-froslass-regieleki-rillaboom-sneasler",
+   "tab": "snow",
+   "label": "Froslass + Regieleki + Rillaboom + Sneasler",
+   "rule": {
+    "all": [
+     "Froslass",
+     "Regieleki",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "none": []
+   },
+   "share": 5.54,
+   "sides": 50.0,
+   "pairs_cover": 0.559
+  },
+  {
+   "model": "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)",
+   "key": "snow-froslass-regieleki-rillaboom-no-sneasler",
+   "tab": "snow",
+   "label": "Froslass + Regieleki + Rillaboom (no Sneasler)",
+   "rule": {
+    "all": [
+     "Froslass",
+     "Regieleki",
+     "Rillaboom"
+    ],
+    "none": [
+     "Sneasler"
+    ]
+   },
+   "share": 3.43,
+   "sides": 31.0,
+   "pairs_cover": 0.279
+  },
+  {
+   "model": "Tailwind: Dondozo + Tatsugiri (no Rillaboom)",
+   "key": "tailwind-dondozo-tatsugiri-no-rillaboom",
+   "tab": "tw",
+   "label": "Dondozo + Tatsugiri (no Rillaboom)",
+   "rule": {
+    "all": [
+     "Dondozo",
+     "Tatsugiri"
+    ],
+    "none": [
+     "Rillaboom"
+    ]
+   },
+   "share": 4.76,
+   "sides": 43.0,
+   "pairs_cover": 0.155
+  },
+  {
+   "model": "Rain: Archaludon + Pelipper",
+   "key": "rain-archaludon-pelipper",
+   "tab": "rain",
+   "label": "Archaludon + Pelipper",
+   "rule": {
+    "all": [
+     "Archaludon",
+     "Pelipper"
+    ],
+    "none": []
+   },
+   "share": 4.65,
+   "sides": 42.0,
+   "pairs_cover": 0.179
+  },
+  {
+   "model": "Sand: Excadrill + Tyranitar",
+   "key": "sand-excadrill-tyranitar",
+   "tab": "sand",
+   "label": "Excadrill + Tyranitar",
+   "rule": {
+    "all": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "none": []
+   },
+   "share": 3.43,
+   "sides": 31.0,
+   "pairs_cover": 0.134
+  },
+  {
+   "model": "Trick Room: Camerupt + Farigiraf + Rillaboom",
+   "key": "trick-room-camerupt-farigiraf-rillaboom",
+   "tab": "tr",
+   "label": "Camerupt + Farigiraf + Rillaboom",
+   "rule": {
+    "all": [
+     "Camerupt",
+     "Farigiraf",
+     "Rillaboom"
+    ],
+    "none": []
+   },
+   "share": 2.21,
+   "sides": 20.0,
+   "pairs_cover": 0.382
+  },
+  {
+   "model": "Other Tailwind",
+   "key": "other-tailwind",
+   "tab": "tw",
+   "label": "anything else",
+   "rule": null,
+   "share": 11.07,
+   "sides": 100.0,
+   "pairs_cover": 0.097
+  },
+  {
+   "model": "Other Sun",
+   "key": "other-sun",
+   "tab": "sun",
+   "label": "anything else",
+   "rule": null,
+   "share": 4.65,
+   "sides": 42.0,
+   "pairs_cover": 0.085
+  },
+  {
+   "model": "Other Indeedee TR",
+   "key": "other-indeedee-tr",
+   "tab": "indeedee",
+   "label": "anything else",
+   "rule": null,
+   "share": 4.1,
+   "sides": 37.0,
+   "pairs_cover": 0.111
+  },
+  {
+   "model": "Other Balance",
+   "key": "other-balance",
+   "tab": "balance",
+   "label": "anything else",
+   "rule": null,
+   "share": 10.63,
+   "sides": 96.0,
+   "pairs_cover": 0.069
+  },
+  {
+   "model": "Other Snow",
+   "key": "other-snow",
+   "tab": "snow",
+   "label": "anything else",
+   "rule": null,
+   "share": 10.08,
+   "sides": 91.0,
+   "pairs_cover": 0.229
+  },
+  {
+   "model": "Other Trick Room",
+   "key": "other-trick-room",
+   "tab": "tr",
+   "label": "anything else",
+   "rule": null,
+   "share": 9.19,
+   "sides": 83.0,
+   "pairs_cover": 0.101
+  },
+  {
+   "model": "Other Perish",
+   "key": "other-perish",
+   "tab": "perish",
+   "label": "anything else",
+   "rule": null,
+   "share": 3.43,
+   "sides": 31.0,
+   "pairs_cover": 0.186
+  }
+ ],
+ "tabs": [
+  {
+   "key": "tw",
+   "tab": "Tailwind",
+   "cards": [
+    "Tailwind: Dondozo + Tatsugiri (no Rillaboom)",
+    "Other Tailwind"
+   ]
+  },
+  {
+   "key": "indeedee",
+   "tab": "Indeedee TR",
+   "cards": [
+    "Other Indeedee TR"
+   ]
+  },
+  {
+   "key": "sun",
+   "tab": "Sun",
+   "cards": [
+    "Sun: Regidrago + Whimsicott (no Gholdengo)",
+    "Sun: Gholdengo + Regidrago + Whimsicott",
+    "Other Sun"
+   ]
+  },
+  {
+   "key": "rain",
+   "tab": "Rain",
+   "cards": [
+    "Rain: Archaludon + Pelipper"
+   ]
+  },
+  {
+   "key": "balance",
+   "tab": "Balance",
+   "cards": [
+    "Other Balance"
+   ]
+  },
+  {
+   "key": "sand",
+   "tab": "Sand",
+   "cards": [
+    "Sand: Excadrill + Tyranitar"
+   ]
+  },
+  {
+   "key": "snow",
+   "tab": "Snow",
+   "cards": [
+    "Snow: Froslass + Regieleki + Rillaboom + Sneasler",
+    "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)",
+    "Other Snow"
+   ]
+  },
+  {
+   "key": "tr",
+   "tab": "Trick Room",
+   "cards": [
+    "Trick Room: Camerupt + Farigiraf + Rillaboom",
+    "Other Trick Room"
+   ]
+  },
+  {
+   "key": "perish",
+   "tab": "Perish",
+   "cards": [
+    "Other Perish"
+   ]
+  }
+ ],
+ "guide_rules": [
+  {
+   "label": "Gholdengo + Regidrago + Whimsicott",
+   "tab": "sun",
+   "card": "Sun: Gholdengo + Regidrago + Whimsicott",
+   "all": [
+    "Gholdengo",
+    "Regidrago",
+    "Whimsicott"
+   ],
+   "none": []
+  },
+  {
+   "label": "Regidrago + Whimsicott (no Gholdengo)",
+   "tab": "sun",
+   "card": "Sun: Regidrago + Whimsicott (no Gholdengo)",
+   "all": [
+    "Regidrago",
+    "Whimsicott"
+   ],
+   "none": [
+    "Gholdengo"
+   ]
+  },
+  {
+   "label": "Froslass + Regieleki + Rillaboom + Sneasler",
+   "tab": "snow",
+   "card": "Snow: Froslass + Regieleki + Rillaboom + Sneasler",
+   "all": [
+    "Froslass",
+    "Regieleki",
+    "Rillaboom",
+    "Sneasler"
+   ],
+   "none": []
+  },
+  {
+   "label": "Froslass + Regieleki + Rillaboom (no Sneasler)",
+   "tab": "snow",
+   "card": "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)",
+   "all": [
+    "Froslass",
+    "Regieleki",
+    "Rillaboom"
+   ],
+   "none": [
+    "Sneasler"
+   ]
+  },
+  {
+   "label": "Dondozo + Rillaboom + Tatsugiri",
+   "tab": "balance",
+   "card": "Other Balance",
+   "all": [
+    "Dondozo",
+    "Rillaboom",
+    "Tatsugiri"
+   ],
+   "none": []
+  },
+  {
+   "label": "Dondozo + Tatsugiri (no Rillaboom)",
+   "tab": "tw",
+   "card": "Tailwind: Dondozo + Tatsugiri (no Rillaboom)",
+   "all": [
+    "Dondozo",
+    "Tatsugiri"
+   ],
+   "none": [
+    "Rillaboom"
+   ]
+  },
+  {
+   "label": "Archaludon + Pelipper",
+   "tab": "rain",
+   "card": "Rain: Archaludon + Pelipper",
+   "all": [
+    "Archaludon",
+    "Pelipper"
+   ],
+   "none": []
+  },
+  {
+   "label": "Excadrill + Tyranitar",
+   "tab": "sand",
+   "card": "Sand: Excadrill + Tyranitar",
+   "all": [
+    "Excadrill",
+    "Tyranitar"
+   ],
+   "none": []
+  },
+  {
+   "label": "Camerupt + Farigiraf + Rillaboom",
+   "tab": "tr",
+   "card": "Trick Room: Camerupt + Farigiraf + Rillaboom",
+   "all": [
+    "Camerupt",
+    "Farigiraf",
+    "Rillaboom"
+   ],
+   "none": []
+  }
+ ],
+ "guide_fallback": [
+  [
+   "Gengar",
+   "perish"
+  ],
+  [
+   "Charizard + Pelipper or Politoed",
+   "rainsun"
+  ],
+  [
+   "Charizard or Torkoal",
+   "sun"
+  ],
+  [
+   "Pelipper or Politoed",
+   "rain"
+  ],
+  [
+   "Tyranitar",
+   "sand"
+  ],
+  [
+   "Froslass, Alolan Ninetales or Vanilluxe",
+   "snow"
+  ],
+  [
+   "Indeedee",
+   "indeedee"
+  ],
+  [
+   "Farigiraf or Sinistcha",
+   "tr"
+  ],
+  [
+   "Salamence, Whimsicott, Talonflame or Staraptor",
+   "tw"
+  ],
+  [
+   "none of these",
+   "balance"
+  ]
+ ]
+}

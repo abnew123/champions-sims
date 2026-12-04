@@ -1,0 +1,340 @@
+{
+ "made": "kit speed step from the sheet's pool (sheets/raichu-basculegion/work/pool.json), Speed points from smogon_mc_2026-09_moveset.txt",
+ "assumed": [
+  [
+   "Heatran",
+   "Modest"
+  ],
+  [
+   "Heatran",
+   "Timid"
+  ],
+  [
+   "Incineroar",
+   "Brave"
+  ],
+  [
+   "Incineroar",
+   "Relaxed"
+  ],
+  [
+   "Regidrago",
+   "Timid"
+  ],
+  [
+   "Regidrago",
+   "Modest"
+  ],
+  [
+   "Froslass-Mega",
+   "Modest"
+  ],
+  [
+   "Regieleki",
+   "Modest"
+  ],
+  [
+   "Regieleki",
+   "Timid"
+  ],
+  [
+   "Farigiraf",
+   "Relaxed"
+  ],
+  [
+   "Farigiraf",
+   "Modest"
+  ],
+  [
+   "Farigiraf",
+   "Quiet"
+  ],
+  [
+   "Heatran-Mega",
+   "Modest"
+  ],
+  [
+   "Heatran-Mega",
+   "Quiet"
+  ],
+  [
+   "Dondozo",
+   "Adamant"
+  ],
+  [
+   "Dondozo",
+   "Impish"
+  ],
+  [
+   "Dondozo",
+   "Jolly"
+  ],
+  [
+   "Dondozo",
+   "Careful"
+  ],
+  [
+   "Tatsugiri-Curly-Mega",
+   "Timid"
+  ],
+  [
+   "Tatsugiri-Curly-Mega",
+   "Modest"
+  ],
+  [
+   "Tatsugiri-Curly-Mega",
+   "Bold"
+  ],
+  [
+   "Staraptor-Mega",
+   "Adamant"
+  ],
+  [
+   "Pelipper",
+   "Calm"
+  ],
+  [
+   "Archaludon",
+   "Timid"
+  ],
+  [
+   "Sinistcha",
+   "Calm"
+  ],
+  [
+   "Sinistcha",
+   "Sassy"
+  ],
+  [
+   "Terrakion",
+   "Jolly"
+  ],
+  [
+   "Terrakion",
+   "Adamant"
+  ],
+  [
+   "Sylveon",
+   "Quiet"
+  ]
+ ],
+ "order": "fastest-first",
+ "rows": [
+  [
+   "231+",
+   "",
+   "Everything faster, including Regieleki, Garchomp (Choice Scarf)",
+   ""
+  ],
+  [
+   "203+",
+   "",
+   "Mega Garchomp Z<span class=\"u\">paralysed 101–111: either side of Rillaboom</span>",
+   ""
+  ],
+  [
+   200,
+   "",
+   "Mega Gengar (Timid)",
+   ""
+  ],
+  [
+   "195+",
+   "",
+   "Basculegion (Choice Scarf)<span class=\"u\">paralysed 97–107: either side of Rillaboom</span>",
+   ""
+  ],
+  [
+   190,
+   "Mega Raichu",
+   "Mega Raichu Y",
+   "Tie"
+  ],
+  [
+   189,
+   "",
+   "Sneasler (Jolly), Mega Froslass (Timid), Mega Salamence (Timid)",
+   ""
+  ],
+  [
+   184,
+   "Whimsicott",
+   "Whimsicott (Timid)",
+   "Tie"
+  ],
+  [
+   178,
+   "",
+   "Mega Staraptor (Jolly)",
+   ""
+  ],
+  [
+   176,
+   "",
+   "Terrakion (Jolly)",
+   ""
+  ],
+  [
+   172,
+   "Sneasler",
+   "Sneasler (Adamant), Mega Froslass (Modest), Mega Salamence (Modest)",
+   "Tie"
+  ],
+  [
+   170,
+   "",
+   "Mega Gengar (Modest)",
+   ""
+  ],
+  [
+   169,
+   "",
+   "Mega Floette (Timid), Garchomp (Jolly)",
+   ""
+  ],
+  [
+   167,
+   "",
+   "Mega Charizard Y (Timid)",
+   ""
+  ],
+  [
+   162,
+   "",
+   "Mega Staraptor (Adamant)",
+   ""
+  ],
+  [
+   160,
+   "",
+   "Terrakion (Adamant)",
+   ""
+  ],
+  [
+   158,
+   "",
+   "Mega Tatsugiri-Curly (Timid)",
+   ""
+  ],
+  [
+   154,
+   "",
+   "Mega Floette (Modest), Garchomp (Adamant)",
+   ""
+  ],
+  [
+   149,
+   "",
+   "Gholdengo (Timid)",
+   ""
+  ],
+  [
+   145,
+   "Regidrago",
+   "Regidrago (Timid)",
+   "Tie"
+  ],
+  [
+   144,
+   "",
+   "Mega Charizard Y (Modest), Mega Tatsugiri-Curly (Modest, Bold)",
+   ""
+  ],
+  [
+   143,
+   "",
+   "Basculegion (Jolly)",
+   ""
+  ],
+  [
+   141,
+   "",
+   "Heatran (Timid)",
+   ""
+  ],
+  [
+   136,
+   "",
+   "Whimsicott (Bold), Gholdengo (Modest)",
+   ""
+  ],
+  [
+   132,
+   "",
+   "Regidrago (Modest)",
+   ""
+  ],
+  [
+   130,
+   "Basculegion",
+   "Basculegion (Adamant)",
+   "Tie"
+  ],
+  [
+   129,
+   "",
+   "Heatran (Modest)",
+   ""
+  ],
+  [
+   119,
+   "",
+   "Mega Heatran (Modest)",
+   ""
+  ],
+  [
+   117,
+   "",
+   "Pelipper (Modest, Calm)",
+   ""
+  ],
+  [
+   108,
+   "",
+   "Archaludon (Modest)",
+   ""
+  ],
+  [
+   105,
+   "Rillaboom",
+   "Rillaboom, Indeedee F (Bold, Calm), Archaludon (Bold)",
+   "Tie"
+  ],
+  [
+   102,
+   "",
+   "Kingambit (Adamant)",
+   ""
+  ],
+  [
+   96,
+   "",
+   "Pelipper (Bold)",
+   ""
+  ],
+  [
+   95,
+   "",
+   "Dondozo (Jolly), Sylveon (Modest)",
+   ""
+  ],
+  [
+   94,
+   "",
+   "Indeedee F (Relaxed, Sassy)",
+   ""
+  ],
+  [
+   90,
+   "",
+   "Sinistcha (Bold)",
+   ""
+  ],
+  [
+   "87 or less",
+   "",
+   "Everything slower, including Incineroar, Farigiraf, Primarina, Mega Heatran (Quiet), Kingambit (Brave), Dondozo (Adamant, Impish, Careful), Sinistcha (Relaxed, Sassy), Sylveon (Quiet)",
+   ""
+  ]
+ ]
+}

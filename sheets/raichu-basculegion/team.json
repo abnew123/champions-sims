@@ -1,0 +1,8 @@
+{
+ "Raichu": {"species": "Raichu", "item": "Raichunite Y", "ability": "Lightning Rod", "nature": "Timid", "evs": [32, 0, 11, 0, 0, 23], "moves": ["Zap Cannon", "Focus Blast", "Fake Out", "Protect"]},
+ "Regidrago": {"species": "Regidrago", "item": "Life Orb", "ability": "Dragon's Maw", "nature": "Timid", "evs": [2, 0, 0, 32, 0, 32], "moves": ["Dragon Energy", "Dragon Pulse", "Earth Power", "Protect"]},
+ "Whimsicott": {"species": "Whimsicott", "item": "Focus Sash", "ability": "Prankster", "nature": "Timid", "evs": [2, 0, 0, 32, 0, 32], "moves": ["Tailwind", "Moonblast", "Encore", "Protect"]},
+ "Rillaboom": {"species": "Rillaboom", "item": "Assault Vest", "ability": "Grassy Surge", "nature": "Adamant", "evs": [32, 32, 0, 0, 2, 0], "moves": ["Fake Out", "Wood Hammer", "Grassy Glide", "U-turn"]},
+ "Sneasler": {"species": "Sneasler", "item": "White Herb", "ability": "Unburden", "nature": "Adamant", "evs": [2, 32, 0, 0, 0, 32], "moves": ["Fake Out", "Close Combat", "Dire Claw", "Protect"]},
+ "Basculegion": {"species": "Basculegion", "item": "Choice Scarf", "ability": "Adaptability", "nature": "Adamant", "evs": [2, 32, 0, 0, 0, 32], "moves": ["Last Respects", "Wave Crash", "Aqua Jet", "Flip Turn"]}
+}

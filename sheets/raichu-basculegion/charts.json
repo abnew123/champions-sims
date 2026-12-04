@@ -1,0 +1,3109 @@
+{
+ "attackers": [
+  "Raichu",
+  "Regidrago",
+  "Whimsicott",
+  "Rillaboom",
+  "Sneasler",
+  "Basculegion"
+ ],
+ "coverage": [
+  [
+   "M-Froslass",
+   19.1,
+   0,
+   [
+    [
+     "Basculegion",
+     "Last Respects",
+     2.0,
+     83.4,
+     0
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     60.0,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     52.7,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     39.4,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     22.4,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     0.5,
+     14.2,
+     0
+    ]
+   ]
+  ],
+  [
+   "Sinistcha",
+   5.8,
+   0,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     86.0,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     2.0,
+     52.8,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     1.0,
+     35.4,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     32.6,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     32.6,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     0.5,
+     28.1,
+     0
+    ]
+   ]
+  ],
+  [
+   "Farigiraf (Sitrus)",
+   17.0,
+   0,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     91.9,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     74.0,
+     0
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     70.5,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     59.9,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     58.6,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     34.2,
+     0
+    ]
+   ]
+  ],
+  [
+   "Sylveon",
+   5.4,
+   0,
+   [
+    [
+     "Sneasler",
+     "Dire Claw",
+     2.0,
+     92.1,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     85.1,
+     0
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     82.2,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     47.5,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     27.2,
+     0
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     1.0,
+     26.2,
+     0
+    ]
+   ]
+  ],
+  [
+   "Rillaboom",
+   54.3,
+   0,
+   [
+    [
+     "Sneasler",
+     "Dire Claw",
+     2.0,
+     95.7,
+     0
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     76.7,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     71.5,
+     0
+    ],
+    [
+     "Rillaboom",
+     "U-turn",
+     2.0,
+     54.1,
+     0
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     1.0,
+     33.7,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     28.5,
+     0
+    ]
+   ]
+  ],
+  [
+   "Archaludon",
+   6.5,
+   0,
+   [
+    [
+     "Sneasler",
+     "Close Combat",
+     2.0,
+     97.5,
+     0
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     75.6,
+     0
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     2.0,
+     67.0,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     48.7,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     28.9,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.25,
+     15.2,
+     0
+    ]
+   ]
+  ],
+  [
+   "Indeedee F",
+   8.2,
+   0,
+   [
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     98.9,
+     0
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     94.9,
+     0
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     90.4,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     78.5,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     59.3,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     33.9,
+     0
+    ]
+   ]
+  ],
+  [
+   "Regieleki (Sash)",
+   18.3,
+   1,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     169.0,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     154.0,
+     0
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     146.5,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     121.9,
+     0
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     1.0,
+     73.3,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     63.1,
+     0
+    ]
+   ]
+  ],
+  [
+   "Whimsicott (Sash)",
+   26.8,
+   1,
+   [
+    [
+     "Sneasler",
+     "Dire Claw",
+     4.0,
+     300.7,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     112.4,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     70.1,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     63.5,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     0.5,
+     55.5,
+     0
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     0.5,
+     30.7,
+     0
+    ]
+   ]
+  ],
+  [
+   "Pelipper (Sash)",
+   7.2,
+   1,
+   [
+    [
+     "Raichu",
+     "Zap Cannon",
+     4.0,
+     332.9,
+     0
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     126.9,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     86.8,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     69.5,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     47.3,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     1.0,
+     46.7,
+     0
+    ]
+   ]
+  ],
+  [
+   "Dondozo",
+   11.7,
+   0,
+   [
+    [
+     "Raichu",
+     "Zap Cannon",
+     2.0,
+     131.5,
+     16
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     2.0,
+     116.7,
+     15
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     101.6,
+     2
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     46.7,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     46.7,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     37.7,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Staraptor",
+   8.1,
+   0,
+   [
+    [
+     "Raichu",
+     "Zap Cannon",
+     2.0,
+     137.5,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     104.2,
+     4
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     84.4,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     2.0,
+     79.2,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     1.0,
+     46.9,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     43.8,
+     0
+    ]
+   ]
+  ],
+  [
+   "Gholdengo",
+   12.2,
+   0,
+   [
+    [
+     "Basculegion",
+     "Last Respects",
+     2.0,
+     156.4,
+     16
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     2.0,
+     81.6,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     72.6,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     48.6,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     0.5,
+     20.7,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Tatsugiri-Curly",
+   8.4,
+   0,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     2.0,
+     175.4,
+     16
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     105.1,
+     5
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     84.6,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     84.0,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     2.0,
+     66.3,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     57.1,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Gengar",
+   5.3,
+   0,
+   [
+    [
+     "Basculegion",
+     "Last Respects",
+     2.0,
+     193.9,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     94.5,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     61.8,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     60.0,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     0.5,
+     17.6,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     0.25,
+     15.8,
+     0
+    ]
+   ]
+  ],
+  [
+   "Regidrago",
+   23.1,
+   0,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     2.0,
+     205.9,
+     16
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     2.0,
+     76.9,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     74.9,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     74.3,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     46.9,
+     0
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     1.0,
+     44.6,
+     0
+    ]
+   ]
+  ],
+  [
+   "Kingambit",
+   13.3,
+   0,
+   [
+    [
+     "Sneasler",
+     "Close Combat",
+     4.0,
+     220.3,
+     16
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     4.0,
+     117.9,
+     15
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     65.7,
+     0
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     2.0,
+     48.8,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     34.3,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     25.1,
+     0
+    ]
+   ]
+  ],
+  [
+   "Garchomp",
+   9.8,
+   0,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     2.0,
+     229.2,
+     16
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     91.8,
+     0
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     88.5,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     2.0,
+     85.4,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     73.8,
+     0
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     1.0,
+     49.7,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Salamence",
+   11.7,
+   0,
+   [
+    [
+     "Regidrago",
+     "Dragon Energy",
+     2.0,
+     233.9,
+     16
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     2.0,
+     87.7,
+     0
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     76.0,
+     0
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     62.8,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     1.0,
+     41.9,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.25,
+     19.2,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Charizard Y",
+   11.7,
+   0,
+   [
+    [
+     "Raichu",
+     "Zap Cannon",
+     2.0,
+     139.4,
+     16
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     2.0,
+     126.5,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     106.5,
+     6
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     1.0,
+     70.3,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.25,
+     32.9,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     0.5,
+     19.4,
+     0
+    ]
+   ]
+  ],
+  [
+   "Sneasler",
+   32.6,
+   0,
+   [
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     140.4,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     129.8,
+     16
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     84.8,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     73.7,
+     0
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     0.5,
+     58.5,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     48.0,
+     0
+    ]
+   ]
+  ],
+  [
+   "Incineroar (Sitrus)",
+   23.2,
+   0,
+   [
+    [
+     "Basculegion",
+     "Wave Crash",
+     2.0,
+     148.5,
+     16
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     2.0,
+     122.8,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     77.2,
+     0
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     2.0,
+     67.3,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.5,
+     38.6,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     28.7,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Heatran",
+   15.2,
+   0,
+   [
+    [
+     "Basculegion",
+     "Wave Crash",
+     2.0,
+     155.6,
+     16
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     2.0,
+     128.3,
+     16
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     4.0,
+     102.5,
+     3
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     2.0,
+     61.6,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.25,
+     20.2,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     0.25,
+     6.6,
+     0
+    ]
+   ]
+  ],
+  [
+   "Primarina",
+   16.0,
+   0,
+   [
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     2.0,
+     228.9,
+     16
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     2.0,
+     121.9,
+     16
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     2.0,
+     112.3,
+     11
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     1.0,
+     92.0,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     32.6,
+     0
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     1.0,
+     31.0,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Floette",
+   11.3,
+   0,
+   [
+    [
+     "Sneasler",
+     "Dire Claw",
+     2.0,
+     132.5,
+     16
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     125.2,
+     16
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     119.2,
+     16
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     1.0,
+     57.6,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     43.7,
+     0
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     1.0,
+     31.8,
+     0
+    ]
+   ]
+  ],
+  [
+   "M-Raichu Y",
+   12.3,
+   0,
+   [
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     1.0,
+     136.0,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     132.9,
+     16
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     1.0,
+     130.4,
+     16
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     1.0,
+     108.1,
+     7
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     1.0,
+     58.1,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     49.1,
+     0
+    ]
+   ]
+  ],
+  [
+   "Heatran",
+   26.9,
+   0,
+   [
+    [
+     "Basculegion",
+     "Wave Crash",
+     2.0,
+     155.6,
+     16
+    ],
+    [
+     "Regidrago",
+     "Earth Power",
+     4.0,
+     128.8,
+     16
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     2.0,
+     128.3,
+     16
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     2.0,
+     77.8,
+     0
+    ],
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     0.25,
+     20.2,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     0.25,
+     8.1,
+     0
+    ]
+   ]
+  ],
+  [
+   "Terrakion",
+   5.5,
+   0,
+   [
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     2.0,
+     185.9,
+     16
+    ],
+    [
+     "Basculegion",
+     "Wave Crash",
+     2.0,
+     177.8,
+     16
+    ],
+    [
+     "Sneasler",
+     "Close Combat",
+     2.0,
+     148.5,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     101.0,
+     1
+    ],
+    [
+     "Raichu",
+     "Focus Blast",
+     2.0,
+     88.9,
+     0
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     2.0,
+     76.8,
+     0
+    ]
+   ]
+  ],
+  [
+   "Basculegion",
+   19.4,
+   0,
+   [
+    [
+     "Rillaboom",
+     "Wood Hammer",
+     2.0,
+     206.0,
+     16
+    ],
+    [
+     "Basculegion",
+     "Last Respects",
+     2.0,
+     164.8,
+     16
+    ],
+    [
+     "Raichu",
+     "Zap Cannon",
+     2.0,
+     153.8,
+     16
+    ],
+    [
+     "Regidrago",
+     "Dragon Energy",
+     1.0,
+     117.6,
+     16
+    ],
+    [
+     "Whimsicott",
+     "Moonblast",
+     1.0,
+     43.7,
+     0
+    ],
+    [
+     "Sneasler",
+     "Dire Claw",
+     0.5,
+     27.1,
+     0
+    ]
+   ]
+  ]
+ ],
+ "matchups": [
+  [
+   "Rillaboom",
+   54.3,
+   [
+    {
+     "v": "lost",
+     "t": "takes 140% (Wood Hammer) · deals 28–33% (Focus Blast) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 52% (Wood Hammer) · deals 64–76% (Dragon Energy) · moves second · switching in loses T1, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 70% (Wood Hammer) · deals 23–28% (Moonblast) · moves second · switching in loses T1, already out loses T3"
+    },
+    {
+     "v": "roll",
+     "t": "takes 54% (U-turn) · deals 45–54% (U-turn) · speed tie · switching in loses T3, already out loses T3",
+     "p": 45
+    },
+    {
+     "v": "lost",
+     "t": "takes 131% (High Horsepower) · deals 81–95% (Dire Claw) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 241% (Wood Hammer) · deals 59–71% (Last Respects) · moves second · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 140% (Wood Hammer) · deals 28–33% (Focus Blast) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 52% (Wood Hammer) · deals 64–76% (Dragon Energy) · faster · switching in loses T1, already out loses T3",
+     "p": 99
+    },
+    {
+     "v": "lost",
+     "t": "takes 70% (Wood Hammer) · deals 23–28% (Moonblast) · faster · switching in loses T1, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 54% (U-turn) · deals 45–54% (U-turn) · slower · switching in loses T3, already out loses T3"
+    },
+    {
+     "v": "roll",
+     "t": "takes 131% (High Horsepower) · deals 81–95% (Dire Claw) · faster · switching in loses on entry, already out loses T2",
+     "p": 30
+    },
+    {
+     "v": "lost",
+     "t": "takes 241% (Wood Hammer) · deals 59–71% (Last Respects) · faster · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "Sneasler",
+   32.6,
+   [
+    {
+     "v": "lost",
+     "t": "takes 111% (Close Combat) · deals 71–84% (Zap Cannon) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 82% (Close Combat) · deals 109–129% (Dragon Energy) · moves first · switching in loses T1, already out trades T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 301% (Dire Claw) · deals 40–47% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 96% (Dire Claw) · deals 61–73% (Wood Hammer) · moves first · switching in loses T2, already out trades",
+     "n": "line: Fake Out → Grassy Glide → Wood Hammer"
+    },
+    {
+     "v": "lost",
+     "t": "takes 64% (Close Combat) · deals 49–58% (Close Combat) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 32% (Dire Claw) · deals 119–140% (Wave Crash) · moves first · switching in wins T1, already out wins T1"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 111% (Close Combat) · deals 71–84% (Zap Cannon) · faster · switching in loses on entry, already out loses T2",
+     "p": 50
+    },
+    {
+     "v": "lost",
+     "t": "takes 82% (Close Combat) · deals 109–129% (Dragon Energy) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 301% (Dire Claw) · deals 40–47% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 96% (Dire Claw) · deals 61–73% (Wood Hammer) · slower · switching in loses T2, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 64% (Close Combat) · deals 49–58% (Close Combat) · speed tie · switching in loses T2, already out loses T3",
+     "p": 50
+    },
+    {
+     "v": "counter",
+     "t": "takes 32% (Dire Claw) · deals 119–140% (Wave Crash) · slower · switching in wins T1, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "Heatran",
+   26.9,
+   [
+    {
+     "v": "lost",
+     "t": "takes 126% (Earth Power) · deals 65–77% (Focus Blast) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 72% (Flash Cannon) · deals 107–128% (Earth Power) · moves second · switching in loses T1, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 216% (Flash Cannon) · deals 6–8% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 86% (Heat Wave) · deals 16–20% (Wood Hammer) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 134% (Earth Power) · deals 109–128% (Close Combat) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 56% (Earth Power) · deals 131–155% (Wave Crash) · moves second · switching in loses T1, already out wins T1"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 126% (Earth Power) · deals 65–77% (Focus Blast) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 72% (Flash Cannon) · deals 107–128% (Earth Power) · faster · switching in wins T1, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 216% (Flash Cannon) · deals 6–8% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 86% (Heat Wave) · deals 16–20% (Wood Hammer) · slower · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 134% (Earth Power) · deals 109–128% (Close Combat) · faster · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "counter",
+     "t": "takes 56% (Earth Power) · deals 131–155% (Wave Crash) · slower · switching in wins T1, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "Whimsicott",
+   26.8,
+   [
+    {
+     "v": "check",
+     "t": "takes 49% (Moonblast) · deals 46–55% (Zap Cannon) · moves second · switching in loses T3, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 85% (Moonblast) · deals 25–30% (Earth Power) · moves first · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 64% (Moonblast) · deals 53–63% (Moonblast) · speed tie · switching in loses T1, already out loses T2",
+     "p": 50
+    },
+    {
+     "v": "counter",
+     "t": "takes 29% (Moonblast) · deals 59–70% (Wood Hammer) · moves first · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 52% (Moonblast) · deals 254–300% (Dire Claw) · moves first · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 44% (Moonblast) · deals 94–112% (Last Respects) · moves first · switching in wins T2, already out wins T2"
+    }
+   ],
+   [
+    {
+     "v": "counter",
+     "t": "takes 49% (Moonblast) · deals 46–55% (Zap Cannon) · faster · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 85% (Moonblast) · deals 25–30% (Earth Power) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 64% (Moonblast) · deals 53–63% (Moonblast) · speed tie · switching in loses T1, already out loses T2",
+     "p": 50
+    },
+    {
+     "v": "counter",
+     "t": "takes 29% (Moonblast) · deals 59–70% (Wood Hammer) · slower · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 52% (Moonblast) · deals 254–300% (Dire Claw) · slower · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 44% (Moonblast) · deals 94–112% (Last Respects) · slower · switching in wins T2, already out wins T2"
+    }
+   ]
+  ],
+  [
+   "Incineroar",
+   23.2,
+   [
+    {
+     "v": "lost",
+     "t": "takes 75% (Flare Blitz) · deals 56–67% (Focus Blast) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 40% (Darkest Lariat) · deals 65–77% (Dragon Energy) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 150% (Flare Blitz) · deals 24–28% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 96% (Flare Blitz) · deals 32–38% (Wood Hammer) · moves second · switching in loses T2, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 87% (Flare Blitz) · deals 103–122% (Close Combat) · moves second · switching in loses T2, already out loses T2",
+     "p": 65
+    },
+    {
+     "v": "lost",
+     "t": "takes 92% (Darkest Lariat) · deals 124–148% (Wave Crash) · moves second · switching in loses T1, already out loses T2"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 75% (Flare Blitz) · deals 56–67% (Focus Blast) · faster · switching in loses T2, already out loses T3",
+     "p": 95
+    },
+    {
+     "v": "roll",
+     "t": "takes 40% (Darkest Lariat) · deals 65–77% (Dragon Energy) · faster · switching in loses T2, already out loses T3",
+     "p": 5
+    },
+    {
+     "v": "lost",
+     "t": "takes 150% (Flare Blitz) · deals 24–28% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 96% (Flare Blitz) · deals 32–38% (Wood Hammer) · faster · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 87% (Flare Blitz) · deals 103–122% (Close Combat) · faster · switching in wins T1, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 92% (Darkest Lariat) · deals 124–148% (Wave Crash) · faster · switching in trades T1, already out trades"
+    }
+   ]
+  ],
+  [
+   "Regidrago",
+   23.1,
+   [
+    {
+     "v": "lost",
+     "t": "takes 169% (Draco Meteor) · deals 37–44% (Focus Blast) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 290% (Draco Meteor) · deals 173–205% (Dragon Energy) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "counter",
+     "t": "takes 33% (Earth Power) · deals 65–76% (Moonblast) · moves second · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 99% (Draco Meteor) · deals 39–46% (Wood Hammer) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 180% (Draco Meteor) · deals 62–74% (Close Combat) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 150% (Draco Meteor) · deals 63–74% (Last Respects) · moves second · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 169% (Draco Meteor) · deals 37–44% (Focus Blast) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 290% (Draco Meteor) · deals 173–205% (Dragon Energy) · speed tie · switching in loses on entry, already out loses T1",
+     "p": 55
+    },
+    {
+     "v": "counter",
+     "t": "takes 33% (Earth Power) · deals 65–76% (Moonblast) · faster · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 99% (Draco Meteor) · deals 39–46% (Wood Hammer) · slower · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 180% (Draco Meteor) · deals 62–74% (Close Combat) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 150% (Draco Meteor) · deals 63–74% (Last Respects) · slower · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "Basculegion",
+   19.4,
+   [
+    {
+     "v": "lost",
+     "t": "takes 134% (Wave Crash) · deals 129–153% (Zap Cannon) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 83% (Last Respects) · deals 100–117% (Dragon Energy) · moves first · switching in loses T1, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 112% (Last Respects) · deals 36–43% (Moonblast) · moves first · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 71% (Last Respects) · deals 174–206% (Wood Hammer) · moves first · switching in trades, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 153% (Wave Crash) · deals 23–27% (Dire Claw) · moves first · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 193% (Last Respects) · deals 138–164% (Last Respects) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 134% (Wave Crash) · deals 129–153% (Zap Cannon) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 83% (Last Respects) · deals 100–117% (Dragon Energy) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 112% (Last Respects) · deals 36–43% (Moonblast) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 71% (Last Respects) · deals 174–206% (Wood Hammer) · slower · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 153% (Wave Crash) · deals 23–27% (Dire Claw) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "roll",
+     "t": "takes 193% (Last Respects) · deals 138–164% (Last Respects) · slower · switching in loses on entry, already out loses T1",
+     "p": 55
+    }
+   ]
+  ],
+  [
+   "M-Froslass",
+   19.1,
+   [
+    {
+     "v": "roll",
+     "t": "takes 63% (Blizzard) · deals 32–39% (Zap Cannon) · moves second · switching in loses T1, already out loses T2",
+     "p": 10
+    },
+    {
+     "v": "lost",
+     "t": "takes 108% (Blizzard) · deals 51–60% (Dragon Energy) · moves first · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 162% (Blizzard) · deals 18–22% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 75% (Blizzard) · deals 44–52% (Wood Hammer) · moves first · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 67% (Blizzard) · deals 11–14% (Dire Claw) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 111% (Shadow Ball) · deals 71–83% (Last Respects) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 63% (Blizzard) · deals 32–39% (Zap Cannon) · faster · switching in loses T1, already out loses T2",
+     "p": 60
+    },
+    {
+     "v": "lost",
+     "t": "takes 108% (Blizzard) · deals 51–60% (Dragon Energy) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 162% (Blizzard) · deals 18–22% (Moonblast) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 75% (Blizzard) · deals 44–52% (Wood Hammer) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 67% (Blizzard) · deals 11–14% (Dire Claw) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 111% (Shadow Ball) · deals 71–83% (Last Respects) · slower · switching in loses on entry, already out loses T1",
+     "p": 75
+    }
+   ]
+  ],
+  [
+   "Regieleki",
+   18.3,
+   [
+    {
+     "v": "counter",
+     "t": "takes 39% (Thunderbolt) · deals 62–73% (Focus Blast) · moves first · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 34% (Thunderbolt) · deals 142–168% (Dragon Energy) · moves first · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 50% (Thunderbolt) · deals 53–63% (Moonblast) · moves first · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 23% (Thunderbolt) · deals 130–154% (Wood Hammer) · moves first · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 83% (Thunderbolt) · deals 103–121% (Close Combat) · moves first · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 140% (Thunderbolt) · deals 124–146% (Wave Crash) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 39% (Thunderbolt) · deals 62–73% (Focus Blast) · slower · switching in loses T3, already out wins T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 34% (Thunderbolt) · deals 142–168% (Dragon Energy) · slower · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 50% (Thunderbolt) · deals 53–63% (Moonblast) · slower · switching in loses T1, already out loses T2",
+     "p": 99
+    },
+    {
+     "v": "counter",
+     "t": "takes 23% (Thunderbolt) · deals 130–154% (Wood Hammer) · slower · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 83% (Thunderbolt) · deals 103–121% (Close Combat) · slower · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 140% (Thunderbolt) · deals 124–146% (Wave Crash) · slower · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "Farigiraf",
+   17.0,
+   [
+    {
+     "v": "roll",
+     "t": "takes 47% (Psychic) · deals 50–59% (Zap Cannon) · moves second · switching in loses T2, already out loses T3",
+     "p": 25
+    },
+    {
+     "v": "check",
+     "t": "takes 40% (Psychic) · deals 77–91% (Dragon Energy) · moves second · switching in loses T2, already out trades T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 61% (Psychic) · deals 28–34% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 28% (Psychic) · deals 62–74% (Wood Hammer) · moves second · switching in trades, already out wins T4"
+    },
+    {
+     "v": "lost",
+     "t": "takes 201% (Psychic) · deals 49–58% (Close Combat) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 57% (Thunderbolt) · deals 59–70% (Wave Crash) · moves second · switching in loses T1, already out loses T2"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 47% (Psychic) · deals 50–59% (Zap Cannon) · faster · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 40% (Psychic) · deals 77–91% (Dragon Energy) · faster · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 61% (Psychic) · deals 28–34% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 28% (Psychic) · deals 62–74% (Wood Hammer) · faster · switching in wins T4, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 201% (Psychic) · deals 49–58% (Close Combat) · faster · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "roll",
+     "t": "takes 57% (Thunderbolt) · deals 59–70% (Wave Crash) · faster · switching in loses T1, already out loses T2",
+     "p": 80
+    }
+   ]
+  ],
+  [
+   "Primarina",
+   16.0,
+   [
+    {
+     "v": "roll",
+     "t": "takes 74% (Moonblast) · deals 94–112% (Zap Cannon) · moves second · switching in loses T2, already out loses T3",
+     "p": 45
+    },
+    {
+     "v": "lost",
+     "t": "takes 128% (Moonblast) · deals 26–31% (Earth Power) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 95% (Moonblast) · deals 27–32% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 44% (Moonblast) · deals 193–228% (Wood Hammer) · moves second · switching in wins T3, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 79% (Moonblast) · deals 102–121% (Dire Claw) · moves second · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 66% (Moonblast) · deals 78–91% (Last Respects) · moves second · switching in loses T1, already out loses T2",
+     "p": 20
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 74% (Moonblast) · deals 94–112% (Zap Cannon) · faster · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 128% (Moonblast) · deals 26–31% (Earth Power) · faster · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 95% (Moonblast) · deals 27–32% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 44% (Moonblast) · deals 193–228% (Wood Hammer) · faster · switching in wins T1, already out wins T1"
+    },
+    {
+     "v": "counter",
+     "t": "takes 79% (Moonblast) · deals 102–121% (Dire Claw) · faster · switching in wins T1, already out wins T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 66% (Moonblast) · deals 78–91% (Last Respects) · faster · switching in loses T1, already out wins T2"
+    }
+   ]
+  ],
+  [
+   "M-Heatran",
+   15.2,
+   [
+    {
+     "v": "lost",
+     "t": "takes 120% (Earth Power) · deals 51–61% (Focus Blast) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 69% (Flash Cannon) · deals 86–102% (Earth Power) · moves second · switching in loses T1, already out loses T2",
+     "p": 20
+    },
+    {
+     "v": "lost",
+     "t": "takes 206% (Flash Cannon) · deals 5–6% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 84% (Heat Wave) · deals 16–20% (Wood Hammer) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 127% (Earth Power) · deals 109–128% (Close Combat) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 53% (Earth Power) · deals 131–155% (Wave Crash) · moves second · switching in loses T1, already out wins T1"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 120% (Earth Power) · deals 51–61% (Focus Blast) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 69% (Flash Cannon) · deals 86–102% (Earth Power) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 206% (Flash Cannon) · deals 5–6% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 84% (Heat Wave) · deals 16–20% (Wood Hammer) · faster · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 127% (Earth Power) · deals 109–128% (Close Combat) · faster · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "counter",
+     "t": "takes 53% (Earth Power) · deals 131–155% (Wave Crash) · faster · switching in wins T1, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "Kingambit",
+   13.3,
+   [
+    {
+     "v": "check",
+     "t": "takes 81% (Kowtow Cleave) · deals 98–117% (Focus Blast) · moves second · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 60% (Kowtow Cleave) · deals 41–48% (Earth Power) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 153% (Iron Head) · deals 20–25% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 51% (Kowtow Cleave) · deals 28–34% (Wood Hammer) · moves second · switching in loses T3, already out loses T4"
+    },
+    {
+     "v": "check",
+     "t": "takes 88% (Iron Head) · deals 185–220% (Close Combat) · moves second · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 140% (Kowtow Cleave) · deals 55–65% (Wave Crash) · moves second · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 81% (Kowtow Cleave) · deals 98–117% (Focus Blast) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 60% (Kowtow Cleave) · deals 41–48% (Earth Power) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 153% (Iron Head) · deals 20–25% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 51% (Kowtow Cleave) · deals 28–34% (Wood Hammer) · faster · switching in loses T3, already out loses T4"
+    },
+    {
+     "v": "check",
+     "t": "takes 88% (Iron Head) · deals 185–220% (Close Combat) · faster · switching in loses T1, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 140% (Kowtow Cleave) · deals 55–65% (Wave Crash) · faster · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "M-Raichu Y",
+   12.3,
+   [
+    {
+     "v": "roll",
+     "t": "takes 68% (Focus Blast) · deals 49–58% (Focus Blast) · speed tie · switching in loses T2, already out loses T3",
+     "p": 50
+    },
+    {
+     "v": "check",
+     "t": "takes 58% (Focus Blast) · deals 111–132% (Dragon Energy) · moves first · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 65% (Zap Cannon) · deals 41–49% (Moonblast) · moves first · switching in loses T1, already out loses T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 40% (Focus Blast) · deals 115–136% (Wood Hammer) · moves first · switching in wins T1, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 108% (Zap Cannon) · deals 91–108% (Close Combat) · moves first · switching in loses on entry, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 181% (Zap Cannon) · deals 110–130% (Wave Crash) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 68% (Focus Blast) · deals 49–58% (Focus Blast) · slower · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 58% (Focus Blast) · deals 111–132% (Dragon Energy) · slower · switching in loses T1, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 65% (Zap Cannon) · deals 41–49% (Moonblast) · slower · switching in loses T1, already out loses T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 40% (Focus Blast) · deals 115–136% (Wood Hammer) · slower · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 108% (Zap Cannon) · deals 91–108% (Close Combat) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 181% (Zap Cannon) · deals 110–130% (Wave Crash) · slower · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "Gholdengo",
+   12.2,
+   [
+    {
+     "v": "roll",
+     "t": "takes 98% (Shadow Ball) · deals 60–72% (Zap Cannon) · moves second · switching in loses T1, already out loses T2",
+     "p": 10
+    },
+    {
+     "v": "lost",
+     "t": "takes 94% (Make It Rain) · deals 68–81% (Earth Power) · moves second · switching in loses T1, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 277% (Make It Rain) · deals 17–20% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 64% (Make It Rain) · deals 41–48% (Wood Hammer) · moves first · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 115% (Make It Rain) · deals 0–0% (Fake Out) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 174% (Shadow Ball) · deals 131–156% (Last Respects) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 98% (Shadow Ball) · deals 60–72% (Zap Cannon) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 94% (Make It Rain) · deals 68–81% (Earth Power) · faster · switching in loses T1, already out loses T1",
+     "p": 75
+    },
+    {
+     "v": "lost",
+     "t": "takes 277% (Make It Rain) · deals 17–20% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 64% (Make It Rain) · deals 41–48% (Wood Hammer) · slower · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 115% (Make It Rain) · deals 0–0% (Fake Out) · faster · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 174% (Shadow Ball) · deals 131–156% (Last Respects) · slower · switching in loses on entry, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "M-Salamence",
+   11.7,
+   [
+    {
+     "v": "roll",
+     "t": "takes 90% (Draco Meteor) · deals 63–76% (Zap Cannon) · moves second · switching in loses T2, already out loses T3",
+     "p": 15
+    },
+    {
+     "v": "check",
+     "t": "takes 154% (Draco Meteor) · deals 196–232% (Dragon Energy) · moves first · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 250% (Double-Edge) · deals 73–87% (Moonblast) · moves first · switching in loses T1, already out wins T2",
+     "d": "Focus Sash"
+    },
+    {
+     "v": "lost",
+     "t": "takes 157% (Double-Edge) · deals 16–19% (Wood Hammer) · moves first · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 284% (Double-Edge) · deals 34–41% (Dire Claw) · moves first · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 107% (Double-Edge) · deals 52–62% (Last Respects) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 90% (Draco Meteor) · deals 63–76% (Zap Cannon) · faster · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 154% (Draco Meteor) · deals 196–232% (Dragon Energy) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 250% (Double-Edge) · deals 73–87% (Moonblast) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 157% (Double-Edge) · deals 16–19% (Wood Hammer) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 284% (Double-Edge) · deals 34–41% (Dire Claw) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 107% (Double-Edge) · deals 52–62% (Last Respects) · slower · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "M-Charizard Y",
+   11.7,
+   [
+    {
+     "v": "lost",
+     "t": "takes 140% (Weather Ball) · deals 117–139% (Zap Cannon) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 60% (Weather Ball) · deals 90–106% (Dragon Energy) · moves first · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 356% (Weather Ball) · deals 16–19% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 162% (Weather Ball) · deals 27–32% (Wood Hammer) · moves first · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 149% (Weather Ball) · deals 60–70% (Dire Claw) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 132% (Solar Beam) · deals 105–126% (Wave Crash) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 140% (Weather Ball) · deals 117–139% (Zap Cannon) · faster · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 60% (Weather Ball) · deals 90–106% (Dragon Energy) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 356% (Weather Ball) · deals 16–19% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 162% (Weather Ball) · deals 27–32% (Wood Hammer) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 149% (Weather Ball) · deals 60–70% (Dire Claw) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 132% (Solar Beam) · deals 105–126% (Wave Crash) · slower · switching in loses on entry, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "Dondozo",
+   11.7,
+   [
+    {
+     "v": "check",
+     "t": "takes 93% (Wave Crash) · deals 112–131% (Zap Cannon) · moves second · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 61% (Order Up) · deals 85–101% (Dragon Energy) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 46% (Wave Crash) · deals 31–37% (Moonblast) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "counter",
+     "t": "takes 29% (Wave Crash) · deals 98–116% (Wood Hammer) · moves second · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 107% (Wave Crash) · deals 39–46% (Close Combat) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 40% (Wave Crash) · deals 39–46% (Last Respects) · moves second · switching in loses T2, already out loses T3",
+     "p": 20
+    }
+   ],
+   [
+    {
+     "v": "counter",
+     "t": "takes 93% (Wave Crash) · deals 112–131% (Zap Cannon) · faster · switching in wins T1, already out wins T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 61% (Order Up) · deals 85–101% (Dragon Energy) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 46% (Wave Crash) · deals 31–37% (Moonblast) · faster · switching in loses T2, already out loses",
+     "p": 99
+    },
+    {
+     "v": "counter",
+     "t": "takes 29% (Wave Crash) · deals 98–116% (Wood Hammer) · faster · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 107% (Wave Crash) · deals 39–46% (Close Combat) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 40% (Wave Crash) · deals 39–46% (Last Respects) · faster · switching in loses T2, already out wins T3"
+    }
+   ]
+  ],
+  [
+   "M-Floette",
+   11.3,
+   [
+    {
+     "v": "lost",
+     "t": "takes 168% (Light of Ruin) · deals 48–57% (Zap Cannon) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 289% (Light of Ruin) · deals 26–31% (Earth Power) · moves first · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 215% (Light of Ruin) · deals 36–43% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 99% (Light of Ruin) · deals 105–125% (Wood Hammer) · moves first · switching in wins T1, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 178% (Light of Ruin) · deals 111–132% (Dire Claw) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 150% (Light of Ruin) · deals 100–119% (Wave Crash) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 168% (Light of Ruin) · deals 48–57% (Zap Cannon) · faster · switching in loses on entry, already out loses T2",
+     "p": 35
+    },
+    {
+     "v": "lost",
+     "t": "takes 289% (Light of Ruin) · deals 26–31% (Earth Power) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 215% (Light of Ruin) · deals 36–43% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 99% (Light of Ruin) · deals 105–125% (Wood Hammer) · slower · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 178% (Light of Ruin) · deals 111–132% (Dire Claw) · faster · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 150% (Light of Ruin) · deals 100–119% (Wave Crash) · slower · switching in loses on entry, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "Garchomp",
+   9.8,
+   [
+    {
+     "v": "lost",
+     "t": "takes 140% (Earthquake) · deals 42–49% (Focus Blast) · moves first · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 110% (Dragon Claw) · deals 194–229% (Dragon Energy) · moves first · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "counter",
+     "t": "takes 35% (Earthquake) · deals 72–85% (Moonblast) · moves first · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 48% (Dragon Claw) · deals 77–91% (Wood Hammer) · moves first · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 161% (Earthquake) · deals 62–73% (Close Combat) · moves first · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 64% (Dragon Claw) · deals 74–88% (Wave Crash) · moves first · switching in loses T1, already out wins T2"
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 140% (Earthquake) · deals 42–49% (Focus Blast) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 110% (Dragon Claw) · deals 194–229% (Dragon Energy) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 35% (Earthquake) · deals 72–85% (Moonblast) · slower · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 48% (Dragon Claw) · deals 77–91% (Wood Hammer) · slower · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 161% (Earthquake) · deals 62–73% (Close Combat) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 64% (Dragon Claw) · deals 74–88% (Wave Crash) · slower · switching in loses T1, already out loses T2",
+     "p": 80
+    }
+   ]
+  ],
+  [
+   "M-Tatsugiri-Curly",
+   8.4,
+   [
+    {
+     "v": "lost",
+     "t": "takes 159% (Draco Meteor) · deals 48–57% (Zap Cannon) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 273% (Draco Meteor) · deals 148–175% (Dragon Energy) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "roll",
+     "t": "takes 53% (Muddy Water) · deals 56–66% (Moonblast) · moves second · switching in loses T1, already out loses T2",
+     "p": 70
+    },
+    {
+     "v": "check",
+     "t": "takes 93% (Draco Meteor) · deals 89–105% (Wood Hammer) · moves first · switching in loses T2, already out trades",
+     "n": "line: Fake Out → Wood Hammer"
+    },
+    {
+     "v": "lost",
+     "t": "takes 169% (Draco Meteor) · deals 70–84% (Close Combat) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 142% (Draco Meteor) · deals 70–84% (Last Respects) · moves second · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 159% (Draco Meteor) · deals 48–57% (Zap Cannon) · faster · switching in loses on entry, already out loses T2",
+     "p": 10
+    },
+    {
+     "v": "lost",
+     "t": "takes 273% (Draco Meteor) · deals 148–175% (Dragon Energy) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 53% (Muddy Water) · deals 56–66% (Moonblast) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 93% (Draco Meteor) · deals 89–105% (Wood Hammer) · slower · switching in loses T2, already out loses T3",
+     "p": 99
+    },
+    {
+     "v": "roll",
+     "t": "takes 169% (Draco Meteor) · deals 70–84% (Close Combat) · faster · switching in loses on entry, already out loses T2",
+     "p": 15
+    },
+    {
+     "v": "lost",
+     "t": "takes 142% (Draco Meteor) · deals 70–84% (Last Respects) · slower · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ],
+  [
+   "Indeedee F",
+   8.2,
+   [
+    {
+     "v": "roll",
+     "t": "takes 60% (Terrain Pulse) · deals 49–59% (Zap Cannon) · moves second · switching in loses T1, already out loses T2",
+     "p": 15
+    },
+    {
+     "v": "roll",
+     "t": "takes 51% (Terrain Pulse) · deals 75–90% (Dragon Energy) · moves second · switching in loses T1, already out loses T2",
+     "p": 10
+    },
+    {
+     "v": "lost",
+     "t": "takes 77% (Terrain Pulse) · deals 28–33% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 25% (Psychic) · deals 83–98% (Wood Hammer) · speed tie · switching in wins, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 255% (Terrain Pulse) · deals 66–78% (Close Combat) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 54% (Terrain Pulse) · deals 80–94% (Wave Crash) · moves second · switching in loses T1, already out loses T2"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 60% (Terrain Pulse) · deals 49–59% (Zap Cannon) · faster · switching in loses T1, already out loses T2",
+     "p": 99
+    },
+    {
+     "v": "check",
+     "t": "takes 51% (Terrain Pulse) · deals 75–90% (Dragon Energy) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 77% (Terrain Pulse) · deals 28–33% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 25% (Psychic) · deals 83–98% (Wood Hammer) · speed tie · switching in wins, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 255% (Terrain Pulse) · deals 66–78% (Close Combat) · faster · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 54% (Terrain Pulse) · deals 80–94% (Wave Crash) · faster · switching in loses T1, already out trades T2"
+    }
+   ]
+  ],
+  [
+   "M-Staraptor",
+   8.1,
+   [
+    {
+     "v": "roll",
+     "t": "takes 107% (Close Combat) · deals 115–137% (Zap Cannon) · moves second · switching in loses on entry, already out loses T2",
+     "p": 15
+    },
+    {
+     "v": "check",
+     "t": "takes 79% (Close Combat) · deals 88–104% (Dragon Energy) · moves first · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 215% (Brave Bird) · deals 66–79% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 136% (Brave Bird) · deals 36–43% (Wood Hammer) · moves first · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 245% (Brave Bird) · deals 39–46% (Dire Claw) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 92% (Brave Bird) · deals 70–84% (Wave Crash) · moves first · switching in loses T1, already out loses T2"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 107% (Close Combat) · deals 115–137% (Zap Cannon) · faster · switching in loses on entry, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 79% (Close Combat) · deals 88–104% (Dragon Energy) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 215% (Brave Bird) · deals 66–79% (Moonblast) · faster · switching in loses T1, already out wins T2",
+     "d": "Focus Sash"
+    },
+    {
+     "v": "lost",
+     "t": "takes 136% (Brave Bird) · deals 36–43% (Wood Hammer) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 245% (Brave Bird) · deals 39–46% (Dire Claw) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "wall",
+     "t": "takes 92% (Brave Bird) · deals 70–84% (Wave Crash) · slower · switching in loses T1, already out stalls"
+    }
+   ]
+  ],
+  [
+   "Pelipper",
+   7.2,
+   [
+    {
+     "v": "check",
+     "t": "takes 76% (Weather Ball) · deals 282–332% (Zap Cannon) · moves second · switching in loses T2, already out wins T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 48% (Hurricane) · deals 107–126% (Dragon Energy) · moves second · switching in loses T1, already out loses T2",
+     "p": 70
+    },
+    {
+     "v": "lost",
+     "t": "takes 145% (Hurricane) · deals 40–47% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 67% (Hurricane) · deals 73–86% (Wood Hammer) · moves second · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 118% (Hurricane) · deals 39–46% (Dire Claw) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 50% (Hurricane) · deals 58–69% (Last Respects) · moves second · switching in loses T1, already out loses T2",
+     "p": 99
+    }
+   ],
+   [
+    {
+     "v": "counter",
+     "t": "takes 76% (Weather Ball) · deals 282–332% (Zap Cannon) · faster · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 48% (Hurricane) · deals 107–126% (Dragon Energy) · faster · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 145% (Hurricane) · deals 40–47% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 67% (Hurricane) · deals 73–86% (Wood Hammer) · faster · switching in loses T2, already out wins T3"
+    },
+    {
+     "v": "roll",
+     "t": "takes 118% (Hurricane) · deals 39–46% (Dire Claw) · faster · switching in loses on entry, already out loses T2",
+     "p": 5
+    },
+    {
+     "v": "check",
+     "t": "takes 50% (Hurricane) · deals 58–69% (Last Respects) · faster · switching in loses T1, already out wins T2"
+    }
+   ]
+  ],
+  [
+   "Archaludon",
+   6.5,
+   [
+    {
+     "v": "roll",
+     "t": "takes 54% (Dragon Pulse) · deals 56–67% (Focus Blast) · moves second · switching in loses T3, already out loses",
+     "p": 45
+    },
+    {
+     "v": "lost",
+     "t": "takes 93% (Dragon Pulse) · deals 63–75% (Dragon Energy) · moves second · switching in loses T2, already out loses T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 131% (Flash Cannon) · deals 24–28% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 32% (Dragon Pulse) · deals 12–15% (Wood Hammer) · speed tie · switching in loses T5, already out loses T6"
+    },
+    {
+     "v": "roll",
+     "t": "takes 88% (Electro Shot) · deals 82–97% (Close Combat) · moves second · switching in loses T3, already out loses",
+     "p": 5
+    },
+    {
+     "v": "lost",
+     "t": "takes 147% (Electro Shot) · deals 40–48% (Last Respects) · moves second · switching in loses T1, already out loses T2"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 54% (Dragon Pulse) · deals 56–67% (Focus Blast) · faster · switching in loses, already out wins T3"
+    },
+    {
+     "v": "roll",
+     "t": "takes 93% (Dragon Pulse) · deals 63–75% (Dragon Energy) · faster · switching in loses, already out loses",
+     "p": 90
+    },
+    {
+     "v": "lost",
+     "t": "takes 131% (Flash Cannon) · deals 24–28% (Moonblast) · faster · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 32% (Dragon Pulse) · deals 12–15% (Wood Hammer) · speed tie · switching in loses T5, already out loses T6"
+    },
+    {
+     "v": "check",
+     "t": "takes 88% (Electro Shot) · deals 82–97% (Close Combat) · faster · switching in loses, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 147% (Electro Shot) · deals 40–48% (Last Respects) · faster · switching in loses T1, already out loses T2"
+    }
+   ]
+  ],
+  [
+   "Sinistcha",
+   5.8,
+   [
+    {
+     "v": "roll",
+     "t": "takes 34% (Matcha Gotcha) · deals 23–28% (Zap Cannon) · moves second · switching in loses T2, already out loses T3",
+     "p": 5
+    },
+    {
+     "v": "counter",
+     "t": "takes 14% (Matcha Gotcha) · deals 73–85% (Dragon Energy) · moves second · switching in wins T3, already out wins T3"
+    },
+    {
+     "v": "roll",
+     "t": "takes 22% (Matcha Gotcha) · deals 27–32% (Moonblast) · moves second · switching in loses T4, already out loses T5",
+     "p": 65
+    },
+    {
+     "v": "check",
+     "t": "takes 13% (Matcha Gotcha) · deals 27–32% (Wood Hammer) · moves second · switching in loses, already out wins T7"
+    },
+    {
+     "v": "check",
+     "t": "takes 18% (Matcha Gotcha) · deals 29–35% (Dire Claw) · moves second · switching in loses T5, already out wins T5"
+    },
+    {
+     "v": "lost",
+     "t": "takes 61% (Matcha Gotcha) · deals 43–52% (Last Respects) · moves second · switching in loses T1, already out loses T2"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 34% (Matcha Gotcha) · deals 23–28% (Zap Cannon) · faster · switching in loses T2, already out loses T3",
+     "p": 10
+    },
+    {
+     "v": "counter",
+     "t": "takes 14% (Matcha Gotcha) · deals 73–85% (Dragon Energy) · faster · switching in wins T2, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 22% (Matcha Gotcha) · deals 27–32% (Moonblast) · faster · switching in loses T4, already out wins T5"
+    },
+    {
+     "v": "check",
+     "t": "takes 13% (Matcha Gotcha) · deals 27–32% (Wood Hammer) · faster · switching in loses, already out wins T7"
+    },
+    {
+     "v": "counter",
+     "t": "takes 18% (Matcha Gotcha) · deals 29–35% (Dire Claw) · faster · switching in wins T5, already out wins T5"
+    },
+    {
+     "v": "roll",
+     "t": "takes 61% (Matcha Gotcha) · deals 43–52% (Last Respects) · faster · switching in loses T1, already out loses T2",
+     "p": 99
+    }
+   ]
+  ],
+  [
+   "Terrakion",
+   5.5,
+   [
+    {
+     "v": "lost",
+     "t": "takes 153% (High Horsepower) · deals 74–88% (Focus Blast) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 107% (Close Combat) · deals 85–101% (Dragon Energy) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 72% (Close Combat) · deals 64–76% (Moonblast) · moves second · switching in loses T1, already out loses"
+    },
+    {
+     "v": "counter",
+     "t": "takes 91% (Close Combat) · deals 157–185% (Wood Hammer) · moves first · switching in wins T1, already out wins T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 174% (High Horsepower) · deals 125–148% (Close Combat) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 65% (High Horsepower) · deals 149–177% (Wave Crash) · speed tie · switching in loses T1, already out wins T1"
+    }
+   ],
+   [
+    {
+     "v": "roll",
+     "t": "takes 153% (High Horsepower) · deals 74–88% (Focus Blast) · faster · switching in loses on entry, already out loses T2",
+     "p": 20
+    },
+    {
+     "v": "lost",
+     "t": "takes 107% (Close Combat) · deals 85–101% (Dragon Energy) · slower · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "check",
+     "t": "takes 72% (Close Combat) · deals 64–76% (Moonblast) · faster · switching in loses, already out wins T2"
+    },
+    {
+     "v": "check",
+     "t": "takes 91% (Close Combat) · deals 157–185% (Wood Hammer) · slower · switching in loses, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 174% (High Horsepower) · deals 125–148% (Close Combat) · slower · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "counter",
+     "t": "takes 65% (High Horsepower) · deals 149–177% (Wave Crash) · slower · switching in wins T1, already out wins T1"
+    }
+   ]
+  ],
+  [
+   "Sylveon",
+   5.4,
+   [
+    {
+     "v": "lost",
+     "t": "takes 123% (Hyper Beam) · deals 40–47% (Zap Cannon) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 212% (Hyper Beam) · deals 21–26% (Earth Power) · moves second · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 158% (Hyper Beam) · deals 22–27% (Moonblast) · moves second · switching in loses T3, already out loses T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 72% (Hyper Beam) · deals 71–85% (Wood Hammer) · moves second · switching in is a coin flip, already out wins T3"
+    },
+    {
+     "v": "lost",
+     "t": "takes 131% (Hyper Beam) · deals 77–92% (Dire Claw) · moves second · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 110% (Hyper Beam) · deals 69–82% (Wave Crash) · moves second · switching in loses on entry, already out loses T1",
+     "p": 45
+    }
+   ],
+   [
+    {
+     "v": "lost",
+     "t": "takes 123% (Hyper Beam) · deals 40–47% (Zap Cannon) · faster · switching in loses on entry, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 212% (Hyper Beam) · deals 21–26% (Earth Power) · faster · switching in loses on entry, already out loses T1"
+    },
+    {
+     "v": "lost",
+     "t": "takes 158% (Hyper Beam) · deals 22–27% (Moonblast) · faster · switching in loses T3, already out loses T3"
+    },
+    {
+     "v": "check",
+     "t": "takes 72% (Hyper Beam) · deals 71–85% (Wood Hammer) · faster · switching in trades, already out wins T3"
+    },
+    {
+     "v": "roll",
+     "t": "takes 131% (Hyper Beam) · deals 77–92% (Dire Claw) · faster · switching in loses on entry, already out loses T2",
+     "p": 45
+    },
+    {
+     "v": "roll",
+     "t": "takes 110% (Hyper Beam) · deals 69–82% (Wave Crash) · faster · switching in loses on entry, already out loses T1",
+     "p": 45
+    }
+   ]
+  ],
+  [
+   "M-Gengar",
+   5.3,
+   [
+    {
+     "v": "roll",
+     "t": "takes 80% (Sludge Bomb) · deals 51–61% (Zap Cannon) · moves second · switching in loses T1, already out loses T2",
+     "p": 15
+    },
+    {
+     "v": "check",
+     "t": "takes 69% (Sludge Bomb) · deals 80–94% (Dragon Energy) · moves first · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 412% (Sludge Bomb) · deals 14–17% (Moonblast) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "roll",
+     "t": "takes 94% (Sludge Bomb) · deals 50–60% (Wood Hammer) · moves first · switching in loses T1, already out loses T2",
+     "p": 40
+    },
+    {
+     "v": "lost",
+     "t": "takes 76% (Shadow Ball) · deals 13–15% (Dire Claw) · moves second · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 128% (Shadow Ball) · deals 164–193% (Last Respects) · moves first · switching in loses on entry, already out loses T1"
+    }
+   ],
+   [
+    {
+     "v": "check",
+     "t": "takes 80% (Sludge Bomb) · deals 51–61% (Zap Cannon) · slower · switching in loses T1, already out wins T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 69% (Sludge Bomb) · deals 80–94% (Dragon Energy) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 412% (Sludge Bomb) · deals 14–17% (Moonblast) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 94% (Sludge Bomb) · deals 50–60% (Wood Hammer) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 76% (Shadow Ball) · deals 13–15% (Dire Claw) · slower · switching in loses T1, already out loses T2"
+    },
+    {
+     "v": "lost",
+     "t": "takes 128% (Shadow Ball) · deals 164–193% (Last Respects) · slower · switching in loses on entry, already out loses T1"
+    }
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+982 teams (each player's distinct sixes once, public Bo3 2026-12-02 to 2026-12-31); min support 30, lift >= 2.0: 9 rules cover 43%, other 557
+apply in order; the first rule whose species are all present (and none of the excluded ones) names the team
+ 1. Sun: Gholdengo + Regidrago + Whimsicott                           82 teams | usually with Charizard 55%, Rillaboom 48%, Sneasler 44%, Incineroar 20%
+ 2. Sun: Regidrago + Whimsicott (no Gholdengo)                        82 teams | usually with Basculegion 34%, Heatran 30%, Farigiraf 28%, Sneasler 27%
+ 3. Snow: Froslass + Regieleki + Rillaboom + Sneasler                 51 teams | usually with Heatran 92%, Salamence 25%, Basculegion 20%, Primarina 20%
+ 4. Snow: Froslass + Regieleki + Rillaboom (no Sneasler)              34 teams | usually with Heatran 91%, Primarina 53%, Garchomp 47%, Salamence 21%
+ 5. Balance: Dondozo + Rillaboom + Tatsugiri                          30 teams | usually with Incineroar 33%, Heatran 33%, Gengar 23%, Sneasler 23%
+ 6. Tailwind: Dondozo + Tatsugiri (no Rillaboom)                      45 teams | usually with Whimsicott 29%, Sneasler 22%, Incineroar 20%, Glimmora 18%
+ 7. Rain: Archaludon + Pelipper                                       46 teams | usually with Swampert 33%, Grimmsnarl 26%, Basculegion 20%, Regieleki 20%
+ 8. Sand: Excadrill + Tyranitar                                       33 teams | usually with Sinistcha 33%, Milotic 30%, Salamence 27%, Staraptor 24%
+ 9. Trick Room: Camerupt + Farigiraf + Rillaboom                      22 teams | usually with Raichu 64%, Primarina 64%, Incineroar 45%, Sylveon 18%

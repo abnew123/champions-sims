@@ -1,5 +1,5 @@
 {
- "note": "Named full-battle sim setups. Every sheet thread runs 'current' unless it says otherwise; only the kit maintainer moves 'current', and only when the Battle sim thread says a setup is final. Paths are relative to the repo root. 'env' is passed to the binary as is; EG_VALUE and GRID_DIR are added by the kit (GRID_DIR is the team's own grid). A setup with a 'games' field plays exactly the games of the setup it names; result folders are stamped with that name.",
+ "note": "Named full-battle sim setups. Every sheet thread runs 'current' unless it says otherwise; only the kit maintainer moves 'current', and only when the Battle sim thread says a setup is final. Paths are relative to the repo root. 'env' is passed to the binary as is; EG_VALUE and GRID_DIR are added by the kit (GRID_DIR is the team's own grid). A setup with a 'games' field plays exactly the games of the setup it names; result folders are stamped with that name. 't1_env' (optional) is added to the turn-one step's environment (its node children), e.g. M-D's rules.",
  "current": "v23-dp2-race-eg9-full",
  "setups": {
   "v4-eg5": {
@@ -276,6 +276,79 @@
    },
    "status": "v43-full with one luck seed per planner cell instead of two (BATTLE_NS=1; Team search's v43n1, its climb setup): about 2.7 s a game, half of v43-full; both sides plan with the same setting. Battle sim: two seeds for a sheet's published numbers, n1 when compute is tight. Its own folders.",
    "games": "v43n1-full"
+  },
+  "v51-md-full": {
+   "binary": "native/champ/bin/champ-battle-v51",
+   "value": "pssim/egvalue9_sym2.json",
+   "engine_data": "native/engine_data_full.json",
+   "env_paths": [
+    "CALC_DATA",
+    "EG_VNET",
+    "TR_HEAD"
+   ],
+   "grid": false,
+   "env": {
+    "BATTLE_ANTICIPATE": "1",
+    "DP2": "1",
+    "RACE": "1",
+    "RACE_TIES": "avg",
+    "TRSYM": "1",
+    "RACE_PRIO": "1",
+    "FEATS22": "1",
+    "EG_MEGA_TIE": "0",
+    "CALC_DATA": "native/champions_data_full.json",
+    "EG_VNET": "bot/value/vnet_h64_search_acc.json",
+    "VNET_PERISH": "1",
+    "VNET_PROGRESS": "1",
+    "PERISH_DOOM": "1",
+    "TR_HEAD": "bot/value/trhead_v41.json",
+    "BALANCE_DEC2": "1",
+    "PARTNER_EXTRA": "1",
+    "PARTNER_WATERCOMP": "1",
+    "TOXIC_BOOST": "2"
+   },
+   "t1_env": {
+    "MD_RULES": "1"
+   },
+   "status": "Battle sim, 2026-12-04 (final; asked for by the first Reg M-D sheet, Raichu-Y + Basculegion): the M-D build. v43-full's flags and net on Battle sim's v51 binary: Showdown's M-D launch (Commander retargeting, Special Order on every entry, Mega Heatran's Water Compaction, Battle Bond and the other newly legal species and moves, v50), the Dec 2 balance patch (BALANCE_DEC2: Rock Slide 95% / 20% flinch, Flash Fire through Mega Evolution, Stalwart through Substitute, ...), Toxic Boost at 2x (TOXIC_BOOST=2), Beat Up and Instruct at a partner (PARTNER_EXTRA) and Water moves at a Water Compaction partner (PARTNER_WATERCOMP); SPECIAL_ORDER_ONCE unset. Team search's M-D runs are its 'v51n1' with TS_TOXIC_BOOST=2, i.e. v51n1-md-full. Not v52's MEGA_ACC or v53's EXACT_ACC (off by default, not on the bot). Two luck seeds per planner cell: the one for a sheet's published numbers (v51n1-md-full to explore). \"t1_env\": the turn-one step's node children get MD_RULES=1 (pssim/t1sim.js, 73b8cc0: the local Showdown predates M-D). The value net was fitted on M-B / M-C games and has never seen the new species. \"grid\": false as v43-full. M-D only; its own folders.",
+   "games": "v51-md-full"
+  },
+  "v51n1-md-full": {
+   "binary": "native/champ/bin/champ-battle-v51",
+   "value": "pssim/egvalue9_sym2.json",
+   "engine_data": "native/engine_data_full.json",
+   "env_paths": [
+    "CALC_DATA",
+    "EG_VNET",
+    "TR_HEAD"
+   ],
+   "grid": false,
+   "env": {
+    "BATTLE_ANTICIPATE": "1",
+    "DP2": "1",
+    "RACE": "1",
+    "RACE_TIES": "avg",
+    "TRSYM": "1",
+    "RACE_PRIO": "1",
+    "FEATS22": "1",
+    "EG_MEGA_TIE": "0",
+    "CALC_DATA": "native/champions_data_full.json",
+    "EG_VNET": "bot/value/vnet_h64_search_acc.json",
+    "VNET_PERISH": "1",
+    "VNET_PROGRESS": "1",
+    "PERISH_DOOM": "1",
+    "TR_HEAD": "bot/value/trhead_v41.json",
+    "BATTLE_NS": "1",
+    "BALANCE_DEC2": "1",
+    "PARTNER_EXTRA": "1",
+    "PARTNER_WATERCOMP": "1",
+    "TOXIC_BOOST": "2"
+   },
+   "t1_env": {
+    "MD_RULES": "1"
+   },
+   "status": "v51-md-full with one luck seed per planner cell (BATTLE_NS=1): Team search's M-D setup 'v51n1' with TS_TOXIC_BOOST=2, as its self-play and ladder test run it (teamsearch/evaluate.py, backtest/md_ladder_test.py). About half the time per game; for exploring, with published numbers on v51-md-full (Battle sim, 2026-12-04). Its own folders.",
+   "games": "v51n1-md-full"
   }
  }
 }

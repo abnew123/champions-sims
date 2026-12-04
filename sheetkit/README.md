@@ -98,7 +98,10 @@ other game indices (`<folder>.run.json` records them). Move the old folder aside
   player counts once per card (card shares, lead models and sixes), since the busiest players, mostly ladder bots, would otherwise fill a
   card with one team. With `"rules": "opponents/rules.json"` the sheet also gets its own categories, mined from the window's teams with
   Battle sim's method (`cluster_opps.mine_rules`, each player's distinct sixes once, `"min_support"` 60 and `"lift"` 2.0 by default)
-  when that file does not exist yet. Everything after that runs on the sheet's own cards (`sheetkit/pool.py`).
+  when that file does not exist yet. Everything after that runs on the sheet's own cards (`sheetkit/pool.py`). The games come from
+  `pssim/replays_protect` (Reg M-C) unless the pool names `"replays"` and `"format"`: for Reg M-D, `"replays":
+  "teamsearch/predictor/replays", "format": "gen9championsvgc2026regmdbo3"` (from 2026-12-02; the predictor's collector adds games every
+  2 hours). Early in a format, lower `"min_support"` (M-D's first two days: 982 teams, 9 rules at 30).
 
 A result folder records which opponents it was played against, and the kit refuses to mix them.
 
@@ -121,7 +124,8 @@ turn-one lines and game plans in order (log `work/all.log`), then `more.sh` the 
   setup instead of `current`, and a sheet can pin one in its sheet.json (`"setup": "<name>"`), which the kit and the cloud scripts
   follow (`sheetkit/cloud/setup_of.py`; on a shared box `build.sh <team>`). A setup with `"grid": false` (the value-net setups,
   `v43-full` and `v43n1-full`) gives the planner an empty one-on-one grid, as the bot and Team search do; the `grid` step is still
-  needed for the charts.
+  needed for the charts. Reg M-D sheets pin `v51-md-full` (two seeds, for published numbers) or `v51n1-md-full` (one seed, to
+  explore); their `t1_env` gives the turn-one step M-D's rules.
 - **Flagged games.** A game that hits a mechanic the simulator has not ported is flagged `unsupported` in its result.
   `kit.py <team> flagged` counts the results with one per folder; `--write` moves them to `<folder>.flagged/`. Then run the steps again
   on a setup that ports them and shares the folders (for v20's results: `SHEET_SETUP=v23-dp2-race-eg9-full`, `all.sh` then `more.sh`

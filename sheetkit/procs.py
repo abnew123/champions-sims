@@ -20,17 +20,22 @@ def exe(sheet, prog, path=None, name=None):
     except OSError:
         return real
 
+def _venv_site(): return glob.glob(os.path.join(ROOT, '.venv', 'lib', 'python*', 'site-packages')) if os.path.exists(VENV_PY) else []
+
 def _base_python():
-    app = os.path.join(sys.base_prefix, 'Resources', 'Python.app', 'Contents', 'MacOS', 'Python')
-    return app if os.path.exists(app) else os.path.realpath(sys.executable)
+    """the venv's own interpreter (its Python.app on macOS), whatever python3 started the kit: the venv's packages are built for that
+    version, and Homebrew's python3 can be newer (3.15 against the venv's 3.14 since 2026-12-03: numpy fails to import under it)"""
+    prefixes = ([os.path.dirname(os.path.dirname(os.path.realpath(VENV_PY)))] if os.path.exists(VENV_PY) else []) + [sys.base_prefix]
+    for p in prefixes:
+        app = os.path.join(p, 'Resources', 'Python.app', 'Contents', 'MacOS', 'Python')
+        if os.path.exists(app): return app
+    return os.path.realpath(VENV_PY if os.path.exists(VENV_PY) else sys.executable)
 
 def python(sheet, venv=False):
     """(interpreter link <prefix>-py, extra environment): with venv=True the project venv's packages (numpy, scipy) are put on PYTHONPATH,
     since the base interpreter started through a link does not see the venv"""
     env = {}
-    if venv and os.path.exists(VENV_PY):
-        site = glob.glob(os.path.join(ROOT, '.venv', 'lib', 'python*', 'site-packages'))
-        if site: env['PYTHONPATH'] = os.pathsep.join(site + [x for x in [os.environ.get('PYTHONPATH')] if x])
+    if venv and _venv_site(): env['PYTHONPATH'] = os.pathsep.join(_venv_site() + [x for x in [os.environ.get('PYTHONPATH')] if x])
     return exe(sheet, 'python', _base_python(), name='py'), env
 
 def own(sheet):
@@ -39,7 +44,7 @@ def own(sheet):
     py, env = python(sheet, venv=False)
     if os.path.basename(py) == os.path.basename(sys.executable): return
     env = dict(os.environ, **env, SHEETKIT_NAMED='1')
-    site = [p for p in sys.path if p.endswith('site-packages')] + [x for x in [env.get('PYTHONPATH')] if x]
+    site = (_venv_site() or [p for p in sys.path if p.endswith('site-packages')]) + [x for x in [env.get('PYTHONPATH')] if x]
     if site: env['PYTHONPATH'] = os.pathsep.join(dict.fromkeys(site))
     sys.stdout.flush(); sys.stderr.flush()
     try: os.execve(py, [py] + sys.argv, env)

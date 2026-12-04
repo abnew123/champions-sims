@@ -12,8 +12,9 @@ from common import *
 
 DEX = None
 def dex():
+    """every species, move and item the engine knows (M-D's Regidrago, ...); champions_data.json's entries are in it unchanged"""
     global DEX
-    if DEX is None: DEX = rj(os.path.join(ROOT, 'native', 'champions_data.json'))
+    if DEX is None: DEX = rj(os.path.join(ROOT, 'native', 'champions_data_full.json'))
     return DEX
 def idf(s): return re.sub(r'[^a-z0-9]', '', s.lower())
 def pct(x): return int(round(100 * x))

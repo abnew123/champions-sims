@@ -1,7 +1,10 @@
 """A sheet's own opponent pool (sheet.json "pool"), for a sheet built against a later meta than Battle sim's pool (pssim/opp_pool.json,
-Sep 9 - Oct 4). Same entries as opp_pool.build, from the cached public Showdown Reg M-C Bo3 games of a date window
-(pssim/replays_protect, extended with `protect_replays.py new`), with a weight per entry: with "by_player" each player counts once per
-card (the busiest players, mostly ladder bots, would otherwise fill a card with one team), else every side counts 1. Our ladder bot's
+Sep 9 - Oct 4). Same entries as opp_pool.build, from the cached public Showdown Bo3 games of a date window, with a weight per entry.
+The games are pssim/replays_protect's (Reg M-C, extended with `protect_replays.py new`) unless the pool names a "replays" folder (relative
+to the repo root, with the same index.json) and a "format": teamsearch/predictor/replays, which its collector tops up every 2 hours, holds
+Reg M-D (gen9championsvgc2026regmdbo3) from 2026-12-02. Without "format" every *bo3-*.log in the window counts, whatever its format.
+With "by_player" each player counts once per card (the busiest players, mostly ladder bots, would otherwise fill a card with one team),
+else every side counts 1. Our ladder bot's
 sides and the sixes in bot/teams.json are left out. Cards, their models and their sixes (opponents.py, optimal.card_sixes) are then
 built from this pool, weighted, in the shapes opp_pool.model and opp_pool.sixes write. No usernames are stored: "player" is a number
 within the file.
@@ -12,6 +15,7 @@ sim's method (cluster_opps.mine_rules: greedy above-chance species cores, a pair
 player's distinct sixes counted once, at "min_support" teams and "lift" (default 60 and 2.0, as the September rules' lift).
 
   sheet.json  "pool": {"from": "2026-10-13", "to": "2026-11-13", "by_player": true, "rules": "opponents/rules.json", "min_support": 60}
+              (M-D: add "replays": "teamsearch/predictor/replays", "format": "gen9championsvgc2026regmdbo3")
   python3 sheetkit/kit.py <team> opponents     builds work/pool.json (and the rules, if missing), then the cards in
                                                sheets/<team>/opponents/ (opponents.py)"""
 import os, sys, json, glob, random, datetime, collections
@@ -31,14 +35,14 @@ def build(sheet):
     from pro_replays import arch
     from cluster_opps import tag, norm
     cfg = sheet.cfg['pool']; A, B = cfg['from'], cfg['to']
-    RP = os.path.join(PSSIM, 'replays_protect')
+    RP = os.path.join(ROOT, cfg['replays']) if cfg.get('replays') else os.path.join(PSSIM, 'replays_protect'); fmt = cfg.get('format')
     own = {frozenset(s['species'] for s in t['sets']) for t in rj(os.path.join(ROOT, 'bot', 'teams.json'))}
     bot = {}                                                     # our ladder bot's games: game id -> its side
     for l in open(os.path.join(ROOT, 'bot', 'out', 'games.jsonl')):
         if l.strip(): g = json.loads(l); bot['-'.join(g['room'].split('-')[1:3])] = g['side']
     day = lambda t: datetime.datetime.fromtimestamp(t).strftime('%Y-%m-%d')
     idx = rj(os.path.join(RP, 'index.json')); entries = []; by_six = collections.defaultdict(list); players = {}
-    for f in sorted(glob.glob(os.path.join(RP, '*bo3-*.log'))):
+    for f in sorted(glob.glob(os.path.join(RP, f'{fmt}-*.log' if fmt else '*bo3-*.log'))):
         gid = os.path.basename(f)[:-4]; t = (idx.get(gid) or {}).get('time')
         if not t or not (A <= day(t) <= B): continue
         log = open(f, encoding='utf-8', errors='replace').read(); sides, winner, turns = parse(log)
@@ -71,7 +75,7 @@ def build(sheet):
     per = collections.Counter((e['player'], card_group(e)) for e in entries)
     for e in entries: e['w'] = 1 / per[e['player'], card_group(e)] if cfg.get('by_player') else 1.0
     wj({'window': [A, B], 'by_player': bool(cfg.get('by_player')), 'rules': rules, 'entries': entries,
-        'note': f'public Showdown Reg M-C Bo3 sides with an open team sheet, {A} to {B} (local dates), our bot\'s sides and own sixes left out; '
+        'note': f'public Showdown {fmt or "Reg M-C Bo3"} sides with an open team sheet, {A} to {B} (local dates), our bot\'s sides and own sixes left out; '
                 '"player" numbers distinct players within this file only; "w" is the entry\'s weight; no usernames'}, path(sheet))
     W = sum(e['w'] for e in entries)
     print(f"{len(entries)} sides from {len(set(e['id'] for e in entries))} games, {A} to {B}; {len(set(e['player'] for e in entries))} players; "

@@ -21,7 +21,7 @@ fn mon(v: &Value) -> Mon {
 }
 fn main() {
     let a: Vec<String> = std::env::args().collect();
-    match a.get(1).map(|s| s.as_str()) { Some("turn") => turntest::main(&a[2..]), Some("bench") => turntest::bench(&a[2..]), Some("plan") => plan::main(&a[2..]), Some("spot") => spot::main(&a[2..]), Some("battle") => battle4::main(&a[2..]), Some("play") => battle4::play_main(&a[2..]), Some("evalpos") => evalpos::main(&a[2..]), Some("feats") => evalpos::feats_main(&a[2..]), Some("vfeats") => evalpos::vfeats_main(&a[2..]), Some("spreads") => spreads::main(&a[2..]), Some("damage") => damage_main(&a[1..]), Some("missing") => missing_main(&a[2..]), _ => damage_main(&a) }
+    match a.get(1).map(|s| s.as_str()) { Some("turn") => turntest::main(&a[2..]), Some("bench") => turntest::bench(&a[2..]), Some("plan") => plan::main(&a[2..]), Some("spot") => spot::main(&a[2..]), Some("battle") => battle4::main(&a[2..]), Some("play") => battle4::play_main(&a[2..]), Some("evalpos") => evalpos::main(&a[2..]), Some("feats") => evalpos::feats_main(&a[2..]), Some("vfeats") => evalpos::vfeats_main(&a[2..]), Some("spreads") => spreads::main(&a[2..]), Some("damage") => damage_main(&a[1..]), Some("missing") => missing_main(&a[2..]), Some("exactcheck") => exact::check_main(&a[2..]), _ => damage_main(&a) }
 }
 /// champ missing <engine_data.json>: every function callback in the data without a Rust port (dex.rs Dex::missing), one a line
 fn missing_main(args: &[String]) {

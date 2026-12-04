@@ -54,7 +54,10 @@ pub fn register(r: &mut Reg) {
         b.event.as_mut().unwrap().modifier = 1.0;
         if !b.has_ability(m, "quickfeet") { spe = (spe as f64 * 50.0 / 100.0).floor() as i64; }
         RV::N(spe as f64) });
-    h!(r, Cond, "par", "onBeforeMove", |b, a| { if b.rchance(1, 8) { let n = b.mon_name(a.t()); b.add(&["cant", &n, "par"]); return RV::B(false); } RV::Undef });
+    h!(r, Cond, "par", "onBeforeMove", |b, a| {
+        let mut fp = b.rchance(1, 8);
+        if let Some(af) = b.acc_force.as_mut() { fp = af.check_par(1, 8, fp); }                    // EXACT_PAR (v54)
+        if fp { let n = b.mon_name(a.t()); b.add(&["cant", &n, "par"]); return RV::B(false); } RV::Undef });
     h!(r, Cond, "slp", "onStart", |b, a| {
         status_start(b, a, "slp");
         let tbl = [2.0, 3.0, 3.0]; let i = b.prng.sample_idx(3);

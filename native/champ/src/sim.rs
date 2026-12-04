@@ -1249,6 +1249,16 @@ impl Battle {
             }
         }
     }
+    /// EXACT_SEC: can this secondary on t change the turn? Not a flinch alone on a target that has already moved, nor anything on a
+    /// fainted target unless the effect also acts on the user (those stay sampled and spend no branch)
+    fn secondary_matters(&self, t: TS, s: &HitEff) -> bool {
+        let TS::M(x) = t else { return true };
+        if s.self_eff.is_some() { return true; }
+        if self.p(x).hp == 0 { return false; }
+        let flinch_only = s.volatile_status.as_ref().map(|v| *v == "flinch").unwrap_or(false) && s.boosts.is_none() && s.status.is_none()
+            && !s.on_hit && s.side_condition.is_none() && s.slot_condition.is_none() && s.heal.is_none();
+        !(flinch_only && self.will_move(x).is_none())
+    }
     fn secondaries(&mut self, targets: &[TS], m: MonRef, am: usize, is_self: bool) {
         let Some(secs) = self.am(am).secondaries.clone() else { return };
         let mid = self.am(am).id;
@@ -1258,7 +1268,11 @@ impl Battle {
             let list = match self.run_event("ModifySecondaries", tt, Some(m), Some(Eff::mv(mid, am)), RV::Secs(secs.clone()), false, false) { RV::Secs(s) => s, _ => secs.clone() };
             for s in list {
                 let roll = self.prng.below(100);
-                if s.chance.map(|c| roll < c).unwrap_or(true) { self.move_hit(vec![*t], m, am, Some(s), true, is_self); }
+                let mut on = s.chance.map(|c| roll < c).unwrap_or(true);
+                if let (Some(c), true) = (s.chance, self.acc_force.is_some()) {                      // EXACT_SEC (v54)
+                    if self.secondary_matters(*t, &s) { on = self.acc_force.as_mut().unwrap().check_sec(c, on); }
+                }
+                if on { self.move_hit(vec![*t], m, am, Some(s), true, is_self); }
             }
         }
     }

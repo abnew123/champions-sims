@@ -1650,6 +1650,21 @@ registrations since its second version) and checks reachability of real logs in 
   `BATTLE_NS=16` Raichu Mega Evolves on turn 1 in all five such games checked (jobs 554, 805, 918, 921, 932), flag off and on. So the
   user's point holds (staying unevolved can be right), and what remains is single-roll luck in general, not accuracy in particular.
   Not on the bot. `bin/champ-battle-v53.sha256`, `src_battle_v53.tar.gz`.
+- **champ-battle-v54 (2026-12-04, 3 am) = v53 + exact scoring of full paralysis and secondary effects (the user: "yes, extend exact
+  scoring to paralysis and secondaries").** native/champ/src/exact.rs: two more kinds of roll branch inside the sides `EXACT_ACC` picks,
+  each with its own budget a turn, so accuracy alone plays as v53: `EXACT_PAR=1` (full paralysis, 1 in 8: moves / fully paralysed;
+  `EXACT_PAR_MAX`, default 2) and `EXACT_SEC=1` (a move's secondary effect with a chance from `EXACT_SEC_P`, default 10, to 99 percent:
+  applies / doesn't; `EXACT_SEC_MAX`, default 2). A secondary that cannot change anything spends no budget (a flinch alone on a target
+  that has already moved, any effect on a fainted target unless it also acts on the user). `EXACT_ACC_MAX=0` leaves only the new kinds.
+  Contact abilities (Static, Flame Body, ...), crits and damage rolls stay sampled. **`champ exactcheck <data> <cases> [seeds] [max]`**
+  tests turn_branches under the EXACT_* env: on 1,000 focused turn cases (turn_cases_frb / frbb) x 300-500 seeds (accuracy 28,834,
+  paralysis 6,271 and secondary 106,683 checks met), the weights always sum to 1, exactly one branch is the unforced play and it equals
+  a plain run_turn, and the weighted features (HP, fainted, statused, boosts) match plain sampling (paired z mean -0.06, sd 1.07; every
+  |z| > 3 re-run at 5,000-40,000 seeds came back under 2; seeds must be hashed, as nearby seeds give correlated first draws).
+  **Checked** on the first 40 Raichu-Y starts (v51n1 env, Toxic Boost 2x, one thread): flags unset and `EXACT_ACC=1` alone,
+  byte-identical to v53 (and the 933-start v53 runs in pssim/results/exactacc replay on the final v53 binary); all three on, 37 of 40
+  games differ, engine time about +30% over accuracy alone (+60% over off; timings noisy). The 933-start measurement waits for CPU.
+  Not on the bot. `bin/champ-battle-v54.sha256`, `src_battle_v54.tar.gz`.
 - **Greninja-Bond can Mega Evolve (2026-12-03, 11:45 pm; Eval bar's ask after ee30898).** Live Showdown lets a Battle Bond Greninja
   (the forme Greninja-Bond) holding Greninjite Mega Evolve: 17 M-D replays in teamsearch/predictor/replays have Battle Bond fire and the
   same Greninja Mega Evolve later (e.g. 2722939698). The local copy could not: the Champions mod's canMegaEvo (champions/scripts.js)

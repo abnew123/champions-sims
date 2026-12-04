@@ -12,7 +12,8 @@ within the file.
 The cards' categories are Battle sim's core rules (pssim/results/core_rules_both_100.json, mined from September's regionals and ladder)
 unless the pool names its own "rules" file: when that file does not exist yet, build() mines it from the window's teams with Battle
 sim's method (cluster_opps.mine_rules: greedy above-chance species cores, a pair grown to a triple or split on a 30-70% species), each
-player's distinct sixes counted once, at "min_support" teams and "lift" (default 60 and 2.0, as the September rules' lift).
+player's distinct sixes counted once, at "min_support" teams and "lift" (default 60 and 2.0, as the September rules' lift). A card's
+lead pairs need a weight of "min_pair" (default 5; opponents.py): early in a format, with few games, a lower floor keeps more cards.
 
   sheet.json  "pool": {"from": "2026-10-13", "to": "2026-11-13", "by_player": true, "rules": "opponents/rules.json", "min_support": 60}
               (M-D: add "replays": "teamsearch/predictor/replays", "format": "gen9championsvgc2026regmdbo3")

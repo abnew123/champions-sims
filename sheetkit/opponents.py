@@ -16,7 +16,7 @@ from common import KIT, ROOT, PSSIM, VENV_PY, rj, wj
 
 OUT = os.path.join(KIT, 'opponents')
 RULES = os.path.join(PSSIM, 'results', 'core_rules_both_100.json')
-MIN_PAIR = 5                                 # a lead pair seen fewer times than this is too thin to model
+MIN_PAIR = 5                                 # a lead pair seen fewer times than this is too thin to model (a sheet's pool can set "min_pair")
 MIN_OTHER = 0.01                             # an "other" card needs at least 1% of all teams
 TAB = {'Tailwind': 'tw', 'Sun': 'sun', 'Indeedee TR': 'indeedee', 'Rain': 'rain', 'Balance': 'balance', 'Sand': 'sand', 'Snow': 'snow',
        'Trick Room': 'tr', 'Rain + Sun': 'rainsun', 'Perish': 'perish'}
@@ -29,11 +29,11 @@ FALLBACK_GUIDE = [['Gengar', 'perish'], ['Charizard + Pelipper or Politoed', 'ra
 
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
-def pool_model(group, out, entries=None):
+def pool_model(group, out, entries=None, floor=MIN_PAIR):
     if entries is not None:                                     # a sheet's own pool (pool.py), weighted
         import pool as POOL
         m = POOL.model(entries, group, 12)
-        m['pairs'] = [p for p in m['pairs'] if p['n'] >= MIN_PAIR][:6]
+        m['pairs'] = [p for p in m['pairs'] if p['n'] >= floor][:6]
         return m
     py = VENV_PY if os.path.exists(VENV_PY) else sys.executable
     subprocess.run([py, 'opp_pool.py', 'model', group, out, '12'], cwd=PSSIM, check=True, stdout=subprocess.DEVNULL)
@@ -43,14 +43,16 @@ def pool_model(group, out, entries=None):
 
 def guide_rules(rules, cards):
     """every core rule in order (first match wins), each pointing at its card; a rule too thin for a card of its own points at its tab's
-    "other" card (else the tab's most common card), so a team that matches it still lands somewhere sensible"""
+    "other" card (else the tab's most common card), so a team that matches it still lands somewhere sensible; with no card on its tab at
+    all, at none (the page leaves the line out)"""
     have = {c['model'] for c in cards}; out = []
     for r in rules:
         arch, _, label = r['name'].partition(': '); tab = TAB[arch]
         if r['name'] in have: card = r['name']
         else:
-            other = f'Other {arch}'
-            card = other if other in have else max((c for c in cards if c['tab'] == tab), key=lambda c: c['share'])['model']
+            other = f'Other {arch}'; on_tab = [c for c in cards if c['tab'] == tab]
+            card = other if other in have else max(on_tab, key=lambda c: c['share'])['model'] if on_tab else None
+            if card is None: print(f"  guide: no card on the {TAB_NAME[tab]} tab for {r['name']}; left off the page's guide")
         out.append({'label': label, 'tab': tab, 'card': card, 'all': r['all'], 'none': r['none']})
     return out
 
@@ -59,12 +61,12 @@ def build(sheet=None):
     py = VENV_PY if os.path.exists(VENV_PY) else sys.executable
     if sheet is not None and sheet.cfg.get('pool'):
         import pool as POOL
-        pool = POOL.load(sheet); out = sheet.p('opponents'); mine = pool; rules = POOL.rules(sheet)
-        src = f"{os.path.relpath(POOL.path(sheet), ROOT)} (Showdown Reg M-C Bo3 sides with open team sheets, {sheet.cfg['pool']['from']} to " \
+        pool = POOL.load(sheet); out = sheet.p('opponents'); mine = pool; rules = POOL.rules(sheet); floor = sheet.cfg['pool'].get('min_pair', MIN_PAIR)
+        src = f"{os.path.relpath(POOL.path(sheet), ROOT)} (Showdown {sheet.cfg['pool'].get('format') or 'Reg M-C Bo3'} sides with open team sheets, {sheet.cfg['pool']['from']} to " \
               f"{sheet.cfg['pool']['to']}{', one vote per player and card' if sheet.cfg['pool'].get('by_player') else ''})"
     else:
         if not os.path.exists(os.path.join(PSSIM, 'opp_pool.json')): subprocess.run([py, 'opp_pool.py', 'build'], cwd=PSSIM, check=True, stdout=subprocess.DEVNULL)
-        pool = rj(os.path.join(PSSIM, 'opp_pool.json'))['entries']; out = OUT; mine = None
+        pool = rj(os.path.join(PSSIM, 'opp_pool.json'))['entries']; out = OUT; mine = None; floor = MIN_PAIR
         for e in pool: e['w'] = 1
         src = 'pssim/opp_pool.json (Showdown Reg M-C Bo3 sides with open team sheets)'; rules = rj(RULES)
     N = sum(e['w'] for e in pool); count = collections.Counter(); other = collections.Counter()
@@ -74,8 +76,8 @@ def build(sheet=None):
     os.makedirs(out, exist_ok=True); tmp = os.path.join(out, 'tmp_model.json')
     cards, models, guide = [], {}, []
     def add(name, group, tab, label, rule):
-        m = pool_model(group, tmp, mine)
-        if not m['pairs']: print(f"  skipped {name}: no lead pair seen {MIN_PAIR}+ times"); return
+        m = pool_model(group, tmp, mine, floor)
+        if not m['pairs']: print(f"  skipped {name}: no lead pair seen {floor}+ times"); return
         share = (count[group] if not group.startswith('other:') else other[group[6:]]) / N
         models[name] = {'n': m['n'], 'sets': m['sets'], 'pairs': m['pairs']}
         cards.append({'model': name, 'key': slug(name), 'tab': tab, 'label': label, 'rule': rule, 'share': round(100 * share, 2), 'sides': m['n'],

@@ -3,6 +3,8 @@
 // target counts when the chance is over 50% (accuracy x damage rolls x multi-hit odds; no crits; Focus Sash needs 2+ hits).
 //  1. the 50 forms on 2%+ of M-D ladder sheets: their best set anywhere in md_ohko_all.js's search (saved per-species results)
 //  2. the same forms with the set the ladder actually runs (most common set and its 4 most common moves)
+//  1 and 2 again with getting Whimsicott down to its Focus Sash counted as a one-shot (the user: "if getting whims down to sash
+//  counted as \"ohkoing\" it, who can go 6/6?")
 //  3. Froslass ideas: Choice Specs Froslass, Life Orb mixed Froslass, Mega Froslass (Snow Warning), with Blizzard / Triple Axel /
 //     Thunder / Shadow Ball
 //  bin/teamsearch-node pssim/md_meta_ohko.js  -> teamsearch/backtest/md/ladder_test/meta_ohko.json and meta_ohko.txt
@@ -21,11 +23,11 @@ for (const form of FORMS) {
 const RANDOM_TARGET = mv => dex.moves.get(mv).target === 'randomNormal';
 const ASTERISK = mv => { const m = dex.moves.get(mv); return m.id === 'focuspunch' || !!m.selfdestruct; };
 // a set's chance into each of ours with its own moves: {target: [best p, move]}
-function setProbs(set) {
+function setProbs(set, k = 0) {                              // k = 1: getting Whimsicott to its Focus Sash counts
   const out = {};
   for (const sp of Object.keys(O.OURS)) {
     let best = [0, null];
-    for (const mv of set.moves) { if (dex.moves.get(mv).category === 'Status') continue; let p = O.evalHit(set, mv, sp)[0]; if (RANDOM_TARGET(mv)) p /= 2; if (p > best[0]) best = [p, mv]; }
+    for (const mv of set.moves) { if (dex.moves.get(mv).category === 'Status') continue; let p = O.evalHit(set, mv, sp)[k]; if (RANDOM_TARGET(mv)) p /= 2; if (p > best[0]) best = [p, mv]; }
     out[sp] = best;
   }
   return out;
@@ -42,19 +44,19 @@ J.forEach((j, i) => {
     const form = g.mega || r.species; if (!FORMS.includes(form)) continue;
     for (const c of g.configs) {
       const P = {}; for (const [mv, o] of Object.entries(c.P)) if (!ASTERISK(mv)) P[mv] = RANDOM_TARGET(mv) ? Object.fromEntries(Object.entries(o).map(([t, v]) => [t, v.map(x => x / 2)])) : o;
-      for (const [tn, team] of Object.entries(O.TEAMS)) {
-        const b = O.bestFour(P, team, 0); const k = form + '|' + tn;
+      for (const [tn, team] of Object.entries(O.TEAMS)) for (const sk of [0, 1]) {
+        const b = O.bestFour(P, team, sk); const k = form + '|' + tn + '|' + sk;
         if (!best[k] || b.n > best[k].n || (b.n === best[k].n && b.min > best[k].min)) best[k] = {...b, ability: g.mega ? '(Mega)' : g.ability, item: c.item, nature: c.nature};
       }
     }
   }
 });
-for (const [tn, team] of Object.entries(O.TEAMS)) {
-  L.push(`== ${tn}: meta Pokémon (2%+ of sheets), the most of our six they can one-shot ==`,
+for (const sk of [0, 1]) for (const [tn, team] of Object.entries(O.TEAMS)) {
+  L.push(`== ${tn}: meta Pokémon (2%+ of sheets), the most of our six they can one-shot${sk ? ' (getting Whimsicott to its Focus Sash counts)' : ''} ==`,
     `form                  usage | best set anywhere (search: 32 Atk / 32 SpA, +Atk or +SpA)                        | the set the ladder runs`);
   const rows = FORMS.map(f => {
-    const b = best[f + '|' + tn] || {n: 0, moves: [], hit: []}; const lp = setProbs(SETS[f]); const lh = team.filter(t => lp[t][0] > 0.5);
-    res.best[f + '|' + tn] = b; res.ladder[f + '|' + tn] = {set: SETS[f], probs: Object.fromEntries(team.map(t => [t, lp[t]]))};
+    const b = best[f + '|' + tn + '|' + sk] || {n: 0, moves: [], hit: []}; const lp = setProbs(SETS[f], sk); const lh = team.filter(t => lp[t][0] > 0.5);
+    res.best[f + '|' + tn + '|' + sk] = b; res.ladder[f + '|' + tn + '|' + sk] = {set: SETS[f], probs: Object.fromEntries(team.map(t => [t, lp[t]]))};
     return {f, b, lh};
   }).sort((x, y) => y.b.n - x.b.n || y.lh.length - x.lh.length || usage[y.f] - usage[x.f]);
   for (const {f, b, lh} of rows) {

@@ -1691,7 +1691,13 @@ registrations since its second version) and checks reachability of real logs in 
   on a replay sheet), guessing with nothing revealed: M-C's commonest set right 23.6% (item 54%, moves 3.14 of 4), M-D's 28.5% (item
   61%, moves 3.21). **But with limits.json bo1_setguess on, Eval bar's setguess answers first, and it is trained on M-C Bo3 logs**:
   the pipeline as it runs (setguess, else the prior) is right 24.5%; the M-D sheets first would be 28.5%; setguess retrained on M-D is
-  Eval bar's (asked the same night). Until then this change only reaches species setguess has never seen. against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
+  Eval bar's (asked the same night). Until then this change only reaches species setguess has never seen.
+- **Bo1: setguess's M-D model for M-D games (2026-12-03, 11:41 pm; 8a7ec22, after Eval bar's 65c5873).** bo1.inject reads the log's
+  |tier| line (bo1.reg_of) and passes reg='md' to SG.best_set for Reg M-D games. Same held-out test, whole set right: setguess M-D
+  32.7%, the commonest M-D set 28.7%, the M-C model 19.8%. Live in both clients from the 11:41 pm restart, which also put dec48f3 and
+  Eval bar's ec4f53f (Greninja-Bond in battlestate.hidden) live on the Python side.
+
+## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,
 top back-row guess; open sheets in Bo3, guessed sets in Bo1), each played out 4 times with the climb's v33n1 setup. Report:
 pssim/results/ladder_sim_report.txt (git-ignored).

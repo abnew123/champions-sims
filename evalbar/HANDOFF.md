@@ -370,19 +370,19 @@ data, so the set stays whole. Checked on 40 M-D bot games (13 Bo1, 27 Bo3, every
 every turn. The M-C replay cache has no Greninja-Bond sheet.
 
 For the engine, `battlestate.hidden` turns a Greninja with Battle Bond into Greninja-Bond. The engine's Battle Bond (batch14.rs, as
-Showdown's) boosts only species greninjabond; the calc and engine data both have it, with the same stats and types. It stays Greninja in
-three cases:
-- it holds Greninjite: the engine (`can_mega_evo_of`) and positions.js (the Champions mod's canMegaEvo) Mega Evolve by the exact species
-  name, and Greninjite's megaStone lists only "Greninja";
-- it has Mega Evolved;
+Showdown's) boosts only species greninjabond; the calc and engine data both have it, with the same stats and types. Live Showdown lets a
+Greninja-Bond Mega Evolve: in 17 M-D Bo1 replays Battle Bond fired and the Greninja Mega Evolved later. Since 22c7f22 (Battle sim),
+Greninjite's megaStone lists "Greninja-Bond" too, in the Showdown patch and in native/engine_data_full.json. So a Greninjite holder goes
+as Greninja-Bond as well, and positions.js gives it canMegaEvo Greninja-Mega. That matters: Battle Bond with Greninjite is 43 of the 62
+Greninja entries on M-D Bo3 sheets.
+
+It stays Greninja in two cases:
+- it has Mega Evolved (the same Mega either way);
 - its bond has already boosted it (`replay` state `bond`, from the -ability / -activate Battle Bond lines): the boost is once a battle,
   and the position has no flag for a spent bond.
 
-Live Showdown lets a Greninja-Bond Mega Evolve: in 17 M-D Bo1 replays Battle Bond fired and the Greninja Mega Evolved later. In M-D Bo3
-replays, 43 of 62 Greninja sheet entries are Battle Bond with Greninjite. So the commonest Greninja set still gets no Battle Bond in the
-search until Greninjite's megaStone gains "Greninja-Bond" in native/engine_data_full.json and the Showdown patch (Battle sim's). After
-that, the Greninjite case in `hidden` can go. Bot positions on the 40 games: identical again (292 turns). On the Greninja game's turn 1, positions.js builds
-greninjabond with Battle Bond and the engine evaluates it.
+Checks: bot positions identical on 40 M-D games (292 turns, none with a Greninja). The four bot games with a Greninja build every turn.
+Battle Bond with Greninjite builds greninjabond with canMegaEvo Greninja-Mega, and the engine evaluates it.
 
 ## The bot's games on the eval bar (live.py bot, 2026-10-11)
 

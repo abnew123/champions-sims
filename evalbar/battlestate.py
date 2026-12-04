@@ -29,14 +29,14 @@ FLAGS = {'yawnDue': True,       # a Yawn at the turn start puts its target to sl
          'ppDue': True}         # the PP each move has left (pp(): the bot's count from a Showdown log; positions.js sets it)
 # a forme Showdown hides: Greninja-Bond shows as Greninja (replay.SHOWN keys its sheet entry so), and the engine's Battle Bond boosts only a
 # Pokemon whose species is Greninja-Bond (as Showdown's does), so a Greninja with Battle Bond goes to the engine as Greninja-Bond (the same
-# stats and types). It stays Greninja when it holds Greninjite or has Mega Evolved, because the engine and positions.js Mega Evolve by
-# the exact species name (Greninjite's megaStone has only "Greninja"); live Showdown lets a Battle Bond Greninja do both (a bot game:
-# boosted on turn 3, Mega on turn 5). Also once its bond has boosted it (m['bond']): once a battle, and the engine's flag for that isn't
-# in the position, so plain Greninja keeps it from boosting again
+# stats and types), Greninjite or not: live Showdown lets a Battle Bond Greninja boost and then Mega Evolve (a bot game: boosted on turn 3,
+# Mega on turn 5), and Greninjite's megaStone has listed "Greninja-Bond" in the Showdown patch and the engine data since 22c7f22 (positions.js
+# sets canMegaEvo from it). It stays Greninja once it has Mega Evolved (the same Mega either way), and once its bond has boosted it
+# (m['bond']): once a battle, and the engine's flag for that isn't in the position, so plain Greninja keeps it from boosting again
 BOND = {('greninja', 'battlebond'): 'Greninja-Bond'}
 def hidden(d, m=None):
     sp = BOND.get((toid(d['species']), toid(d.get('ability') or '')))
-    if not sp or S.mega_of(d['species'], d.get('item') or '') or d.get('mega') or (m and m.get('bond')): return d
+    if not sp or d.get('mega') or (m and m.get('bond')): return d
     if d.get('forme') and toid(d['forme']) != toid(d['species']): return d
     return {**d, 'species': sp, **({'forme': sp} if d.get('forme') else {})}
 def mon(m, st, flags=FLAGS):

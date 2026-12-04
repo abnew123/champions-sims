@@ -17,6 +17,9 @@ FOES = ["Rillaboom", "Sneasler", "M-Salamence", "Incineroar", "Kingambit", "Basc
         "Corviknight", "Dragapult", "Torkoal", "Hatterene", "Indeedee", "Armarouge", "M-Gengar", "Sinistcha",
         "M-Swampert", "Grimmsnarl", "Politoed", "Venusaur", "Excadrill", "M-Froslass", "M-Camerupt", "M-Delphox", "M-Aerodactyl",
         "M-Mawile", "M-Dragonite"]                                  # mxtr's 35 + the 11 'ext' threats
+MD_FOES = ["Heatran", "M-Heatran", "Regidrago", "Regieleki", "Primarina", "Dondozo", "M-Tatsugiri-Curly", "Terrakion", "Latias",
+           "Zangoose", "M-Latias", "Ninetales-Alola", "Flamigo", "Latios"]   # matchup.py's M-D block (forms on 3%+ of M-D ladder players)
+if os.environ.get("MX_REG") == "md": FOES = FOES + MD_FOES       # M-D sheets only: every other grid keeps the 46
 
 def word(r): return {"win": f"wins T{r[1]}", "trade": f"trades T{r[1]}", "loss": ("loses on entry" if r[1] == 0 else f"loses T{r[1]}"), "stall": "stalemate"}[r[0]]
 

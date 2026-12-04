@@ -17,7 +17,9 @@ AB = {"Intimidate": "intimidate", "Defiant": "defiant", "Unburden": "unburden", 
       "Mirror Armor": "mirror_armor", "Competitive": "competitive", "Contrary": "contrary", "Clear Body": "clear_body_lead",
       "Trace": "trace_lead", "Drought": "drought", "Flash Fire": "flash_fire", "Mega Launcher": "mega_launcher",
       "Huge Power": "huge_power", "Swift Swim": "swift_swim", "Sand Rush": "sand_rush", "Chlorophyll": "chlorophyll",
-      "Multiscale": "multiscale", "Prankster": "prankster", "Magic Bounce": "magic_bounce", "No Guard": "no_guard"}
+      "Multiscale": "multiscale", "Prankster": "prankster", "Magic Bounce": "magic_bounce", "No Guard": "no_guard",
+      "Dragon's Maw": "dragons_maw", "Dragons Maw": "dragons_maw", "Transistor": "transistor", "Toxic Boost": "toxic_boost",
+      "Scrappy": "scrappy"}                                          # (M-D) the last five, for M-D sets
 ENTRY_AB = {"intimidate", "trace_lead", "clear_body_lead"}          # a Mega's base ability only matters as it comes in
 WEATHER_AB = {"Drought": "sun", "Drizzle": "rain", "Sand Stream": "sand", "Snow Warning": "snow"}
 TERRAIN_AB = {"Grassy Surge": "grassy", "Psychic Surge": "psychic"}
@@ -83,7 +85,7 @@ def build(M, FAKE_OUT, stats):
             if sec.get('chance') == 100 and sec.get('status') == 'par': k['para'] = True
             if fl.get('pulse'): k['pulse'] = True
             # moves with their own rules in the one-on-one code
-            if mn in ("Eruption", "Water Spout"): k['spout'] = True
+            if mn in ("Eruption", "Water Spout", "Dragon Energy"): k['spout'] = True
             if mn == "Expanding Force": k['expforce'] = True
             if mn in ("Low Kick", "Grass Knot"): k['lowkick'] = True
             if mn == "Sucker Punch": k['sucker'] = True

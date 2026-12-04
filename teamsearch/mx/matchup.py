@@ -214,6 +214,60 @@ for _d, _x in ((WEIGHT, EXTRA_WEIGHT), (TM, EXTRA_TM), (TABIL, EXTRA_TABIL), (WE
     _d.update(_x)
 WX_SPEED = {"swift_swim": "rain", "sand_rush": "sand", "chlorophyll": "sun"}   # doubles Speed in that weather
 
+# ---------------- M-D threats (Dec 2026), additive: in grid_pool.FOES only with MX_REG=md ----------------
+# For the M-D sheets (the Raichu-Y + Basculegion six first): the forms on 3%+ of the M-D ladder's players that the grid lacked. Sets:
+# the M-D ladder's open team sheets, Dec 2-4 (pssim/md_survive.js forms): the most common item and ability, the attacks on most sheets,
+# the two most common natures. The sheets give no stat points, so the spreads are ASSUMED: 32 in the main attacking stat, and 32 in
+# Speed (Timid, Jolly) or HP (Modest, Adamant, Quiet), as md_survive.js. Base stats, types, weights and Mega abilities: Showdown's
+# Dex.mod('champions'), which keeps Flash Fire on Mega Heatran and Commander on Mega Tatsugiri (nothing one-on-one). Not modelled:
+# Justified (Terrakion), Unaware (Dondozo), Order Up's boost (it needs a Tatsugiri), Toxic Orb's poison damage on Zangoose.
+_MD_F = {
+ "Heatran":           [["Fire","Steel"],[91,90,106,130,106,77],"Modest",[[32,0,0,32,0,2,"Modest"],[2,0,0,32,0,32,"Timid"]],"Life Orb",0],
+ "M-Heatran":         [["Fire","Steel"],[91,120,106,175,141,67],"Modest",[[32,0,0,32,0,2,"Modest"],[32,0,0,32,0,2,"Quiet"]],"Heatranite",0],
+ "Regidrago":         [["Dragon"],[200,100,50,100,50,80],"Timid",[[2,0,0,32,0,32,"Timid"],[32,0,0,32,0,2,"Modest"]],"Life Orb",0],
+ "Regieleki":         [["Electric"],[80,100,50,100,50,200],"Modest",[[32,0,0,32,0,2,"Modest"],[2,0,0,32,0,32,"Timid"]],"Focus Sash",0],
+ "Primarina":         [["Water","Fairy"],[80,74,74,126,116,60],"Modest",[[32,0,0,32,2,0,"Modest"],[32,0,0,32,2,0,"Quiet"]],"Leftovers",0],
+ "Dondozo":           [["Water"],[150,100,115,65,65,35],"Adamant",[[32,32,0,0,0,2,"Adamant"],[2,32,0,0,0,32,"Jolly"]],"Leftovers",0],
+ "M-Tatsugiri-Curly": [["Dragon","Water"],[68,65,90,135,125,92],"Timid",[[2,0,0,32,0,32,"Timid"],[32,0,0,32,0,2,"Modest"]],"Tatsugirinite",0],
+ "Terrakion":         [["Rock","Fighting"],[91,129,90,72,90,108],"Jolly",[[2,32,0,0,0,32,"Jolly"],[32,32,0,0,0,2,"Adamant"]],"Life Orb",0],
+ "Latias":            [["Dragon","Psychic"],[80,80,90,110,130,110],"Timid",[[2,0,0,32,0,32,"Timid"],[32,0,0,32,0,2,"Modest"]],"Haban",0],
+ "Zangoose":          [["Normal"],[73,115,60,60,60,90],"Adamant",[[32,32,0,0,0,2,"Adamant"],[2,32,0,0,0,32,"Jolly"]],"Toxic Orb",0],
+ "M-Latias":          [["Dragon","Psychic"],[80,100,120,140,150,110],"Timid",[[2,0,0,32,0,32,"Timid"],[32,0,0,32,0,2,"Modest"]],"Latiasite",0],
+ "Ninetales-Alola":   [["Ice","Fairy"],[73,67,75,81,100,109],"Timid",[[2,0,0,32,0,32,"Timid"],[2,0,0,32,0,32,"Modest"]],"Focus Sash",0],
+ "Flamigo":           [["Flying","Fighting"],[82,115,74,75,64,90],"Jolly",[[2,32,0,0,0,32,"Jolly"],[32,32,0,0,0,2,"Adamant"]],"Focus Sash",0],
+ "Latios":            [["Dragon","Psychic"],[80,90,80,130,110,110],"Timid",[[2,0,0,32,0,32,"Timid"],[32,0,0,32,0,2,"Modest"]],"Life Orb",0],
+}
+_MD_WEIGHT = {"Heatran":430.0,"M-Heatran":570.0,"Regidrago":200.0,"Regieleki":145.0,"Primarina":44.0,"Dondozo":220.0,"M-Tatsugiri-Curly":24.0,
+              "Terrakion":260.0,"Latias":40.0,"Zangoose":40.3,"M-Latias":52.0,"Ninetales-Alola":19.9,"Flamigo":37.0,"Latios":60.0}
+_TRAN = [M("Heat Wave","Fire",95,"s",0.75),M("Earth Power","Ground",90,"s"),M("Flash Cannon","Steel",80,"s")]
+_LATI = [M("Mist Ball","Psychic",95,"s"),M("Draco Meteor","Dragon",130,"s",drop={"spa":-2}),M("Dragon Pulse","Dragon",85,"s",pulse=True)]
+_MD_TM = {
+ "Heatran":_TRAN, "M-Heatran":copy.deepcopy(_TRAN),
+ "Regidrago":[M("Dragon Energy","Dragon",150,"s",0.75,spout=True),M("Draco Meteor","Dragon",130,"s",drop={"spa":-2}),M("Earth Power","Ground",90,"s")],
+ "Regieleki":[M("Electroweb","Electric",55,"s",0.75,tdrop={"spe":-1}),M("Thunderbolt","Electric",90,"s"),M("Volt Switch","Electric",70,"s")],
+ "Primarina":[M("Hyper Voice","Water",90,"s",0.75),M("Moonblast","Fairy",95,"s"),                   # Liquid Voice: Hyper Voice is Water
+              M("Calm Mind","Psychic",0,"s",setup={"spa":1,"spd":1})],
+ "Dondozo":[M("Wave Crash","Water",120,"p",rc=1/3,contact=True),M("Order Up","Dragon",80,"p"),M("Earthquake","Ground",100,"p",0.75,eq=True)],
+ "M-Tatsugiri-Curly":[M("Draco Meteor","Dragon",130,"s",drop={"spa":-2}),M("Muddy Water","Water",90,"s",0.75),M("Dragon Pulse","Dragon",85,"s",pulse=True)],
+ "Terrakion":[M("Rock Slide","Rock",75,"p",0.75),M("Close Combat","Fighting",120,"p",drop={"def":-1,"spd":-1},contact=True),
+              M("High Horsepower","Ground",95,"p",contact=True)],
+ "Latias":_LATI, "M-Latias":copy.deepcopy(_LATI),
+ "Zangoose":[M("Facade","Normal",140,"p",contact=True),M("Close Combat","Fighting",120,"p",drop={"def":-1,"spd":-1},contact=True),   # Facade: poisoned
+             M("Knock Off","Dark",65,"p",knockoff=True,contact=True),FAKE_OUT()],
+ "Ninetales-Alola":[M("Blizzard","Ice",110,"s",0.75),M("Freeze-Dry","Ice",70,"s",freezedry=True),M("Moonblast","Fairy",95,"s")],
+ "Flamigo":[M("Close Combat","Fighting",120,"p",drop={"def":-1,"spd":-1},contact=True),M("Brave Bird","Flying",120,"p",rc=1/3,contact=True),
+            M("Dual Wingbeat","Flying",40,"p",hits=2,contact=True)],
+ "Latios":[M("Draco Meteor","Dragon",130,"s",drop={"spa":-2}),M("Luster Purge","Psychic",95,"s"),M("Aura Sphere","Fighting",80,"s",pulse=True)],
+}
+_MD_TABIL = {"Heatran":{"flash_fire"},"M-Heatran":{"flash_fire"},"Regidrago":{"dragons_maw"},"Regieleki":{"transistor"},
+             "Latias":{"levitate"},"M-Latias":{"levitate"},"Latios":{"levitate"},"Zangoose":{"toxic_boost"},
+             "Ninetales-Alola":{"veil_up"},"Flamigo":{"scrappy"}}                    # Ninetales: Aurora Veil up, as Mega Froslass
+_MD_WEATHER = {"Ninetales-Alola":"snow"}
+MD_FOES = list(_MD_F)
+for _d, _x in ((F, _MD_F), (WEIGHT, _MD_WEIGHT), (TM, _MD_TM), (TABIL, _MD_TABIL), (WEATHER, _MD_WEATHER)):
+    assert not set(_d) & set(_x), set(_d) & set(_x)                        # purely additive
+    _d.update(_x)
+
 # ---------------- teamsearch: my side = the pool (teamsearch/pool.json), built from Showdown's Champions data ----------------
 RESIST_BERRY.update({"Yache": "Ice", "Shuca": "Ground", "Passho": "Water", "Wacan": "Electric", "Rindo": "Grass", "Coba": "Flying",
                      "Kebia": "Poison", "Payapa": "Psychic", "Tanga": "Bug", "Charti": "Rock", "Haban": "Dragon", "Roseli": "Fairy"})
@@ -273,12 +327,16 @@ def damage(att, dfn, mv, field, roll):
     else: A = stage_stat(att["st"][1] if phys else att["st"][3], att["stg"]["atk" if phys else "spa"])
     if phys and "huge_power" in att["ab"]: A = _mod(A, 8192)
     if att["item"] == ("Choice Band" if phys else "Choice Specs"): A = _mod(A, 6144)
+    if "dragons_maw" in att["ab"] and t == "Dragon": A = _mod(A, 6144)            # (M-D) Dragon's Maw, Transistor: the attacking stat
+    if "transistor" in att["ab"] and t == "Electric": A = _mod(A, 5325)
     D = dfn["st"][2] if (phys or mv.get("psyshock")) else dfn["st"][4]
     if not mv.get("ignore_def"): D = stage_stat(D, dfn["stg"]["def" if (phys or mv.get("psyshock")) else "spd"])
     if not phys and field["weather"] == "sand" and "Rock" in dfn["types"]: D = _mod(D, 6144)
     if not phys and dfn["item"] == "Assault Vest": D = _mod(D, 6144)
     if phys and field["weather"] == "snow" and "Ice" in dfn["types"]: D = _mod(D, 6144)
     e = eff(t, dfn["types"])
+    if "scrappy" in att["ab"] and t in ("Normal", "Fighting") and "Ghost" in dfn["types"]:   # (M-D) Scrappy hits Ghosts
+        e = eff(t, [x for x in dfn["types"] if x != "Ghost"])
     if mv.get("freezedry") and "Water" in dfn["types"]: e *= 4                     # Freeze-Dry: super effective on Water
     if t == "Ground" and "levitate" in dfn["ab"]: e = 0
     if t == "Fire" and "flash_fire" in dfn["ab"]: e = 0
@@ -298,7 +356,8 @@ def damage(att, dfn, mv, field, roll):
     if mv["eq"] and field["terrain"] == "grassy" and grounded(dfn): bpmods.append(2048)
     if t == "Fairy" and ("fairy_aura" in att["ab"] or "fairy_aura" in dfn["ab"]): bpmods.append(5448)
     if mv.get("knockoff") and removable(dfn): bpmods.append(6144)
-    if bpmods: bp = max(1, _mod(bp, _chain(bpmods)))
+    if phys and "toxic_boost" in att["ab"] and not mv.get("first"): bpmods.append(8192)   # (M-D) Toxic Boost x2 (the M-D buff), with
+    if bpmods: bp = max(1, _mod(bp, _chain(bpmods)))                                     # Toxic Orb's poison taken as on (not for Fake Out)
     base = (22 * bp * A) // D // 50 + 2
     if spread or ef: base = _mod(base, 3072)
     if field["weather"] == "rain" and t in ("Water", "Fire"): base = _mod(base, 6144 if t == "Water" else 2048)

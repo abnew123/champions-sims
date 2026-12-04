@@ -98,6 +98,7 @@ def sets_for(g, log, bo3):
     """each player's six as the engine can play them: {side: {species: set or None}}, plus what was left out"""
     six = {sd: [l.split('|')[3].split(',')[0] for l in log.split('\n') if l.startswith(f'|poke|{sd}|')] for sd in ('p1', 'p2')}
     rv = reveals(log); out = {}; dropped = []
+    reg = 'md' if re.search(r'^\|tier\|.*Reg M-D', log, re.M) else None        # setguess's M-D model for M-D games (a Showdown log's tier line)
     for sd in ('p1', 'p2'):
         out[sd] = {}
         for sp in six[sd]:
@@ -113,7 +114,7 @@ def sets_for(g, log, bo3):
                 # the likeliest whole set given the other five at team preview and what it has shown (setguess.py): Volcarona runs Quiver
                 # Dance on 79% of the Bo3 teams that also have Rillaboom and Basculegion, 47% of all its teams (its most common set is support)
                 import setguess as SG, spreads as SPR
-                gs = SG.best_set(sp, [x for x in six[sd] if x != sp], {**r, 'ability': r['ability'] if r['ability'] in own else ''})
+                gs = SG.best_set(sp, [x for x in six[sd] if x != sp], {**r, 'ability': r['ability'] if r['ability'] in own else ''}, reg=reg)
                 if gs:
                     it, nat, mv = R.camel(gs['item']), gs['nature'], [R.camel(m) for m in gs['moves']]
                     rk = SPR.candidates(sp, nat, it)

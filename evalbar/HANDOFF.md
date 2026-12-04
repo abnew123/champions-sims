@@ -360,6 +360,16 @@ Showdown's default all game, because no set existed for a species new in M-D (fi
 if Bo1 falls 3 SE below expectation, remove its `back_engine` entry without asking. limits.json is read at every decision, so no restart
 is needed.
 
+## Set guesses from the M-D sheets (setguess.py reg='md', 2026-12-03)
+
+`setguess` learned only from M-C Bo3 sheets, so with limits.json bo1_setguess on, the bot's Bo1 guess gave every species its M-C set:
+Protean for Greninja, where 56 of 62 Greninja on M-D Bo3 sheets run Battle Bond. `best_set(..., reg='md')` now uses a model from the M-D
+open sheets (out/setguess_md.json): the matchup predictor's M-D replays (teamsearch/predictor/replays) and the opponents' sheets in the
+bot's M-D games, with Greninja-Bond counted as Greninja. It is refitted when a day old. reg=None stays M-C (1,390 M-C guesses compared:
+none changed). `python setguess.py test`, held out on the bot's opponents' sheets that no replay sheet has (474 Pokemon), whole set right:
+M-C model 19.8%, M-D commonest set 28.7%, M-D model 32.7% (item 66%, ability 92%, moves 3.21 of 4). The eval bar's own Bo1 pages use
+it when the log's tier is Reg M-D. The bot uses it once bo1.guess passes reg='md' (Battle sim's).
+
 ## A forme Showdown shows as its base species (replay.parse_sheet SHOWN, 2026-12-03)
 
 Showdown shows Greninja-Bond as "Greninja" at team preview and on the field. A sheet that lists Greninja-Bond was keyed `greninjabond`,

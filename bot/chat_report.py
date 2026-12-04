@@ -30,15 +30,24 @@ def canned(text):
     return (any(c in t for c in CANNED + CANNED_ANYWHERE) or any(t.startswith(p) for p in CANNED_PREFIXES)
             or t in CANNED_EXACT or any(r.search(text) for r in CANNED_WORDS))
 def routine(text): return pleasantry(text) or canned(text)
+# every message from these senders is left out like a pleasantry (the user, 2026-12-04: a bot account that lists its whole team each
+# game): the git-ignored bot/out/chat_muted.json, a list of account names, matched as Showdown ids (rank symbols, case, spaces ignored)
+MUTED_F = os.path.join(OUT, 'chat_muted.json')
+def toid(s): return re.sub(r'[^a-z0-9]', '', (s or '').lower())
+MUTED = {toid(s) for s in (json.load(open(MUTED_F)) if os.path.exists(MUTED_F) else [])} - {''}
+def muted(r): return toid(r.get('from')) in MUTED
+def routine_row(r): return muted(r) or routine(r.get('text', ''))
 def rows():
     f = os.path.join(OUT, 'chat.jsonl')
     return [json.loads(l) for l in open(f) if l.strip()] if os.path.exists(f) else []
-def other_count(): return sum(1 for r in rows() if not routine(r['text']))
+def other_count(): return sum(1 for r in rows() if not routine_row(r))
 if __name__ == '__main__':
     since = sys.argv[sys.argv.index('--since') + 1] if '--since' in sys.argv else ''
     R = rows(); new = [r for r in R if r['when'] >= since] if since else R
-    other = [r for r in R if not routine(r['text'])]; nc = sum(1 for r in R if canned(r['text']) and not pleasantry(r['text']))
-    print(f"{len(R)} chat messages recorded: {len(R) - len(other) - nc} only pleasantries (gg, gl, glhf, ...), {nc} canned bot greetings, "
+    other = [r for r in R if not routine_row(r)]; nm = sum(1 for r in R if muted(r))
+    nc = sum(1 for r in R if not muted(r) and canned(r['text']) and not pleasantry(r['text']))
+    print(f"{len(R)} chat messages recorded: {len(R) - len(other) - nc - nm} only pleasantries (gg, gl, glhf, ...), {nc} canned bot greetings, "
+          f"{nm} from muted senders, "
           f"{len(other)} other ({sum(1 for r in other if r['room'])} in battle rooms, {sum(1 for r in other if not r['room'])} private)"
-          + (f"; since {since}: {sum(1 for r in new if routine(r['text']))} pleasantries or greetings, {sum(1 for r in new if not routine(r['text']))} other" if since else '')
+          + (f"; since {since}: {sum(1 for r in new if routine_row(r))} pleasantries, greetings or muted, {sum(1 for r in new if not routine_row(r))} other" if since else '')
           + "; the other messages are for the user to read in bot/out/chat.jsonl")

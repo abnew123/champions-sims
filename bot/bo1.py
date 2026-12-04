@@ -110,17 +110,23 @@ def use_setguess():
     cores; whole set right 40% vs 25% for the species' commonest, held out by team)"""
     try: return bool(json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('bo1_setguess'))
     except Exception: return False
-def guess(species, rev=None, teammates=None):
+def reg_of(lines):
+    """'md' when the log's |tier| line names Reg M-D (Eval bar's setguess has an M-D model since 65c5873), else None (M-C's)"""
+    t = next((l for l in lines if l.startswith('|tier|')), '')
+    return 'md' if 'Reg M-D' in t else None
+def guess(species, rev=None, teammates=None, reg=None):
     """the commonest whole set consistent with the reveals, else part by part, from lookup() (M-D sheets first); None only if no prior
     has the species. With
-    bo1_setguess on and the other five known, the Eval bar's setguess.best_set (the team's other Pokemon count) comes first"""
+    bo1_setguess on and the other five known, the Eval bar's setguess.best_set (the team's other Pokemon count) comes first, its M-D model
+    for an M-D game (reg='md', from inject's |tier| line; 2026-12-03, held out on the opponents' sheets in the bot's own M-D games: whole
+    set right 32.7%, against 28.7% for the commonest M-D set and 19.8% for the M-C model)"""
     P = lookup(species)
     rev = rev or {'moves': set(), 'item': None, 'ability': None}
     if teammates is not None and use_setguess():
         try:
             sys.path.insert(0, os.path.join(ROOT, 'evalbar')); import setguess as SG
             r = {'moves': sorted(rev['moves']), **({'item': rev['item']} if rev['item'] else {}), **({'ability': rev['ability']} if rev['ability'] else {})}
-            b = SG.best_set(base(species), [base(t) for t in teammates], r)
+            b = SG.best_set(base(species), [base(t) for t in teammates], r, reg=reg)
             if b: return ((P or {}).get('species') or base(species), b['item'], b['ability'], b['nature'], list(b['moves']))
         except Exception as e: sys.stderr.write(f'setguess failed, the species prior used: {e}\n')
     if not P: return None
@@ -142,7 +148,8 @@ def inject(lines, side, my_sets=None, my_side=None):
     if side not in have:
         six = [l.split('|')[3].split(',')[0] for l in lines if l.startswith(f'|poke|{side}|')]
         rv = reveals(lines, side)
-        sets = [g for g in (guess(sp, rv.get(toid(base(sp))), [x for x in six if x != sp]) for sp in six) if g]
+        reg = reg_of(lines)
+        sets = [g for g in (guess(sp, rv.get(toid(base(sp))), [x for x in six if x != sp], reg) for sp in six) if g]
         if sets: add.append(f'|showteam|{side}|{packed(sets)}')
     if my_sets and my_side and my_side not in have:
         add.append(f"|showteam|{my_side}|{packed([(s['species'], pack(s['item']), pack(s['ability']), s['nature'], [pack(m) for m in s['moves']]) for s in my_sets])}")

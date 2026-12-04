@@ -1663,7 +1663,19 @@ registrations since its second version) and checks reachability of real logs in 
   |z| > 3 re-run at 5,000-40,000 seeds came back under 2; seeds must be hashed, as nearby seeds give correlated first draws).
   **Checked** on the first 40 Raichu-Y starts (v51n1 env, Toxic Boost 2x, one thread): flags unset and `EXACT_ACC=1` alone,
   byte-identical to v53 (and the 933-start v53 runs in pssim/results/exactacc replay on the final v53 binary); all three on, 37 of 40
-  games differ, engine time about +30% over accuracy alone (+60% over off; timings noisy). The 933-start measurement waits for CPU.
+  games differ. **Measured** on all 933 starts (2 threads, pssim/results/exactacc out_z2..z5_933, git-ignored; paired by start
+  against v53's runs: x0 off, x1 accuracy both sides), mean result for the Raichu side:
+  | run | mean | vs off | engine time |
+  | off (x0) | 0.586 | | 1,493 s |
+  | accuracy, both sides (x1) | 0.597 | +0.012 +- 0.012 | 1,684 s |
+  | accuracy + paralysis + secondaries, both sides (z2) | 0.586 | +0.000 +- 0.018 | 4,061 s |
+  | the same, Raichu side only (z3, EXACT_ACC=s0) | 0.622 | +0.037 +- 0.017 | 2,854 s |
+  | the same, opponent only (z4, s1) | 0.567 | -0.019 +- 0.017 | 2,817 s |
+  | accuracy only, Raichu side only (z5, s0) | 0.591 | +0.005 +- 0.012 | 1,577 s |
+  **The side that scores paralysis and secondaries exactly plays better: (z3 - z4) / 2 = +0.028 +- 0.009 (about 3 SE)**; both sides on
+  cancels; accuracy alone adds nothing measurable. Cost: about 1.9x engine time for one side, 2.7x for both. Raichu's attacks before its
+  Mega: Zap Cannon 32 (off) / 30 (x1) / 15 (z2) / 18 (z3) / 43 (z4), Focus Blast 16 / 11 / 11 / 9 / 22. Not on the bot (its turn
+  budget is in seconds, so the cost would come out of search); putting it there or in Team search's setup is the user's call.
   Not on the bot. `bin/champ-battle-v54.sha256`, `src_battle_v54.tar.gz`.
 - **Greninja-Bond can Mega Evolve (2026-12-03, 11:45 pm; Eval bar's ask after ee30898).** Live Showdown lets a Battle Bond Greninja
   (the forme Greninja-Bond) holding Greninjite Mega Evolve: 17 M-D replays in teamsearch/predictor/replays have Battle Bond fire and the

@@ -8,7 +8,7 @@ sheet picks, the position builder) works as with open sheets; spreads are then i
   reveals(lines, side) -> {species id: {'moves', 'item', 'ability'}}
   guess(species, rev) -> (species, item, ability, nature, moves)          (packed names, as sheets write them)
   inject(lines, side, my_sets=None) -> lines with |showteam| for side (guessed) and, given our sets, for us (known), if absent"""
-import os, re, json, sys, time
+import os, re, json, sys, time, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 toid = lambda s: re.sub(r'[^a-z0-9]', '', (s or '').lower())
 pack = lambda s: re.sub(r'[^A-Za-z0-9]', '', s or '')
@@ -51,6 +51,23 @@ def random_prior(species):
                 'ability': [[pack(ab), 1]], 'nature': [['Serious', 1]], 'move': [[m, 1] for m in moves]}
     except Exception as e: sys.stderr.write(f'random set for {species} failed: {e!r}\n'); return None
 def base(sp): return re.sub(r'-Mega(-[XYZ])?$', '', sp)
+# formes a game shows under the base name (team preview and switches show a Greninja-Bond as Greninja; its sheets say Greninja-Bond)
+HIDDEN_FORMES = ('bond',)
+def entry(P, species):
+    """a prior's entry for the species as the game shows it, with its hidden formes' sheets merged in (Greninja-Bond under Greninja)"""
+    k = toid(species); es = ([P[k]] if k in P else []) + [P[k + f] for f in HIDDEN_FORMES if k + f in P]
+    if len(es) <= 1: return es[0] if es else None
+    merge = lambda key: sorted(sum((collections.Counter({x: c for x, c in e[key]}) for e in es), collections.Counter()).items(), key=lambda x: -x[1])
+    return {'species': P[k]['species'] if k in P else species, 'n': sum(e['n'] for e in es), 'sets': sorted((s for e in es for s in e['sets']), key=lambda s: -s[0]),
+            'item': merge('item'), 'ability': merge('ability'), 'nature': merge('nature'), 'move': merge('move')}
+MD_MIN = 5
+def lookup(species):
+    """the species' prior: the M-D sheets when they have at least MD_MIN of it (2026-12-03: on the opponents' sheets in the bot's own M-D
+    games, the commonest M-D set was right 28.5% of the time against 23.6% for M-C's, item 61% against 54%; M-C sheets never had Battle
+    Bond Greninja), else M-C's, else whatever M-D has, else random_prior"""
+    d = entry(md_prior(), species) or entry(md_prior(), base(species))
+    if d and d['n'] >= MD_MIN: return d
+    return entry(prior(), species) or d or random_prior(species)
 def reveals(lines, side):
     """per opposing species (base species id): moves it used, its original item, its ability; 'mega' if it Mega Evolved"""
     nick = {}; out = {}
@@ -94,10 +111,10 @@ def use_setguess():
     try: return bool(json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('bo1_setguess'))
     except Exception: return False
 def guess(species, rev=None, teammates=None):
-    """the commonest whole set consistent with the reveals, else part by part; a species prior() never saw from md_prior(), then
-    random_prior(); None only if none of them has it. With
+    """the commonest whole set consistent with the reveals, else part by part, from lookup() (M-D sheets first); None only if no prior
+    has the species. With
     bo1_setguess on and the other five known, the Eval bar's setguess.best_set (the team's other Pokemon count) comes first"""
-    P = prior().get(toid(species)) or md_prior().get(toid(species)) or md_prior().get(toid(base(species))) or random_prior(species)
+    P = lookup(species)
     rev = rev or {'moves': set(), 'item': None, 'ability': None}
     if teammates is not None and use_setguess():
         try:

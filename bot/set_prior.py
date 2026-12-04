@@ -36,8 +36,10 @@ def summary(full, part, names):
 def build_md(fmt='gen9championsvgc2026regmd'):
     """the species set_prior.json never saw (new in M-D: Heatran, Regidrago, Latios, Dondozo, ...; 2026-12-03: a Bo1 opponent bringing one
     left the bot with no position, so it played Showdown's default all game, in 79 of 245 Bo1 M-D games): the opponents' open sheets in
-    the bot's own M-D games (Bo3, and Bo1 when both sides accepted), one per opponent and match; a species no opponent has shown comes
-    from Team search's M-D pool (bot/out/md_pool.json). -> bot/out/set_prior_md.json; prints nothing (the brain builds it)"""
+    the bot's own M-D games (Bo3, and Bo1 when both sides accepted), one per opponent and match, and (2026-12-03, Eval bar: M-C sheets
+    never had Battle Bond Greninja) the open sheets in the cached M-D replays (teamsearch/predictor/replays, each distinct sheet once;
+    1,294 sheets that day); a species no sheet has shown comes from Team search's M-D pool (bot/out/md_pool.json).
+    -> bot/out/set_prior_md.json; prints nothing (the brain builds it)"""
     out_dir = os.path.join(ROOT, 'bot', 'out')
     full = collections.defaultdict(collections.Counter); part = collections.defaultdict(lambda: collections.defaultdict(collections.Counter))
     names = {}; seen = set()
@@ -52,6 +54,13 @@ def build_md(fmt='gen9championsvgc2026regmd'):
             key = (r.get('match') or r['room'], tuple(sorted(team)))
             if side != opp or not team or key in seen: continue
             seen.add(key); count(full, part, names, team)
+    mine = {k[1] for k in seen}
+    for f in glob.glob(os.path.join(ROOT, 'teamsearch', 'predictor', 'replays', '*' + fmt + '*.log')):
+        text = open(f, errors='replace').read()
+        if '|showteam|' not in text: continue
+        for side, team in sheets(text):
+            k = tuple(sorted(team))
+            if team and k not in mine: mine.add(k); count(full, part, names, team)
     pf = collections.defaultdict(collections.Counter); pp = collections.defaultdict(lambda: collections.defaultdict(collections.Counter)); pn = {}
     try: pool = json.load(open(os.path.join(out_dir, 'md_pool.json')))
     except (OSError, ValueError): pool = []

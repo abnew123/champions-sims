@@ -1683,8 +1683,15 @@ registrations since its second version) and checks reachability of real logs in 
   in both clients from their 3:08 pm restart; the engine has no Battle Bond. Both clients run detached since then (nohup; the terminal
   panel was at its tab limit, and closing the old client tabs would show their chat echoes); their output is appended to
   bot/out/client_bo3.out and client_bo1.out, for the user to read. Stop one with kill on its pid (pgrep -f "node.*bot/client.js").
-
-## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
+- **Bo1: M-D sheets first (2026-12-03, midnight; Eval bar's find: the bot guessed an opposing Greninja as Protean, M-C's set, while 56
+  of 62 M-D Greninja run Battle Bond).** build_md also counts the open sheets in the cached M-D replays (teamsearch/predictor/replays,
+  each distinct sheet once: 1,294 sheets, 226 species), and bo1.lookup takes the M-D sheets first when they have at least 5 of the
+  species, then M-C's, then any M-D, then random_prior; a species' hidden formes are merged in (bo1.HIDDEN_FORMES: a Greninja-Bond's
+  sheets count under Greninja, the name the game shows). On the opponents' sheets in the bot's own M-D Bo3 games (474 Pokemon, none
+  on a replay sheet), guessing with nothing revealed: M-C's commonest set right 23.6% (item 54%, moves 3.14 of 4), M-D's 28.5% (item
+  61%, moves 3.21). **But with limits.json bo1_setguess on, Eval bar's setguess answers first, and it is trained on M-C Bo3 logs**:
+  the pipeline as it runs (setguess, else the prior) is right 24.5%; the M-D sheets first would be 28.5%; setguess retrained on M-D is
+  Eval bar's (asked the same night). Until then this change only reaches species setguess has never seen. against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,
 top back-row guess; open sheets in Bo3, guessed sets in Bo1), each played out 4 times with the climb's v33n1 setup. Report:
 pssim/results/ladder_sim_report.txt (git-ignored).

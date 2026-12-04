@@ -63,6 +63,7 @@ class Mon:
         s.toxn = 0; s.ptrap = None                                          # Toxic's ticks since it came in; a binding move on it [move, ticks, user]
         s.types = None; s.tadd = ''; s.protean = False                      # types changed in battle (Soak, Protean, Double Shock), a type added, Protean / Libero used
         s.syrup = False                                                     # its Supersweet Syrup has activated: once a battle, kept through switches
+        s.bond = False                                                      # its Battle Bond has boosted it: once a battle (battlestate.hidden)
         s.item_set = False                                                  # an -item line showed its item (Trick, Switcheroo, Thief, Frisk): s.item is it
         s.aborted = False                                                   # its charged move was stopped before it fired (a flinch, full paralysis, a
                                                                             # confusion self-hit): Showdown's twoturnmove ends there (onMoveAborted)
@@ -104,7 +105,7 @@ def parse(log):
                                'item': m.item, 'gone': m.item_gone, 'slot': '' if m.fainted else slot.get(nick, ''), 'seen': True,
                                'sp': m.species, 'forme': '' if m.mega or m.forme == m.species else m.forme, 'pos': slot.get(nick, ''), 'mega': m.mega, 'moved': m.moved, 'stall': m.stall, 'lock': m.lock, 'slept': m.slept, 'vol': sorted(m.vol), 'last': m.last, 'volarg': dict(m.volarg),
                                'volturn': {v: list(x) for v, x in m.volturn.items() if v in m.vol}, 'unb': m.unburden, 'perish': m.perish, 'abil': m.abil,
-                               'toxn': m.toxn, 'ptrap': list(m.ptrap) if m.ptrap else None, 'types': m.types, 'tadd': m.tadd, 'protean': m.protean, 'syrup': m.syrup, 'iset': m.item_set, 'cabort': m.aborted}
+                               'toxn': m.toxn, 'ptrap': list(m.ptrap) if m.ptrap else None, 'types': m.types, 'tadd': m.tadd, 'protean': m.protean, 'syrup': m.syrup, 'bond': m.bond, 'iset': m.item_set, 'cabort': m.aborted}
                               for nick in order[sd] for m in [mons[sd][nick]]],
                      'tailwind': sidec[sd]['tailwind'], 'screens': {k: v for k, v in sidec[sd]['screens'].items() if v}, 'hazards': list(sidec[sd]['hazards'])}
         S['perish'] = perish
@@ -253,6 +254,7 @@ def parse(log):
             if m: note([m.ref(), ' was protected' + (f' ({clean(p[3])})' if len(p) > 3 else '')])
         elif k == '-activate':
             m = mon(p[2]) if p[2] else None; what = clean(p[3]) if len(p) > 3 else ''
+            if m and what == 'Battle Bond': m.bond = True
             if m and what in BINDING and t.get('of'):                           # bound: Infestation, Whirlpool, Fire Spin... (partiallytrapped)
                 u = mon(t['of']); m.ptrap = [what, 0, u.species if u else '']
             if what == 'Skill Swap' and len(p) > 5 and t.get('of'):            # the user gets the target's ability, and back
@@ -296,6 +298,7 @@ def parse(log):
             m = mon(p[2])
             if m and re.search(r'\[from\] (ability: (Trace|Receiver|Power of Alchemy)|move: (Role Play|Entrainment|Doodle|Simple Beam|Worry Seed))', l): m.abil = p[3]
             if m and p[3] == 'Supersweet Syrup' and '[from]' not in l: m.syrup = True
+            if m and p[3] == 'Battle Bond': m.bond = True                    # |-ability|...|Battle Bond|boost, then |-activate|...|ability: Battle Bond
             if m and p[3] not in ('Stamina',): note([m.ref(), f"'s {p[3]}"])
         elif k in ('-enditem', '-item'):
             m = mon(p[2])

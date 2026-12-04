@@ -369,6 +369,21 @@ the same. `parse_sheet` now keys and names such an entry as the log shows it. Ba
 data, so the set stays whole. Checked on 40 M-D bot games (13 Bo1, 27 Bo3, every turn): positions identical. That game now builds
 every turn. The M-C replay cache has no Greninja-Bond sheet.
 
+For the engine, `battlestate.hidden` turns a Greninja with Battle Bond into Greninja-Bond. The engine's Battle Bond (batch14.rs, as
+Showdown's) boosts only species greninjabond; the calc and engine data both have it, with the same stats and types. It stays Greninja in
+three cases:
+- it holds Greninjite: the engine (`can_mega_evo_of`) and positions.js (the Champions mod's canMegaEvo) Mega Evolve by the exact species
+  name, and Greninjite's megaStone lists only "Greninja";
+- it has Mega Evolved;
+- its bond has already boosted it (`replay` state `bond`, from the -ability / -activate Battle Bond lines): the boost is once a battle,
+  and the position has no flag for a spent bond.
+
+Live Showdown lets a Greninja-Bond Mega Evolve: in 17 M-D Bo1 replays Battle Bond fired and the Greninja Mega Evolved later. In M-D Bo3
+replays, 43 of 62 Greninja sheet entries are Battle Bond with Greninjite. So the commonest Greninja set still gets no Battle Bond in the
+search until Greninjite's megaStone gains "Greninja-Bond" in native/engine_data_full.json and the Showdown patch (Battle sim's). After
+that, the Greninjite case in `hidden` can go. Bot positions on the 40 games: identical again (292 turns). On the Greninja game's turn 1, positions.js builds
+greninjabond with Battle Bond and the engine evaluates it.
+
 ## The bot's games on the eval bar (live.py bot, 2026-10-11)
 
 `live.py bot <room> [threads] [port=8769]` follows a game of the Showdown bot from its own log (bot/out/<room>.log in the main checkout):

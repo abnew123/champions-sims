@@ -27,18 +27,30 @@ FLAGS = {'yawnDue': True,       # a Yawn at the turn start puts its target to sl
          'itemDue': True,       # the item a log line showed (Trick, Switcheroo, Thief), not the set's (the review; mon() reads it, not positions.js)
          'chargeDue': True,     # a charged move stopped before it fired (flinch, full paralysis, confusion) is no longer charging (mon() reads it)
          'ppDue': True}         # the PP each move has left (pp(): the bot's count from a Showdown log; positions.js sets it)
+# a forme Showdown hides: Greninja-Bond shows as Greninja (replay.SHOWN keys its sheet entry so), and the engine's Battle Bond boosts only a
+# Pokemon whose species is Greninja-Bond (as Showdown's does), so a Greninja with Battle Bond goes to the engine as Greninja-Bond (the same
+# stats and types). It stays Greninja when it holds Greninjite or has Mega Evolved, because the engine and positions.js Mega Evolve by
+# the exact species name (Greninjite's megaStone has only "Greninja"); live Showdown lets a Battle Bond Greninja do both (a bot game:
+# boosted on turn 3, Mega on turn 5). Also once its bond has boosted it (m['bond']): once a battle, and the engine's flag for that isn't
+# in the position, so plain Greninja keeps it from boosting again
+BOND = {('greninja', 'battlebond'): 'Greninja-Bond'}
+def hidden(d, m=None):
+    sp = BOND.get((toid(d['species']), toid(d.get('ability') or '')))
+    if not sp or S.mega_of(d['species'], d.get('item') or '') or d.get('mega') or (m and m.get('bond')): return d
+    if d.get('forme') and toid(d['forme']) != toid(d['species']): return d
+    return {**d, 'species': sp, **({'forme': sp} if d.get('forme') else {})}
 def mon(m, st, flags=FLAGS):
     item = m['item'] if flags.get('itemDue') and m.get('iset') else st['item']
-    return {**st, 'forme': m['forme'], 'mega': m['mega'], 'hpPct': m['hp'], 'fainted': m['f'], 'status': m['st'], 'slept': m['slept'], 'boosts': m['b'],
+    return hidden({**st, 'forme': m['forme'], 'mega': m['mega'], 'hpPct': m['hp'], 'fainted': m['f'], 'status': m['st'], 'slept': m['slept'], 'boosts': m['b'],
             'itemNow': '' if m['gone'] or toid(item) not in S.E['items'] else item, 'moved': m['moved'], 'stall': m['stall'], 'lock': m['lock'],
             'vol': [v for v in m['vol'] if v != 'charging'] if flags.get('chargeDue') and m.get('cabort') else m['vol'], 'onField': bool(m['pos']), 'last': m['last'], 'volarg': m['volarg'], 'volturn': m.get('volturn') or {},
             'unburden': m.get('unb', False), 'perish': m.get('perish', 0), 'abilityNow': m.get('abil', ''), 'toxn': m.get('toxn', 0), 'ptrap': m.get('ptrap'),
-            'typesNow': m.get('types'), 'typeAdd': m.get('tadd', ''), 'proteanUsed': m.get('protean', False), 'syrupDone': m.get('syrup', False)}
+            'typesNow': m.get('types'), 'typeAdd': m.get('tadd', ''), 'proteanUsed': m.get('protean', False), 'syrupDone': m.get('syrup', False)}, m)
 def fresh(st, stand_in=False):
     d = {**st, 'mega': False, 'hpPct': 100, 'fainted': False, 'status': '', 'slept': 0, 'boosts': {}, 'itemNow': st['item'], 'moved': False,
          'stall': False, 'lock': '', 'vol': [], 'onField': False, 'last': '', 'volarg': {}}
     if stand_in: d['standIn'] = True
-    return d
+    return hidden(d)
 def order(side):
     return sorted(side['mons'], key=lambda m: (0 if m['pos'] == 'a' else 1 if m['pos'] == 'b' else 2 if not m['f'] else 3))
 def acts(step, orders):

@@ -268,6 +268,16 @@ MD_FOES = list(_MD_F)
 for _d, _x in ((F, _MD_F), (WEIGHT, _MD_WEIGHT), (TM, _MD_TM), (TABIL, _MD_TABIL), (WEATHER, _MD_WEATHER)):
     assert not set(_d) & set(_x), set(_d) & set(_x)                        # purely additive
     _d.update(_x)
+# With MX_REG=md (M-D sheets) the M-C threats also carry the item the M-D sheet pool runs most where it differs (player-weighted,
+# Dec 2-4): Rillaboom Assault Vest 81%, Sneasler White Herb 50%, Basculegion Choice Scarf 30%, Kingambit Assault Vest 30%, Gholdengo
+# Choice Specs 59%, Garchomp Choice Scarf 54%, Indeedee-F Rocky Helmet 33%, Archaludon Assault Vest 63%. Assault Vest and a Choice
+# item drop the set-up move (Kingambit's Swords Dance, Gholdengo's Nasty Plot); Choice locking is not modelled, as for Indeedee.
+MD_ITEMS = {"Rillaboom": "Assault Vest", "Sneasler": "White Herb", "Basculegion": "Choice Scarf", "Kingambit": "Assault Vest",
+            "Gholdengo": "Choice Specs", "Garchomp": "Choice Scarf", "Indeedee-F": "Rocky Helmet", "Archaludon": "Assault Vest"}
+if os.environ.get("MX_REG") == "md":
+    for _k, _it in MD_ITEMS.items():
+        F[_k] = F[_k][:4] + [_it] + F[_k][5:]
+        if _it == "Assault Vest" or _it.startswith("Choice"): TM[_k] = [m for m in TM[_k] if not m.get("setup")]
 
 # ---------------- teamsearch: my side = the pool (teamsearch/pool.json), built from Showdown's Champions data ----------------
 RESIST_BERRY.update({"Yache": "Ice", "Shuca": "Ground", "Passho": "Water", "Wacan": "Electric", "Rindo": "Grass", "Coba": "Flying",

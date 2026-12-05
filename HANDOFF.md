@@ -1734,6 +1734,18 @@ registrations since its second version) and checks reachability of real logs in 
   covered (hardly on turn one): Toxic Boost x2, Flash Fire through Mega, Stalwart through Substitute, Commander's new targeting.
   Checked: Rock Slide 90.0% / 30.0% -> 95.0% / 19.6% over 3,000 uses; Mega Heatran +2 Def from Water Gun; Mega Tatsugiri +1 SpA; unset,
   all as before. In the cached M-D replays Mega Tatsugiri is in 9% of games, Mega Heatran 14%, Rock Slide 14%.
+- **Bo1: the fixed Perish-trap rain team (2026-12-05, 5:40 pm; the user: dig into the bot's games against it). Analysis only, nothing
+  on the bot changed.** One opponent account has brought the same six, always with open sheets, in 130 of the bot's Bo1 M-D games since
+  Dec 2 (about one in six): Politoed, Archaludon, Garchomp, Gengar, Incineroar, Rillaboom. The bot is 46-84 there, 13.2 +- 5.5 wins
+  under the ratings, and its turn-1 win chance reads 47.1% against 35.4% won (-11.7 +- 4.2 points), while against everyone else in Bo1
+  it reads 46.0% and wins 52.6% (+6.6 +- 2.0, 652 games). In M-D, Mega Gengar with Perish Song is essentially only this account. Their
+  play: Gengar + Incineroar lead in 127 of 130, Mega Gengar (Shadow Tag) and Perish Song on turn one (95 games) behind Fake Out, then
+  Protect (Gengar Protects on turn two in 86) and switching out to reset their own counts. We lost 136 Pokemon to Perish, they lost 6.
+  Gengar never knocked out: 0-54; knocked out on turns 1-2: 10-2, turns 3-5: 13-16, turn 6 on: 23-12. On turn one the bot sends no
+  targeted move into Gengar in 67 games, one in 62, two in 1. The bot reads the counts right: rebuilt positions carry each perishsong
+  volatile with its duration. The 17 times a Pokemon of ours on its last count, untrapped with a healthy bench, stayed in and fainted:
+  at the 15 that rebuild, the engine's mix (the live search settings: EVAL_DEPTH 2, budget 80,000) puts 0.43 on switching it out, so
+  those are the mix being sampled, not a misread.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

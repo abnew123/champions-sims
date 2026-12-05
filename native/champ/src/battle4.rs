@@ -94,6 +94,7 @@ fn human_kind(b: &Battle, s: u8, slot: usize, c: &PChoice) -> &'static str {
 fn perish_search() -> Option<[usize; 2]> { static F: std::sync::OnceLock<Option<[usize; 2]>> = std::sync::OnceLock::new(); *F.get_or_init(|| {
     let d: usize = std::env::var("BATTLE_PERISH_DEPTH").ok()?.parse().ok()?;
     Some([std::env::var("BATTLE_PERISH_BUDGET").ok().and_then(|x| x.parse().ok()).unwrap_or(20000), d]) }) }
+fn perish_side() -> Option<u8> { static F: std::sync::OnceLock<Option<u8>> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("BATTLE_PERISH_SIDE").ok().and_then(|x| x.parse().ok())) }
 fn adapt_side() -> Option<u8> { static F: std::sync::OnceLock<Option<u8>> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("BATTLE_ADAPT_SIDE").ok().and_then(|x| x.parse().ok())) }
 fn adapt_seeds() -> usize { static F: std::sync::OnceLock<usize> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("BATTLE_ADAPT_SEEDS").ok().and_then(|x| x.parse().ok()).unwrap_or(32)) }
 fn dp2() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("DP2").is_ok()) }
@@ -403,11 +404,13 @@ fn play(start: &Battle, cfg: &Cfg, mut rng: f64, key: u64, keep_log: bool, st_jo
         // equal settings see the same table
         // BATTLE_PERISH_DEPTH=<d> (2026-10-16, the user: a search for Perish specifically): on turns with a Perish fight on
         // (plan::perish_on) both sides choose by the tree search with at least d turns beyond this one at BATTLE_PERISH_BUDGET (default
-        // 20000) leaf evaluations at least, with or without BATTLE_EVAL
+        // 20000) leaf evaluations at least, with or without BATTLE_EVAL. BATTLE_PERISH_SIDE=0|1 (2026-12-05, the user: test the Perish
+        // search against the Bo1 bot's fixed Perish-trap opponent): only that side's search is deepened (use with BATTLE_EVAL, so the
+        // other side keeps its own BATTLE_EVAL settings)
         let mut eval_sides = crate::deep::battle_eval();
         if let Some([pb, pd]) = perish_search() { if crate::plan::perish_on(&b) {
             let mut sd = eval_sides.unwrap_or([[pb, pd]; 2]);
-            for x in sd.iter_mut() { x[0] = x[0].max(pb); x[1] = x[1].max(pd); }
+            for (s, x) in sd.iter_mut().enumerate() { if perish_side().map_or(true, |o| o as usize == s) { x[0] = x[0].max(pb); x[1] = x[1].max(pd); } }
             eval_sides = Some(sd);
         } }
         if let Some(sides) = eval_sides {

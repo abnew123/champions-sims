@@ -1746,6 +1746,11 @@ registrations since its second version) and checks reachability of real logs in 
   volatile with its duration. The 17 times a Pokemon of ours on its last count, untrapped with a healthy bench, stayed in and fainted:
   at the 15 that rebuild, the engine's mix (the live search settings: EVAL_DEPTH 2, budget 80,000) puts 0.43 on switching it out, so
   those are the mix being sampled, not a misread.
+- **champ-battle-v55 (2026-12-05, 6:50 pm) = v54 + BATTLE_PERISH_SIDE=0|1, inert unless set.** battle4's BATTLE_PERISH_DEPTH deepened
+  both sides' search on Perish turns; with BATTLE_PERISH_SIDE only that side's (with BATTLE_EVAL, the other keeps its settings), for
+  testing the Perish search one-sided against the rain team above (pssim/perish_rain.sh: the 129 real starts, both sides on the bot's
+  search, arm B our side at PDEPTH on Perish turns). Check: v55 and v54 with it unset give identical output on a 2-game job (apart from
+  ms). `bin/champ-battle-v55.sha256`, `src_battle_v55.tar.gz`.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

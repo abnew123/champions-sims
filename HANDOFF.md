@@ -1757,7 +1757,10 @@ registrations since its second version) and checks reachability of real logs in 
   80,000, so twice fits its 15 s cap and four times would not): our side 39.5% -> 45.5%, **+6.0 +- 3.7 points** (16 starts won only
   with it, 8 only without), 115 -> 135 s a game. The real games went 35.7%. Not on the bot; the live equivalent would be limits.json
   search EVAL_PERISH_DEPTH=3, EVAL_PERISH_BUDGET=160000 (evalpos's perish_on hook). Results: pssim/results/perish_rain/g0_A, g0_B
-  (the 80,000 arm), g0p160_B.
+  (the 80,000 arm), g0p160_B. **On the Bo1 bot from 2026-12-06, 3:53 am (the user: "put it on the bot"):** limits.json search for
+  gen9championsvgc2026regmd has EVAL_PERISH_DEPTH 3 and EVAL_PERISH_BUDGET 160000 (read every decision, no restart). Checked on the
+  bot's own engine (champ-bot-2026-12-02b) with its settings on the 16 rebuilt Perish positions: budget 160,000, three levels deep,
+  1.8x the time of 80,000 (median about 7 s live, under EVAL_BUDGET_MS 15,000). Bo3 unchanged.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

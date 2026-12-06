@@ -1751,6 +1751,13 @@ registrations since its second version) and checks reachability of real logs in 
   testing the Perish search one-sided against the rain team above (pssim/perish_rain.sh: the 129 real starts, both sides on the bot's
   search, arm B our side at PDEPTH on Perish turns). Check: v55 and v54 with it unset give identical output on a 2-game job (apart from
   ms). `bin/champ-battle-v55.sha256`, `src_battle_v55.tar.gz`.
+  **Result (2026-12-06, 12:35 am; one game per start, game index 0, paired luck):** at the bot's own 80,000 leaves PDEPTH=3 changes
+  nothing (128 of 129 results the same; job 1's log identical move for move: the allocator never spends on the third level). With
+  PBUDGET=160,000 (twice the leaves on Perish turns, our side only; the live bot's Perish decisions take 3.8 s median, 7.6 s p90 at
+  80,000, so twice fits its 15 s cap and four times would not): our side 39.5% -> 45.5%, **+6.0 +- 3.7 points** (16 starts won only
+  with it, 8 only without), 115 -> 135 s a game. The real games went 35.7%. Not on the bot; the live equivalent would be limits.json
+  search EVAL_PERISH_DEPTH=3, EVAL_PERISH_BUDGET=160000 (evalpos's perish_on hook). Results: pssim/results/perish_rain/g0_A, g0_B
+  (the 80,000 arm), g0p160_B.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

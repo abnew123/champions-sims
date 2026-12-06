@@ -90,7 +90,9 @@ impl Node {
     }
     fn roll(&mut self, cfg: &Cfg, i: usize, j: usize, st: &mut Stats) {
         let k = self.cells.get(&(i, j)).map(|c| c.st.len()).unwrap_or(0);
-        let (v, nv) = if crate::exact::exact_acc()[0] {
+        // EXACT_ACC's side is the searching side's (v56, 2026-12-06): battle4's BATTLE_EVAL runs each side's search under as_side,
+        // and with [0] EXACT_ACC=s0 made both sides' searches exact and s1 neither; evalpos (the bot) runs as side 0, unchanged
+        let (v, nv) = if crate::exact::exact_acc()[crate::plan::cur_side()] {
             let (mut v, mut nv) = (0.0, 0.0);
             st.sims += crate::exact::turn_branches(&self.b, seed4(self.key ^ ((k as u64) << 52)), [self.msw[i], self.tsw[j]], |x, w, nat| {
                 resolve_switches(x, cfg, None);

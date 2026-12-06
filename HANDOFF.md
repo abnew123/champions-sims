@@ -1761,6 +1761,14 @@ registrations since its second version) and checks reachability of real logs in 
   gen9championsvgc2026regmd has EVAL_PERISH_DEPTH 3 and EVAL_PERISH_BUDGET 160000 (read every decision, no restart). Checked on the
   bot's own engine (champ-bot-2026-12-02b) with its settings on the 16 rebuilt Perish positions: budget 160,000, three levels deep,
   1.8x the time of 80,000 (median about 7 s live, under EVAL_BUDGET_MS 15,000). Bo3 unchanged.
+- **champ-battle-v56 (2026-12-06, 4 am) = v55 with the deep search's EXACT_ACC side taken from the searching side.** deep.rs's roll()
+  read exact_acc()[0] whichever side was searching, so under battle4's BATTLE_EVAL (each side's search run in plan::as_side)
+  EXACT_ACC=s0 made both sides exact and s1 neither; it now reads plan::cur_side(). evalpos and the bot run as side 0 and are unchanged
+  (the v54 measurement used battle4's one-turn path, which was per side already). Check: v56 and v55 identical on a 2-game job with
+  EXACT_* unset (apart from ms). `bin/champ-battle-v56.sha256`, `src_battle_v56.tar.gz`. For pssim/exact_bot.sh: exact scoring on the
+  bot's search (the user: "yes test the exact scoring"), 300 starts from the bot's recent M-D games with open sheets (bot/real_starts.py
+  --n 300 --per-match: 176 Bo3 match openers, 124 Bo1 games), arm A the bot's search on both sides, arm B side 0 with EXACT_ACC=s0
+  EXACT_PAR=1 EXACT_SEC=1, same leaf budget. Started 4:00 am, 3 threads an arm.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

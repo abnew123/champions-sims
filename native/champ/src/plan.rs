@@ -786,6 +786,8 @@ thread_local! { static SIDE: std::cell::Cell<u8> = const { std::cell::Cell::new(
 pub fn as_side<R>(s: u8, f: impl FnOnce() -> R) -> R {
     let old = SIDE.with(|c| c.replace(s)); let r = f(); SIDE.with(|c| c.set(old)); r
 }
+/// the side whose search is running (as_side; 0 outside it, so evalpos and the bot are side 0)
+pub fn cur_side() -> usize { SIDE.with(|c| c.get()) as usize & 1 }
 fn vnet_side() -> Option<u8> { static F: std::sync::OnceLock<Option<u8>> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("EG_VNET_SIDE").ok().and_then(|x| x.parse().ok())) }
 pub fn value(b: &mut Battle, cfg: &Cfg) -> f64 {
     if b.ended { return match b.winner { Some(Some(0)) => 1.0, Some(Some(_)) => 0.0, _ => 0.5 }; }

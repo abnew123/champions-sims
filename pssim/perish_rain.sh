@@ -7,6 +7,9 @@
 # (BATTLE_PERISH_SIDE=0, champ-battle-v55) searches PDEPTH turns beyond the current one at PBUDGET leaves on turns with a Perish fight on
 # (plan::perish_on). Same starts and luck in both arms. Each arm shows on the progress page (pssim/perish_rain_<arm>.log).
 #   T=2 G=0 PDEPTH=3 ./perish_rain.sh            (G: the game index to play, one line a job)
+# ARMS="B" TAG=g0p160 PBUDGET=160000: arm B only, paired with an earlier arm A on the same G (same starts and luck). At the bot's own
+# 80,000 the extra depth gets no budget: v55 played the 129 games identically with and without PDEPTH=3 (128 same results; one game's
+# log identical move for move), so arm B needs a larger PBUDGET to differ.
 emulate -R zsh   # a renamed argv[0] starting with b or s makes zsh emulate sh
 cd "$(dirname $0)"
 SP=$PWD/results/perish_rain; T=${T:-2}; G=${G:-0}; PDEPTH=${PDEPTH:-3}; PBUDGET=${PBUDGET:-80000}; TAG=${TAG:-g$G}
@@ -29,5 +32,5 @@ arm() {
   env $F $x nice -n 10 zsh -c 'exec -a "$0" "$@"' battlesim-champ-perish$a $B battle $ED $SP/starts_$TAG.jsonl $out $T >> perish_rain_${TAG}_$a.log 2>&1
   echo "$(date +%H:%M:%S) done: arm $a" >> perish_rain_${TAG}_$a.log
 }
-arm A & arm B & wait
+for a in ${=ARMS:-A B}; do arm $a & done; wait
 echo "$(date '+%I:%M %p') done"

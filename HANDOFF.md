@@ -1769,6 +1769,13 @@ registrations since its second version) and checks reachability of real logs in 
   bot's search (the user: "yes test the exact scoring"), 300 starts from the bot's recent M-D games with open sheets (bot/real_starts.py
   --n 300 --per-match: 176 Bo3 match openers, 124 Bo1 games), arm A the bot's search on both sides, arm B side 0 with EXACT_ACC=s0
   EXACT_PAR=1 EXACT_SEC=1, same leaf budget. Started 4:00 am, 3 threads an arm.
+  **Result (done 11:56 pm, 1 thread an arm from 3 pm; two battery pauses resumed): exact scoring loses, -8.7 +- 3.0 points** for side 0
+  over the 300 paired starts (A 43.7%, B 35.0%; 215 the same, 55 A better, 30 B better; Bo1 starts -9.7 +- 4.9, Bo3 openers -8.0 +-
+  3.7). Why: the deep search's budget counts plays (deep.rs roll(): `st.sims += turn_branches(...)`), and an exact roll is up to 2^3
+  accuracy x 2^2 paralysis x 2^2 secondary plays, so at the same 80,000 B searched far fewer seeds and children in the same time (10.75
+  vs 10.86 s a turn), not the ~1.9x time the design assumed. So at equal compute, branching the rolls is worse than sampling more of
+  them; exact scoring stays off the bot. Untested: a light mode (EXACT_ACC_MAX=1, no EXACT_PAR / EXACT_SEC) at the same budget, or B at
+  the budget that gives it A's roll count (which also costs B's time). Results: pssim/results/exact_bot/g0_A, g0_B (git-ignored).
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

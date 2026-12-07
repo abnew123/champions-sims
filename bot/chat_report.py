@@ -34,8 +34,13 @@ def routine(text): return pleasantry(text) or canned(text)
 # game): the git-ignored bot/out/chat_muted.json, a list of account names, matched as Showdown ids (rank symbols, case, spaces ignored)
 MUTED_F = os.path.join(OUT, 'chat_muted.json')
 def toid(s): return re.sub(r'[^a-z0-9]', '', (s or '').lower())
-MUTED = {toid(s) for s in (json.load(open(MUTED_F)) if os.path.exists(MUTED_F) else [])} - {''}
-def muted(r): return toid(r.get('from')) in MUTED
+# an entry wrapped in asterisks ("*abc*") mutes every account whose id contains it (the user, 2026-12-06: ignore every account with a
+# given word in its name, in place of the one-account entry it covers)
+_MUTED_L = [str(s) for s in (json.load(open(MUTED_F)) if os.path.exists(MUTED_F) else [])]
+def _sub(s): return len(s) > 2 and s.startswith('*') and s.endswith('*')
+MUTED = {toid(s) for s in _MUTED_L if not _sub(s)} - {''}
+MUTED_SUB = [p for p in (toid(s) for s in _MUTED_L if _sub(s)) if p]
+def muted(r): t = toid(r.get('from')); return t in MUTED or any(p in t for p in MUTED_SUB)
 def routine_row(r): return muted(r) or routine(r.get('text', ''))
 def rows():
     f = os.path.join(OUT, 'chat.jsonl')

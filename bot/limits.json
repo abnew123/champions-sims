@@ -52,7 +52,8 @@
       "EVAL_DEPTH": "2",
       "EVAL_DEEP_K0": "2",
       "EVAL_BUDGET_MS": "15000",
-      "EVAL_MATRIX_MS": "25000"
+      "EVAL_MATRIX_MS": "25000",
+      "EVAL_WIN_TB": "0.99"
     },
     "gen9championsvgc2026regmd": {
       "EVAL_BUDGET": "80000",
@@ -61,7 +62,8 @@
       "EVAL_BUDGET_MS": "15000",
       "EVAL_MATRIX_MS": "25000",
       "EVAL_PERISH_DEPTH": "3",
-      "EVAL_PERISH_BUDGET": "160000"
+      "EVAL_PERISH_BUDGET": "160000",
+      "EVAL_WIN_TB": "0.99"
     }
   },
   "back_engine": {

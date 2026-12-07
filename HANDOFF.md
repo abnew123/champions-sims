@@ -1776,6 +1776,18 @@ registrations since its second version) and checks reachability of real logs in 
   vs 10.86 s a turn), not the ~1.9x time the design assumed. So at equal compute, branching the rolls is worse than sampling more of
   them; exact scoring stays off the bot. Untested: a light mode (EXACT_ACC_MAX=1, no EXACT_PAR / EXACT_SEC) at the same budget, or B at
   the budget that gives it A's roll count (which also costs B's time). Results: pssim/results/exact_bot/g0_A, g0_B (git-ignored).
+- **champ-battle-v57 (2026-12-07) = v56 + EVAL_WIN_TB, the shortest-win tiebreak; live on both bots since 6:58 pm** (the user: "add the
+  shortest-win tiebreak", after an opponent asked why the Bo3 bot's Pelipper used Wide Guard into a lone Garchomp with no spread move:
+  every option was 99.9%, Weather Ball 99.931 vs Wide Guard 99.930, and the bot samples its mix). evalpos.rs win_tiebreak, deep search
+  only: once side 0's value is at least EVAL_WIN_TB (the bot: 0.99), side 0 plays purely, among the joint options within EVAL_WIN_TB_TOL
+  (0.0005) of the best value, the one leaving side 1 the least HP share after the turn (0 if the turn wins, 2 if it loses) against
+  side 1's mix over EVAL_WIN_TB_SEEDS (8) rolls; equal shares go to more slots attacking, then to value. Output: "win_tiebreak" {pick,
+  was, candidates, left}. Checks on 72 of the bot's positions from Dec 7 (the two Wide Guard turns included), the bot's settings without
+  time caps: flag off identical to the live binary (champ-bot-2026-12-02b) on 72 / 72 at 2 threads; at 3 threads one position differed
+  by 1e-5, and alone it is identical on both binaries (the known thread nondeterminism). Flag on: fired on all 9 positions at >= 99% and
+  changed nothing else; the Wide Guard turns now play Hurricane + Dragon Pulse (turn 8 at -0.0003). The bot's link battlesim-champ29-bot
+  -> champ-bot-2026-12-07 (= v57); limits.json search EVAL_WIN_TB "0.99" for regmd and regmdbo3. `bin/champ-battle-v57.sha256`,
+  `src_battle_v57.tar.gz`.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

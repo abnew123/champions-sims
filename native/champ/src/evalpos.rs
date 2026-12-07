@@ -132,6 +132,45 @@ fn side_report(b: &Battle, s: u8, opts: &[[PChoice; 2]], w: &[f64], own: &[f64],
     let actual_v = if known && found { opts.iter().position(|c| (0..2).all(|i| !alive[i] || same(&c[i], act[i].as_ref().unwrap()))).map(|q| json!(own[q])).unwrap_or(Value::Null) } else { Value::Null };
     json!({"slots": slots, "joint": jn, "actual_v": actual_v, "actual_found": found})
 }
+/// EVAL_WIN_TB=<t> (champ-battle-v57, 2026-12-07, the user: "add the shortest-win tiebreak"): once side 0's value is at least t, every
+/// option is a near-certain win and the mix over them is noise (the Bo3 bot's Pelipper used Wide Guard twice into a lone Garchomp with no
+/// spread move: Weather Ball 99.931%, Wide Guard 99.930%). Then side 0 plays, purely, the joint option that leaves the opponent least:
+/// among the options within EVAL_WIN_TB_TOL (0.0005, i.e. 0.05 points of win chance) of the best option's value, the one with the lowest
+/// expected share of side 1's HP left after the turn (each Pokemon's hp / maxhp averaged over its team, fainted 0; 0 when the turn wins
+/// the game, 2 when it loses it, 1 on a tie), against side 1's mix, over EVAL_WIN_TB_SEEDS (8) rolls of the turn; equal shares go to the
+/// option with more slots using a damaging move (a partner's attack alone finishing the foe left Wide Guard tied with Hurricane), then
+/// to the higher value. Deep search only (the bot's). Unset: nothing changes. Returns what it did, for the output's "win_tiebreak".
+fn win_tiebreak(b: &Battle, cfg: &Cfg, key: u64, msw: &[[PChoice; 2]], tsw: &[[PChoice; 2]], x: &mut Vec<f64>, y: &[f64], rv: &[f64], v: f64) -> Option<Value> {
+    let t: f64 = std::env::var("EVAL_WIN_TB").ok()?.parse().ok()?;
+    if v < t || msw.is_empty() || rv.len() != msw.len() || x.len() != msw.len() { return None; }
+    let envf = |k: &str, d: f64| std::env::var(k).ok().and_then(|s| s.parse::<f64>().ok()).unwrap_or(d);
+    let (tol, k) = (envf("EVAL_WIN_TB_TOL", 0.0005), env_usize("EVAL_WIN_TB_SEEDS", 8).max(1));
+    let best = rv.iter().cloned().fold(f64::MIN, f64::max);
+    let cand: Vec<usize> = (0..msw.len()).filter(|&i| rv[i] >= best - tol).collect();
+    let attacks = |c: &[PChoice; 2]| -> usize { (0..2).filter(|&i| match (c[i], b.sides[0].active[i]) {
+        (PChoice::Move(m, _, _), Some(p)) => b.p((0, p)).move_slots.get(m).map(|s| b.dex.mv(s.id).tmpl.category != "Status").unwrap_or(false),
+        _ => false }).count() };
+    let ysup: Vec<usize> = (0..tsw.len()).filter(|&j| y.get(j).copied().unwrap_or(0.0) > 1e-4).collect();
+    let ytot: f64 = ysup.iter().map(|&j| y[j]).sum();
+    if cand.is_empty() || ysup.is_empty() || ytot <= 0.0 { return None; }
+    let left = |z: &Battle| -> f64 {
+        if z.ended { return match z.winner { Some(Some(0)) => 0.0, Some(Some(_)) => 2.0, _ => 1.0 }; }
+        let ps = &z.sides[1].pokemon; if ps.is_empty() { return 0.0; }
+        ps.iter().map(|p| if p.fainted || p.maxhp <= 0 { 0.0 } else { p.hp.max(0) as f64 / p.maxhp as f64 }).sum::<f64>() / ps.len() as f64
+    };
+    let sc: Vec<f64> = cand.iter().map(|&i| ysup.iter().map(|&j| {
+        let m: f64 = (0..k).map(|r| { let mut z = b.clone(); z.prng = Prng::gen5(seed4(key ^ ((r as u64) << 52) ^ 0x71EB_0000)); z.run_turn([msw[i], tsw[j]]);
+                                      resolve_switches(&mut z, cfg, None); left(&z) }).sum();
+        y[j] * m / k as f64 }).sum::<f64>() / ytot).collect();
+    let close = |a: f64, c: f64| (a - c).abs() <= 1e-9;
+    let q = (0..cand.len()).min_by(|&a, &c| (if close(sc[a], sc[c]) { std::cmp::Ordering::Equal } else { sc[a].partial_cmp(&sc[c]).unwrap() })
+        .then(attacks(&msw[cand[c]]).cmp(&attacks(&msw[cand[a]]))).then(rv[cand[c]].partial_cmp(&rv[cand[a]]).unwrap())).unwrap();
+    let pick = cand[q];
+    let prev = (0..x.len()).max_by(|&a, &c| x[a].partial_cmp(&x[c]).unwrap()).unwrap();
+    let was = json!({"label": label(b, 0, &msw[prev]), "w": x[prev], "v": rv[prev]});
+    for (i, w) in x.iter_mut().enumerate() { *w = if i == pick { 1.0 } else { 0.0 }; }
+    Some(json!({"candidates": cand.len(), "pick": label(b, 0, &msw[pick]), "v": rv[pick], "left": sc[q], "was": was}))
+}
 /// EVAL_MATRIX=1's rows / cols: the joint options holding a living slot's actual choice or its most-weighted option
 fn matrix_pick(b: &Battle, s: u8, opts: &[[PChoice; 2]], w: &[f64], actual: &Value) -> Vec<usize> {
     let mut keep: Vec<usize> = vec![];
@@ -250,10 +289,12 @@ fn eval_one(b0: &Battle, cfg: &Cfg, sp: &Value, key: u64, nseeds: usize, top: us
                 root.resolve(cfg, &mut st);
             }
             let own1: Vec<f64> = root.cv.iter().map(|z| 1.0 - z).collect();
+            let tb = win_tiebreak(&b, cfg, key, &root.msw, &root.tsw, &mut root.x, &root.y, &root.rv, root.v);
             let s0 = side_report(&b, 0, &root.msw, &root.x, &root.rv, &sp["actual"], top); let s1 = side_report(&b, 1, &root.tsw, &root.y, &own1, &sp["their_actual"], top);
             let mut out = json!({"value": root.v, "static": stat, "feats": f, "seeds": nseeds, "options": [root.msw.len(), root.tsw.len()], "ms": t0.elapsed().as_millis() as u64,
                 "unsupported": st.uns, "sides": [s0, s1], "sims": st.sims, "budget": budget, "depth": depth, "nodes": st.nodes, "deep_rolls": st.deep_rolls,
                 "levels": root.levels(), "rms_correction": st.rms_correction()});
+            if let Some(t) = tb { out.as_object_mut().unwrap().insert("win_tiebreak".into(), t); }
             if matrix_mode.is_some() {
                 let jc = |s: u8, c: &[PChoice; 2]| json!([choice_json(&b, s, &c[0]), choice_json(&b, s, &c[1])]);
                 let (v1, n1) = root.table();

@@ -54,6 +54,14 @@ async function refreshMyRating() {
 // ---- the record: bot/out/games.jsonl (no usernames: ratings and results only)
 const GAMES = path.join(OUT, LOCAL ? `games_${TAG}.jsonl` : 'games.jsonl');
 const allGames = () => fs.existsSync(GAMES) ? fs.readFileSync(GAMES, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
+const MATCHES = path.join(OUT, LOCAL ? `matches_${TAG}.jsonl` : 'matches.jsonl');
+// every game and match room already recorded (games.jsonl, matches.jsonl, and each one finished since start): such a room never holds
+// the bot, is never rejoined and is never recorded or written again (2026-12-09: Showdown listed four finished Bo1 games, 9:33 pm to
+// 12:35 am, again from about 3:49 am; the client drops a room 5 s after its end, so they read as unfinished and held the Bo1 client
+// three hours; its restart then rejoined them, saw |win| again, added each to games.jsonl a second time and overwrote its log with the
+// server's copy, which has no |request| or |bot-choice| lines)
+const readRooms = f => { try { return fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l).room; } catch (e) { return null; } }); } catch (e) { return []; } };
+const finished = new Set([...readRooms(GAMES), ...readRooms(MATCHES)].filter(Boolean));
 const games = () => allGames().filter(x => (x.format || 'gen9championsvgc2026regmcbo3') === FORMAT);   // this client's format (caps, stops, experiment)
 let myRating = null;
 function mayPlay(reason) {
@@ -153,12 +161,12 @@ async function onMessage(m) {
       else if (p[1] === 'updateuser') { const name = p[2].replace(/^[^A-Za-z0-9]/, '').trim(); if (p[3] === '1' && name.toLowerCase() === acct.name.toLowerCase()) { me = name; loginAt = Date.now(); joinSent = new Set(); log('logged in as', me); send('|/cmd rooms'); onReady(); }
         else if (me && name.toLowerCase() !== acct.name.toLowerCase()) relogin(name); }
       else if (p[1] === 'pm') { onPM(p[2], p[3], p.slice(4).join('|')); }
-      else if (p[1] === 'updatesearch') { try { const s = JSON.parse(p[2]); searching = (s.searching || []).includes(FORMAT); inGames = Object.keys(s.games || {}).filter(MINE).filter(g => !(rooms[g] && rooms[g].done)).length;   // a finished game the server still lists does not hold the bot (2026-10-20: the forfeited guest game stayed listed 20 min and the Bo1 client never searched)
+      else if (p[1] === 'updatesearch') { try { const s = JSON.parse(p[2]); searching = (s.searching || []).includes(FORMAT); inGames = Object.keys(s.games || {}).filter(MINE).filter(g => !finished.has(g) && !(rooms[g] && rooms[g].done)).length;   // a finished game the server still lists does not hold the bot (2026-10-20: the forfeited guest game stayed listed 20 min and the Bo1 client never searched)
         // after a (re)connect only: games already in progress at login are joined once (a new match's rooms also show up here a
         // moment before the server joins us to them, which is not a rejoin)
         // A room we already track counts as joined only if it has had a line since this login: a socket reconnect keeps `rooms`, and
         // the old test (any lines at all) sent no /join, so the bot could wait on it forever (the outside review, 2026-10-14)
-        if (Date.now() - loginAt < 15000) for (const g of Object.keys(s.games || {}).filter(MINE)) if (!joinSent.has(g) && !(rooms[g] && (rooms[g].last || 0) > loginAt)) {
+        if (Date.now() - loginAt < 15000) for (const g of Object.keys(s.games || {}).filter(MINE)) if (!finished.has(g) && !joinSent.has(g) && !(rooms[g] && (rooms[g].last || 0) > loginAt)) {
           joinSent.add(g); rooms[g] = rooms[g] || {lines: [], side: null, req: null, done: false, oppRating: null, turn: 0}; send(`|/join ${g}`); log('rejoining', g.slice(-16)); }
       } catch (e) {} }
       else if (p[1] === 'updatechallenges') { if (!SECONDARY) onChallenges(p[2]); }
@@ -173,7 +181,7 @@ async function onMessage(m) {
     } else {
       if (p[1] === 'deinit' || p[1] === 'noinit') { delete rooms[room]; continue; }   // we left the room (or it is gone): forget it
       if (!rooms[room] && !((room.startsWith('battle-') || room.startsWith('game-')) && (MINE(room) || LOCAL))) continue;   // only this format's battle and match rooms
-      const R = rooms[room] || (rooms[room] = {lines: [], side: null, req: null, done: false, oppRating: null, turn: 0});
+      const R = rooms[room] || (rooms[room] = {lines: [], side: null, req: null, done: finished.has(room), oppRating: null, turn: 0});
       R.last = Date.now();
       if (p[1] === 'init') { R.lines = []; }
       // chat lines go to bot/out/chat.jsonl only, not into the room log (see noteChat)
@@ -189,7 +197,7 @@ async function onMessage(m) {
       if (p[1] === 'turn' && LOCAL && process.env.BOT_TEST_DROP && +p[2] === +process.env.BOT_TEST_DROP && !R.dropped) { R.dropped = true; log('test: closing the socket at turn', p[2]); setTimeout(() => ws.close(), 500); }   // reconnect test, local server only
       if (room.startsWith('game-bestof')) {   // the match room: confirm each game's start when asked, note the match result
         if (line.includes('/confirmready') || (p[1] === 'inactive' && me && line.includes(me) && line.includes('confirm'))) { if (!R.confirmed) { R.confirmed = true; setTimeout(() => { send(`${room}|/confirmready`); R.confirmed = false; }, 2000); } }
-        if (p[1] === 'win' && !R.done) { R.done = true; const won = me && p[2].toLowerCase() === me.toLowerCase(); log('match over', room.slice(-16), won ? 'won' : 'lost'); fs.appendFileSync(path.join(OUT, LOCAL ? `matches_${TAG}.jsonl` : 'matches.jsonl'), JSON.stringify({when: new Date().toISOString(), room, won: !!won, games: R.lines.filter(l => l.startsWith('|uhtml|game')).length, team: currentTeam && currentTeam.name, arm: currentTeam && currentTeam.arm}) + '\n'); setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; refreshMyRating(); }, 8000); }
+        if (p[1] === 'win' && !R.done) { R.done = true; finished.add(room); const won = me && p[2].toLowerCase() === me.toLowerCase(); log('match over', room.slice(-16), won ? 'won' : 'lost'); fs.appendFileSync(MATCHES, JSON.stringify({when: new Date().toISOString(), room, won: !!won, games: R.lines.filter(l => l.startsWith('|uhtml|game')).length, team: currentTeam && currentTeam.name, arm: currentTeam && currentTeam.arm}) + '\n'); setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; refreshMyRating(); }, 8000); }
         continue;
       }
       // Bo1's optional open team sheets (2026-10-12, the user: accept them): when both players accept, the server shows both sheets and the
@@ -201,7 +209,7 @@ async function onMessage(m) {
       // and the bot answers that; otherwise it falls back to Showdown's default choice at once instead of letting the turn timer run
       if (p[1] === 'error' && /\[(Invalid|Unavailable) choice\]/.test(line) && R.req && !R.req.wait) {
         const rq = R.req; setTimeout(() => { if (R.req === rq && !R.done) { send(`${room}|/choose default|${rq.rqid}`); R.lines.push(`|bot-choice|${rq.rqid}|default`); log(room.slice(-12), `T${R.turn}`, 'choice rejected, sent default'); } }, 1500); }
-      if ((p[1] === 'request' || p[1] === 'turn') && room.startsWith('battle-')) {   // the room log as the game goes (the Eval bar follows it live)
+      if ((p[1] === 'request' || p[1] === 'turn') && room.startsWith('battle-') && !finished.has(room)) {   // the room log as the game goes (the Eval bar follows it live)
         try { fs.writeFileSync(path.join(OUT, room + '.log'), R.lines.join('\n') + '\n'); } catch (e) {} }
       if (p[1] === 'raw' && me && line.includes(me) && line.includes('rating:')) { const mm = /rating: (\d+)[^0-9]+(\d+)/.exec(line); if (mm) myRating = +mm[2]; }
       if (p[1] === 'win' || p[1] === 'tie') { onEnd(room, R, p[1] === 'win' ? p[2] : null); }
@@ -433,6 +441,8 @@ async function handleRequest(room, R) {
 }
 function onEnd(room, R, winner) {
   if (R.done) return; R.done = true;
+  if (finished.has(room)) { setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; }, 5000); return; }   // recorded before (see finished)
+  finished.add(room);
   const won = winner && me && winner.toLowerCase() === me.toLowerCase();
   const mm = R.lines.map(l => /game-bestof\d-[a-z0-9]+-(\d+)/.exec(l)).find(Boolean);   // the best-of-3 this game belongs to (Bo1: the game itself)
   const g = {when: new Date().toISOString(), room, side: R.side, won: winner ? !!won : null, turns: R.turn, oppRating: R.oppRating, myRating, team: currentTeam && currentTeam.name, arm: currentTeam && currentTeam.arm, match: mm ? mm[1] : room, format: FORMAT,

@@ -1788,6 +1788,16 @@ registrations since its second version) and checks reachability of real logs in 
   changed nothing else; the Wide Guard turns now play Hurricane + Dragon Pulse (turn 8 at -0.0003). The bot's link battlesim-champ29-bot
   -> champ-bot-2026-12-07 (= v57); limits.json search EVAL_WIN_TB "0.99" for regmd and regmdbo3. `bin/champ-battle-v57.sha256`,
   `src_battle_v57.tar.gz`.
+- **Client: a recorded game never holds, is never rejoined, never recorded twice (2026-12-09).** The Bo1 client played nothing from 3:49
+  to 7:09 am (it plays 13-14 games an hour then). Showdown listed four finished Bo1 games of the account (9:33 pm to 12:35 am) in its
+  game list again (a guest `/cmd userdetails` showed the account still in those four rooms); the client drops a room 5 s after its end,
+  so `updatesearch` counted them as unfinished and the client sat "busy". A restart at 6:41 am rejoined them (games listed at login),
+  saw |win| again, appended each to games.jsonl a second time and overwrote its log with the server's copy (no |request| or
+  |bot-choice| lines; the plays are all there). client.js `finished`: every room in games.jsonl / matches.jsonl and each one ended
+  since start; such a room is left out of the busy count and the rejoin, starts done if it sends lines, and its end and live log are
+  never written again. Bo1 client on it since 7:09 am (first game 7:11); the Bo3 client takes it at its next restart. The four extra
+  rows moved to bot/out/games_duplicates_2026-12-09.jsonl; the Bo1 brain's restart rebuilt set_prior_md.json (a day old: 254 -> 283
+  species; the old one kept as set_prior_md_2026-12-05_before_bo1_restart.json).
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

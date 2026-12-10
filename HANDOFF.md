@@ -1807,6 +1807,12 @@ registrations since its second version) and checks reachability of real logs in 
   client.js: a room of the other format gets /leave from this connection 8 s after its |win| or |tie|, never before. Both clients
   stopped 8:12 pm (paused, no game open) and left off long enough for the empty rooms to expire (10 min). bot/out/watch_exp.sh now
   reports "STALL" after 40 minutes unpaused with no finished game.
+  **That was not the cause, or not all of it**: restarted 9:22 pm with no room held by the account and unpaused, the bots again finished
+  no game by the 9:47 pm battery pause (24 minutes; the usual pace is 13-14 an hour). Ruled out: the formats (both listed, 100 and 45
+  battles running), the team pools, the brain's `pack`, rejected teams (none), the bot policy thread (last staff post Oct 20). bot/out's
+  folder time shows a search going out at 9:45 pm. OPEN. client.js now writes bot/out/status_<tag>.json (counters, our own reason for
+  not playing, Showdown's popups by kind, never their text), so the next unpaused minutes show whether searches are sent, listed by the
+  server, or refused, without reading the client's log. Both clients on it since 9:49 pm, paused.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

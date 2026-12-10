@@ -104,6 +104,22 @@ function topBandStop() {
 
 // ---- the connection
 let searchStart = 0;   // when our current ladder search began (limits.json max_search_seconds cancels a longer one)
+// bot/out/status_<tag>.json: what this client is doing, for checks that must not read its log (chat could be in that). Counters, our own
+// reasons, and Showdown's popups by kind only: never a popup's text (2026-12-09: no game from 2:57 to 9:47 pm, two guesses at why)
+const ST = {tag: TAG, pid: process.pid, started: new Date().toISOString(), logins: 0, closes: 0, searchesSent: 0, searchesListed: 0, cancels: 0, roomsStarted: 0, popups: {}};
+const POPUPS = {rejected: /Your team was rejected/, ownTeam: /use your own team/, noTeam: /Teambuilder and build a team|need to (go|have)/i, gamesLimit: /limited to 5 games/, prepLimit: /limited to 12 battles/,
+  battleBan: /barred from starting/, badFormat: /selected format is invalid|is not ladderable/, ladderOff: /ladder is temporarily disabled/i, restarting: /server is restarting/i, attack: /under attack/i,
+  alreadySearching: /already searching/i, nameChange: /changed your (user)?name/i, sanction: /\b(locked|banned|muted|namelocked)\b/i, bot: /\bbots?\b/i};
+const POPUP_WORDS = ['bot', 'register', 'registered', 'search', 'ladder', 'team', 'format', 'rated', 'battle', 'limit', 'limited', 'wait', 'minutes', 'proxy', 'vpn', 'login', 'server', 'autoconfirmed', 'disabled', 'error', 'crashed', 'invalid', 'move', 'games'];
+function notePopup(t) {
+  const k = Object.keys(POPUPS).filter(x => POPUPS[x].test(t)).join('+') || 'other'; const q = ST.popups[k] = ST.popups[k] || {n: 0};
+  q.n++; q.last = new Date().toISOString(); if (k === 'other') { q.length = t.length; q.words = POPUP_WORDS.filter(w => new RegExp(`\\b${w}\\b`, 'i').test(t)); }
+}
+let stAt = 0;
+function writeStatus(x) {
+  if (Date.now() - stAt < 10000) return; stAt = Date.now();
+  try { fs.writeFileSync(path.join(OUT, `status_${TAG}.json`), JSON.stringify({...ST, at: new Date().toISOString(), loggedIn: !!me, searching, inGames, ...x}, null, 1) + '\n'); } catch (e) {}
+}
 let ws, me = null, searching = false, inGames = 0, pmReplied = new Set(), loginAt = 0, joinSent = new Set(), lastIdleLog = 0;
 const rooms = {};   // room id -> {lines, side, req, done, oppRating, turn}
 function send(s) {   // a send while the socket is down (a reconnect after the Mac slept, 2026-10-13) is dropped, not thrown: it crashed the Bo3 client
@@ -115,7 +131,7 @@ function connect() {
   const w = ws = new WebSocket(WS);
   ws.onmessage = e => { for (const m of String(e.data).split('\n>').map((x, i) => i ? '>' + x : x)) onMessage(m); };
   // me = null: a new connection starts as a guest, which is not a logout (relogin would count it toward its three-an-hour stop)
-  ws.onclose = () => { log('socket closed; reconnecting in 10 s'); searching = false; me = null; setTimeout(connect, 10000); };
+  ws.onclose = () => { ST.closes++; log('socket closed; reconnecting in 10 s'); searching = false; me = null; setTimeout(connect, 10000); };
   ws.onerror = () => {};
   // still not logged in 60 s after connecting: drop this socket and connect again (2026-11-07: after the Mac slept from 1:21 pm and woke
   // at 3:11 pm, both clients' reconnects hung, never opening or closing, and they sat "not logged in yet" until restarted at 4:27 pm)
@@ -158,10 +174,10 @@ async function onMessage(m) {
     if (process.env.BOT_DEBUG && !['challstr', 'formats', 'customgroups', 'queryresponse', 'updateuser', 'c', 'c:', 'chat', 'pm'].includes(p[1])) log(room ? '[' + room.slice(-14) + ']' : '[global]', line.slice(0, 160));
     if (!room) {   // global
       if (p[1] === 'challstr') { lastChallstr = p.slice(2).join('|'); await login(lastChallstr); }
-      else if (p[1] === 'updateuser') { const name = p[2].replace(/^[^A-Za-z0-9]/, '').trim(); if (p[3] === '1' && name.toLowerCase() === acct.name.toLowerCase()) { me = name; loginAt = Date.now(); joinSent = new Set(); log('logged in as', me); send('|/cmd rooms'); onReady(); }
+      else if (p[1] === 'updateuser') { const name = p[2].replace(/^[^A-Za-z0-9]/, '').trim(); if (p[3] === '1' && name.toLowerCase() === acct.name.toLowerCase()) { me = name; loginAt = Date.now(); joinSent = new Set(); ST.logins++; log('logged in as', me); send('|/cmd rooms'); onReady(); }
         else if (me && name.toLowerCase() !== acct.name.toLowerCase()) relogin(name); }
       else if (p[1] === 'pm') { onPM(p[2], p[3], p.slice(4).join('|')); }
-      else if (p[1] === 'updatesearch') { try { const s = JSON.parse(p[2]); searching = (s.searching || []).includes(FORMAT); inGames = Object.keys(s.games || {}).filter(MINE).filter(g => !finished.has(g) && !(rooms[g] && rooms[g].done)).length;   // a finished game the server still lists does not hold the bot (2026-10-20: the forfeited guest game stayed listed 20 min and the Bo1 client never searched)
+      else if (p[1] === 'updatesearch') { try { const s = JSON.parse(p[2]); searching = (s.searching || []).includes(FORMAT); if (searching) ST.searchesListed++; inGames = Object.keys(s.games || {}).filter(MINE).filter(g => !finished.has(g) && !(rooms[g] && rooms[g].done)).length;   // a finished game the server still lists does not hold the bot (2026-10-20: the forfeited guest game stayed listed 20 min and the Bo1 client never searched)
         // after a (re)connect only: games already in progress at login are joined once (a new match's rooms also show up here a
         // moment before the server joins us to them, which is not a rejoin)
         // A room we already track counts as joined only if it has had a line since this login: a socket reconnect keeps `rooms`, and
@@ -170,7 +186,7 @@ async function onMessage(m) {
           joinSent.add(g); rooms[g] = rooms[g] || {lines: [], side: null, req: null, done: false, oppRating: null, turn: 0}; send(`|/join ${g}`); log('rejoining', g.slice(-16)); }
       } catch (e) {} }
       else if (p[1] === 'updatechallenges') { if (!SECONDARY) onChallenges(p[2]); }
-      else if (p[1] === 'popup') { const t = p.slice(2).join('|'); log('popup:', t.slice(0, 200));
+      else if (p[1] === 'popup') { const t = p.slice(2).join('|'); notePopup(t); log('popup:', t.slice(0, 200));
         // a team Showdown will not accept: never use it again. Not "requires you to use your own team": that is the search sent in a
         // reconnect's gap (2026-10-13), not the team; the search just goes again
         if (t.includes('Your team was rejected') && t.includes('use your own team')) { searching = false; }
@@ -190,7 +206,7 @@ async function onMessage(m) {
       }
       const R = rooms[room] || (rooms[room] = {lines: [], side: null, req: null, done: finished.has(room), oppRating: null, turn: 0});
       R.last = Date.now();
-      if (p[1] === 'init') { R.lines = []; }
+      if (p[1] === 'init') { R.lines = []; if (!R.done) { ST.roomsStarted++; ST.lastRoom = new Date().toISOString(); } }
       // chat lines go to bot/out/chat.jsonl only, not into the room log (see noteChat)
       if (p[1] === 'c' || p[1] === 'c:' || p[1] === 'chat') {
         if (p[1] === 'c' && p.length > 3) noteChat(room, p[2].replace(/^[^A-Za-z0-9]/, '').trim(), p.slice(3).join('|'));
@@ -364,7 +380,7 @@ async function onReady() {
     // line is older is stale: the bot would otherwise wait on it forever)
     const open = Object.entries(rooms).filter(([k, r]) => !r.done && Date.now() - (r.last || 0) < 15 * 60e3);
     const busy = inGames > 0 || open.length > 0;
-    const why = mayPlay();
+    const why = mayPlay(); writeStatus({busy, openRooms: open.length, notPlaying: why});
     // an opponent idle for limits.json idle_timer_minutes (the user, 2026-10-15: 5, maybe 3 later) since our choice gets the battle
     // timer turned on, once a game: the bot never starts it on a player who is moving, but a game held open for an hour (a Bo1 opponent
     // stopped at turn 3 at 1:08 am, 2026-10-15) blocked the bot, which does not search while a game is open
@@ -379,8 +395,8 @@ async function onReady() {
     // 100 and widens by 1 every 0.3 s of waiting, so 30 s keeps our side of it near 200; an opponent who has waited longer can still be
     // matched at their wider window). The loop searches again after its usual pause.
     const maxs = limits().max_search_seconds;
-    if (searching && !busy && maxs && searchStart && Date.now() - searchStart > maxs * 1e3) { send(`|/cancelsearch ${FORMAT}`); searchStart = 0; searching = false; log(`search cancelled after ${maxs} s`); await sleep(3000); continue; }
-    if (!busy && !searching && limits().search_ladder && !why) { const t = await pickTeam(); if (!t) continue; await sleep(LOCAL ? 1000 : rnd(30e3, 120e3)); if (!searching && !mayPlay() && await searchWithTeam(`|/search ${FORMAT}`)) { searching = true; searchStart = Date.now(); log('searching'); } }
+    if (searching && !busy && maxs && searchStart && Date.now() - searchStart > maxs * 1e3) { send(`|/cancelsearch ${FORMAT}`); searchStart = 0; searching = false; ST.cancels++; log(`search cancelled after ${maxs} s`); await sleep(3000); continue; }
+    if (!busy && !searching && limits().search_ladder && !why) { const t = await pickTeam(); if (!t) continue; await sleep(LOCAL ? 1000 : rnd(30e3, 120e3)); if (!searching && !mayPlay() && await searchWithTeam(`|/search ${FORMAT}`)) { searching = true; searchStart = Date.now(); ST.searchesSent++; ST.lastSearch = new Date().toISOString(); log('searching'); } }
     else if (why && !busy && !searching) { log('not searching:', why); await sleep(60e3); }
     await refreshTop();
   }

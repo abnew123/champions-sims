@@ -1813,6 +1813,13 @@ registrations since its second version) and checks reachability of real logs in 
   folder time shows a search going out at 9:45 pm. OPEN. client.js now writes bot/out/status_<tag>.json (counters, our own reason for
   not playing, Showdown's popups by kind, never their text), so the next unpaused minutes show whether searches are sent, listed by the
   server, or refused, without reading the client's log. Both clients on it since 9:49 pm, paused.
+  **Found 11:17 pm, fixed 12:29 am Dec 10.** Every search was refused with the 5-games popup (status popups: gamesLimit, 5 of 5). The
+  server still listed the same 11 finished Bo3 games, though the account was in none of their rooms: four matches with one opponent
+  whose connection stays in finished rooms, so the rooms never expire. Leaving does not take a game off user.games and neither does a
+  reconnect; the server forgets them only when it drops the offline account's session (users.ts pruneInactive: 60 minutes offline,
+  checked every 30). The 70 minutes off from 8:12 pm fell short; off from 11:18 pm, the session was gone by 12:28 am. After it: 0 games
+  listed, 3 Bo3 and 3 Bo1 games finished in 14 minutes, no popup, finished rooms left. If it returns (status file: popups gamesLimit,
+  `listed` full of recorded games): stop both clients, wait until a guest `/cmd userdetails` answer has no "group", start them.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

@@ -180,7 +180,14 @@ async function onMessage(m) {
           log('team rejected, will not use it again:', currentTeam.name); currentTeam = null; searching = false; } }
     } else {
       if (p[1] === 'deinit' || p[1] === 'noinit') { delete rooms[room]; continue; }   // we left the room (or it is gone): forget it
-      if (!rooms[room] && !((room.startsWith('battle-') || room.startsWith('game-')) && (MINE(room) || LOCAL))) continue;   // only this format's battle and match rooms
+      if (!rooms[room] && !((room.startsWith('battle-') || room.startsWith('game-')) && (MINE(room) || LOCAL))) {   // only this format's battle and match rooms
+        // the other client's game: the server joins every connection of the account to it, and /leave takes out only the connection that
+        // sends it, so this one stayed in each finished room. A login puts every game room the account is still in back on its game list,
+        // and Showdown refuses any search, in either format, above 5 listed games (2026-12-09: 11 finished Bo3 games were left so, and
+        // neither bot played from 2:57 to 8:09 pm). Leave once it is over, never before
+        if ((p[1] === 'win' || p[1] === 'tie') && /^(battle|game)-/.test(room)) setTimeout(() => send(`${room}|/leave`), 8000);
+        continue;
+      }
       const R = rooms[room] || (rooms[room] = {lines: [], side: null, req: null, done: finished.has(room), oppRating: null, turn: 0});
       R.last = Date.now();
       if (p[1] === 'init') { R.lines = []; }

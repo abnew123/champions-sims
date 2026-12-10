@@ -1798,6 +1798,15 @@ registrations since its second version) and checks reachability of real logs in 
   never written again. Bo1 client on it since 7:09 am (first game 7:11); the Bo3 client takes it at its next restart. The four extra
   rows moved to bot/out/games_duplicates_2026-12-09.jsonl; the Bo1 brain's restart rebuilt set_prior_md.json (a day old: 254 -> 283
   species; the old one kept as set_prior_md_2026-12-05_before_bo1_restart.json).
+- **Client: each one leaves the other format's finished rooms (2026-12-09).** Neither bot played from 2:57 pm (unpaused) to 8:09 pm (the
+  battery pause), both clients up and connected; a guest lookup showed the account still in 11 finished, recorded Bo3 rooms. The cause
+  as read from the server's source, not seen live (the client's output is not read): a battle joins every connection of the account
+  (users.ts joinRoom), /leave removes only the one that sends it, and the Bo1 client skips Bo3 rooms, so its connection stays in them;
+  a login puts every game room the account is in back on user.games (users.ts forceRename); and prepBattle refuses a search in any
+  format above 5 listed games (monitor.ts countConcurrentBattle). It probably explains the four Bo1 rooms of that morning too.
+  client.js: a room of the other format gets /leave from this connection 8 s after its |win| or |tie|, never before. Both clients
+  stopped 8:12 pm (paused, no game open) and left off long enough for the empty rooms to expire (10 min). bot/out/watch_exp.sh now
+  reports "STALL" after 40 minutes unpaused with no finished game.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

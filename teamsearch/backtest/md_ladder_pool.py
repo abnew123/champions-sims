@@ -7,13 +7,14 @@ default by nature (+Spe natures: 2 HP / 32 attacking stat / 32 Spe; +Atk/+SpA: 3
 32 HP / 32 that stat / 2 attacking stat). Groups: the six's Mega (its first Mega Stone, else "no Mega") plus its speed mode (Tailwind,
 Trick Room, both or neither); groups under 1% or 8 entries fold into "other". No usernames are written.
   bin/teamsearch-py backtest/md_ladder_pool.py   -> backtest/md/ladder_test/pool.json, pool_keys.json
+  LT_DIR=<folder>: write to backtest/md/<folder> instead (a later pool, earlier tests' pools kept)
 """
 import os, re, sys, json, glob, calendar, collections, random
 HERE = os.path.dirname(os.path.abspath(__file__)); TS = os.path.dirname(HERE); ROOT = os.path.dirname(TS)
 sys.path.insert(0, TS); sys.path.insert(0, os.path.join(ROOT, 'pssim'))
 import sets_lib as L
 from opp_pool import parse
-OUT = os.path.join(HERE, 'md', 'ladder_test'); MD0 = calendar.timegm((2026, 12, 2, 13, 39, 0)); OPTIN = calendar.timegm((2026, 10, 20, 22, 49, 0))
+OUT = os.path.join(HERE, 'md', os.environ.get('LT_DIR', 'ladder_test')); MD0 = calendar.timegm((2026, 12, 2, 13, 39, 0)); OPTIN = calendar.timegm((2026, 10, 20, 22, 49, 0))
 SM = json.load(open(os.path.join(ROOT, 'regionals', 'smogon_mc_sets.json')))
 PHYS = {'Adamant', 'Jolly', 'Brave', 'Naughty', 'Lonely', 'Hasty', 'Impish', 'Careful'}
 

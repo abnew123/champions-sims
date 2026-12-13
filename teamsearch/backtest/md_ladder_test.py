@@ -12,7 +12,7 @@ Timid 2/0/0/32/0/32, the ladder's usual nature. Sheets show no stat points.
 """
 import os, sys, json, time, functools, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); TS = os.path.dirname(HERE)
-OUT = os.path.join(HERE, 'md', 'ladder_test'); LOG = os.path.join(HERE, 'md', 'ladder_test.log')
+OUT = os.path.join(HERE, 'md', os.environ.get('LT_DIR', 'ladder_test')); LOG = os.path.join(HERE, 'md', 'ladder_test.log')
 os.environ.update(TS_SIM='v51n1', TS_TOXIC_BOOST='2', TS_POOL_BY_PLAYER='1', TS_POOL_ES=os.environ.get('TS_POOL_ES', '4'),
                   TS_POOL_EC=os.environ.get('TS_POOL_EC', '40'), TS_POOL_KEYS=os.path.join(OUT, 'pool_keys.json'))
 os.environ.pop('TS_GAME_CACHE', None); os.environ.pop('TS_POOL_FIELD', None)

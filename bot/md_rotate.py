@@ -1,0 +1,211 @@
+"""The bots' M-D team pool, kept fresh (the user, 2026-12-13: "play the worst teams less. also, I think we should drop the worst
+performing 10 teams each day, and add ten common ladder teams somehow").
+
+bot/out/md_pool_live.json is the pool the bots draw their M-D teams from (bot/experiment.json "pools"). It started as Team search's
+pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which this script never writes.
+  weights  each team's edge over its rating expectation, shrunk toward the average by how much the teams really differ (both
+           from every team the md arm has played; empirical Bayes, DerSimonian-Laird; units are Bo1 games and finished Bo3 matches,
+           each against its Elo expectation from the two ratings, which on the Bo3 ladder are match ratings). A team below the
+           average is drawn 2^(edge / 5 points) as often (5 points below: half as often, 10 or more: a quarter); every other team
+           1. The client draws by weight in a pool.
+  rotate   once a day: the DROP teams with the lowest shrunk edge leave (kept in md_pool_dropped.json with their records), and
+           ADD common ladder sixes join: the sixes with the most distinct players on Showdown's M-D Bo3 ladder over the last DAYS
+           days, from the replay collector's saves (teamsearch/predictor/replays, rated games only), bot accounts left out (a name
+           with "bot" in it, or 10+ games with 90%+ bot opponents, the rule of teamsearch/predictor/ladder_bots.py). Each six joins
+           as the sheet among its players' that best agrees with the six's most common sets. Sheets don't show spreads, so each set
+           takes sets_lib.fill_spread (Smogon's M-C spread for the forme and nature, else the nature's role default). A six already
+           in the pool (the same six species holding the same items) or dropped before is skipped. Names: "md ladder-MMDD #k".
+  loop     weights every 30 min, the rotation at ROTATE_HOUR each day (md_rotate_state.json holds the last rotation's date).
+Logs to bot/out/md_rotate.log; each rotation first copies the pool to bot/out/md_pool_hist/. Prints counts and team names only.
+  python3 bot/md_rotate.py weights | rotate [--dry] | loop        (the loop runs as battlesim-mdrotate)
+"""
+import os, re, sys, json, glob, time, math, hashlib, shutil, datetime, collections
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); OUT = os.path.join(HERE, 'out')
+sys.path.insert(0, os.path.join(ROOT, 'teamsearch'))
+import sets_lib as L
+LIVE, SEED = os.path.join(OUT, 'md_pool_live.json'), os.path.join(OUT, 'md_pool.json')
+DROPPED, STATE, LOG = os.path.join(OUT, 'md_pool_dropped.json'), os.path.join(OUT, 'md_rotate_state.json'), os.path.join(OUT, 'md_rotate.log')
+HIST = os.path.join(OUT, 'md_pool_hist')
+REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
+DROP, ADD, DAYS, ROTATE_HOUR = 10, 10, 7, 3
+HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
+UNPORTED = {'revivalblessing'}
+idf = L.idf
+
+def say(s):
+    line = f"{time.strftime('%-m/%-d %-I:%M %p')} {s}"
+    print(line, flush=True)
+    with open(LOG, 'a') as f: f.write(line + '\n')
+
+def save(path, obj):
+    json.dump(obj, open(path + '.tmp', 'w'), indent=1); os.replace(path + '.tmp', path)
+
+def load_pool():
+    if not os.path.exists(LIVE): save(LIVE, [{k: v for k, v in t.items() if k != 'weight'} for t in json.load(open(SEED))])
+    return json.load(open(LIVE))
+
+# ---- each team's shrunk edge ----
+def units():
+    """team name -> [(won, expected)] from the md arm: Bo1 games, finished Bo3 matches"""
+    u = collections.defaultdict(list); m = collections.defaultdict(list)
+    for l in open(os.path.join(OUT, 'games.jsonl')):
+        try: g = json.loads(l)
+        except ValueError: continue
+        if g.get('arm') != 'md' or not g.get('myRating') or not g.get('oppRating'): continue
+        p = 1 / (1 + 10 ** ((g['oppRating'] - g['myRating']) / 400))
+        if str(g.get('format', '')).endswith('bo3'): m[(g['team'], g.get('match') or g['room'])].append((g['when'], g['won'], p))
+        else: u[g['team']].append((bool(g['won']), p))
+    for (t, _), gs in m.items():
+        gs.sort(); w = sum(1 for x in gs if x[1]); l = len(gs) - w
+        if w >= 2 or l >= 2: u[t].append((w >= 2, gs[0][2]))
+    return u
+
+def edges(names):
+    """name -> dict(n, w, l, raw, post) with post the shrunk edge relative to the average; and (mean, tau). The average and the real
+    spread come from every team the md arm has played, dropped ones included: the pool alone, cut by its rotations, would look as
+    if its teams barely differed (on Dec 13 the 100 teams left after the first rotation gave 0 against 5.5 points before it)"""
+    U = units(); st = {}
+    for t in set(names) | set(U):
+        x = U.get(t, [])
+        n = len(x); a = sum(w for w, _ in x); e = sum(p for _, p in x); v = sum(p * (1 - p) for _, p in x)
+        st[t] = dict(n=n, w=a, l=n - a, raw=(a - e) / n if n else 0.0, var=v / n / n if n and v > 0 else None)
+    k = [s for s in st.values() if s['var']]
+    if len(k) < 3: return {t: {**s, 'post': 0.0} for t, s in st.items()}, (0.0, TAU_MIN)
+    W = [1 / s['var'] for s in k]; mu = sum(w * s['raw'] for w, s in zip(W, k)) / sum(W)
+    Q = sum(w * (s['raw'] - mu) ** 2 for w, s in zip(W, k)); c = sum(W) - sum(w * w for w in W) / sum(W)
+    tau2 = max(TAU_MIN ** 2, (Q - (len(k) - 1)) / c)
+    for s in st.values():
+        s['post'] = (s['raw'] - mu) * tau2 / (tau2 + s['var']) if s['var'] else 0.0
+    return st, (mu, math.sqrt(tau2))
+
+def weight(post): return 1.0 if post >= 0 else max(FLOOR, 2 ** (post / HALF))
+
+def do_weights(pool=None, quiet=False, write=True):
+    pool = pool if pool is not None else load_pool()
+    st, (mu, tau) = edges([t['name'] for t in pool])
+    for t in pool: t['weight'] = round(weight(st[t['name']]['post']), 3)
+    if write: save(LIVE, pool)
+    if not quiet:
+        lo = sum(1 for t in pool if t['weight'] < 1)
+        say(f"weights: {len(pool)} teams, {lo} below 1 (lowest {min(t['weight'] for t in pool):.2f}); pool average {mu * 100:+.1f} points "
+            f"vs rating, real spread between teams about {tau * 100:.1f} points")
+    return pool, st
+
+# ---- common ladder sixes ----
+def sheets(text):
+    """{side: [(species, item, ability, nature, moves)]} from |showteam| lines (packed names; nicknames never read)"""
+    out = {}
+    for l in text.split('\n'):
+        if not l.startswith('|showteam|'): continue
+        p = l.split('|', 3)
+        if len(p) < 4: continue
+        team = []
+        for blob in p[3].split(']'):
+            f = blob.split('|')
+            if len(f) < 6 or not (f[1] or f[0]): continue
+            team.append((f[1] or f[0], f[2], f[3], f[5] or 'Serious', tuple(sorted(m for m in f[4].split(',') if m))))
+        if len(team) == 6: out[p[2]] = team
+    return out
+
+def ladder_sixes(now):
+    """[(players, six key, best sheet)] for the M-D Bo3 ladder's sixes over the last DAYS days, most players first"""
+    games = []
+    for f in glob.glob(os.path.join(REPLAYS, 'gen9championsvgc2026regmdbo3-*.log')):
+        try: text = open(f, errors='replace').read()
+        except OSError: continue
+        if not re.search(r'^\|rated\|', text, re.M): continue
+        ts = [int(x) for x in re.findall(r'^\|t:\|(\d+)', text, re.M)]
+        who = {}
+        for side, name in re.findall(r'^\|player\|(p[12])\|([^|\n]+)', text, re.M): who.setdefault(side, idf(name))
+        if len(who) < 2 or not ts: continue
+        games.append((min(ts), who, sheets(text)))
+    # bot accounts: named, then linked (10+ games, 90%+ of opponents bots), repeated until stable
+    opp = collections.defaultdict(list)
+    for _, who, _ in games: opp[who['p1']].append(who['p2']); opp[who['p2']].append(who['p1'])
+    bots = {n for n in opp if 'bot' in n}
+    while True:
+        more = {n for n, o in opp.items() if n not in bots and len(o) >= 10 and sum(x in bots for x in o) >= 0.9 * len(o)}
+        if not more: break
+        bots |= more
+    cut = now - DAYS * 86400
+    by = collections.defaultdict(dict)                       # six key -> player hash -> (time, sheet)
+    for t, who, sh in games:
+        if t < cut: continue
+        for side, team in sh.items():
+            n = who.get(side)
+            if not n or n in bots: continue
+            key = tuple(sorted(s[0] for s in team)); h = hashlib.sha1(n.encode()).hexdigest()
+            if t >= by[key].get(h, (0,))[0]: by[key][h] = (t, team)
+    out = []
+    for key, pl in by.items():
+        cnt = collections.Counter(s for _, team in pl.values() for s in team)
+        best = max(pl.values(), key=lambda x: (sum(cnt[s] for s in x[1]), x[0]))[1]
+        out.append((len(pl), key, best))
+    out.sort(key=lambda x: -x[0])
+    return out, len(bots), sum(1 for g in games if g[0] >= cut)
+
+def to_set(s):
+    """a sheet entry -> a pool set (Showdown display names, a spread from fill_spread), or None if the engine data lacks a part"""
+    sp, it, ab, nat, mv = s
+    D = L.DEX; spn = (D['species'].get(idf(sp)) or {}).get('name')
+    itn = (D['items'].get(idf(it)) or {}).get('name') if it else ''
+    abn = (D['abilities'].get(idf(ab)) or {}).get('name')
+    mvn = [(D['moves'].get(idf(m)) or {}).get('name') for m in mv]
+    natn = (D['natures'].get(idf(nat)) or {}).get('name') or nat.capitalize()
+    if not spn or itn is None or not abn or None in mvn or len(mvn) != 4 or any(idf(m) in UNPORTED for m in mv): return None
+    evs, _ = L.fill_spread(spn, itn, natn, mvn)
+    return dict(species=spn, item=itn, ability=abn, nature=natn, evs=evs, moves=mvn)
+
+def key_of(sets): return sorted([s['species'], s['item'] or ''] for s in sets)
+
+def do_rotate(dry=False):
+    now = time.time(); pool = load_pool(); pool, st = do_weights(pool, quiet=True, write=not dry)
+    dropped = json.load(open(DROPPED)) if os.path.exists(DROPPED) else []
+    # the DROP lowest shrunk edges (ties: more units first)
+    order = sorted(pool, key=lambda t: (st[t['name']]['post'], -st[t['name']]['n']))
+    out = order[:DROP]
+    # ADD common ladder sixes not in the pool and never dropped
+    sixes, nbots, ngames = ladder_sixes(now)
+    have = [key_of(t['sets']) for t in pool if t not in out] + [key_of(d['sets']) for d in dropped] + [key_of(t['sets']) for t in out]
+    tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool} | {d['name'] for d in dropped}
+    add = []
+    for n, key, sheet in sixes:
+        if len(add) == ADD: break
+        sets = [to_set(s) for s in sheet]
+        if None in sets: continue
+        its = [s['item'] for s in sets if s['item']]
+        if len(set(its)) != len(its) or key_of(sets) in have: continue
+        name = f"md ladder-{tag} #{len(add) + 1}"
+        while name in used: name += "'"
+        have.append(key_of(sets)); used.add(name)
+        add.append(dict(name=name, sets=sets, players=n))
+    fmt = lambda t: f"{t['name']} ({st[t['name']]['w']}-{st[t['name']]['l']}, {st[t['name']]['post'] * 100:+.1f})"
+    say(f"rotate{' (dry run)' if dry else ''}: drop {', '.join(map(fmt, out))}")
+    say(f"  ladder: {ngames} rated M-D Bo3 games in the last {DAYS} days, {nbots} bot accounts left out, {len(sixes)} distinct sixes; "
+        f"adding " + ', '.join(f"{a['name']} ({a['players']} players: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
+    if dry: return out, add
+    os.makedirs(HIST, exist_ok=True); shutil.copy(LIVE, os.path.join(HIST, time.strftime('%Y-%m-%d_%H%M') + '.json'))
+    for t in out: dropped.append({**t, 'dropped': time.strftime('%Y-%m-%d %H:%M'), 'record': {k: st[t['name']][k] for k in ('n', 'w', 'l', 'raw', 'post')}})
+    save(DROPPED, dropped)
+    pool = [t for t in pool if t not in out] + [{'name': a['name'], 'sets': a['sets'], 'source': f"ladder {tag}, {a['players']} players"} for a in add]
+    do_weights(pool)
+    save(STATE, {'last_rotation': time.strftime('%Y-%m-%d'), 'at': time.strftime('%Y-%m-%d %H:%M')})
+    return out, add
+
+def loop():
+    say('loop started: weights every 30 min, rotation daily at %d am' % ROTATE_HOUR)
+    while True:
+        try:
+            s = json.load(open(STATE)) if os.path.exists(STATE) else {}
+            now = datetime.datetime.now()
+            if now.hour >= ROTATE_HOUR and s.get('last_rotation') != now.strftime('%Y-%m-%d'): do_rotate()
+            else: do_weights()
+        except Exception as e: say(f"error: {type(e).__name__}: {e}")
+        time.sleep(1800)
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else 'weights'
+    if cmd == 'weights': do_weights()
+    elif cmd == 'rotate': do_rotate('--dry' in sys.argv)
+    elif cmd == 'loop': loop()
+    else: print(__doc__)

@@ -292,14 +292,16 @@ function experimentTeam() {
       if (!open.length) return null; const name = open[Math.floor(Math.random() * open.length)]; return {...all.find(t => t.name === name), arm: 'sheet'};
     }
     // "pools" (2026-12-02, the user: "I'd like to also try some random m-d teams based on what team search's findings are"): several
-    // pools, one drawn by weight each match, then a random team from it; the arm is the pool's (a pool missing or empty is skipped)
+    // pools, one drawn by weight each match, then a team from it by the teams' own "weight" (default 1; bot/md_rotate.py sets the M-D
+    // pool's from results, 2026-12-13, the user: "play the worst teams less"); the arm is the pool's (a pool missing or empty is skipped)
     if (F.pools) {
       const ps = F.pools.map(q => { let t = []; try { t = JSON.parse(fs.readFileSync(path.join(ROOT, q.pool))).filter(x => !rejected.includes(x.name)); } catch (e) {} return {...q, teams: t}; })
         .filter(q => q.teams.length && (q.weight == null ? 1 : q.weight) > 0);
       if (!ps.length) return null;
-      const w = ps.map(q => q.weight == null ? 1 : q.weight); let r = Math.random() * w.reduce((a, b) => a + b, 0), k = 0;
-      while (k < ps.length - 1 && r >= w[k]) { r -= w[k]; k++; }
-      return {...ps[k].teams[Math.floor(Math.random() * ps[k].teams.length)], arm: ps[k].arm || 'regional'};
+      const draw = w => { let r = Math.random() * w.reduce((a, b) => a + b, 0), k = 0; while (k < w.length - 1 && r >= w[k]) { r -= w[k]; k++; } return k; };
+      const k = draw(ps.map(q => q.weight == null ? 1 : q.weight)), T = ps[k].teams;
+      const j = draw(T.map(x => x.weight == null || !(x.weight >= 0) ? 1 : x.weight));
+      return {...T[j], arm: ps[k].arm || 'regional'};
     }
     const pool = JSON.parse(fs.readFileSync(path.join(ROOT, F.pool))).filter(t => !rejected.includes(t.name));
     return {...pool[Math.floor(Math.random() * pool.length)], arm: 'regional'};

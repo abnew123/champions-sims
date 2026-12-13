@@ -63,11 +63,22 @@
   "format": "gen9championsvgc2026regmdbo3",
   "min_pair": 5
  },
- "setup": "v51n1-md-full",
+ "setup": "v51-md-full",
  "regulation": "M-D",
  "speed": {
   "para_groups": 10,
   "scarf": 0.2,
   "merge_faster": true
+ },
+ "games": {
+  "matrix": 8,
+  "confirm": 32,
+  "guide": 32
+ },
+ "optimal": {
+  "sixes": 4,
+  "screen_games": 4,
+  "answers": 2,
+  "candidates": 4
  }
 }

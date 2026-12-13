@@ -1820,6 +1820,14 @@ registrations since its second version) and checks reachability of real logs in 
   checked every 30). The 70 minutes off from 8:12 pm fell short; off from 11:18 pm, the session was gone by 12:28 am. After it: 0 games
   listed, 3 Bo3 and 3 Bo1 games finished in 14 minutes, no popup, finished rooms left. If it returns (status file: popups gamesLimit,
   `listed` full of recorded games): stop both clients, wait until a guest `/cmd userdetails` answer has no "group", start them.
+- **The bots' M-D pool rotates (2026-12-13; the user: "play the worst teams less. also, I think we should drop the worst performing 10
+  teams each day, and add ten common ladder teams somehow").** Both bots now draw M-D teams from bot/out/md_pool_live.json, kept by
+  bot/md_rotate.py (process battlesim-mdrotate, `loop`), not from Team search's bot/out/md_pool.json, which is its seed and is no longer
+  read by the client. Every 30 min each team's edge over its rating expectation, shrunk by empirical Bayes against every md-arm team
+  played, sets its draw weight (below average: 2^(edge / 5 points), floor 0.25); at 3 am each day the 10 lowest leave
+  (bot/out/md_pool_dropped.json) and the 10 sixes with the most human players on the M-D Bo3 ladder over 7 days join ("md ladder-MMDD
+  #k", from the replay collector's saves, spreads from sets_lib.fill_spread). First rotation 2:10 am Dec 13; the client draws by team
+  weight from the restart after it. Log bot/out/md_rotate.log, pool copies bot/out/md_pool_hist/.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

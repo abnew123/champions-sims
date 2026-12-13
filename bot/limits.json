@@ -1,7 +1,11 @@
 {
   "format": "gen9championsvgc2026regmdbo3",
   "max_games_per_day": null,
-  "max_games_per_hour": 15,
+  "max_games_per_hour": 25,
+  "search_delay_seconds": [
+    10,
+    40
+  ],
   "stop_if_rating_at_least": null,
   "stop_if_opponent_in_top": null,
   "think_seconds": [

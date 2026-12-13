@@ -1,42 +1,42 @@
 {
  "source": "sheets/raichu-basculegion/work/pool.json (Showdown gen9championsvgc2026regmdbo3 sides with open team sheets, 2026-12-02 to 2026-12-31, one vote per player and card) grouped by sheets/raichu-basculegion/opponents/rules.json",
- "teams": 903.0,
- "in_a_core_group": 0.44,
+ "teams": 5135.0,
+ "in_a_core_group": 0.514,
  "cards": [
   {
-   "model": "Sun: Gholdengo + Regidrago + Whimsicott",
-   "key": "sun-gholdengo-regidrago-whimsicott",
+   "model": "Sun: Regidrago + Sneasler + Whimsicott",
+   "key": "sun-regidrago-sneasler-whimsicott",
    "tab": "sun",
-   "label": "Gholdengo + Regidrago + Whimsicott",
+   "label": "Regidrago + Sneasler + Whimsicott",
    "rule": {
     "all": [
-     "Gholdengo",
      "Regidrago",
+     "Sneasler",
      "Whimsicott"
     ],
     "none": []
    },
-   "share": 8.19,
-   "sides": 74.0,
-   "pairs_cover": 0.481
+   "share": 6.0,
+   "sides": 308.0,
+   "pairs_cover": 0.516
   },
   {
-   "model": "Sun: Regidrago + Whimsicott (no Gholdengo)",
-   "key": "sun-regidrago-whimsicott-no-gholdengo",
-   "tab": "sun",
-   "label": "Regidrago + Whimsicott (no Gholdengo)",
+   "model": "Tailwind: Regidrago + Whimsicott (no Sneasler)",
+   "key": "tailwind-regidrago-whimsicott-no-sneasler",
+   "tab": "tw",
+   "label": "Regidrago + Whimsicott (no Sneasler)",
    "rule": {
     "all": [
      "Regidrago",
      "Whimsicott"
     ],
     "none": [
-     "Gholdengo"
+     "Sneasler"
     ]
    },
-   "share": 8.42,
-   "sides": 76.0,
-   "pairs_cover": 0.315
+   "share": 6.85,
+   "sides": 352.0,
+   "pairs_cover": 0.363
   },
   {
    "model": "Snow: Froslass + Regieleki + Rillaboom + Sneasler",
@@ -52,9 +52,9 @@
     ],
     "none": []
    },
-   "share": 5.54,
-   "sides": 50.0,
-   "pairs_cover": 0.559
+   "share": 4.95,
+   "sides": 254.0,
+   "pairs_cover": 0.601
   },
   {
    "model": "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)",
@@ -71,9 +71,170 @@
      "Sneasler"
     ]
    },
-   "share": 3.43,
-   "sides": 31.0,
-   "pairs_cover": 0.279
+   "share": 3.74,
+   "sides": 192.0,
+   "pairs_cover": 0.529
+  },
+  {
+   "model": "Balance: Basculegion + Floette + Incineroar + Rillaboom",
+   "key": "balance-basculegion-floette-incineroar-rillaboom",
+   "tab": "balance",
+   "label": "Basculegion + Floette + Incineroar + Rillaboom",
+   "rule": {
+    "all": [
+     "Basculegion",
+     "Floette",
+     "Incineroar",
+     "Rillaboom"
+    ],
+    "none": []
+   },
+   "share": 2.51,
+   "sides": 129.0,
+   "pairs_cover": 0.498
+  },
+  {
+   "model": "Balance: Floette + Incineroar + Rillaboom (no Basculegion)",
+   "key": "balance-floette-incineroar-rillaboom-no-basculegion",
+   "tab": "balance",
+   "label": "Floette + Incineroar + Rillaboom (no Basculegion)",
+   "rule": {
+    "all": [
+     "Floette",
+     "Incineroar",
+     "Rillaboom"
+    ],
+    "none": [
+     "Basculegion"
+    ]
+   },
+   "share": 1.67,
+   "sides": 86.0,
+   "pairs_cover": 0.194
+  },
+  {
+   "model": "Rain: Archaludon + Grimmsnarl + Pelipper",
+   "key": "rain-archaludon-grimmsnarl-pelipper",
+   "tab": "rain",
+   "label": "Archaludon + Grimmsnarl + Pelipper",
+   "rule": {
+    "all": [
+     "Archaludon",
+     "Grimmsnarl",
+     "Pelipper"
+    ],
+    "none": []
+   },
+   "share": 1.54,
+   "sides": 79.0,
+   "pairs_cover": 0.437
+  },
+  {
+   "model": "Rain: Archaludon + Pelipper (no Grimmsnarl)",
+   "key": "rain-archaludon-pelipper-no-grimmsnarl",
+   "tab": "rain",
+   "label": "Archaludon + Pelipper (no Grimmsnarl)",
+   "rule": {
+    "all": [
+     "Archaludon",
+     "Pelipper"
+    ],
+    "none": [
+     "Grimmsnarl"
+    ]
+   },
+   "share": 3.29,
+   "sides": 169.0,
+   "pairs_cover": 0.23
+  },
+  {
+   "model": "Sand: Excadrill + Salamence + Tyranitar",
+   "key": "sand-excadrill-salamence-tyranitar",
+   "tab": "sand",
+   "label": "Excadrill + Salamence + Tyranitar",
+   "rule": {
+    "all": [
+     "Excadrill",
+     "Salamence",
+     "Tyranitar"
+    ],
+    "none": []
+   },
+   "share": 1.62,
+   "sides": 83.0,
+   "pairs_cover": 0.402
+  },
+  {
+   "model": "Sand: Excadrill + Tyranitar (no Salamence)",
+   "key": "sand-excadrill-tyranitar-no-salamence",
+   "tab": "sand",
+   "label": "Excadrill + Tyranitar (no Salamence)",
+   "rule": {
+    "all": [
+     "Excadrill",
+     "Tyranitar"
+    ],
+    "none": [
+     "Salamence"
+    ]
+   },
+   "share": 2.47,
+   "sides": 127.0,
+   "pairs_cover": 0.265
+  },
+  {
+   "model": "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom",
+   "key": "trick-room-camerupt-farigiraf-primarina-rillaboom",
+   "tab": "tr",
+   "label": "Camerupt + Farigiraf + Primarina + Rillaboom",
+   "rule": {
+    "all": [
+     "Camerupt",
+     "Farigiraf",
+     "Primarina",
+     "Rillaboom"
+    ],
+    "none": []
+   },
+   "share": 2.12,
+   "sides": 109.0,
+   "pairs_cover": 0.675
+  },
+  {
+   "model": "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)",
+   "key": "trick-room-camerupt-farigiraf-rillaboom-no-primarina",
+   "tab": "tr",
+   "label": "Camerupt + Farigiraf + Rillaboom (no Primarina)",
+   "rule": {
+    "all": [
+     "Camerupt",
+     "Farigiraf",
+     "Rillaboom"
+    ],
+    "none": [
+     "Primarina"
+    ]
+   },
+   "share": 0.97,
+   "sides": 50.0,
+   "pairs_cover": 0.246
+  },
+  {
+   "model": "Balance: Dondozo + Rillaboom + Tatsugiri",
+   "key": "balance-dondozo-rillaboom-tatsugiri",
+   "tab": "balance",
+   "label": "Dondozo + Rillaboom + Tatsugiri",
+   "rule": {
+    "all": [
+     "Dondozo",
+     "Rillaboom",
+     "Tatsugiri"
+    ],
+    "none": []
+   },
+   "share": 1.62,
+   "sides": 83.0,
+   "pairs_cover": 0.24
   },
   {
    "model": "Tailwind: Dondozo + Tatsugiri (no Rillaboom)",
@@ -89,58 +250,143 @@
      "Rillaboom"
     ]
    },
-   "share": 4.76,
-   "sides": 43.0,
-   "pairs_cover": 0.155
+   "share": 2.38,
+   "sides": 122.0,
+   "pairs_cover": 0.094
   },
   {
-   "model": "Rain: Archaludon + Pelipper",
-   "key": "rain-archaludon-pelipper",
+   "model": "Indeedee TR: Gardevoir + Indeedee-F + Sneasler",
+   "key": "indeedee-tr-gardevoir-indeedee-f-sneasler",
+   "tab": "indeedee",
+   "label": "Gardevoir + Indeedee-F + Sneasler",
+   "rule": {
+    "all": [
+     "Gardevoir",
+     "Indeedee-F",
+     "Sneasler"
+    ],
+    "none": []
+   },
+   "share": 1.01,
+   "sides": 52.0,
+   "pairs_cover": 0.239
+  },
+  {
+   "model": "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)",
+   "key": "indeedee-tr-gardevoir-indeedee-f-no-sneasler",
+   "tab": "indeedee",
+   "label": "Gardevoir + Indeedee-F (no Sneasler)",
+   "rule": {
+    "all": [
+     "Gardevoir",
+     "Indeedee-F"
+    ],
+    "none": [
+     "Sneasler"
+    ]
+   },
+   "share": 0.88,
+   "sides": 45.0,
+   "pairs_cover": 0.213
+  },
+  {
+   "model": "Indeedee TR: Armarouge + Indeedee-F",
+   "key": "indeedee-tr-armarouge-indeedee-f",
+   "tab": "indeedee",
+   "label": "Armarouge + Indeedee-F",
+   "rule": {
+    "all": [
+     "Armarouge",
+     "Indeedee-F"
+    ],
+    "none": []
+   },
+   "share": 1.03,
+   "sides": 53.0,
+   "pairs_cover": 0.104
+  },
+  {
+   "model": "Snow: Heatran + Latios + Ninetales-Alola",
+   "key": "snow-heatran-latios-ninetales-alola",
+   "tab": "snow",
+   "label": "Heatran + Latios + Ninetales-Alola",
+   "rule": {
+    "all": [
+     "Heatran",
+     "Latios",
+     "Ninetales-Alola"
+    ],
+    "none": []
+   },
+   "share": 1.07,
+   "sides": 55.0,
+   "pairs_cover": 0.334
+  },
+  {
+   "model": "Rain: Archaludon + Politoed",
+   "key": "rain-archaludon-politoed",
    "tab": "rain",
-   "label": "Archaludon + Pelipper",
+   "label": "Archaludon + Politoed",
    "rule": {
     "all": [
      "Archaludon",
-     "Pelipper"
+     "Politoed"
     ],
     "none": []
    },
-   "share": 4.65,
-   "sides": 42.0,
-   "pairs_cover": 0.179
+   "share": 1.11,
+   "sides": 57.0,
+   "pairs_cover": 0.135
   },
   {
-   "model": "Sand: Excadrill + Tyranitar",
-   "key": "sand-excadrill-tyranitar",
-   "tab": "sand",
-   "label": "Excadrill + Tyranitar",
+   "model": "Tailwind: Dragapult + Heatran + Staraptor",
+   "key": "tailwind-dragapult-heatran-staraptor",
+   "tab": "tw",
+   "label": "Dragapult + Heatran + Staraptor",
    "rule": {
     "all": [
-     "Excadrill",
-     "Tyranitar"
+     "Dragapult",
+     "Heatran",
+     "Staraptor"
     ],
     "none": []
    },
-   "share": 3.43,
-   "sides": 31.0,
-   "pairs_cover": 0.134
+   "share": 0.93,
+   "sides": 48.0,
+   "pairs_cover": 0.128
   },
   {
-   "model": "Trick Room: Camerupt + Farigiraf + Rillaboom",
-   "key": "trick-room-camerupt-farigiraf-rillaboom",
+   "model": "Sun: Charizard + Venusaur",
+   "key": "sun-charizard-venusaur",
+   "tab": "sun",
+   "label": "Charizard + Venusaur",
+   "rule": {
+    "all": [
+     "Charizard",
+     "Venusaur"
+    ],
+    "none": []
+   },
+   "share": 0.95,
+   "sides": 49.0,
+   "pairs_cover": 0.231
+  },
+  {
+   "model": "Trick Room: Delphox + Kingambit + Sneasler",
+   "key": "trick-room-delphox-kingambit-sneasler",
    "tab": "tr",
-   "label": "Camerupt + Farigiraf + Rillaboom",
+   "label": "Delphox + Kingambit + Sneasler",
    "rule": {
     "all": [
-     "Camerupt",
-     "Farigiraf",
-     "Rillaboom"
+     "Delphox",
+     "Kingambit",
+     "Sneasler"
     ],
     "none": []
    },
-   "share": 2.21,
-   "sides": 20.0,
-   "pairs_cover": 0.382
+   "share": 0.51,
+   "sides": 26.0,
+   "pairs_cover": 0.209
   },
   {
    "model": "Other Tailwind",
@@ -148,9 +394,9 @@
    "tab": "tw",
    "label": "anything else",
    "rule": null,
-   "share": 11.07,
-   "sides": 100.0,
-   "pairs_cover": 0.097
+   "share": 9.07,
+   "sides": 466.0,
+   "pairs_cover": 0.174
   },
   {
    "model": "Other Sun",
@@ -158,19 +404,9 @@
    "tab": "sun",
    "label": "anything else",
    "rule": null,
-   "share": 4.65,
-   "sides": 42.0,
-   "pairs_cover": 0.085
-  },
-  {
-   "model": "Other Indeedee TR",
-   "key": "other-indeedee-tr",
-   "tab": "indeedee",
-   "label": "anything else",
-   "rule": null,
-   "share": 4.1,
-   "sides": 37.0,
-   "pairs_cover": 0.111
+   "share": 4.11,
+   "sides": 211.0,
+   "pairs_cover": 0.199
   },
   {
    "model": "Other Balance",
@@ -178,9 +414,9 @@
    "tab": "balance",
    "label": "anything else",
    "rule": null,
-   "share": 10.63,
-   "sides": 96.0,
-   "pairs_cover": 0.069
+   "share": 8.8,
+   "sides": 452.0,
+   "pairs_cover": 0.117
   },
   {
    "model": "Other Snow",
@@ -188,9 +424,9 @@
    "tab": "snow",
    "label": "anything else",
    "rule": null,
-   "share": 10.08,
-   "sides": 91.0,
-   "pairs_cover": 0.229
+   "share": 12.33,
+   "sides": 633.0,
+   "pairs_cover": 0.214
   },
   {
    "model": "Other Trick Room",
@@ -198,9 +434,9 @@
    "tab": "tr",
    "label": "anything else",
    "rule": null,
-   "share": 9.19,
-   "sides": 83.0,
-   "pairs_cover": 0.101
+   "share": 7.46,
+   "sides": 383.0,
+   "pairs_cover": 0.188
   },
   {
    "model": "Other Perish",
@@ -208,9 +444,9 @@
    "tab": "perish",
    "label": "anything else",
    "rule": null,
-   "share": 3.43,
-   "sides": 31.0,
-   "pairs_cover": 0.186
+   "share": 2.08,
+   "sides": 107.0,
+   "pairs_cover": 0.266
   }
  ],
  "tabs": [
@@ -218,7 +454,9 @@
    "key": "tw",
    "tab": "Tailwind",
    "cards": [
+    "Tailwind: Regidrago + Whimsicott (no Sneasler)",
     "Tailwind: Dondozo + Tatsugiri (no Rillaboom)",
+    "Tailwind: Dragapult + Heatran + Staraptor",
     "Other Tailwind"
    ]
   },
@@ -226,15 +464,17 @@
    "key": "indeedee",
    "tab": "Indeedee TR",
    "cards": [
-    "Other Indeedee TR"
+    "Indeedee TR: Armarouge + Indeedee-F",
+    "Indeedee TR: Gardevoir + Indeedee-F + Sneasler",
+    "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)"
    ]
   },
   {
    "key": "sun",
    "tab": "Sun",
    "cards": [
-    "Sun: Regidrago + Whimsicott (no Gholdengo)",
-    "Sun: Gholdengo + Regidrago + Whimsicott",
+    "Sun: Regidrago + Sneasler + Whimsicott",
+    "Sun: Charizard + Venusaur",
     "Other Sun"
    ]
   },
@@ -242,13 +482,18 @@
    "key": "rain",
    "tab": "Rain",
    "cards": [
-    "Rain: Archaludon + Pelipper"
+    "Rain: Archaludon + Pelipper (no Grimmsnarl)",
+    "Rain: Archaludon + Grimmsnarl + Pelipper",
+    "Rain: Archaludon + Politoed"
    ]
   },
   {
    "key": "balance",
    "tab": "Balance",
    "cards": [
+    "Balance: Basculegion + Floette + Incineroar + Rillaboom",
+    "Balance: Floette + Incineroar + Rillaboom (no Basculegion)",
+    "Balance: Dondozo + Rillaboom + Tatsugiri",
     "Other Balance"
    ]
   },
@@ -256,7 +501,8 @@
    "key": "sand",
    "tab": "Sand",
    "cards": [
-    "Sand: Excadrill + Tyranitar"
+    "Sand: Excadrill + Tyranitar (no Salamence)",
+    "Sand: Excadrill + Salamence + Tyranitar"
    ]
   },
   {
@@ -265,6 +511,7 @@
    "cards": [
     "Snow: Froslass + Regieleki + Rillaboom + Sneasler",
     "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)",
+    "Snow: Heatran + Latios + Ninetales-Alola",
     "Other Snow"
    ]
   },
@@ -272,7 +519,9 @@
    "key": "tr",
    "tab": "Trick Room",
    "cards": [
-    "Trick Room: Camerupt + Farigiraf + Rillaboom",
+    "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom",
+    "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)",
+    "Trick Room: Delphox + Kingambit + Sneasler",
     "Other Trick Room"
    ]
   },
@@ -286,26 +535,26 @@
  ],
  "guide_rules": [
   {
-   "label": "Gholdengo + Regidrago + Whimsicott",
+   "label": "Regidrago + Sneasler + Whimsicott",
    "tab": "sun",
-   "card": "Sun: Gholdengo + Regidrago + Whimsicott",
+   "card": "Sun: Regidrago + Sneasler + Whimsicott",
    "all": [
-    "Gholdengo",
     "Regidrago",
+    "Sneasler",
     "Whimsicott"
    ],
    "none": []
   },
   {
-   "label": "Regidrago + Whimsicott (no Gholdengo)",
-   "tab": "sun",
-   "card": "Sun: Regidrago + Whimsicott (no Gholdengo)",
+   "label": "Regidrago + Whimsicott (no Sneasler)",
+   "tab": "tw",
+   "card": "Tailwind: Regidrago + Whimsicott (no Sneasler)",
    "all": [
     "Regidrago",
     "Whimsicott"
    ],
    "none": [
-    "Gholdengo"
+    "Sneasler"
    ]
   },
   {
@@ -334,9 +583,105 @@
    ]
   },
   {
+   "label": "Basculegion + Floette + Incineroar + Rillaboom",
+   "tab": "balance",
+   "card": "Balance: Basculegion + Floette + Incineroar + Rillaboom",
+   "all": [
+    "Basculegion",
+    "Floette",
+    "Incineroar",
+    "Rillaboom"
+   ],
+   "none": []
+  },
+  {
+   "label": "Floette + Incineroar + Rillaboom (no Basculegion)",
+   "tab": "balance",
+   "card": "Balance: Floette + Incineroar + Rillaboom (no Basculegion)",
+   "all": [
+    "Floette",
+    "Incineroar",
+    "Rillaboom"
+   ],
+   "none": [
+    "Basculegion"
+   ]
+  },
+  {
+   "label": "Archaludon + Grimmsnarl + Pelipper",
+   "tab": "rain",
+   "card": "Rain: Archaludon + Grimmsnarl + Pelipper",
+   "all": [
+    "Archaludon",
+    "Grimmsnarl",
+    "Pelipper"
+   ],
+   "none": []
+  },
+  {
+   "label": "Archaludon + Pelipper (no Grimmsnarl)",
+   "tab": "rain",
+   "card": "Rain: Archaludon + Pelipper (no Grimmsnarl)",
+   "all": [
+    "Archaludon",
+    "Pelipper"
+   ],
+   "none": [
+    "Grimmsnarl"
+   ]
+  },
+  {
+   "label": "Excadrill + Salamence + Tyranitar",
+   "tab": "sand",
+   "card": "Sand: Excadrill + Salamence + Tyranitar",
+   "all": [
+    "Excadrill",
+    "Salamence",
+    "Tyranitar"
+   ],
+   "none": []
+  },
+  {
+   "label": "Excadrill + Tyranitar (no Salamence)",
+   "tab": "sand",
+   "card": "Sand: Excadrill + Tyranitar (no Salamence)",
+   "all": [
+    "Excadrill",
+    "Tyranitar"
+   ],
+   "none": [
+    "Salamence"
+   ]
+  },
+  {
+   "label": "Camerupt + Farigiraf + Primarina + Rillaboom",
+   "tab": "tr",
+   "card": "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom",
+   "all": [
+    "Camerupt",
+    "Farigiraf",
+    "Primarina",
+    "Rillaboom"
+   ],
+   "none": []
+  },
+  {
+   "label": "Camerupt + Farigiraf + Rillaboom (no Primarina)",
+   "tab": "tr",
+   "card": "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)",
+   "all": [
+    "Camerupt",
+    "Farigiraf",
+    "Rillaboom"
+   ],
+   "none": [
+    "Primarina"
+   ]
+  },
+  {
    "label": "Dondozo + Rillaboom + Tatsugiri",
    "tab": "balance",
-   "card": "Other Balance",
+   "card": "Balance: Dondozo + Rillaboom + Tatsugiri",
    "all": [
     "Dondozo",
     "Rillaboom",
@@ -357,33 +702,108 @@
    ]
   },
   {
-   "label": "Archaludon + Pelipper",
+   "label": "Gardevoir + Indeedee-F + Sneasler",
+   "tab": "indeedee",
+   "card": "Indeedee TR: Gardevoir + Indeedee-F + Sneasler",
+   "all": [
+    "Gardevoir",
+    "Indeedee-F",
+    "Sneasler"
+   ],
+   "none": []
+  },
+  {
+   "label": "Gardevoir + Indeedee-F (no Sneasler)",
+   "tab": "indeedee",
+   "card": "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)",
+   "all": [
+    "Gardevoir",
+    "Indeedee-F"
+   ],
+   "none": [
+    "Sneasler"
+   ]
+  },
+  {
+   "label": "Farigiraf + Torkoal",
+   "tab": "sun",
+   "card": "Other Sun",
+   "all": [
+    "Farigiraf",
+    "Torkoal"
+   ],
+   "none": []
+  },
+  {
+   "label": "Armarouge + Indeedee-F",
+   "tab": "indeedee",
+   "card": "Indeedee TR: Armarouge + Indeedee-F",
+   "all": [
+    "Armarouge",
+    "Indeedee-F"
+   ],
+   "none": []
+  },
+  {
+   "label": "Heatran + Latios + Ninetales-Alola",
+   "tab": "snow",
+   "card": "Snow: Heatran + Latios + Ninetales-Alola",
+   "all": [
+    "Heatran",
+    "Latios",
+    "Ninetales-Alola"
+   ],
+   "none": []
+  },
+  {
+   "label": "Dondozo + Tatsugiri-Droopy",
+   "tab": "tw",
+   "card": "Other Tailwind",
+   "all": [
+    "Dondozo",
+    "Tatsugiri-Droopy"
+   ],
+   "none": []
+  },
+  {
+   "label": "Archaludon + Politoed",
    "tab": "rain",
-   "card": "Rain: Archaludon + Pelipper",
+   "card": "Rain: Archaludon + Politoed",
    "all": [
     "Archaludon",
-    "Pelipper"
+    "Politoed"
    ],
    "none": []
   },
   {
-   "label": "Excadrill + Tyranitar",
-   "tab": "sand",
-   "card": "Sand: Excadrill + Tyranitar",
+   "label": "Dragapult + Heatran + Staraptor",
+   "tab": "tw",
+   "card": "Tailwind: Dragapult + Heatran + Staraptor",
    "all": [
-    "Excadrill",
-    "Tyranitar"
+    "Dragapult",
+    "Heatran",
+    "Staraptor"
    ],
    "none": []
   },
   {
-   "label": "Camerupt + Farigiraf + Rillaboom",
+   "label": "Charizard + Venusaur",
+   "tab": "sun",
+   "card": "Sun: Charizard + Venusaur",
+   "all": [
+    "Charizard",
+    "Venusaur"
+   ],
+   "none": []
+  },
+  {
+   "label": "Delphox + Kingambit + Sneasler",
    "tab": "tr",
-   "card": "Trick Room: Camerupt + Farigiraf + Rillaboom",
+   "card": "Trick Room: Delphox + Kingambit + Sneasler",
    "all": [
-    "Camerupt",
-    "Farigiraf",
-    "Rillaboom"
+    "Delphox",
+    "Kingambit",
+    "Sneasler"
    ],
    "none": []
   }

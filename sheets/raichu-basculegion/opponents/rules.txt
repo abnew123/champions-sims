@@ -1,11 +1,26 @@
-982 teams (each player's distinct sixes once, public Bo3 2026-12-02 to 2026-12-31); min support 30, lift >= 2.0: 9 rules cover 43%, other 557
+5932 teams (each player's distinct sixes once, public Bo3 2026-12-02 to 2026-12-31); min support 30, lift >= 2.0: 24 rules cover 50%, other 2945
 apply in order; the first rule whose species are all present (and none of the excluded ones) names the team
- 1. Sun: Gholdengo + Regidrago + Whimsicott                           82 teams | usually with Charizard 55%, Rillaboom 48%, Sneasler 44%, Incineroar 20%
- 2. Sun: Regidrago + Whimsicott (no Gholdengo)                        82 teams | usually with Basculegion 34%, Heatran 30%, Farigiraf 28%, Sneasler 27%
- 3. Snow: Froslass + Regieleki + Rillaboom + Sneasler                 51 teams | usually with Heatran 92%, Salamence 25%, Basculegion 20%, Primarina 20%
- 4. Snow: Froslass + Regieleki + Rillaboom (no Sneasler)              34 teams | usually with Heatran 91%, Primarina 53%, Garchomp 47%, Salamence 21%
- 5. Balance: Dondozo + Rillaboom + Tatsugiri                          30 teams | usually with Incineroar 33%, Heatran 33%, Gengar 23%, Sneasler 23%
- 6. Tailwind: Dondozo + Tatsugiri (no Rillaboom)                      45 teams | usually with Whimsicott 29%, Sneasler 22%, Incineroar 20%, Glimmora 18%
- 7. Rain: Archaludon + Pelipper                                       46 teams | usually with Swampert 33%, Grimmsnarl 26%, Basculegion 20%, Regieleki 20%
- 8. Sand: Excadrill + Tyranitar                                       33 teams | usually with Sinistcha 33%, Milotic 30%, Salamence 27%, Staraptor 24%
- 9. Trick Room: Camerupt + Farigiraf + Rillaboom                      22 teams | usually with Raichu 64%, Primarina 64%, Incineroar 45%, Sylveon 18%
+ 1. Sun: Regidrago + Sneasler + Whimsicott                           361 teams | usually with Charizard 61%, Rillaboom 50%, Gholdengo 42%, Indeedee-F 27%
+ 2. Tailwind: Regidrago + Whimsicott (no Sneasler)                   432 teams | usually with Gholdengo 35%, Basculegion 27%, Heatran 25%, Rillaboom 25%
+ 3. Snow: Froslass + Regieleki + Rillaboom + Sneasler                270 teams | usually with Heatran 90%, Primarina 30%, Garchomp 17%, Basculegion 12%
+ 4. Snow: Froslass + Regieleki + Rillaboom (no Sneasler)             206 teams | usually with Heatran 88%, Primarina 62%, Garchomp 53%, Basculegion 12%
+ 5. Balance: Basculegion + Floette + Incineroar + Rillaboom          147 teams | usually with Raichu 49%, Regirock 27%, Sneasler 24%, Heatran 23%
+ 6. Balance: Floette + Incineroar + Rillaboom (no Basculegion)       103 teams | usually with Sneasler 40%, Gholdengo 23%, Garchomp 22%, Heatran 18%
+ 7. Rain: Archaludon + Grimmsnarl + Pelipper                          94 teams | usually with Basculegion 38%, Garchomp 34%, Charizard 32%, Venusaur 29%
+ 8. Rain: Archaludon + Pelipper (no Grimmsnarl)                      186 teams | usually with Golisopod 33%, Basculegion 30%, Sneasler 23%, Raichu 22%
+ 9. Sand: Excadrill + Salamence + Tyranitar                          100 teams | usually with Rillaboom 52%, Sneasler 42%, Milotic 38%, Heatran 38%
+10. Sand: Excadrill + Tyranitar (no Salamence)                       150 teams | usually with Staraptor 34%, Milotic 25%, Sneasler 25%, Rillaboom 25%
+11. Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom         121 teams | usually with Raichu 69%, Incineroar 64%, Dragapult 11%, Sneasler 10%
+12. Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)       52 teams | usually with Sylveon 44%, Raichu 42%, Incineroar 37%, Kingambit 25%
+13. Balance: Dondozo + Rillaboom + Tatsugiri                          89 teams | usually with Incineroar 39%, Gengar 31%, Heatran 28%, Sneasler 26%
+14. Tailwind: Dondozo + Tatsugiri (no Rillaboom)                     132 teams | usually with Whimsicott 24%, Glimmora 23%, Heatran 17%, Raichu 15%
+15. Indeedee TR: Gardevoir + Indeedee-F + Sneasler                    61 teams | usually with Armarouge 26%, Talonflame 23%, Regidrago 21%, Kingambit 16%
+16. Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)                 50 teams | usually with Basculegion 42%, Heatran 28%, Whimsicott 28%, Regidrago 26%
+17. Sun: Farigiraf + Torkoal                                          72 teams | usually with Rillaboom 26%, Kingambit 24%, Garchomp 22%, Regidrago 22%
+18. Indeedee TR: Armarouge + Indeedee-F                               60 teams | usually with Sneasler 48%, Basculegion 25%, Salamence 23%, Kingambit 22%
+19. Snow: Heatran + Latios + Ninetales-Alola                          55 teams | usually with Rillaboom 91%, Raichu 80%, Annihilape 53%, Basculegion 29%
+20. Tailwind: Dondozo + Tatsugiri-Droopy                              58 teams | usually with Rillaboom 45%, Glimmora 31%, Kingambit 22%, Gengar 22%
+21. Rain: Archaludon + Politoed                                       58 teams | usually with Incineroar 43%, Swampert 41%, Gengar 40%, Rillaboom 36%
+22. Tailwind: Dragapult + Heatran + Staraptor                         49 teams | usually with Rillaboom 96%, Primarina 92%, Glimmora 67%, Raichu 27%
+23. Sun: Charizard + Venusaur                                         53 teams | usually with Incineroar 49%, Garchomp 49%, Farigiraf 36%, Sylveon 34%
+24. Trick Room: Delphox + Kingambit + Sneasler                        28 teams | usually with Incineroar 43%, Floette 39%, Garchomp 36%, Sinistcha 36%

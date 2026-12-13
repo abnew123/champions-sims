@@ -1,107 +1,111 @@
 [
  {
-  "name": "Sun: Gholdengo + Regidrago + Whimsicott",
+  "name": "Sun: Regidrago + Sneasler + Whimsicott",
   "all": [
-   "Gholdengo",
    "Regidrago",
+   "Sneasler",
    "Whimsicott"
   ],
   "none": [],
-  "teams": 82,
+  "teams": 361,
   "nearest": "Sun",
   "with": [
    [
     "Charizard",
-    0.549
+    0.607
    ],
    [
     "Rillaboom",
-    0.476
+    0.504
    ],
    [
-    "Sneasler",
-    0.439
+    "Gholdengo",
+    0.421
    ],
    [
-    "Incineroar",
-    0.195
+    "Indeedee-F",
+    0.266
    ],
    [
-    "Staraptor",
-    0.146
-   ],
-   [
-    "Farigiraf",
-    0.146
+    "Metagross",
+    0.252
    ],
    [
     "Basculegion",
-    0.122
+    0.1
    ],
    [
-    "Raichu",
-    0.11
+    "Heatran",
+    0.086
+   ],
+   [
+    "Farigiraf",
+    0.08
    ]
   ],
   "rules_now": {
-   "Indeedee TR": 0.061,
-   "Sun": 0.549,
-   "Tailwind": 0.293,
-   "Trick Room": 0.098
+   "Sun": 0.607,
+   "Tailwind": 0.166,
+   "Indeedee TR": 0.127,
+   "Trick Room": 0.039,
+   "Snow": 0.028,
+   "Perish": 0.03,
+   "Rain": 0.003
   }
  },
  {
-  "name": "Sun: Regidrago + Whimsicott (no Gholdengo)",
+  "name": "Tailwind: Regidrago + Whimsicott (no Sneasler)",
   "all": [
    "Regidrago",
    "Whimsicott"
   ],
   "none": [
-   "Gholdengo"
+   "Sneasler"
   ],
-  "teams": 82,
-  "nearest": "Sun",
+  "teams": 432,
+  "nearest": "Tailwind",
   "with": [
    [
+    "Gholdengo",
+    0.354
+   ],
+   [
     "Basculegion",
-    0.341
+    0.269
    ],
    [
     "Heatran",
-    0.305
-   ],
-   [
-    "Farigiraf",
-    0.28
-   ],
-   [
-    "Sneasler",
-    0.268
-   ],
-   [
-    "Charizard",
-    0.268
+    0.255
    ],
    [
     "Rillaboom",
-    0.244
+    0.252
    ],
    [
-    "Kingambit",
-    0.232
+    "Charizard",
+    0.236
    ],
    [
-    "Indeedee-F",
+    "Farigiraf",
+    0.215
+   ],
+   [
+    "Staraptor",
+    0.199
+   ],
+   [
+    "Raichu",
     0.183
    ]
   ],
   "rules_now": {
-   "Sun": 0.268,
-   "Tailwind": 0.207,
-   "Trick Room": 0.207,
-   "Perish": 0.049,
-   "Snow": 0.134,
-   "Indeedee TR": 0.122,
+   "Indeedee TR": 0.118,
+   "Sun": 0.234,
+   "Tailwind": 0.326,
+   "Trick Room": 0.146,
+   "Perish": 0.046,
+   "Snow": 0.109,
+   "Rain": 0.009,
    "Sand": 0.012
   }
  },
@@ -114,44 +118,45 @@
    "Sneasler"
   ],
   "none": [],
-  "teams": 51,
+  "teams": 270,
   "nearest": "Snow",
   "with": [
    [
     "Heatran",
-    0.922
-   ],
-   [
-    "Salamence",
-    0.255
-   ],
-   [
-    "Basculegion",
-    0.196
+    0.904
    ],
    [
     "Primarina",
-    0.196
+    0.3
    ],
    [
     "Garchomp",
-    0.137
+    0.17
+   ],
+   [
+    "Basculegion",
+    0.122
+   ],
+   [
+    "Salamence",
+    0.107
+   ],
+   [
+    "Latias",
+    0.1
    ],
    [
     "Kingambit",
-    0.059
-   ],
-   [
-    "Toxapex",
-    0.039
+    0.074
    ],
    [
     "Incineroar",
-    0.039
+    0.026
    ]
   ],
   "rules_now": {
-   "Snow": 1.0
+   "Snow": 0.989,
+   "Sand": 0.011
   }
  },
  {
@@ -164,45 +169,463 @@
   "none": [
    "Sneasler"
   ],
-  "teams": 34,
+  "teams": 206,
   "nearest": "Snow",
   "with": [
    [
     "Heatran",
-    0.912
+    0.883
    ],
    [
     "Primarina",
-    0.529
+    0.621
    ],
    [
     "Garchomp",
-    0.471
-   ],
-   [
-    "Salamence",
-    0.206
+    0.529
    ],
    [
     "Basculegion",
-    0.176
+    0.121
    ],
    [
     "Farigiraf",
-    0.088
+    0.083
    ],
    [
-    "Terrakion",
-    0.059
+    "Salamence",
+    0.068
    ],
    [
     "Incineroar",
-    0.059
+    0.068
+   ],
+   [
+    "Latias",
+    0.053
    ]
   ],
   "rules_now": {
-   "Snow": 0.971,
-   "Rain": 0.029
+   "Snow": 0.981,
+   "Rain": 0.005,
+   "Sun": 0.01,
+   "Sand": 0.005
+  }
+ },
+ {
+  "name": "Balance: Basculegion + Floette + Incineroar + Rillaboom",
+  "all": [
+   "Basculegion",
+   "Floette",
+   "Incineroar",
+   "Rillaboom"
+  ],
+  "none": [],
+  "teams": 147,
+  "nearest": "Balance",
+  "with": [
+   [
+    "Raichu",
+    0.49
+   ],
+   [
+    "Regirock",
+    0.272
+   ],
+   [
+    "Sneasler",
+    0.238
+   ],
+   [
+    "Heatran",
+    0.231
+   ],
+   [
+    "Regieleki",
+    0.129
+   ],
+   [
+    "Salamence",
+    0.109
+   ],
+   [
+    "Garchomp",
+    0.095
+   ],
+   [
+    "Latias",
+    0.054
+   ]
+  ],
+  "rules_now": {
+   "Balance": 0.769,
+   "Tailwind": 0.143,
+   "Perish": 0.02,
+   "Snow": 0.034,
+   "Trick Room": 0.02,
+   "Sun": 0.007,
+   "Rain": 0.007
+  }
+ },
+ {
+  "name": "Balance: Floette + Incineroar + Rillaboom (no Basculegion)",
+  "all": [
+   "Floette",
+   "Incineroar",
+   "Rillaboom"
+  ],
+  "none": [
+   "Basculegion"
+  ],
+  "teams": 103,
+  "nearest": "Balance",
+  "with": [
+   [
+    "Sneasler",
+    0.398
+   ],
+   [
+    "Gholdengo",
+    0.233
+   ],
+   [
+    "Garchomp",
+    0.223
+   ],
+   [
+    "Heatran",
+    0.184
+   ],
+   [
+    "Kingambit",
+    0.175
+   ],
+   [
+    "Regieleki",
+    0.175
+   ],
+   [
+    "Raichu",
+    0.146
+   ],
+   [
+    "Gengar",
+    0.126
+   ]
+  ],
+  "rules_now": {
+   "Balance": 0.583,
+   "Perish": 0.126,
+   "Trick Room": 0.078,
+   "Tailwind": 0.146,
+   "Snow": 0.039,
+   "Sand": 0.01,
+   "Sun": 0.019
+  }
+ },
+ {
+  "name": "Rain: Archaludon + Grimmsnarl + Pelipper",
+  "all": [
+   "Archaludon",
+   "Grimmsnarl",
+   "Pelipper"
+  ],
+  "none": [],
+  "teams": 94,
+  "nearest": "Rain",
+  "with": [
+   [
+    "Basculegion",
+    0.383
+   ],
+   [
+    "Garchomp",
+    0.34
+   ],
+   [
+    "Charizard",
+    0.319
+   ],
+   [
+    "Venusaur",
+    0.287
+   ],
+   [
+    "Swampert",
+    0.277
+   ],
+   [
+    "Golisopod",
+    0.181
+   ],
+   [
+    "Meganium",
+    0.149
+   ],
+   [
+    "Raichu",
+    0.138
+   ]
+  ],
+  "rules_now": {
+   "Rain + Sun": 0.319,
+   "Rain": 0.66,
+   "Perish": 0.021
+  }
+ },
+ {
+  "name": "Rain: Archaludon + Pelipper (no Grimmsnarl)",
+  "all": [
+   "Archaludon",
+   "Pelipper"
+  ],
+  "none": [
+   "Grimmsnarl"
+  ],
+  "teams": 186,
+  "nearest": "Rain",
+  "with": [
+   [
+    "Golisopod",
+    0.328
+   ],
+   [
+    "Basculegion",
+    0.301
+   ],
+   [
+    "Sneasler",
+    0.231
+   ],
+   [
+    "Raichu",
+    0.22
+   ],
+   [
+    "Swampert",
+    0.22
+   ],
+   [
+    "Rillaboom",
+    0.183
+   ],
+   [
+    "Regieleki",
+    0.172
+   ],
+   [
+    "Sinistcha",
+    0.151
+   ]
+  ],
+  "rules_now": {
+   "Rain": 0.93,
+   "Rain + Sun": 0.038,
+   "Perish": 0.027,
+   "Sun": 0.005
+  }
+ },
+ {
+  "name": "Sand: Excadrill + Salamence + Tyranitar",
+  "all": [
+   "Excadrill",
+   "Salamence",
+   "Tyranitar"
+  ],
+  "none": [],
+  "teams": 100,
+  "nearest": "Sand",
+  "with": [
+   [
+    "Rillaboom",
+    0.52
+   ],
+   [
+    "Sneasler",
+    0.42
+   ],
+   [
+    "Milotic",
+    0.38
+   ],
+   [
+    "Heatran",
+    0.38
+   ],
+   [
+    "Primarina",
+    0.32
+   ],
+   [
+    "Sinistcha",
+    0.25
+   ],
+   [
+    "Gholdengo",
+    0.14
+   ],
+   [
+    "Zangoose",
+    0.09
+   ]
+  ],
+  "rules_now": {
+   "Sand": 1.0
+  }
+ },
+ {
+  "name": "Sand: Excadrill + Tyranitar (no Salamence)",
+  "all": [
+   "Excadrill",
+   "Tyranitar"
+  ],
+  "none": [
+   "Salamence"
+  ],
+  "teams": 150,
+  "nearest": "Sand",
+  "with": [
+   [
+    "Staraptor",
+    0.34
+   ],
+   [
+    "Milotic",
+    0.253
+   ],
+   [
+    "Sneasler",
+    0.253
+   ],
+   [
+    "Rillaboom",
+    0.247
+   ],
+   [
+    "Sinistcha",
+    0.22
+   ],
+   [
+    "Gholdengo",
+    0.207
+   ],
+   [
+    "Primarina",
+    0.193
+   ],
+   [
+    "Indeedee-F",
+    0.173
+   ]
+  ],
+  "rules_now": {
+   "Sand": 0.967,
+   "Sun": 0.02,
+   "Rain": 0.007,
+   "Perish": 0.007
+  }
+ },
+ {
+  "name": "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom",
+  "all": [
+   "Camerupt",
+   "Farigiraf",
+   "Primarina",
+   "Rillaboom"
+  ],
+  "none": [],
+  "teams": 121,
+  "nearest": "Trick Room",
+  "with": [
+   [
+    "Raichu",
+    0.686
+   ],
+   [
+    "Incineroar",
+    0.645
+   ],
+   [
+    "Dragapult",
+    0.107
+   ],
+   [
+    "Sneasler",
+    0.099
+   ],
+   [
+    "Regidrago",
+    0.083
+   ],
+   [
+    "Regieleki",
+    0.058
+   ],
+   [
+    "Heatran",
+    0.05
+   ],
+   [
+    "Zangoose",
+    0.033
+   ]
+  ],
+  "rules_now": {
+   "Trick Room": 1.0
+  }
+ },
+ {
+  "name": "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)",
+  "all": [
+   "Camerupt",
+   "Farigiraf",
+   "Rillaboom"
+  ],
+  "none": [
+   "Primarina"
+  ],
+  "teams": 52,
+  "nearest": "Trick Room",
+  "with": [
+   [
+    "Sylveon",
+    0.442
+   ],
+   [
+    "Raichu",
+    0.423
+   ],
+   [
+    "Incineroar",
+    0.365
+   ],
+   [
+    "Kingambit",
+    0.25
+   ],
+   [
+    "Sneasler",
+    0.154
+   ],
+   [
+    "Regidrago",
+    0.115
+   ],
+   [
+    "Staraptor",
+    0.096
+   ],
+   [
+    "Basculegion",
+    0.096
+   ]
+  ],
+  "rules_now": {
+   "Sun": 0.019,
+   "Trick Room": 0.846,
+   "Snow": 0.096,
+   "Perish": 0.019,
+   "Indeedee TR": 0.019
   }
  },
  {
@@ -213,50 +636,51 @@
    "Tatsugiri"
   ],
   "none": [],
-  "teams": 30,
+  "teams": 89,
   "nearest": "Balance",
   "with": [
    [
     "Incineroar",
-    0.333
-   ],
-   [
-    "Heatran",
-    0.333
+    0.393
    ],
    [
     "Gengar",
-    0.233
+    0.315
+   ],
+   [
+    "Heatran",
+    0.281
    ],
    [
     "Sneasler",
-    0.233
+    0.258
    ],
    [
     "Ninetales-Alola",
-    0.133
-   ],
-   [
-    "Pelipper",
-    0.133
+    0.169
    ],
    [
     "Floette",
-    0.133
+    0.135
    ],
    [
-    "Garchomp",
-    0.1
+    "Kingambit",
+    0.112
+   ],
+   [
+    "Flamigo",
+    0.112
    ]
   ],
   "rules_now": {
-   "Perish": 0.233,
-   "Balance": 0.3,
-   "Tailwind": 0.133,
-   "Rain": 0.133,
-   "Snow": 0.133,
-   "Trick Room": 0.033,
-   "Sand": 0.033
+   "Perish": 0.315,
+   "Balance": 0.337,
+   "Tailwind": 0.079,
+   "Rain": 0.022,
+   "Snow": 0.124,
+   "Trick Room": 0.079,
+   "Sand": 0.011,
+   "Sun": 0.034
   }
  },
  {
@@ -268,200 +692,558 @@
   "none": [
    "Rillaboom"
   ],
-  "teams": 45,
+  "teams": 132,
   "nearest": "Tailwind",
   "with": [
    [
     "Whimsicott",
-    0.289
-   ],
-   [
-    "Sneasler",
-    0.222
-   ],
-   [
-    "Incineroar",
-    0.2
+    0.242
    ],
    [
     "Glimmora",
-    0.178
-   ],
-   [
-    "Garchomp",
-    0.156
-   ],
-   [
-    "Gengar",
-    0.156
+    0.235
    ],
    [
     "Heatran",
-    0.156
-   ],
-   [
-    "Flamigo",
-    0.133
-   ]
-  ],
-  "rules_now": {
-   "Indeedee TR": 0.133,
-   "Sun": 0.067,
-   "Perish": 0.156,
-   "Snow": 0.133,
-   "Rain": 0.089,
-   "Tailwind": 0.222,
-   "Balance": 0.044,
-   "Trick Room": 0.089,
-   "Sand": 0.067
-  }
- },
- {
-  "name": "Rain: Archaludon + Pelipper",
-  "all": [
-   "Archaludon",
-   "Pelipper"
-  ],
-  "none": [],
-  "teams": 46,
-  "nearest": "Rain",
-  "with": [
-   [
-    "Swampert",
-    0.326
-   ],
-   [
-    "Grimmsnarl",
-    0.261
-   ],
-   [
-    "Basculegion",
-    0.196
-   ],
-   [
-    "Regieleki",
-    0.196
-   ],
-   [
-    "Sinistcha",
-    0.196
+    0.167
    ],
    [
     "Raichu",
-    0.174
+    0.152
+   ],
+   [
+    "Flamigo",
+    0.152
+   ],
+   [
+    "Sneasler",
+    0.152
+   ],
+   [
+    "Garchomp",
+    0.129
    ],
    [
     "Incineroar",
-    0.174
-   ],
-   [
-    "Charizard",
-    0.174
+    0.129
    ]
   ],
   "rules_now": {
-   "Rain": 0.804,
-   "Rain + Sun": 0.174,
-   "Perish": 0.022
-  }
- },
- {
-  "name": "Sand: Excadrill + Tyranitar",
-  "all": [
-   "Excadrill",
-   "Tyranitar"
-  ],
-  "none": [],
-  "teams": 33,
-  "nearest": "Sand",
-  "with": [
-   [
-    "Sinistcha",
-    0.333
-   ],
-   [
-    "Milotic",
-    0.303
-   ],
-   [
-    "Salamence",
-    0.273
-   ],
-   [
-    "Staraptor",
-    0.242
-   ],
-   [
-    "Heatran",
-    0.242
-   ],
-   [
-    "Primarina",
-    0.212
-   ],
-   [
-    "Gholdengo",
-    0.182
-   ],
-   [
-    "Rillaboom",
-    0.152
-   ]
-  ],
-  "rules_now": {
-   "Sand": 0.939,
-   "Sun": 0.03,
+   "Indeedee TR": 0.167,
+   "Sun": 0.114,
+   "Perish": 0.076,
+   "Snow": 0.121,
+   "Tailwind": 0.25,
+   "Balance": 0.167,
+   "Trick Room": 0.045,
+   "Sand": 0.03,
    "Rain": 0.03
   }
  },
  {
-  "name": "Trick Room: Camerupt + Farigiraf + Rillaboom",
+  "name": "Indeedee TR: Gardevoir + Indeedee-F + Sneasler",
   "all": [
-   "Camerupt",
-   "Farigiraf",
-   "Rillaboom"
+   "Gardevoir",
+   "Indeedee-F",
+   "Sneasler"
   ],
   "none": [],
-  "teams": 22,
-  "nearest": "Trick Room",
+  "teams": 61,
+  "nearest": "Indeedee TR",
   "with": [
    [
-    "Raichu",
-    0.636
+    "Armarouge",
+    0.262
    ],
    [
-    "Primarina",
-    0.636
-   ],
-   [
-    "Incineroar",
-    0.455
-   ],
-   [
-    "Sylveon",
-    0.182
-   ],
-   [
-    "Heatran",
-    0.136
+    "Talonflame",
+    0.23
    ],
    [
     "Regidrago",
-    0.136
-   ],
-   [
-    "Staraptor",
-    0.091
+    0.213
    ],
    [
     "Kingambit",
-    0.091
+    0.164
+   ],
+   [
+    "Garchomp",
+    0.164
+   ],
+   [
+    "Heatran",
+    0.131
+   ],
+   [
+    "Basculegion",
+    0.115
+   ],
+   [
+    "Dragapult",
+    0.115
    ]
   ],
   "rules_now": {
-   "Trick Room": 0.909,
-   "Sun": 0.045,
-   "Snow": 0.045
+   "Indeedee TR": 0.803,
+   "Sun": 0.115,
+   "Sand": 0.033,
+   "Snow": 0.016,
+   "Rain": 0.016,
+   "Perish": 0.016
+  }
+ },
+ {
+  "name": "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)",
+  "all": [
+   "Gardevoir",
+   "Indeedee-F"
+  ],
+  "none": [
+   "Sneasler"
+  ],
+  "teams": 50,
+  "nearest": "Indeedee TR",
+  "with": [
+   [
+    "Basculegion",
+    0.42
+   ],
+   [
+    "Heatran",
+    0.28
+   ],
+   [
+    "Whimsicott",
+    0.28
+   ],
+   [
+    "Regidrago",
+    0.26
+   ],
+   [
+    "Garchomp",
+    0.26
+   ],
+   [
+    "Talonflame",
+    0.22
+   ],
+   [
+    "Terrakion",
+    0.2
+   ],
+   [
+    "Regieleki",
+    0.12
+   ]
+  ],
+  "rules_now": {
+   "Indeedee TR": 0.82,
+   "Sun": 0.12,
+   "Snow": 0.04,
+   "Sand": 0.02
+  }
+ },
+ {
+  "name": "Sun: Farigiraf + Torkoal",
+  "all": [
+   "Farigiraf",
+   "Torkoal"
+  ],
+  "none": [],
+  "teams": 72,
+  "nearest": "Sun",
+  "with": [
+   [
+    "Rillaboom",
+    0.264
+   ],
+   [
+    "Kingambit",
+    0.236
+   ],
+   [
+    "Garchomp",
+    0.222
+   ],
+   [
+    "Regidrago",
+    0.222
+   ],
+   [
+    "Incineroar",
+    0.208
+   ],
+   [
+    "Venusaur",
+    0.208
+   ],
+   [
+    "Heatran",
+    0.167
+   ],
+   [
+    "Primarina",
+    0.125
+   ]
+  ],
+  "rules_now": {
+   "Sun": 0.958,
+   "Perish": 0.042
+  }
+ },
+ {
+  "name": "Indeedee TR: Armarouge + Indeedee-F",
+  "all": [
+   "Armarouge",
+   "Indeedee-F"
+  ],
+  "none": [],
+  "teams": 60,
+  "nearest": "Indeedee TR",
+  "with": [
+   [
+    "Sneasler",
+    0.483
+   ],
+   [
+    "Basculegion",
+    0.25
+   ],
+   [
+    "Salamence",
+    0.233
+   ],
+   [
+    "Kingambit",
+    0.217
+   ],
+   [
+    "Latios",
+    0.183
+   ],
+   [
+    "Sylveon",
+    0.15
+   ],
+   [
+    "Primarina",
+    0.15
+   ],
+   [
+    "Regidrago",
+    0.117
+   ]
+  ],
+  "rules_now": {
+   "Indeedee TR": 0.733,
+   "Sun": 0.133,
+   "Snow": 0.033,
+   "Rain": 0.067,
+   "Perish": 0.033
+  }
+ },
+ {
+  "name": "Snow: Heatran + Latios + Ninetales-Alola",
+  "all": [
+   "Heatran",
+   "Latios",
+   "Ninetales-Alola"
+  ],
+  "none": [],
+  "teams": 55,
+  "nearest": "Snow",
+  "with": [
+   [
+    "Rillaboom",
+    0.909
+   ],
+   [
+    "Raichu",
+    0.8
+   ],
+   [
+    "Annihilape",
+    0.527
+   ],
+   [
+    "Basculegion",
+    0.291
+   ],
+   [
+    "Sneasler",
+    0.109
+   ],
+   [
+    "Primarina",
+    0.036
+   ],
+   [
+    "Registeel",
+    0.036
+   ],
+   [
+    "Greninja-Bond",
+    0.036
+   ]
+  ],
+  "rules_now": {
+   "Snow": 1.0
+  }
+ },
+ {
+  "name": "Tailwind: Dondozo + Tatsugiri-Droopy",
+  "all": [
+   "Dondozo",
+   "Tatsugiri-Droopy"
+  ],
+  "none": [],
+  "teams": 58,
+  "nearest": "Tailwind",
+  "with": [
+   [
+    "Rillaboom",
+    0.448
+   ],
+   [
+    "Glimmora",
+    0.31
+   ],
+   [
+    "Kingambit",
+    0.224
+   ],
+   [
+    "Gengar",
+    0.224
+   ],
+   [
+    "Incineroar",
+    0.224
+   ],
+   [
+    "Whimsicott",
+    0.224
+   ],
+   [
+    "Regieleki",
+    0.207
+   ],
+   [
+    "Sneasler",
+    0.172
+   ]
+  ],
+  "rules_now": {
+   "Perish": 0.224,
+   "Indeedee TR": 0.069,
+   "Trick Room": 0.121,
+   "Balance": 0.172,
+   "Tailwind": 0.241,
+   "Sand": 0.017,
+   "Snow": 0.121,
+   "Sun": 0.017,
+   "Rain": 0.017
+  }
+ },
+ {
+  "name": "Rain: Archaludon + Politoed",
+  "all": [
+   "Archaludon",
+   "Politoed"
+  ],
+  "none": [],
+  "teams": 58,
+  "nearest": "Rain",
+  "with": [
+   [
+    "Incineroar",
+    0.431
+   ],
+   [
+    "Swampert",
+    0.414
+   ],
+   [
+    "Gengar",
+    0.397
+   ],
+   [
+    "Rillaboom",
+    0.362
+   ],
+   [
+    "Golisopod",
+    0.293
+   ],
+   [
+    "Grimmsnarl",
+    0.259
+   ],
+   [
+    "Charizard",
+    0.172
+   ],
+   [
+    "Farigiraf",
+    0.155
+   ]
+  ],
+  "rules_now": {
+   "Perish": 0.397,
+   "Rain + Sun": 0.172,
+   "Rain": 0.431
+  }
+ },
+ {
+  "name": "Tailwind: Dragapult + Heatran + Staraptor",
+  "all": [
+   "Dragapult",
+   "Heatran",
+   "Staraptor"
+  ],
+  "none": [],
+  "teams": 49,
+  "nearest": "Tailwind",
+  "with": [
+   [
+    "Rillaboom",
+    0.959
+   ],
+   [
+    "Primarina",
+    0.918
+   ],
+   [
+    "Glimmora",
+    0.673
+   ],
+   [
+    "Raichu",
+    0.265
+   ],
+   [
+    "Ninetales-Alola",
+    0.061
+   ],
+   [
+    "Farigiraf",
+    0.041
+   ],
+   [
+    "Regieleki",
+    0.02
+   ],
+   [
+    "Sinistcha-Masterpiece",
+    0.02
+   ]
+  ],
+  "rules_now": {
+   "Tailwind": 0.918,
+   "Snow": 0.061,
+   "Trick Room": 0.02
+  }
+ },
+ {
+  "name": "Sun: Charizard + Venusaur",
+  "all": [
+   "Charizard",
+   "Venusaur"
+  ],
+  "none": [],
+  "teams": 53,
+  "nearest": "Sun",
+  "with": [
+   [
+    "Incineroar",
+    0.491
+   ],
+   [
+    "Garchomp",
+    0.491
+   ],
+   [
+    "Farigiraf",
+    0.358
+   ],
+   [
+    "Sylveon",
+    0.34
+   ],
+   [
+    "Sneasler",
+    0.17
+   ],
+   [
+    "Toxapex",
+    0.17
+   ],
+   [
+    "Whimsicott",
+    0.132
+   ],
+   [
+    "Heatran",
+    0.113
+   ]
+  ],
+  "rules_now": {
+   "Sun": 0.925,
+   "Perish": 0.038,
+   "Rain + Sun": 0.038
+  }
+ },
+ {
+  "name": "Trick Room: Delphox + Kingambit + Sneasler",
+  "all": [
+   "Delphox",
+   "Kingambit",
+   "Sneasler"
+  ],
+  "none": [],
+  "teams": 28,
+  "nearest": "Trick Room",
+  "with": [
+   [
+    "Incineroar",
+    0.429
+   ],
+   [
+    "Floette",
+    0.393
+   ],
+   [
+    "Garchomp",
+    0.357
+   ],
+   [
+    "Sinistcha",
+    0.357
+   ],
+   [
+    "Rillaboom",
+    0.25
+   ],
+   [
+    "Basculegion",
+    0.25
+   ],
+   [
+    "Primarina",
+    0.107
+   ],
+   [
+    "Salamence",
+    0.107
+   ]
+  ],
+  "rules_now": {
+   "Tailwind": 0.214,
+   "Balance": 0.321,
+   "Trick Room": 0.393,
+   "Snow": 0.071
   }
  }
 ]

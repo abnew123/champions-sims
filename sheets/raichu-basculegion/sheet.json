@@ -61,7 +61,7 @@
   "lift": 2.0,
   "replays": "teamsearch/predictor/replays",
   "format": "gen9championsvgc2026regmdbo3",
-  "min_pair": 3
+  "min_pair": 5
  },
  "setup": "v51n1-md-full",
  "regulation": "M-D",

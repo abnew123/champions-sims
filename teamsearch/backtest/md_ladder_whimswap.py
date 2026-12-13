@@ -9,6 +9,10 @@ brings per group, E_S games each, best kept) and is scored on the same entries a
 Team ids are w13/..., so the Dec 3 tests' run folders are not touched.
   LT_DIR=ladder_test_dec13 bin/teamsearch-py backtest/md_ladder_whimswap.py [candidate ...]
       -> backtest/md/ladder_test_dec13/whimswap_result.json, .txt; log backtest/md/ladder_whimswap.log
+  ... md_ladder_whimswap.py forced   (after the above; the user, 2026-12-13: "Can we test with forcing the whims drago lead for the
+      whims version?"): the six as it is with the Regidrago + Whimsicott lead forced (md_ladder_lead.forced_search), on the same
+      entries and seeds, paired with its free brings and with Kingambit's (those games come back from cache)
+      -> whimforced_result.json, .txt; log backtest/md/ladder_whimforced.log
 """
 import os, sys, json, time
 os.environ.setdefault('LT_DIR', 'ladder_test_dec13')
@@ -69,4 +73,51 @@ def main(names):
     open(OUTF[:-5] + '.txt', 'w').write('\n'.join(L) + '\n')
     say("whimsicott swap test done")
 
-if __name__ == '__main__': main(sys.argv[1:] or list(CANDS))
+def forced():
+    global LOG
+    import md_ladder_lead as LD
+    LOG = os.path.join(HERE, 'md', 'ladder_whimforced.log'); OUTX = os.path.join(T.OUT, 'whimforced_result.json')
+    K, W = PM.keys(); ents = T.entries(); per = len(T.SEEDS) * sum(min(PM.E_C, len(ents[k])) for k in K)
+    old = json.load(open(OUTF)); N = len(K) * 3 * PM.E_S + 3 * per; done = [0]; t0 = time.time()
+    say(f"v51n1: Raichu-Y + Basculegion six with the Regidrago + Whimsicott lead forced vs its free brings and vs Kingambit for "
+        f"Whimsicott; {len(K)} groups, seeds {T.SEEDS}, {T.THREADS} threads (the free-brings games come from cache)")
+    def tick(n, what):
+        done[0] += n; say(f"  score (all runs): {done[0]}/{N} games, {round((time.time() - t0) / 60)} min ({what})")
+    KG = [x if x != 'w13/Whimsicott' else 'w13/Kingambit' for x in BASE]
+    gid = lambda team, b: {k: ([next(g for g in team if E.G[g]['species'] == x) for x in l], [next(g for g in team if E.G[g]['species'] == x) for x in bk])
+                           for k, (l, bk) in b.items()}
+    free, kb = gid(BASE, old['base']['brings']), gid(KG, old['Kingambit']['brings'])
+    F, KR, X = {}, {}, {}
+    for sd in T.SEEDS:
+        F[sd] = PM.evaluate_team(BASE, free, sd, T.THREADS); KR[sd] = PM.evaluate_team(KG, kb, sd, T.THREADS)
+        tick(F[sd]['games'] + KR[sd]['games'], f'free brings and Kingambit, seed {sd} (cache)')
+    fb, n = LD.forced_search(BASE, 920000, T.THREADS); tick(n, 'forced-lead bring search')
+    for sd in T.SEEDS: X[sd] = PM.evaluate_team(BASE, fb, sd, T.THREADS); tick(X[sd]['games'], f'forced lead: scored, seed {sd}')
+    avg = lambda R: sum(R[sd]['score'] for sd in T.SEEDS) / len(T.SEEDS)
+    grp = lambda R: {k: sum(R[sd]['by_arch'][k] for sd in T.SEEDS) / len(T.SEEDS) for k in K}
+    def pr(A, B_):
+        ps = [RA.paired(A[sd], B_[sd]) for sd in T.SEEDS]; return sum(p[0] for p in ps) / len(ps), sum(p[1] ** 2 for p in ps) ** 0.5 / len(ps)
+    d1, d2 = pr(F, X), pr(X, KR); gF, gX, gK = grp(F), grp(X), grp(KR)
+    best = {k: max(gF[k], gX[k]) for k in K}
+    res = dict(free=avg(F), forced=avg(X), kingambit=avg(KR), forced_minus_free=dict(diff=d1[0], se=d1[1]),
+               kingambit_minus_forced=dict(diff=d2[0], se=d2[1]), best_plan_per_group=sum(W[k] * best[k] for k in K),
+               by_group=dict(free=gF, forced=gX, kingambit=gK),
+               forced_brings={k: [[E.G[x]['species'] for x in v[0]], [E.G[x]['species'] for x in v[1]]] for k, v in fb.items()}, weights=W)
+    json.dump(res, open(OUTX + '.tmp', 'w'), indent=1); os.replace(OUTX + '.tmp', OUTX)
+    say(f"Whimsicott six: free brings {100 * res['free']:.1f}%, Regidrago + Whimsicott lead {100 * res['forced']:.1f}% (paired {100 * d1[0]:+.1f} ± "
+        f"{100 * d1[1]:.1f}); Kingambit for Whimsicott {100 * res['kingambit']:.1f}%, minus the forced lead {100 * d2[0]:+.1f} ± {100 * d2[1]:.1f}")
+    L = [f"Raichu-Y + Basculegion six: the Regidrago + Whimsicott lead forced, v51n1 vs the Dec 2-13 M-D ladder pool in {len(K)} groups, "
+         f"seeds {T.SEEDS}", '',
+         f"  Whimsicott six, free brings               {100 * res['free']:.1f}%",
+         f"  Whimsicott six, Regidrago + Whimsicott lead {100 * res['forced']:.1f}%   paired vs free {100 * d1[0]:+.1f} ± {100 * d1[1]:.1f}",
+         f"  Kingambit for Whimsicott, free brings     {100 * res['kingambit']:.1f}%   paired vs the forced lead {100 * d2[0]:+.1f} ± {100 * d2[1]:.1f}",
+         f"  Whimsicott six, better of free / forced per group {100 * res['best_plan_per_group']:.1f}% (optimistic: picked on the same games)", '',
+         f"  {'group':42s} {'share':>6s} {'free':>6s} {'forced':>7s} {'Kgambit':>8s}  forced lead's back two"]
+    for k in sorted(K, key=lambda k: -W[k]):
+        L.append(f"  {k:42s} {100 * W[k]:5.1f}% {100 * gF[k]:5.1f}% {100 * gX[k]:6.1f}% {100 * gK[k]:7.1f}%  {' + '.join(res['forced_brings'][k][1])}")
+    open(OUTX[:-5] + '.txt', 'w').write('\n'.join(L) + '\n')
+    say("whimsicott forced-lead test done")
+
+if __name__ == '__main__':
+    if sys.argv[1:] == ['forced']: forced()
+    else: main(sys.argv[1:] or list(CANDS))

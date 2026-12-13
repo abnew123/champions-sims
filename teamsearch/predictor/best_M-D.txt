@@ -1,0 +1,35 @@
+Best teams by the matchup predictor, M-D, data to 2026-12-13
+
+tournaments field (1938 players, 2026-11-30 to 2026-12-13): predicted game win share against it (seen sixes scored by models that never saw their games; a swap adds the change it makes), mean ± sd over 8 refits
+  seen sixes (2+ players since 2026-11-16):
+     1. 60.8% ± 0.7  Sinistcha / Incineroar / Delphox-Mega / Sneasler / Floette-Mega / Kingambit   real: 60% of 97 games
+     2. 60.9% ± 1.0  Kingambit / Staraptor-Mega / Froslass-Mega / Sneasler / Rillaboom / Garchomp   real: 59% of 17 games
+     3. 61.0% ± 1.2  Kingambit / Dragonite / Rillaboom / Primarina / Sneasler / Delphox-Mega   real: 73% of 30 games
+     4. 59.4% ± 0.5  Kingambit / Primarina / Arcanine-Hisui / Rillaboom / Raichu-Mega-Y / Staraptor-Mega   real: 44% of 9 games
+     5. 59.3% ± 0.8  Kingambit / Salamence-Mega / Charizard-Mega-Y / Whimsicott / Basculegion / Sneasler   real: 55% of 127 games
+     6. 59.0% ± 0.5  Whimsicott / Garchomp / Floette-Mega / Basculegion / Charizard-Mega-Y / Incineroar   real: 56% of 82 games
+     7. 59.2% ± 0.7  Floette-Mega / Raichu-Mega-Y / Incineroar / Rillaboom / Dragonite / Basculegion   real: 64% of 22 games
+     8. 59.0% ± 0.8  Gengar-Mega / Incineroar / Rillaboom / Kingambit / Sneasler / Floette-Mega   real: 53% of 45 games
+     9. 59.0% ± 0.9  Whimsicott / Regidrago / Floette-Mega / Basculegion / Charizard-Mega-Y / Kingambit   real: 54% of 263 games
+    10. 58.9% ± 0.9  Froslass-Mega / Rillaboom / Sneasler / Kingambit / Farigiraf / Camerupt-Mega   real: 67% of 6 games
+    11. 58.8% ± 0.9  Raichu-Mega-Y / Whimsicott / Garchomp / Kingambit / Basculegion / Charizard-Mega-Y   real: 59% of 27 games
+    12. 58.3% ± 0.9  Froslass-Mega / Heatran / Rillaboom / Sneasler / Kingambit / Basculegion   real: 61% of 38 games
+    13. 58.1% ± 0.7  Blaziken-Mega / Froslass-Mega / Sneasler / Kingambit / Rillaboom / Milotic   real: 57% of 7 games
+    14. 57.8% ± 0.6  Whimsicott / Charizard-Mega-Y / Regidrago / Glimmora / Staraptor-Mega / Kingambit   real: 73% of 11 games
+    15. 58.3% ± 1.1  Rillaboom / Regieleki / Basculegion / Farigiraf / Camerupt-Mega / Floette-Mega   real: 52% of 63 games
+  one-swap variants (speculative: never played as a six):
+     1. 65.7% ± 0.9  Kingambit / Salamence-Mega / Charizard-Mega-Y / Archaludon / Basculegion / Sneasler   [swap: whimsicott -> Archaludon]
+     2. 65.3% ± 0.6  Archaludon / Garchomp / Floette-Mega / Basculegion / Charizard-Mega-Y / Incineroar   [swap: Whimsicott -> Archaludon]
+     3. 65.8% ± 1.1  Sinistcha / Archaludon / Delphox-Mega / Sneasler / Floette-Mega / Kingambit   [swap: Incineroar -> Archaludon]
+     4. 65.4% ± 0.9  Archaludon / Charizard-Mega-Y / Sneasler / Regidrago / Farigiraf / Kingambit   [swap: whimsicott -> Archaludon]
+     5. 65.8% ± 1.4  Archaludon / Regidrago / Floette-Mega / Basculegion / Charizard-Mega-Y / Kingambit   [swap: whimsicott -> Archaludon]
+     6. 65.3% ± 1.2  Raichu-Mega-Y / Archaludon / Garchomp / Kingambit / Basculegion / Charizard-Mega-Y   [swap: whimsicott -> Archaludon]
+     7. 65.3% ± 1.4  Charizard-Mega-Y / Regidrago / Archaludon / Basculegion / Kingambit / Terrakion   [swap: whimsicott -> Archaludon]
+     8. 64.5% ± 0.7  Kingambit / Garchomp / Floette-Mega / Basculegion / Charizard-Mega-Y / Incineroar   [swap: Whimsicott -> kingambit]
+     9. 64.6% ± 0.9  Floette-Mega / Charizard-Mega-Y / Sneasler / Regidrago / Farigiraf / Kingambit   [swap: whimsicott -> Floette-Eternal]
+    10. 64.7% ± 1.0  Kingambit / Staraptor-Mega / Froslass-Mega / Sneasler / Rillaboom / Archaludon   [swap: garchomp -> Archaludon]
+    11. 65.1% ± 1.5  Kingambit / Dragonite / Camerupt-Mega / Primarina / Sneasler / Delphox-Mega   [swap: Rillaboom -> camerupt]
+    12. 64.3% ± 0.7  Froslass-Mega / Heatran / Archaludon / Sneasler / Kingambit / Basculegion   [swap: Rillaboom -> Archaludon]
+    13. 65.1% ± 1.5  Kingambit / Dragonite / Floette-Mega / Primarina / Sneasler / Delphox-Mega   [swap: Rillaboom -> Floette-Eternal]
+    14. 64.4% ± 0.9  Rillaboom / Archaludon / Basculegion / Farigiraf / Camerupt-Mega / Floette-Mega   [swap: regieleki -> Archaludon]
+    15. 64.0% ± 0.7  Archaludon / Charizard-Mega-Y / Garchomp / Kingambit / Sneasler / Basculegion   [swap: Whimsicott -> Archaludon]

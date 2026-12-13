@@ -61,12 +61,13 @@ def swaps(sets, pool_sets, top_species, together):
     clauses, at most two Mega Stones (as real sheets: the model adds pieces up and knows nothing of three), and only a species
     that real sheets have paired with at least 3 of the 5 kept (so the model is not asked about combinations it has never seen)"""
     out = []
-    have = {M.idf(s['species']) for s in sets}
+    num = lambda x: (M.ENG['species'].get(M.idf(x)) or {}).get('num', M.idf(x))         # species clause: Basculegion-F is Basculegion
+    have = {M.idf(s['species']) for s in sets} | {num(s['species']) for s in sets}
     for i, s in enumerate(sets):
         keep = [M.idf(x['species']) for j, x in enumerate(sets) if j != i]
         items = {x['item'] for j, x in enumerate(sets) if j != i and x['item']}
         for sp in top_species:
-            if sp in have or sum(together[(min(sp, k), max(sp, k))] >= 5 for k in keep) < 3: continue
+            if sp in have or num(sp) in have or sum(together[(min(sp, k), max(sp, k))] >= 5 for k in keep) < 3: continue
             new = next((c for c in pool_sets.get(sp, []) if not c['item'] or c['item'] not in items), None)
             if new:
                 ns = sets[:i] + [new] + sets[i + 1:]

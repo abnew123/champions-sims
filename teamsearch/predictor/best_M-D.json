@@ -1,0 +1,2717 @@
+{
+ "reg": "M-D",
+ "data_to": "2026-12-13",
+ "days": 14,
+ "fields": {
+  "tournaments": {
+   "players": 1938,
+   "sheets": 32264
+  }
+ },
+ "tournaments": {
+  "seen sixes (2+ players since 2026-11-16)": [
+   {
+    "rank": 1,
+    "formes": [
+     "Sinistcha",
+     "Incineroar",
+     "Delphox-Mega",
+     "Sneasler",
+     "Floette-Mega",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "ability": "Hospitality",
+      "item": "OccaBerry",
+      "moves": [
+       "Protect",
+       "MatchaGotcha",
+       "RagePowder",
+       "TrickRoom"
+      ],
+      "nature": "Bold",
+      "species": "Sinistcha"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "SitrusBerry",
+      "moves": [
+       "FakeOut",
+       "FlareBlitz",
+       "Snarl",
+       "PartingShot"
+      ],
+      "nature": "Careful",
+      "species": "Incineroar"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Delphoxite",
+      "moves": [
+       "Protect",
+       "HeatWave",
+       "Psychic",
+       "NastyPlot"
+      ],
+      "nature": "Timid",
+      "species": "Delphox"
+     },
+     {
+      "ability": "PoisonTouch",
+      "item": "FocusSash",
+      "moves": [
+       "CloseCombat",
+       "PoisonJab",
+       "FakeOut",
+       "QuickGuard"
+      ],
+      "nature": "Jolly",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "FlowerVeil",
+      "item": "Floettite",
+      "moves": [
+       "Moonblast",
+       "DazzlingGleam",
+       "CalmMind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Floette-Eternal"
+     },
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SwordsDance",
+       "SuckerPunch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     }
+    ],
+    "mean": 0.6082768162580625,
+    "sd": 0.006800468417188459,
+    "swap": null,
+    "games": 97,
+    "wins": 58
+   },
+   {
+    "rank": 2,
+    "formes": [
+     "Kingambit",
+     "Staraptor-Mega",
+     "Froslass-Mega",
+     "Sneasler",
+     "Rillaboom",
+     "Garchomp"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "Life Orb",
+      "moves": [
+       "Swords Dance",
+       "Kowtow Cleave",
+       "Sucker Punch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Staraptite",
+      "moves": [
+       "Close Combat",
+       "Brave Bird",
+       "Tailwind",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "staraptor"
+     },
+     {
+      "ability": "Cursed Body",
+      "item": "Froslassite",
+      "moves": [
+       "Shadow Ball",
+       "Blizzard",
+       "Aurora Veil",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "froslass"
+     },
+     {
+      "ability": "Unburden",
+      "item": "Grassy Seed",
+      "moves": [
+       "Close Combat",
+       "Gunk Shot",
+       "Protect",
+       "Acrobatics"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     },
+     {
+      "ability": "Grassy Surge",
+      "item": "Assault Vest",
+      "moves": [
+       "High Horsepower",
+       "Wood Hammer",
+       "Grassy Glide",
+       "Fake Out"
+      ],
+      "nature": "Adamant",
+      "species": "rillaboom"
+     },
+     {
+      "ability": "Rough Skin",
+      "item": "Sitrus Berry",
+      "moves": [
+       "Stomping Tantrum",
+       "Dragon Claw",
+       "Rock Slide",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "garchomp"
+     }
+    ],
+    "mean": 0.6085512791309183,
+    "sd": 0.009648111931021342,
+    "swap": null,
+    "games": 17,
+    "wins": 10
+   },
+   {
+    "rank": 3,
+    "formes": [
+     "Kingambit",
+     "Dragonite",
+     "Rillaboom",
+     "Primarina",
+     "Sneasler",
+     "Delphox-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SwordsDance",
+       "SuckerPunch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "InnerFocus",
+      "item": "ChoiceBand",
+      "moves": [
+       "DragonClaw",
+       "StompingTantrum",
+       "LowKick",
+       "ExtremeSpeed"
+      ],
+      "nature": "Adamant",
+      "species": "Dragonite"
+     },
+     {
+      "ability": "GrassySurge",
+      "item": "AssaultVest",
+      "moves": [
+       "FakeOut",
+       "GrassyGlide",
+       "HighHorsepower",
+       "Uturn"
+      ],
+      "nature": "Adamant",
+      "species": "Rillaboom"
+     },
+     {
+      "ability": "LiquidVoice",
+      "item": "SitrusBerry",
+      "moves": [
+       "HyperVoice",
+       "Moonblast",
+       "HelpingHand",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Primarina"
+     },
+     {
+      "ability": "Unburden",
+      "item": "GrassySeed",
+      "moves": [
+       "CloseCombat",
+       "GunkShot",
+       "Screech",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Delphoxite",
+      "moves": [
+       "HeatWave",
+       "Psyshock",
+       "Encore",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Delphox"
+     }
+    ],
+    "mean": 0.6101102758090886,
+    "sd": 0.012054794513765583,
+    "swap": null,
+    "games": 30,
+    "wins": 22
+   },
+   {
+    "rank": 4,
+    "formes": [
+     "Kingambit",
+     "Primarina",
+     "Arcanine-Hisui",
+     "Rillaboom",
+     "Raichu-Mega-Y",
+     "Staraptor-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "Life Orb",
+      "moves": [
+       "Kowtow Cleave",
+       "Sucker Punch",
+       "Swords Dance",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Liquid Voice",
+      "item": "Leftovers",
+      "moves": [
+       "Hyper Voice",
+       "Moonblast",
+       "Calm Mind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "primarina"
+     },
+     {
+      "ability": "Rock Head",
+      "item": "Focus Sash",
+      "moves": [
+       "Flare Blitz",
+       "Head Smash",
+       "Extreme Speed",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "arcanine-hisui"
+     },
+     {
+      "ability": "Grassy Surge",
+      "item": "Assault Vest",
+      "moves": [
+       "Wood Hammer",
+       "Grassy Glide",
+       "High Horsepower",
+       "Fake Out"
+      ],
+      "nature": "Adamant",
+      "species": "rillaboom"
+     },
+     {
+      "ability": "Lightning Rod",
+      "item": "Raichunite Y",
+      "moves": [
+       "Zap Cannon",
+       "Protect",
+       "Focus Blast",
+       "Fake Out"
+      ],
+      "nature": "Timid",
+      "species": "raichu"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Staraptite",
+      "moves": [
+       "Brave Bird",
+       "Close Combat",
+       "Tailwind",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "staraptor"
+     }
+    ],
+    "mean": 0.5940725834074887,
+    "sd": 0.005464233945690828,
+    "swap": null,
+    "games": 9,
+    "wins": 4
+   },
+   {
+    "rank": 5,
+    "formes": [
+     "Kingambit",
+     "Salamence-Mega",
+     "Charizard-Mega-Y",
+     "Whimsicott",
+     "Basculegion",
+     "Sneasler"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "Chople Berry",
+      "moves": [
+       "Kowtow Cleave",
+       "Iron Head",
+       "Sucker Punch",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Salamencite",
+      "moves": [
+       "Hyper Voice",
+       "Draco Meteor",
+       "Flamethrower",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "salamence"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Heat Wave",
+       "Weather Ball",
+       "Solar Beam",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "ability": "Prankster",
+      "item": "Focus Sash",
+      "moves": [
+       "Moonblast",
+       "Tailwind",
+       "Encore",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "whimsicott"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Life Orb",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Aqua Jet",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Unburden",
+      "item": "White Herb",
+      "moves": [
+       "Close Combat",
+       "Gunk Shot",
+       "Rock Tomb",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     }
+    ],
+    "mean": 0.5931780359846596,
+    "sd": 0.007536305544088423,
+    "swap": null,
+    "games": 127,
+    "wins": 70
+   },
+   {
+    "rank": 6,
+    "formes": [
+     "Whimsicott",
+     "Garchomp",
+     "Floette-Mega",
+     "Basculegion",
+     "Charizard-Mega-Y",
+     "Incineroar"
+    ],
+    "sets": [
+     {
+      "ability": "Prankster",
+      "item": "FocusSash",
+      "moves": [
+       "Protect",
+       "Encore",
+       "Tailwind",
+       "Moonblast"
+      ],
+      "nature": "Timid",
+      "species": "Whimsicott"
+     },
+     {
+      "ability": "RoughSkin",
+      "item": "LifeOrb",
+      "moves": [
+       "Protect",
+       "StompingTantrum",
+       "RockTomb",
+       "DragonClaw"
+      ],
+      "nature": "Jolly",
+      "species": "Garchomp"
+     },
+     {
+      "ability": "FlowerVeil",
+      "item": "Floettite",
+      "moves": [
+       "Protect",
+       "DazzlingGleam",
+       "Moonblast",
+       "LightofRuin"
+      ],
+      "nature": "Modest",
+      "species": "Floette-Eternal"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "ChoiceBand",
+      "moves": [
+       "FlipTurn",
+       "LastRespects",
+       "WaveCrash",
+       "AquaJet"
+      ],
+      "nature": "Adamant",
+      "species": "Basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "CharizarditeY",
+      "moves": [
+       "Protect",
+       "AncientPower",
+       "WeatherBall",
+       "HeatWave"
+      ],
+      "nature": "Timid",
+      "species": "Charizard"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "AssaultVest",
+      "moves": [
+       "FakeOut",
+       "FlareBlitz",
+       "ThroatChop",
+       "CloseCombat"
+      ],
+      "nature": "Adamant",
+      "species": "Incineroar"
+     }
+    ],
+    "mean": 0.5904893872627195,
+    "sd": 0.004928095582164959,
+    "swap": null,
+    "games": 82,
+    "wins": 46
+   },
+   {
+    "rank": 7,
+    "formes": [
+     "Floette-Mega",
+     "Raichu-Mega-Y",
+     "Incineroar",
+     "Rillaboom",
+     "Dragonite",
+     "Basculegion"
+    ],
+    "sets": [
+     {
+      "ability": "Flower Veil",
+      "item": "Floettite",
+      "moves": [
+       "Moonblast",
+       "Dazzling Gleam",
+       "Calm Mind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "floette-eternal"
+     },
+     {
+      "ability": "Lightning Rod",
+      "item": "Raichunite Y",
+      "moves": [
+       "Zap Cannon",
+       "Fake Out",
+       "Focus Blast",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "raichu"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Sitrus Berry",
+      "moves": [
+       "Flare Blitz",
+       "Fake Out",
+       "Throat Chop",
+       "Parting Shot"
+      ],
+      "nature": "Careful",
+      "species": "incineroar"
+     },
+     {
+      "ability": "Grassy Surge",
+      "item": "Assault Vest",
+      "moves": [
+       "Grassy Glide",
+       "Fake Out",
+       "Wood Hammer",
+       "High Horsepower"
+      ],
+      "nature": "Adamant",
+      "species": "rillaboom"
+     },
+     {
+      "ability": "Inner Focus",
+      "item": "Choice Band",
+      "moves": [
+       "Extreme Speed",
+       "Dragon Claw",
+       "Low Kick",
+       "Aerial Ace"
+      ],
+      "nature": "Adamant",
+      "species": "dragonite"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Choice Scarf",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Flip Turn",
+       "Aqua Jet"
+      ],
+      "nature": "Jolly",
+      "species": "basculegion"
+     }
+    ],
+    "mean": 0.5921689931195766,
+    "sd": 0.006771296193391286,
+    "swap": null,
+    "games": 22,
+    "wins": 14
+   },
+   {
+    "rank": 8,
+    "formes": [
+     "Gengar-Mega",
+     "Incineroar",
+     "Rillaboom",
+     "Kingambit",
+     "Sneasler",
+     "Floette-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Cursed Body",
+      "item": "Gengarite",
+      "moves": [
+       "Shadow Ball",
+       "Substitute",
+       "Perish Song",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "gengar"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Chople Berry",
+      "moves": [
+       "Flare Blitz",
+       "Fake Out",
+       "Parting Shot",
+       "Protect"
+      ],
+      "nature": "Sassy",
+      "species": "incineroar"
+     },
+     {
+      "ability": "Grassy Surge",
+      "item": "Occa Berry",
+      "moves": [
+       "Grassy Glide",
+       "U-turn",
+       "Fake Out",
+       "Protect"
+      ],
+      "nature": "Sassy",
+      "species": "rillaboom"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Life Orb",
+      "moves": [
+       "Kowtow Cleave",
+       "Sucker Punch",
+       "Swords Dance",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Unburden",
+      "item": "Grassy Seed",
+      "moves": [
+       "Close Combat",
+       "Acrobatics",
+       "Rock Slide",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     },
+     {
+      "ability": "Flower Veil",
+      "item": "Floettite",
+      "moves": [
+       "Moonblast",
+       "Dazzling Gleam",
+       "Calm Mind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "floette-eternal"
+     }
+    ],
+    "mean": 0.5896763328711391,
+    "sd": 0.007704287361184722,
+    "swap": null,
+    "games": 45,
+    "wins": 24
+   },
+   {
+    "rank": 9,
+    "formes": [
+     "Whimsicott",
+     "Regidrago",
+     "Floette-Mega",
+     "Basculegion",
+     "Charizard-Mega-Y",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "ability": "Prankster",
+      "item": "Focus Sash",
+      "moves": [
+       "Protect",
+       "Encore",
+       "Tailwind",
+       "Moonblast"
+      ],
+      "nature": "Timid",
+      "species": "whimsicott"
+     },
+     {
+      "ability": "Dragon's Maw",
+      "item": "Life Orb",
+      "moves": [
+       "Dragon Energy",
+       "Draco Meteor",
+       "Earth Power",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "regidrago"
+     },
+     {
+      "ability": "Flower Veil",
+      "item": "Floettite",
+      "moves": [
+       "Protect",
+       "Dazzling Gleam",
+       "Moonblast",
+       "Light of Ruin"
+      ],
+      "nature": "Modest",
+      "species": "floette-eternal"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Mystic Water",
+      "moves": [
+       "Protect",
+       "Last Respects",
+       "Wave Crash",
+       "Aqua Jet"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Weather Ball",
+       "Heat Wave",
+       "Scorching Sands",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Occa Berry",
+      "moves": [
+       "Kowtow Cleave",
+       "Iron Head",
+       "Sucker Punch",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     }
+    ],
+    "mean": 0.589567115498817,
+    "sd": 0.008724178152213118,
+    "swap": null,
+    "games": 263,
+    "wins": 142
+   },
+   {
+    "rank": 10,
+    "formes": [
+     "Froslass-Mega",
+     "Rillaboom",
+     "Sneasler",
+     "Kingambit",
+     "Farigiraf",
+     "Camerupt-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "SnowCloak",
+      "item": "Froslassite",
+      "moves": [
+       "AuroraVeil",
+       "Blizzard",
+       "Protect",
+       "ShadowBall"
+      ],
+      "nature": "Timid",
+      "species": "Froslass"
+     },
+     {
+      "ability": "GrassySurge",
+      "item": "AssaultVest",
+      "moves": [
+       "FakeOut",
+       "WoodHammer",
+       "GrassyGlide",
+       "HighHorsepower"
+      ],
+      "nature": "Adamant",
+      "species": "Rillaboom"
+     },
+     {
+      "ability": "Unburden",
+      "item": "GrassySeed",
+      "moves": [
+       "CloseCombat",
+       "Protect",
+       "Coaching",
+       "DireClaw"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "LowKick",
+       "KowtowCleave",
+       "SuckerPunch",
+       "IronHead"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "ArmorTail",
+      "item": "SitrusBerry",
+      "moves": [
+       "TrickRoom",
+       "Protect",
+       "Psychic",
+       "Thunderbolt"
+      ],
+      "nature": "Sassy",
+      "species": "Farigiraf"
+     },
+     {
+      "ability": "MagmaArmor",
+      "item": "Cameruptite",
+      "moves": [
+       "HeatWave",
+       "EarthPower",
+       "Protect",
+       "AncientPower"
+      ],
+      "nature": "Modest",
+      "species": "Camerupt"
+     }
+    ],
+    "mean": 0.5890724794539635,
+    "sd": 0.008553995507417027,
+    "swap": null,
+    "games": 6,
+    "wins": 4
+   },
+   {
+    "rank": 11,
+    "formes": [
+     "Raichu-Mega-Y",
+     "Whimsicott",
+     "Garchomp",
+     "Kingambit",
+     "Basculegion",
+     "Charizard-Mega-Y"
+    ],
+    "sets": [
+     {
+      "ability": "Lightning Rod",
+      "item": "Raichunite Y",
+      "moves": [
+       "Fake Out",
+       "Zap Cannon",
+       "Focus Blast",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "raichu"
+     },
+     {
+      "ability": "Prankster",
+      "item": "Focus Sash",
+      "moves": [
+       "Moonblast",
+       "Tailwind",
+       "Protect",
+       "Encore"
+      ],
+      "nature": "Timid",
+      "species": "whimsicott"
+     },
+     {
+      "ability": "Rough Skin",
+      "item": "Life Orb",
+      "moves": [
+       "Dragon Claw",
+       "Earthquake",
+       "Protect",
+       "Stomping Tantrum"
+      ],
+      "nature": "Jolly",
+      "species": "garchomp"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Assault Vest",
+      "moves": [
+       "Kowtow Cleave",
+       "Iron Head",
+       "Sucker Punch",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Mystic Water",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Aqua Jet",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Weather Ball",
+       "Heat Wave",
+       "Ancient Power",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     }
+    ],
+    "mean": 0.5883537935818537,
+    "sd": 0.00921342014438385,
+    "swap": null,
+    "games": 27,
+    "wins": 16
+   },
+   {
+    "rank": 12,
+    "formes": [
+     "Froslass-Mega",
+     "Heatran",
+     "Rillaboom",
+     "Sneasler",
+     "Kingambit",
+     "Basculegion"
+    ],
+    "sets": [
+     {
+      "ability": "CursedBody",
+      "item": "Froslassite",
+      "moves": [
+       "Blizzard",
+       "ShadowBall",
+       "AuroraVeil",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Froslass"
+     },
+     {
+      "ability": "FlashFire",
+      "item": "ShucaBerry",
+      "moves": [
+       "HeatWave",
+       "EarthPower",
+       "Substitute",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Heatran"
+     },
+     {
+      "ability": "GrassySurge",
+      "item": "AssaultVest",
+      "moves": [
+       "WoodHammer",
+       "GrassyGlide",
+       "FakeOut",
+       "Uturn"
+      ],
+      "nature": "Adamant",
+      "species": "Rillaboom"
+     },
+     {
+      "ability": "Unburden",
+      "item": "WhiteHerb",
+      "moves": [
+       "CloseCombat",
+       "GunkShot",
+       "FakeOut",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SuckerPunch",
+       "SwordsDance",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "ChoiceScarf",
+      "moves": [
+       "WaveCrash",
+       "LastRespects",
+       "AquaJet",
+       "FlipTurn"
+      ],
+      "nature": "Jolly",
+      "species": "Basculegion"
+     }
+    ],
+    "mean": 0.583162914953485,
+    "sd": 0.008845131101807705,
+    "swap": null,
+    "games": 38,
+    "wins": 23
+   },
+   {
+    "rank": 13,
+    "formes": [
+     "Blaziken-Mega",
+     "Froslass-Mega",
+     "Sneasler",
+     "Kingambit",
+     "Rillaboom",
+     "Milotic"
+    ],
+    "sets": [
+     {
+      "ability": "SpeedBoost",
+      "item": "Blazikenite",
+      "moves": [
+       "Detect",
+       "CloseCombat",
+       "FlareBlitz",
+       "RockSlide"
+      ],
+      "nature": "Adamant",
+      "species": "Blaziken"
+     },
+     {
+      "ability": "CursedBody",
+      "item": "Froslassite",
+      "moves": [
+       "Protect",
+       "Blizzard",
+       "ShadowBall",
+       "AuroraVeil"
+      ],
+      "nature": "Modest",
+      "species": "Froslass"
+     },
+     {
+      "ability": "Unburden",
+      "item": "GrassySeed",
+      "moves": [
+       "RockSlide",
+       "CloseCombat",
+       "DireClaw",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "SuckerPunch",
+       "KowtowCleave",
+       "SwordsDance",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "GrassySurge",
+      "item": "AssaultVest",
+      "moves": [
+       "WoodHammer",
+       "GrassyGlide",
+       "HighHorsepower",
+       "FakeOut"
+      ],
+      "nature": "Adamant",
+      "species": "Rillaboom"
+     },
+     {
+      "ability": "Competitive",
+      "item": "Leftovers",
+      "moves": [
+       "Protect",
+       "MuddyWater",
+       "Coil",
+       "Hypnosis"
+      ],
+      "nature": "Calm",
+      "species": "Milotic"
+     }
+    ],
+    "mean": 0.581176780112451,
+    "sd": 0.006970303045718715,
+    "swap": null,
+    "games": 7,
+    "wins": 4
+   },
+   {
+    "rank": 14,
+    "formes": [
+     "Whimsicott",
+     "Charizard-Mega-Y",
+     "Regidrago",
+     "Glimmora",
+     "Staraptor-Mega",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "ability": "Prankster",
+      "item": "OccaBerry",
+      "moves": [
+       "Moonblast",
+       "Tailwind",
+       "Encore",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Whimsicott"
+     },
+     {
+      "ability": "Blaze",
+      "item": "CharizarditeY",
+      "moves": [
+       "WeatherBall",
+       "HeatWave",
+       "SolarBeam",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Charizard"
+     },
+     {
+      "ability": "DragonsMaw",
+      "item": "DragonFang",
+      "moves": [
+       "DracoMeteor",
+       "DragonEnergy",
+       "EarthPower",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Regidrago"
+     },
+     {
+      "ability": "ToxicDebris",
+      "item": "FocusSash",
+      "moves": [
+       "SludgeBomb",
+       "PowerGem",
+       "EarthPower",
+       "SpikyShield"
+      ],
+      "nature": "Modest",
+      "species": "Glimmora"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Staraptite",
+      "moves": [
+       "CloseCombat",
+       "BraveBird",
+       "Tailwind",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "Staraptor"
+     },
+     {
+      "ability": "Defiant",
+      "item": "ChopleBerry",
+      "moves": [
+       "KowtowCleave",
+       "IronHead",
+       "SuckerPunch",
+       "LowKick"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     }
+    ],
+    "mean": 0.5778466879023435,
+    "sd": 0.005628659965748105,
+    "swap": null,
+    "games": 11,
+    "wins": 8
+   },
+   {
+    "rank": 15,
+    "formes": [
+     "Rillaboom",
+     "Regieleki",
+     "Basculegion",
+     "Farigiraf",
+     "Camerupt-Mega",
+     "Floette-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Grassy Surge",
+      "item": "Assault Vest",
+      "moves": [
+       "Fake Out",
+       "Grassy Glide",
+       "Wood Hammer",
+       "High Horsepower"
+      ],
+      "nature": "Adamant",
+      "species": "rillaboom"
+     },
+     {
+      "ability": "Transistor",
+      "item": "Magnet",
+      "moves": [
+       "Thunderbolt",
+       "Electroweb",
+       "Protect",
+       "Volt Switch"
+      ],
+      "nature": "Modest",
+      "species": "regieleki"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Life Orb",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Protect",
+       "Aqua Jet"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Armor Tail",
+      "item": "Sitrus Berry",
+      "moves": [
+       "Psychic",
+       "Protect",
+       "Trick Room",
+       "Helping Hand"
+      ],
+      "nature": "Sassy",
+      "species": "farigiraf"
+     },
+     {
+      "ability": "Solid Rock",
+      "item": "Cameruptite",
+      "moves": [
+       "Heat Wave",
+       "Earth Power",
+       "Ancient Power",
+       "Protect"
+      ],
+      "nature": "Quiet",
+      "species": "camerupt"
+     },
+     {
+      "ability": "Flower Veil",
+      "item": "Floettite",
+      "moves": [
+       "Moonblast",
+       "Dazzling Gleam",
+       "Calm Mind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "floette-eternal"
+     }
+    ],
+    "mean": 0.5830249083205844,
+    "sd": 0.010948925969075608,
+    "swap": null,
+    "games": 63,
+    "wins": 33
+   }
+  ],
+  "one-swap variants (speculative: never played as a six)": [
+   {
+    "rank": 1,
+    "formes": [
+     "Kingambit",
+     "Salamence-Mega",
+     "Charizard-Mega-Y",
+     "Archaludon",
+     "Basculegion",
+     "Sneasler"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "Chople Berry",
+      "moves": [
+       "Kowtow Cleave",
+       "Iron Head",
+       "Sucker Punch",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Salamencite",
+      "moves": [
+       "Hyper Voice",
+       "Draco Meteor",
+       "Flamethrower",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "salamence"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Heat Wave",
+       "Weather Ball",
+       "Solar Beam",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Life Orb",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Aqua Jet",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Unburden",
+      "item": "White Herb",
+      "moves": [
+       "Close Combat",
+       "Gunk Shot",
+       "Rock Tomb",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     }
+    ],
+    "mean": 0.6572812173438777,
+    "sd": 0.008631930813598258,
+    "swap": "whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 2,
+    "formes": [
+     "Archaludon",
+     "Garchomp",
+     "Floette-Mega",
+     "Basculegion",
+     "Charizard-Mega-Y",
+     "Incineroar"
+    ],
+    "sets": [
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "RoughSkin",
+      "item": "LifeOrb",
+      "moves": [
+       "Protect",
+       "StompingTantrum",
+       "RockTomb",
+       "DragonClaw"
+      ],
+      "nature": "Jolly",
+      "species": "Garchomp"
+     },
+     {
+      "ability": "FlowerVeil",
+      "item": "Floettite",
+      "moves": [
+       "Protect",
+       "DazzlingGleam",
+       "Moonblast",
+       "LightofRuin"
+      ],
+      "nature": "Modest",
+      "species": "Floette-Eternal"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "ChoiceBand",
+      "moves": [
+       "FlipTurn",
+       "LastRespects",
+       "WaveCrash",
+       "AquaJet"
+      ],
+      "nature": "Adamant",
+      "species": "Basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "CharizarditeY",
+      "moves": [
+       "Protect",
+       "AncientPower",
+       "WeatherBall",
+       "HeatWave"
+      ],
+      "nature": "Timid",
+      "species": "Charizard"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "AssaultVest",
+      "moves": [
+       "FakeOut",
+       "FlareBlitz",
+       "ThroatChop",
+       "CloseCombat"
+      ],
+      "nature": "Adamant",
+      "species": "Incineroar"
+     }
+    ],
+    "mean": 0.6527898777069335,
+    "sd": 0.005957377437571846,
+    "swap": "Whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 3,
+    "formes": [
+     "Sinistcha",
+     "Archaludon",
+     "Delphox-Mega",
+     "Sneasler",
+     "Floette-Mega",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "ability": "Hospitality",
+      "item": "OccaBerry",
+      "moves": [
+       "Protect",
+       "MatchaGotcha",
+       "RagePowder",
+       "TrickRoom"
+      ],
+      "nature": "Bold",
+      "species": "Sinistcha"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Blaze",
+      "item": "Delphoxite",
+      "moves": [
+       "Protect",
+       "HeatWave",
+       "Psychic",
+       "NastyPlot"
+      ],
+      "nature": "Timid",
+      "species": "Delphox"
+     },
+     {
+      "ability": "PoisonTouch",
+      "item": "FocusSash",
+      "moves": [
+       "CloseCombat",
+       "PoisonJab",
+       "FakeOut",
+       "QuickGuard"
+      ],
+      "nature": "Jolly",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "FlowerVeil",
+      "item": "Floettite",
+      "moves": [
+       "Moonblast",
+       "DazzlingGleam",
+       "CalmMind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Floette-Eternal"
+     },
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SwordsDance",
+       "SuckerPunch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     }
+    ],
+    "mean": 0.657653030138833,
+    "sd": 0.01118827052260434,
+    "swap": "Incineroar -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 4,
+    "formes": [
+     "Archaludon",
+     "Charizard-Mega-Y",
+     "Sneasler",
+     "Regidrago",
+     "Farigiraf",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Heat Wave",
+       "Weather Ball",
+       "Solar Beam",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "ability": "Unburden",
+      "item": "White Herb",
+      "moves": [
+       "Close Combat",
+       "Rock Tomb",
+       "Gunk Shot",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     },
+     {
+      "ability": "Dragon's Maw",
+      "item": "Dragon Fang",
+      "moves": [
+       "Draco Meteor",
+       "Earth Power",
+       "Dragon Energy",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "regidrago"
+     },
+     {
+      "ability": "Armor Tail",
+      "item": "Sitrus Berry",
+      "moves": [
+       "Psychic Noise",
+       "Trick Room",
+       "Thunderbolt",
+       "Helping Hand"
+      ],
+      "nature": "Bold",
+      "species": "farigiraf"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Assault Vest",
+      "moves": [
+       "Iron Head",
+       "Kowtow Cleave",
+       "Low Kick",
+       "Sucker Punch"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     }
+    ],
+    "mean": 0.6535157747526549,
+    "sd": 0.009215358246165728,
+    "swap": "whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 5,
+    "formes": [
+     "Archaludon",
+     "Regidrago",
+     "Floette-Mega",
+     "Basculegion",
+     "Charizard-Mega-Y",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Dragon's Maw",
+      "item": "Life Orb",
+      "moves": [
+       "Dragon Energy",
+       "Draco Meteor",
+       "Earth Power",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "regidrago"
+     },
+     {
+      "ability": "Flower Veil",
+      "item": "Floettite",
+      "moves": [
+       "Protect",
+       "Dazzling Gleam",
+       "Moonblast",
+       "Light of Ruin"
+      ],
+      "nature": "Modest",
+      "species": "floette-eternal"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Mystic Water",
+      "moves": [
+       "Protect",
+       "Last Respects",
+       "Wave Crash",
+       "Aqua Jet"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Weather Ball",
+       "Heat Wave",
+       "Scorching Sands",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Occa Berry",
+      "moves": [
+       "Kowtow Cleave",
+       "Iron Head",
+       "Sucker Punch",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     }
+    ],
+    "mean": 0.6575444885043977,
+    "sd": 0.014404885133547296,
+    "swap": "whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 6,
+    "formes": [
+     "Raichu-Mega-Y",
+     "Archaludon",
+     "Garchomp",
+     "Kingambit",
+     "Basculegion",
+     "Charizard-Mega-Y"
+    ],
+    "sets": [
+     {
+      "ability": "Lightning Rod",
+      "item": "Raichunite Y",
+      "moves": [
+       "Fake Out",
+       "Zap Cannon",
+       "Focus Blast",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "raichu"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Rough Skin",
+      "item": "Life Orb",
+      "moves": [
+       "Dragon Claw",
+       "Earthquake",
+       "Protect",
+       "Stomping Tantrum"
+      ],
+      "nature": "Jolly",
+      "species": "garchomp"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Assault Vest",
+      "moves": [
+       "Kowtow Cleave",
+       "Iron Head",
+       "Sucker Punch",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Mystic Water",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Aqua Jet",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Weather Ball",
+       "Heat Wave",
+       "Ancient Power",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     }
+    ],
+    "mean": 0.6532303489639613,
+    "sd": 0.01167423835469467,
+    "swap": "whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 7,
+    "formes": [
+     "Charizard-Mega-Y",
+     "Regidrago",
+     "Archaludon",
+     "Basculegion",
+     "Kingambit",
+     "Terrakion"
+    ],
+    "sets": [
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Protect",
+       "Heat Wave",
+       "Weather Ball",
+       "Solar Beam"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "ability": "Dragon's Maw",
+      "item": "Life Orb",
+      "moves": [
+       "Protect",
+       "Dragon Energy",
+       "Draco Meteor",
+       "Earth Power"
+      ],
+      "nature": "Timid",
+      "species": "regidrago"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Mystic Water",
+      "moves": [
+       "Protect",
+       "Wave Crash",
+       "Last Respects",
+       "Aqua Jet"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Assault Vest",
+      "moves": [
+       "Kowtow Cleave",
+       "Sucker Punch",
+       "Iron Head",
+       "Low Kick"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Justified",
+      "item": "Choice Band",
+      "moves": [
+       "Rock Slide",
+       "Sacred Sword",
+       "High Horsepower",
+       "Close Combat"
+      ],
+      "nature": "Jolly",
+      "species": "terrakion"
+     }
+    ],
+    "mean": 0.6533136506119894,
+    "sd": 0.01364377381014455,
+    "swap": "whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 8,
+    "formes": [
+     "Kingambit",
+     "Garchomp",
+     "Floette-Mega",
+     "Basculegion",
+     "Charizard-Mega-Y",
+     "Incineroar"
+    ],
+    "sets": [
+     {
+      "species": "kingambit",
+      "item": "Life Orb",
+      "ability": "Defiant",
+      "nature": "Adamant",
+      "moves": [
+       "Kowtow Cleave",
+       "Protect",
+       "Sucker Punch",
+       "Swords Dance"
+      ]
+     },
+     {
+      "ability": "RoughSkin",
+      "item": "LifeOrb",
+      "moves": [
+       "Protect",
+       "StompingTantrum",
+       "RockTomb",
+       "DragonClaw"
+      ],
+      "nature": "Jolly",
+      "species": "Garchomp"
+     },
+     {
+      "ability": "FlowerVeil",
+      "item": "Floettite",
+      "moves": [
+       "Protect",
+       "DazzlingGleam",
+       "Moonblast",
+       "LightofRuin"
+      ],
+      "nature": "Modest",
+      "species": "Floette-Eternal"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "ChoiceBand",
+      "moves": [
+       "FlipTurn",
+       "LastRespects",
+       "WaveCrash",
+       "AquaJet"
+      ],
+      "nature": "Adamant",
+      "species": "Basculegion"
+     },
+     {
+      "ability": "Blaze",
+      "item": "CharizarditeY",
+      "moves": [
+       "Protect",
+       "AncientPower",
+       "WeatherBall",
+       "HeatWave"
+      ],
+      "nature": "Timid",
+      "species": "Charizard"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "AssaultVest",
+      "moves": [
+       "FakeOut",
+       "FlareBlitz",
+       "ThroatChop",
+       "CloseCombat"
+      ],
+      "nature": "Adamant",
+      "species": "Incineroar"
+     }
+    ],
+    "mean": 0.6448271316472728,
+    "sd": 0.0072237028951314414,
+    "swap": "Whimsicott -> kingambit",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 9,
+    "formes": [
+     "Floette-Mega",
+     "Charizard-Mega-Y",
+     "Sneasler",
+     "Regidrago",
+     "Farigiraf",
+     "Kingambit"
+    ],
+    "sets": [
+     {
+      "species": "Floette-Eternal",
+      "item": "Floettite",
+      "ability": "FlowerVeil",
+      "nature": "Modest",
+      "moves": [
+       "CalmMind",
+       "DrainingKiss",
+       "Moonblast",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Blaze",
+      "item": "Charizardite Y",
+      "moves": [
+       "Heat Wave",
+       "Weather Ball",
+       "Solar Beam",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "charizard"
+     },
+     {
+      "ability": "Unburden",
+      "item": "White Herb",
+      "moves": [
+       "Close Combat",
+       "Rock Tomb",
+       "Gunk Shot",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     },
+     {
+      "ability": "Dragon's Maw",
+      "item": "Dragon Fang",
+      "moves": [
+       "Draco Meteor",
+       "Earth Power",
+       "Dragon Energy",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "regidrago"
+     },
+     {
+      "ability": "Armor Tail",
+      "item": "Sitrus Berry",
+      "moves": [
+       "Psychic Noise",
+       "Trick Room",
+       "Thunderbolt",
+       "Helping Hand"
+      ],
+      "nature": "Bold",
+      "species": "farigiraf"
+     },
+     {
+      "ability": "Defiant",
+      "item": "Assault Vest",
+      "moves": [
+       "Iron Head",
+       "Kowtow Cleave",
+       "Low Kick",
+       "Sucker Punch"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     }
+    ],
+    "mean": 0.6457390439290048,
+    "sd": 0.008522557672774557,
+    "swap": "whimsicott -> Floette-Eternal",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 10,
+    "formes": [
+     "Kingambit",
+     "Staraptor-Mega",
+     "Froslass-Mega",
+     "Sneasler",
+     "Rillaboom",
+     "Archaludon"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "Life Orb",
+      "moves": [
+       "Swords Dance",
+       "Kowtow Cleave",
+       "Sucker Punch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "kingambit"
+     },
+     {
+      "ability": "Intimidate",
+      "item": "Staraptite",
+      "moves": [
+       "Close Combat",
+       "Brave Bird",
+       "Tailwind",
+       "Protect"
+      ],
+      "nature": "Jolly",
+      "species": "staraptor"
+     },
+     {
+      "ability": "Cursed Body",
+      "item": "Froslassite",
+      "moves": [
+       "Shadow Ball",
+       "Blizzard",
+       "Aurora Veil",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "froslass"
+     },
+     {
+      "ability": "Unburden",
+      "item": "Grassy Seed",
+      "moves": [
+       "Close Combat",
+       "Gunk Shot",
+       "Protect",
+       "Acrobatics"
+      ],
+      "nature": "Adamant",
+      "species": "sneasler"
+     },
+     {
+      "ability": "Grassy Surge",
+      "item": "Assault Vest",
+      "moves": [
+       "High Horsepower",
+       "Wood Hammer",
+       "Grassy Glide",
+       "Fake Out"
+      ],
+      "nature": "Adamant",
+      "species": "rillaboom"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     }
+    ],
+    "mean": 0.6465392484029067,
+    "sd": 0.009619408164296014,
+    "swap": "garchomp -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 11,
+    "formes": [
+     "Kingambit",
+     "Dragonite",
+     "Camerupt-Mega",
+     "Primarina",
+     "Sneasler",
+     "Delphox-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SwordsDance",
+       "SuckerPunch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "InnerFocus",
+      "item": "ChoiceBand",
+      "moves": [
+       "DragonClaw",
+       "StompingTantrum",
+       "LowKick",
+       "ExtremeSpeed"
+      ],
+      "nature": "Adamant",
+      "species": "Dragonite"
+     },
+     {
+      "species": "camerupt",
+      "item": "Cameruptite",
+      "ability": "Solid Rock",
+      "nature": "Quiet",
+      "moves": [
+       "Ancient Power",
+       "Earth Power",
+       "Heat Wave",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "LiquidVoice",
+      "item": "SitrusBerry",
+      "moves": [
+       "HyperVoice",
+       "Moonblast",
+       "HelpingHand",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Primarina"
+     },
+     {
+      "ability": "Unburden",
+      "item": "GrassySeed",
+      "moves": [
+       "CloseCombat",
+       "GunkShot",
+       "Screech",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Delphoxite",
+      "moves": [
+       "HeatWave",
+       "Psyshock",
+       "Encore",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Delphox"
+     }
+    ],
+    "mean": 0.6513939171523498,
+    "sd": 0.015289950061394856,
+    "swap": "Rillaboom -> camerupt",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 12,
+    "formes": [
+     "Froslass-Mega",
+     "Heatran",
+     "Archaludon",
+     "Sneasler",
+     "Kingambit",
+     "Basculegion"
+    ],
+    "sets": [
+     {
+      "ability": "CursedBody",
+      "item": "Froslassite",
+      "moves": [
+       "Blizzard",
+       "ShadowBall",
+       "AuroraVeil",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Froslass"
+     },
+     {
+      "ability": "FlashFire",
+      "item": "ShucaBerry",
+      "moves": [
+       "HeatWave",
+       "EarthPower",
+       "Substitute",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Heatran"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Unburden",
+      "item": "WhiteHerb",
+      "moves": [
+       "CloseCombat",
+       "GunkShot",
+       "FakeOut",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SuckerPunch",
+       "SwordsDance",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "ChoiceScarf",
+      "moves": [
+       "WaveCrash",
+       "LastRespects",
+       "AquaJet",
+       "FlipTurn"
+      ],
+      "nature": "Jolly",
+      "species": "Basculegion"
+     }
+    ],
+    "mean": 0.6425813557514609,
+    "sd": 0.006566691183622438,
+    "swap": "Rillaboom -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 13,
+    "formes": [
+     "Kingambit",
+     "Dragonite",
+     "Floette-Mega",
+     "Primarina",
+     "Sneasler",
+     "Delphox-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Defiant",
+      "item": "LifeOrb",
+      "moves": [
+       "KowtowCleave",
+       "SwordsDance",
+       "SuckerPunch",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "InnerFocus",
+      "item": "ChoiceBand",
+      "moves": [
+       "DragonClaw",
+       "StompingTantrum",
+       "LowKick",
+       "ExtremeSpeed"
+      ],
+      "nature": "Adamant",
+      "species": "Dragonite"
+     },
+     {
+      "species": "Floette-Eternal",
+      "item": "Floettite",
+      "ability": "FlowerVeil",
+      "nature": "Modest",
+      "moves": [
+       "CalmMind",
+       "DrainingKiss",
+       "Moonblast",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "LiquidVoice",
+      "item": "SitrusBerry",
+      "moves": [
+       "HyperVoice",
+       "Moonblast",
+       "HelpingHand",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Primarina"
+     },
+     {
+      "ability": "Unburden",
+      "item": "GrassySeed",
+      "moves": [
+       "CloseCombat",
+       "GunkShot",
+       "Screech",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Blaze",
+      "item": "Delphoxite",
+      "moves": [
+       "HeatWave",
+       "Psyshock",
+       "Encore",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "species": "Delphox"
+     }
+    ],
+    "mean": 0.6510194383849712,
+    "sd": 0.015086406400959405,
+    "swap": "Rillaboom -> Floette-Eternal",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 14,
+    "formes": [
+     "Rillaboom",
+     "Archaludon",
+     "Basculegion",
+     "Farigiraf",
+     "Camerupt-Mega",
+     "Floette-Mega"
+    ],
+    "sets": [
+     {
+      "ability": "Grassy Surge",
+      "item": "Assault Vest",
+      "moves": [
+       "Fake Out",
+       "Grassy Glide",
+       "Wood Hammer",
+       "High Horsepower"
+      ],
+      "nature": "Adamant",
+      "species": "rillaboom"
+     },
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Adaptability",
+      "item": "Life Orb",
+      "moves": [
+       "Wave Crash",
+       "Last Respects",
+       "Protect",
+       "Aqua Jet"
+      ],
+      "nature": "Adamant",
+      "species": "basculegion"
+     },
+     {
+      "ability": "Armor Tail",
+      "item": "Sitrus Berry",
+      "moves": [
+       "Psychic",
+       "Protect",
+       "Trick Room",
+       "Helping Hand"
+      ],
+      "nature": "Sassy",
+      "species": "farigiraf"
+     },
+     {
+      "ability": "Solid Rock",
+      "item": "Cameruptite",
+      "moves": [
+       "Heat Wave",
+       "Earth Power",
+       "Ancient Power",
+       "Protect"
+      ],
+      "nature": "Quiet",
+      "species": "camerupt"
+     },
+     {
+      "ability": "Flower Veil",
+      "item": "Floettite",
+      "moves": [
+       "Moonblast",
+       "Dazzling Gleam",
+       "Calm Mind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "floette-eternal"
+     }
+    ],
+    "mean": 0.6443456538565894,
+    "sd": 0.009076058254963697,
+    "swap": "regieleki -> Archaludon",
+    "games": 0,
+    "wins": 0
+   },
+   {
+    "rank": 15,
+    "formes": [
+     "Archaludon",
+     "Charizard-Mega-Y",
+     "Garchomp",
+     "Kingambit",
+     "Sneasler",
+     "Basculegion"
+    ],
+    "sets": [
+     {
+      "species": "Archaludon",
+      "item": "SitrusBerry",
+      "ability": "Stamina",
+      "nature": "Calm",
+      "moves": [
+       "AuraSphere",
+       "DragonPulse",
+       "ElectroShot",
+       "Protect"
+      ]
+     },
+     {
+      "ability": "Blaze",
+      "item": "CharizarditeY",
+      "moves": [
+       "WeatherBall",
+       "HeatWave",
+       "SolarBeam",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "species": "Charizard"
+     },
+     {
+      "ability": "RoughSkin",
+      "item": "AssaultVest",
+      "moves": [
+       "DragonClaw",
+       "StompingTantrum",
+       "RockSlide",
+       "Earthquake"
+      ],
+      "nature": "Adamant",
+      "species": "Garchomp"
+     },
+     {
+      "ability": "Defiant",
+      "item": "ChopleBerry",
+      "moves": [
+       "KowtowCleave",
+       "SuckerPunch",
+       "LowKick",
+       "IronHead"
+      ],
+      "nature": "Adamant",
+      "species": "Kingambit"
+     },
+     {
+      "ability": "Unburden",
+      "item": "WhiteHerb",
+      "moves": [
+       "CloseCombat",
+       "GunkShot",
+       "Protect",
+       "RockTomb"
+      ],
+      "nature": "Adamant",
+      "species": "Sneasler"
+     },
+     {
+      "ability": "Adaptability",
+      "item": "ChoiceBand",
+      "moves": [
+       "WaveCrash",
+       "LastRespects",
+       "AquaJet",
+       "FlipTurn"
+      ],
+      "nature": "Adamant",
+      "species": "Basculegion"
+     }
+    ],
+    "mean": 0.6402156971889248,
+    "sd": 0.006692022193870584,
+    "swap": "Whimsicott -> Archaludon",
+    "games": 0,
+    "wins": 0
+   }
+  ]
+ }
+}

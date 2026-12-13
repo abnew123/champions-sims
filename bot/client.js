@@ -398,7 +398,8 @@ async function onReady() {
     // matched at their wider window). The loop searches again after its usual pause.
     const maxs = limits().max_search_seconds;
     if (searching && !busy && maxs && searchStart && Date.now() - searchStart > maxs * 1e3) { send(`|/cancelsearch ${FORMAT}`); searchStart = 0; searching = false; ST.cancels++; log(`search cancelled after ${maxs} s`); await sleep(3000); continue; }
-    if (!busy && !searching && limits().search_ladder && !why) { const t = await pickTeam(); if (!t) continue; await sleep(LOCAL ? 1000 : rnd(30e3, 120e3)); if (!searching && !mayPlay() && await searchWithTeam(`|/search ${FORMAT}`)) { searching = true; searchStart = Date.now(); ST.searchesSent++; ST.lastSearch = new Date().toISOString(); log('searching'); } }
+    // the pause before each search: limits.json search_delay_seconds [min, max], read each time (2026-12-13; it was a fixed 30-120 s)
+    if (!busy && !searching && limits().search_ladder && !why) { const t = await pickTeam(); if (!t) continue; const sd = limits().search_delay_seconds || [30, 120]; await sleep(LOCAL ? 1000 : rnd(sd[0] * 1e3, sd[1] * 1e3)); if (!searching && !mayPlay() && await searchWithTeam(`|/search ${FORMAT}`)) { searching = true; searchStart = Date.now(); ST.searchesSent++; ST.lastSearch = new Date().toISOString(); log('searching'); } }
     else if (why && !busy && !searching) { log('not searching:', why); await sleep(60e3); }
     await refreshTop();
   }

@@ -1,0 +1,1495 @@
+{
+ "base": {
+  "score": 0.6129130485168333,
+  "by_group": {
+   "other": 0.65,
+   "Floette-Mega / Tailwind": 0.575,
+   "Froslass-Mega / Tailwind": 0.575,
+   "Froslass-Mega / no speed control": 0.5875,
+   "Raichu-Mega-Y / Tailwind": 0.6125,
+   "Gengar-Mega / no speed control": 0.7875000000000001,
+   "Heatran-Mega / Tailwind": 0.5875,
+   "Tatsugiri-Curly-Mega / Tailwind": 0.7375,
+   "Tyranitar-Mega / Tailwind": 0.625,
+   "Heatran-Mega / Trick Room": 0.6866748418160825,
+   "Staraptor-Mega / TW+TR": 0.5928496086300917,
+   "Heatran-Mega / TW+TR": 0.425,
+   "Salamence-Mega / Tailwind": 0.6125,
+   "Raichu-Mega-Y / no speed control": 0.55,
+   "Charizard-Mega-Y / TW+TR": 0.41253090778945795,
+   "Charizard-Mega-Y / Tailwind": 0.525,
+   "Latias-Mega / Tailwind": 0.7,
+   "Heatran-Mega / no speed control": 0.6875,
+   "Glimmora-Mega / Tailwind": 0.6625000000000001,
+   "Camerupt-Mega / Trick Room": 0.5872617005044074,
+   "Floette-Mega / no speed control": 0.625,
+   "Raichu-Mega-Y / Trick Room": 0.5875309077894579,
+   "Staraptor-Mega / Tailwind": 0.6125,
+   "Floette-Mega / TW+TR": 0.552079293719441,
+   "Gardevoir-Mega / TW+TR": 0.6,
+   "Tyranitar-Mega / no speed control": 0.675,
+   "Garchomp-Mega-Z / no speed control": 0.6875,
+   "Metagross-Mega / TW+TR": 0.47500000000000003
+  },
+  "brings": {
+   "other": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Floette-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Froslass-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Sneasler"
+    ]
+   ],
+   "Froslass-Mega / no speed control": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Sneasler"
+    ]
+   ],
+   "Raichu-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Gengar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Heatran-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Whimsicott"
+    ]
+   ],
+   "Tatsugiri-Curly-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Tyranitar-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Staraptor-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Salamence-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Raichu-Mega-Y / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Charizard-Mega-Y / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Charizard-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Latias-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Heatran-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Glimmora-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Camerupt-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Floette-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Raichu-Mega-Y / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Staraptor-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Floette-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Gardevoir-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Tyranitar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Garchomp-Mega-Z / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Metagross-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ]
+  },
+  "sets": {
+   "Raichu": {
+    "species": "Raichu",
+    "item": "Raichunite Y",
+    "ability": "Lightning Rod",
+    "nature": "Timid",
+    "evs": [
+     32,
+     0,
+     11,
+     0,
+     0,
+     23
+    ],
+    "moves": [
+     "Zap Cannon",
+     "Focus Blast",
+     "Fake Out",
+     "Protect"
+    ]
+   },
+   "Regidrago": {
+    "species": "Regidrago",
+    "item": "Life Orb",
+    "ability": "Dragon's Maw",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Dragon Energy",
+     "Dragon Pulse",
+     "Earth Power",
+     "Protect"
+    ]
+   },
+   "Whimsicott": {
+    "species": "Whimsicott",
+    "item": "Focus Sash",
+    "ability": "Prankster",
+    "nature": "Timid",
+    "evs": [
+     2,
+     0,
+     0,
+     32,
+     0,
+     32
+    ],
+    "moves": [
+     "Tailwind",
+     "Moonblast",
+     "Encore",
+     "Protect"
+    ]
+   },
+   "Rillaboom": {
+    "species": "Rillaboom",
+    "item": "Assault Vest",
+    "ability": "Grassy Surge",
+    "nature": "Adamant",
+    "evs": [
+     32,
+     32,
+     0,
+     0,
+     2,
+     0
+    ],
+    "moves": [
+     "Fake Out",
+     "Wood Hammer",
+     "Grassy Glide",
+     "U-turn"
+    ]
+   },
+   "Sneasler": {
+    "species": "Sneasler",
+    "item": "White Herb",
+    "ability": "Unburden",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Fake Out",
+     "Close Combat",
+     "Dire Claw",
+     "Protect"
+    ]
+   },
+   "Basculegion": {
+    "species": "Basculegion",
+    "item": "Choice Scarf",
+    "ability": "Adaptability",
+    "nature": "Adamant",
+    "evs": [
+     2,
+     32,
+     0,
+     0,
+     0,
+     32
+    ],
+    "moves": [
+     "Last Respects",
+     "Wave Crash",
+     "Aqua Jet",
+     "Flip Turn"
+    ]
+   }
+  }
+ },
+ "weights": {
+  "other": 0.3090836012861736,
+  "Floette-Mega / Tailwind": 0.02750982493747767,
+  "Froslass-Mega / Tailwind": 0.03184172918899607,
+  "Froslass-Mega / no speed control": 0.10289389067524116,
+  "Raichu-Mega-Y / Tailwind": 0.04425687745623437,
+  "Gengar-Mega / no speed control": 0.01969453376205788,
+  "Heatran-Mega / Tailwind": 0.01420150053590568,
+  "Tatsugiri-Curly-Mega / Tailwind": 0.010539478385137548,
+  "Tyranitar-Mega / Tailwind": 0.020275098249374776,
+  "Heatran-Mega / Trick Room": 0.011432654519471239,
+  "Staraptor-Mega / TW+TR": 0.0193372633083244,
+  "Heatran-Mega / TW+TR": 0.011120042872454447,
+  "Salamence-Mega / Tailwind": 0.062120400142908185,
+  "Raichu-Mega-Y / no speed control": 0.027241872097177565,
+  "Charizard-Mega-Y / TW+TR": 0.012772418720971776,
+  "Charizard-Mega-Y / Tailwind": 0.07556270096463022,
+  "Latias-Mega / Tailwind": 0.012727759914255092,
+  "Heatran-Mega / no speed control": 0.013620936048588782,
+  "Glimmora-Mega / Tailwind": 0.012504465880671669,
+  "Camerupt-Mega / Trick Room": 0.027241872097177565,
+  "Floette-Mega / no speed control": 0.028626295105394783,
+  "Raichu-Mega-Y / Trick Room": 0.01813147552697392,
+  "Staraptor-Mega / Tailwind": 0.030725259021078956,
+  "Floette-Mega / TW+TR": 0.010316184351554127,
+  "Gardevoir-Mega / TW+TR": 0.011655948553054662,
+  "Tyranitar-Mega / no speed control": 0.014022865309038943,
+  "Garchomp-Mega-Z / no speed control": 0.010271525544837443,
+  "Metagross-Mega / TW+TR": 0.010271525544837443
+ },
+ "pool": {
+  "dir": "ladder_test_dec13",
+  "sides": 22392,
+  "groups": 28
+ },
+ "Kingambit": {
+  "set": {
+   "species": "Kingambit",
+   "item": "Chople Berry",
+   "ability": "Defiant",
+   "nature": "Adamant",
+   "evs": [
+    32,
+    32,
+    0,
+    0,
+    2,
+    0
+   ],
+   "moves": [
+    "Iron Head",
+    "Kowtow Cleave",
+    "Low Kick",
+    "Sucker Punch"
+   ]
+  },
+  "score": 0.6433552348511191,
+  "diff": 0.030442186334285776,
+  "se": 0.011031777440330532,
+  "by_group": {
+   "other": 0.7,
+   "Floette-Mega / Tailwind": 0.5874999999999999,
+   "Froslass-Mega / Tailwind": 0.587355057298746,
+   "Froslass-Mega / no speed control": 0.6000000000000001,
+   "Raichu-Mega-Y / Tailwind": 0.7250000000000001,
+   "Gengar-Mega / no speed control": 0.8374999999999999,
+   "Heatran-Mega / Tailwind": 0.6125,
+   "Tatsugiri-Curly-Mega / Tailwind": 0.675,
+   "Tyranitar-Mega / Tailwind": 0.6,
+   "Heatran-Mega / Trick Room": 0.725,
+   "Staraptor-Mega / TW+TR": 0.5875,
+   "Heatran-Mega / TW+TR": 0.625,
+   "Salamence-Mega / Tailwind": 0.6625,
+   "Raichu-Mega-Y / no speed control": 0.5375,
+   "Charizard-Mega-Y / TW+TR": 0.5625,
+   "Charizard-Mega-Y / Tailwind": 0.5,
+   "Latias-Mega / Tailwind": 0.6875,
+   "Heatran-Mega / no speed control": 0.725,
+   "Glimmora-Mega / Tailwind": 0.675,
+   "Camerupt-Mega / Trick Room": 0.5343785205254776,
+   "Floette-Mega / no speed control": 0.6499999999999999,
+   "Raichu-Mega-Y / Trick Room": 0.6000309077894579,
+   "Staraptor-Mega / Tailwind": 0.65,
+   "Floette-Mega / TW+TR": 0.552079293719441,
+   "Gardevoir-Mega / TW+TR": 0.7625,
+   "Tyranitar-Mega / no speed control": 0.6875,
+   "Garchomp-Mega-Z / no speed control": 0.675,
+   "Metagross-Mega / TW+TR": 0.4125
+  },
+  "brings": {
+   "other": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Floette-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Froslass-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Kingambit"
+    ],
+    [
+     "Regidrago",
+     "Sneasler"
+    ]
+   ],
+   "Froslass-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Raichu-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Gengar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Kingambit",
+     "Sneasler"
+    ]
+   ],
+   "Heatran-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Tatsugiri-Curly-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Tyranitar-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Kingambit",
+     "Rillaboom"
+    ]
+   ],
+   "Staraptor-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Kingambit"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Heatran-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Salamence-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Raichu-Mega-Y / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Charizard-Mega-Y / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Charizard-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Latias-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Heatran-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Glimmora-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Camerupt-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Floette-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Raichu-Mega-Y / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Staraptor-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Floette-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Gardevoir-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Kingambit"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Tyranitar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Garchomp-Mega-Z / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Metagross-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ]
+  }
+ },
+ "Kingambit-BG": {
+  "set": {
+   "species": "Kingambit",
+   "item": "Black Glasses",
+   "ability": "Defiant",
+   "nature": "Adamant",
+   "evs": [
+    32,
+    32,
+    0,
+    0,
+    2,
+    0
+   ],
+   "moves": [
+    "Kowtow Cleave",
+    "Sucker Punch",
+    "Swords Dance",
+    "Protect"
+   ]
+  },
+  "score": 0.6220564789914236,
+  "diff": 0.009143430474590295,
+  "se": 0.00738484460564476,
+  "by_group": {
+   "other": 0.6625000000000001,
+   "Floette-Mega / Tailwind": 0.5874999999999999,
+   "Froslass-Mega / Tailwind": 0.625,
+   "Froslass-Mega / no speed control": 0.6,
+   "Raichu-Mega-Y / Tailwind": 0.6375,
+   "Gengar-Mega / no speed control": 0.887484797989402,
+   "Heatran-Mega / Tailwind": 0.5375,
+   "Tatsugiri-Curly-Mega / Tailwind": 0.7125,
+   "Tyranitar-Mega / Tailwind": 0.6444727323042903,
+   "Heatran-Mega / Trick Room": 0.6366748418160825,
+   "Staraptor-Mega / TW+TR": 0.5718069852325653,
+   "Heatran-Mega / TW+TR": 0.5375309077894579,
+   "Salamence-Mega / Tailwind": 0.625,
+   "Raichu-Mega-Y / no speed control": 0.6000000000000001,
+   "Charizard-Mega-Y / TW+TR": 0.42485505729874606,
+   "Charizard-Mega-Y / Tailwind": 0.5125,
+   "Latias-Mega / Tailwind": 0.75,
+   "Heatran-Mega / no speed control": 0.6875,
+   "Glimmora-Mega / Tailwind": 0.6625,
+   "Camerupt-Mega / Trick Room": 0.5375309077894579,
+   "Floette-Mega / no speed control": 0.5625,
+   "Raichu-Mega-Y / Trick Room": 0.5500618155789159,
+   "Staraptor-Mega / Tailwind": 0.6125,
+   "Floette-Mega / TW+TR": 0.539579293719441,
+   "Gardevoir-Mega / TW+TR": 0.7125309077894579,
+   "Tyranitar-Mega / no speed control": 0.625,
+   "Garchomp-Mega-Z / no speed control": 0.7375,
+   "Metagross-Mega / TW+TR": 0.4875
+  },
+  "brings": {
+   "other": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Floette-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Froslass-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Froslass-Mega / no speed control": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Sneasler"
+    ]
+   ],
+   "Raichu-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Gengar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Heatran-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Tatsugiri-Curly-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Tyranitar-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Staraptor-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Kingambit",
+     "Rillaboom"
+    ]
+   ],
+   "Salamence-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Raichu-Mega-Y / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Charizard-Mega-Y / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Charizard-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Latias-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Heatran-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Glimmora-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Camerupt-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Floette-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Raichu-Mega-Y / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Staraptor-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Floette-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Gardevoir-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Kingambit",
+     "Rillaboom"
+    ]
+   ],
+   "Tyranitar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Garchomp-Mega-Z / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Metagross-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ]
+  },
+  "vs_ref": {
+   "ref": "Kingambit",
+   "diff": -0.021298755859695477,
+   "se": 0.011476814364357229
+  }
+ },
+ "Kingambit-Sash": {
+  "set": {
+   "species": "Kingambit",
+   "item": "Focus Sash",
+   "ability": "Defiant",
+   "nature": "Adamant",
+   "evs": [
+    32,
+    32,
+    0,
+    0,
+    2,
+    0
+   ],
+   "moves": [
+    "Iron Head",
+    "Kowtow Cleave",
+    "Low Kick",
+    "Sucker Punch"
+   ]
+  },
+  "score": 0.6391861752127641,
+  "diff": 0.026273126695930772,
+  "se": 0.008117156729322549,
+  "by_group": {
+   "other": 0.6625000000000001,
+   "Floette-Mega / Tailwind": 0.5874999999999999,
+   "Froslass-Mega / Tailwind": 0.675,
+   "Froslass-Mega / no speed control": 0.6499999999999999,
+   "Raichu-Mega-Y / Tailwind": 0.6125,
+   "Gengar-Mega / no speed control": 0.85,
+   "Heatran-Mega / Tailwind": 0.6875,
+   "Tatsugiri-Curly-Mega / Tailwind": 0.7,
+   "Tyranitar-Mega / Tailwind": 0.65,
+   "Heatran-Mega / Trick Room": 0.7749999999999999,
+   "Staraptor-Mega / TW+TR": 0.7,
+   "Heatran-Mega / TW+TR": 0.6064715161514933,
+   "Salamence-Mega / Tailwind": 0.65,
+   "Raichu-Mega-Y / no speed control": 0.575,
+   "Charizard-Mega-Y / TW+TR": 0.5375000000000001,
+   "Charizard-Mega-Y / Tailwind": 0.525,
+   "Latias-Mega / Tailwind": 0.7,
+   "Heatran-Mega / no speed control": 0.7250000000000001,
+   "Glimmora-Mega / Tailwind": 0.65,
+   "Camerupt-Mega / Trick Room": 0.5375309077894579,
+   "Floette-Mega / no speed control": 0.675,
+   "Raichu-Mega-Y / Trick Room": 0.5620706657849321,
+   "Staraptor-Mega / Tailwind": 0.6,
+   "Floette-Mega / TW+TR": 0.5645792937194409,
+   "Gardevoir-Mega / TW+TR": 0.675030907789458,
+   "Tyranitar-Mega / no speed control": 0.6499999999999999,
+   "Garchomp-Mega-Z / no speed control": 0.7124999999999999,
+   "Metagross-Mega / TW+TR": 0.425
+  },
+  "brings": {
+   "other": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Floette-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Froslass-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Kingambit",
+     "Basculegion"
+    ]
+   ],
+   "Froslass-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Raichu-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Gengar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Kingambit",
+     "Sneasler"
+    ]
+   ],
+   "Heatran-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Tatsugiri-Curly-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Tyranitar-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Kingambit"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Staraptor-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Kingambit"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Heatran-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Salamence-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Basculegion"
+    ]
+   ],
+   "Raichu-Mega-Y / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Charizard-Mega-Y / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Charizard-Mega-Y / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Latias-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Heatran-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Kingambit"
+    ]
+   ],
+   "Glimmora-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Camerupt-Mega / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Floette-Mega / no speed control": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Raichu-Mega-Y / Trick Room": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Staraptor-Mega / Tailwind": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   ],
+   "Floette-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Gardevoir-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Kingambit"
+    ],
+    [
+     "Rillaboom",
+     "Basculegion"
+    ]
+   ],
+   "Tyranitar-Mega / no speed control": [
+    [
+     "Raichu",
+     "Basculegion"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ],
+   "Garchomp-Mega-Z / no speed control": [
+    [
+     "Raichu",
+     "Regidrago"
+    ],
+    [
+     "Sneasler",
+     "Basculegion"
+    ]
+   ],
+   "Metagross-Mega / TW+TR": [
+    [
+     "Raichu",
+     "Sneasler"
+    ],
+    [
+     "Regidrago",
+     "Rillaboom"
+    ]
+   ]
+  },
+  "vs_ref": {
+   "ref": "Kingambit",
+   "diff": -0.004169059638355,
+   "se": 0.009851199819453375
+  }
+ }
+}

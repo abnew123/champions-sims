@@ -13,6 +13,10 @@ Team ids are w13/..., so the Dec 3 tests' run folders are not touched.
       whims version?"): the six as it is with the Regidrago + Whimsicott lead forced (md_ladder_lead.forced_search), on the same
       entries and seeds, paired with its free brings and with Kingambit's (those games come back from cache)
       -> whimforced_result.json, .txt; log backtest/md/ladder_whimforced.log
+  ... md_ladder_whimswap.py kingambit   (the user, 2026-12-13: "let's test black glasses vs focus sash vs chople"): Kingambit's three
+      ladder sets with an item free on the six, each in Whimsicott's place with its own free brings, paired with the six as it is and
+      with the Chople Berry set (the six as it is and the Chople set's games come back from cache)
+      -> kingambit_result.json, .txt; log backtest/md/ladder_kingambit.log
 """
 import os, sys, json, time
 os.environ.setdefault('LT_DIR', 'ladder_test_dec13')
@@ -27,12 +31,16 @@ T.say = say                                                               # entr
 TEAM = json.load(open(os.path.join(os.path.dirname(os.path.dirname(HERE)), 'sheets', 'raichu-basculegion', 'team.json')))
 CANDS = {
  'Kingambit':  T.S('Kingambit', 'Chople Berry', 'Defiant', 'Adamant', [32, 32, 0, 0, 2, 0], ['Iron Head', 'Kowtow Cleave', 'Low Kick', 'Sucker Punch']),
+ 'Kingambit-BG':   T.S('Kingambit', 'Black Glasses', 'Defiant', 'Adamant', [32, 32, 0, 0, 2, 0], ['Kowtow Cleave', 'Sucker Punch', 'Swords Dance', 'Protect']),
+ 'Kingambit-Sash': T.S('Kingambit', 'Focus Sash', 'Defiant', 'Adamant', [32, 32, 0, 0, 2, 0], ['Iron Head', 'Kowtow Cleave', 'Low Kick', 'Sucker Punch']),
  'Archaludon': T.S('Archaludon', 'Leftovers', 'Stamina', 'Bold', [32, 0, 1, 1, 32, 0], ['Dragon Pulse', 'Electro Shot', 'Flash Cannon', 'Protect']),
 }
 SETS = {f'w13/{k}': {f: s[f] for f in ('species', 'item', 'ability', 'nature', 'evs', 'moves')} for k, s in TEAM.items()}
 SETS.update({f'w13/{k}': s for k, s in CANDS.items()})
 for g, s in SETS.items(): T.SETS[g] = s; E.G[g] = s; PM.Fx.G[g] = s
 BASE = [f'w13/{k}' for k in TEAM]
+LABEL = {'Kingambit-BG': 'Glasses', 'Kingambit-Sash': 'Sash'}                  # column names in the .txt
+REF = None                                                                    # (kingambit mode) each other candidate also paired with this one
 
 def main(names):
     K, W = PM.keys(); ents = T.entries(); per = len(T.SEEDS) * sum(min(PM.E_C, len(ents[k])) for k in K)
@@ -49,29 +57,35 @@ def main(names):
     for sd in T.SEEDS: B[sd] = PM.evaluate_team(BASE, bb, sd, T.THREADS); tick(B[sd]['games'], f'six as it is: scored, seed {sd}')
     res = dict(base=dict(score=avg(B), by_group=grp(B), brings=sp(bb), sets=TEAM), weights=W,
                pool=dict(dir=os.path.basename(T.OUT), sides=sum(map(len, ents.values())), groups=len(K)))
-    say(f"six as it is (Whimsicott): {100 * avg(B):.1f}%")
+    say(f"six as it is (Whimsicott): {100 * avg(B):.1f}%"); RR = {}
     for nm in names:
         g = f'w13/{nm}'; team = [g if x == 'w13/Whimsicott' else x for x in BASE]
         r = PM.search_team(team, 920000, T.THREADS); b = r['chosen']; tick(r['games'], f'{nm}: bring search')
         R = {}
         for sd in T.SEEDS: R[sd] = PM.evaluate_team(team, b, sd, T.THREADS); tick(R[sd]['games'], f'{nm}: scored, seed {sd}')
-        ps = [RA.paired(B[sd], R[sd]) for sd in T.SEEDS]
+        ps = [RA.paired(B[sd], R[sd]) for sd in T.SEEDS]; RR[nm] = R
         res[nm] = dict(set=CANDS[nm], score=avg(R), diff=sum(p[0] for p in ps) / len(ps), se=sum(p[1] ** 2 for p in ps) ** 0.5 / len(ps),
                        by_group=grp(R), brings=sp(b))
         say(f"{nm} for Whimsicott: {100 * res[nm]['score']:.1f}% vs {100 * avg(B):.1f}%, paired {100 * res[nm]['diff']:+.1f} ± {100 * res[nm]['se']:.1f}")
+        if REF in RR and nm != REF:
+            ps = [RA.paired(RR[REF][sd], R[sd]) for sd in T.SEEDS]
+            res[nm]['vs_ref'] = dict(ref=REF, diff=sum(p[0] for p in ps) / len(ps), se=sum(p[1] ** 2 for p in ps) ** 0.5 / len(ps))
+            say(f"  {nm} minus {REF}: {100 * res[nm]['vs_ref']['diff']:+.1f} ± {100 * res[nm]['vs_ref']['se']:.1f}")
         json.dump(res, open(OUTF + '.tmp', 'w'), indent=1); os.replace(OUTF + '.tmp', OUTF)
     json.dump(res, open(OUTF + '.tmp', 'w'), indent=1); os.replace(OUTF + '.tmp', OUTF)
     L = [f"Raichu-Y + Basculegion six, Whimsicott replaced: v51n1 vs {res['pool']['sides']} M-D ladder sides (Dec 2-13 Bo3) in {len(K)} groups, "
          f"each six with its own free brings, seeds {T.SEEDS}", '',
          f"  six as it is (Whimsicott)   {100 * res['base']['score']:.1f}%"]
-    L += [f"  {nm:10s} for Whimsicott   {100 * res[nm]['score']:.1f}%   paired {100 * res[nm]['diff']:+.1f} ± {100 * res[nm]['se']:.1f}" for nm in names]
-    L += ['', f"  {'group':42s} {'share':>6s} {'Whims':>6s} " + ' '.join(f"{nm[:9]:>9s}" for nm in names)]
+    L += [f"  {nm:14s} for Whimsicott   {100 * res[nm]['score']:.1f}%   paired {100 * res[nm]['diff']:+.1f} ± {100 * res[nm]['se']:.1f}" +
+          (f"   minus {res[nm]['vs_ref']['ref']} {100 * res[nm]['vs_ref']['diff']:+.1f} ± {100 * res[nm]['vs_ref']['se']:.1f}" if 'vs_ref' in res[nm] else '')
+          + f"   ({res[nm]['set']['item']}: {', '.join(res[nm]['set']['moves'])})" for nm in names]
+    L += ['', f"  {'group':42s} {'share':>6s} {'Whims':>6s} " + ' '.join(f"{LABEL.get(nm, nm)[:9]:>9s}" for nm in names)]
     for k in sorted(K, key=lambda k: -W[k]):
         L.append(f"  {k:42s} {100 * W[k]:5.1f}% {100 * res['base']['by_group'][k]:5.1f}% " +
                  ' '.join(f"{100 * (res[nm]['by_group'][k] - res['base']['by_group'][k]):+8.1f} " for nm in names))
     L += ['', '  group columns after the first: points gained (+) or lost (-) against that group with the swap']
     open(OUTF[:-5] + '.txt', 'w').write('\n'.join(L) + '\n')
-    say("whimsicott swap test done")
+    say("kingambit set test done" if REF else "whimsicott swap test done")
 
 def forced():
     global LOG
@@ -120,4 +134,7 @@ def forced():
 
 if __name__ == '__main__':
     if sys.argv[1:] == ['forced']: forced()
+    elif sys.argv[1:] == ['kingambit']:
+        LOG = os.path.join(HERE, 'md', 'ladder_kingambit.log'); OUTF = os.path.join(T.OUT, 'kingambit_result.json'); REF = 'Kingambit'
+        main(['Kingambit', 'Kingambit-BG', 'Kingambit-Sash'])
     else: main(sys.argv[1:] or list(CANDS))

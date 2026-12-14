@@ -228,6 +228,7 @@ def cards():
                                  ('backtest/md/ladder_swap.log', 'Raichu-Y Regidrago six: Gholdengo replaced by sure-hit partners, against M-D ladder teams', 'swap test done'),
                                  ('backtest/md/ladder_whimswap.log', 'Raichu-Y + Basculegion six: Whimsicott replaced by Kingambit or Archaludon, against Dec 2-13 M-D ladder teams', 'whimsicott swap test done'),
                                  ('backtest/md/ladder_whimforced.log', 'Raichu-Y + Basculegion six: Regidrago + Whimsicott lead forced vs free brings and vs Kingambit, against Dec 2-13 M-D ladder teams', 'whimsicott forced-lead test done'),
+                                 ('backtest/md/ladder_kingambit.log', 'Raichu-Y + Basculegion six: Kingambit in Whimsicott\'s place, Chople Berry vs Black Glasses vs Focus Sash, against Dec 2-13 M-D ladder teams', 'kingambit set test done'),
                                  ('predictor/ladder_bots.log', 'Ladder bots: label bot accounts in the M-C ladder replays, then rescore the ladder source without them', 'ladder check finished')):
         c = step_card(C(logname), title, done, bool(CD))
         if c and (not pr or pr.get('phase') == 'done' or os.path.getmtime(C(logname)) > (pr.get('at') or 0)): cards.append(c)

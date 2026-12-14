@@ -10,7 +10,7 @@
 const T = require('./t1sim.js'); const {Battle, Dex} = require('pokemon-showdown'); const dex = Dex.mod('champions');
 const fs = require('fs'); const path = require('path');
 T.MEGA_ABILITY.heatranmega = 'Water Compaction';     // Showdown's M-D launch (live): Mega Heatran is Water Compaction; this package's data says Flash Fire
-const OUT = path.join(__dirname, '../teamsearch/backtest/md/ladder_test');
+const OUT = path.join(__dirname, '../teamsearch/backtest/md', process.env.LT_DIR || 'ladder_test');   // LT_DIR: a later pool (md_ladder_pool.py)
 const MINUSE = Number(process.argv[2] || 2) / 100;
 
 const S = (species, item, ability, nature, evs, moves) => ({species, item, ability, nature, evs, moves});

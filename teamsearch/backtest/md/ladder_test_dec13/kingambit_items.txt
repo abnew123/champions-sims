@@ -1,0 +1,34 @@
+Kingambit (Adamant 32 HP / 32 Atk / 2 SpD) at full HP, hit once by each of 70 M-D ladder forms on 1%+ of sheets (ladder_test_dec13),
+most common set and its 4 most common moves; exact Showdown damage, no crits, no Intimidate. See pssim/md_kingambit_items.js.
+
+ladder forms (weighted by how often they appear) with a move that KOs Kingambit from full HP in one hit, on the highest roll:
+  no defensive item  21.8%
+  Chople Berry       18.0%
+  Focus Sash         0.0%   (only multi-hit moves get through)
+forms where the two items differ on a one-hit KO from full: 18.0%
+ladder teams with at least one such form: no item 80%, Chople 71% (24% on every roll), Sash 0%
+forms with a hit Chople halves (super-effective Fighting): 15.2%
+
+form                  use   hits that KO from full (no item / Chople)                                 Chople halves
+Sneasler              37.4%  Close Combat 187-222% / 94-111%                                          
+Raichu-Mega-Y         19.3%  Focus Blast 174-205% / 87-102%                                           
+Charizard-Mega-Y      13.1%  Heat Wave 126-149%; Weather Ball 178-210%                                
+Staraptor-Mega        11.4%  Close Combat 153-182% / 76-91%                                           
+Heatran-Mega           8.2%  Heat Wave 90-107%                                                        
+Sylveon                4.8%  Hyper Beam 90-107%                                                       
+Camerupt-Mega          4.5%  Earth Power 129-152%; Heat Wave 102-122%                                 
+Terrakion              2.3%  Close Combat 221-264% / 111-132%; Sacred Sword 168-199% / 84-99%         
+Annihilape             2.2%  Drain Punch 99-118% / 49-59%                                             
+Zangoose               2.0%  Close Combat 116-137% / 58-69%                                           
+Armarouge              2.0%  Aura Sphere 106-126% / 53-63%                                            
+Meganium-Mega          1.9%  Weather Ball 110-130%                                                    
+Flamigo                1.7%  Close Combat 157-186% / 78-93%                                           
+Torkoal                1.5%  Eruption 155-184%; Weather Ball 139-165%                                 
+Arcanine-Hisui         1.5%  Flare Blitz 87-102%                                                      
+Blaziken-Mega          1.2%  Close Combat 216-257% / 108-129%; Flare Blitz 108-129%                   
+Scovillain-Mega        1.1%  Overheat 126-149%                                                        
+Tyranitar              1.1%  Low Kick 108-128% / 54-64%                                               
+Registeel              1.1%  -                                                                        Body Press 71-85% -> 36-43%
+
+forms not listed: no move KOs Kingambit from full and none is a super-effective Fighting hit, so the two items play alike against them
+(until Kingambit has taken a hit: below full HP Sash does nothing, and Chople still halves its first super-effective Fighting hit).

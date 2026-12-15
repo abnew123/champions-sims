@@ -20,8 +20,9 @@ CANNED_F = os.path.join(OUT, 'chat_canned.json')
 CANNED = [c for c in (re.sub(r'[^a-z0-9]', '', s.lower()) for s in (json.load(open(CANNED_F)) if os.path.exists(CANNED_F) else [])) if c]
 # and any message that starts with one of these, same matching (the user, 2026-11-06: "Hi! I am an experimental AI")
 CANNED_PREFIXES = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! I am an experimental AI']]
-# any message that is exactly one of these, and any that contains one of the second list, same matching (the user, 2026-11-21)
-CANNED_EXACT = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! Good luck, have fun!']]
+# any message that is exactly one of these, and any that contains one of the second list, same matching (the user, 2026-11-21;
+# the second exact one, 2026-12-15)
+CANNED_EXACT = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! Good luck, have fun!', 'gg! Thanks for playing.']]
 CANNED_ANYWHERE = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['is a registered bot', 'This account is a bot',   # second: the user, 2026-12-02
                                                                'This account is an AI bot']]   # the user, 2026-12-11
 # and any message containing these as whole words, case and the spacing or punctuation between them ignored (the user, 2026-11-23)

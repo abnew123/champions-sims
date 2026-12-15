@@ -1828,6 +1828,27 @@ registrations since its second version) and checks reachability of real logs in 
   (bot/out/md_pool_dropped.json) and the 10 sixes with the most human players on the M-D Bo3 ladder over 7 days join ("md ladder-MMDD
   #k", from the replay collector's saves, spreads from sets_lib.fill_spread). First rotation 2:10 am Dec 13; the client draws by team
   weight from the restart after it. Log bot/out/md_rotate.log, pool copies bot/out/md_pool_hist/.
+- **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, self-play test queued.** An opponent asked whether the Bo1
+  bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
+  loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /
+  Moonblast / Protect / Tailwind, and no Tickle appears on any of ~1,800 Whimsicott sheets in set_prior / set_prior_md, so the opponent's
+  Tickle + Contrary Mega Staraptor was never searched), the bot reproduced its play: every Garchomp option within ~2 points, Earth Power
+  (Mega) drawn at 11-18% of the mix. The payoff matrix showed why. On one turn plus the net, Power Gem (Mega) beats Earth Power (Mega)
+  against all three main replies (40.4 vs 35.9, 45.6 vs 40.6, 43.8 vs 38.9); under the bot's depth-2 search the main reply's column
+  (Tailwind + Mega Staraptor Close Combat on Garchomp, 54%) had its deepened cells corrected 5-12 points down (Power Gem (Mega) -9.7,
+  switch to Basculegion -11.5) while Earth Power (Mega) and Draco Meteor (Mega) kept their static values (+0.2, +0.4), so Earth Power
+  won a column it loses by 4.5. Not noise: 32 and 256 rolls a cell agree. deep.rs: a cell's correction is shrunk toward 0 (k0), so an
+  undeepened cell keeps the net's error, and when the net misjudges a whole column the options never checked look best.
+  EVAL_DEEP_PRIOR=col | row | both (EVAL_DEEP_PRIOR_0 / _1 for one side's search): the correction shrinks toward a prior instead, the
+  node's mean correction plus the column's / row's departure from it (each shrunk by max(k0, 1) pseudo-rolls). Flag off: identical to
+  v57 on 13 positions (12 recent bot positions and the Garchomp turn, the bot's Bo1 settings without time caps). Flag on, the Garchomp
+  turn: Power Gem (Mega) above Earth Power (Mega) in every column (both: 19.6 / 29.2 / 30.5 vs 16.3 / 25.8 / 27.3), Earth Power out of
+  the mix, Garchomp mostly switches to Basculegion (Ghost, Close Combat immune); the position's value 37.5% -> 24% (the game was lost).
+  A lower value in bad positions would also move the forfeit check (brain.py: real < forfeit_below), so look at that before any bot use.
+  Test (the user: "yes, build the fix and test it after the sheet run"): pssim/deep_prior_bot.sh, the exact-scoring test's 300 starts,
+  its arm A reused (v58 flag off is checked against it on two jobs first), arm B side 0 EVAL_DEEP_PRIOR_0=both, 2 threads (~8
+  thread-hours), started by a waiter once the M-D sheet run has been gone 10 min on AC, frozen on battery (teamsearch/cloud/
+  pause_on_batt.sh). Report: `pssim/deep_prior_bot.sh report`. `bin/champ-battle-v58.sha256`, `src_battle_v58.tar.gz`.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

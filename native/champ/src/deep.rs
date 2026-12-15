@@ -46,12 +46,36 @@ struct Deep { v: f64, node: Option<Box<Node>> }
 /// EVAL_DEEP_K0 (default 0, 2026-10-14, the user: steady the decisions with depth): a cell's mean correction counts K / (K + k0) of
 /// itself with K deep rolls, so one costly child with a large correction no longer swings the cell (and the mixes) by all of it
 fn deep_k0() -> f64 { static F: std::sync::OnceLock<f64> = std::sync::OnceLock::new(); *F.get_or_init(|| envf("EVAL_DEEP_K0", 0.0).max(0.0)) }
+/// EVAL_DEEP_PRIOR (v58, 2026-12-14, the user: why did the Bo1 bot's Mega Garchomp Z use Earth Power into a Whimsicott when Power Gem
+/// does more to it?): a cell with no deep rolls kept its static value, while the cells the search had deepened carried their corrections.
+/// When the net misjudges a whole column (there, every deepened cell under Tailwind + Mega Staraptor's Close Combat came out 5 to 12
+/// points below its static value), the options the search never deepened looked better than the ones it had checked: Power Gem's cell
+/// was corrected 9.7 points down and Earth Power's not at all, so Earth Power won a column it loses by 4.5 points on static values.
+/// With the flag, a cell's correction shrinks toward a prior instead of toward 0: the node's mean correction plus the column's and / or
+/// the row's mean departure from it (each shrunk by max(k0, 1) pseudo-rolls of no departure), as
+///     est = mean of its static rolls + (sum of its corrections + k0 x prior) / (K + k0)       (K = 0: static mean + prior)
+/// "col" | "row" | "both" (a column's prior is the opponent action's, a row's the searching side's); EVAL_DEEP_PRIOR_0 / _1 set one
+/// side's search only (battle4's BATTLE_EVAL runs each side's search as that side). Unset: the search as before, bit for bit.
+fn deep_prior() -> [u8; 2] {
+    static F: std::sync::OnceLock<[u8; 2]> = std::sync::OnceLock::new();
+    *F.get_or_init(|| {
+        let m = |s: &str| match s { "col" => 1, "row" => 2, "both" | "1" => 3, _ => 0 };
+        let all = std::env::var("EVAL_DEEP_PRIOR").map(|s| m(&s)).unwrap_or(0);
+        std::array::from_fn(|s| std::env::var(format!("EVAL_DEEP_PRIOR_{}", s)).map(|v| m(&v)).unwrap_or(all)) })
+}
 impl Cell {
     fn est(&self) -> f64 {
         let ms = self.sum / self.st.len().max(1) as f64;
         if self.deep.is_empty() { return ms; }
         let k = self.deep.len() as f64;
         ms + k / (k + deep_k0()) * self.deep.iter().enumerate().map(|(q, d)| d.v - self.nat[q]).sum::<f64>() / k
+    }
+    /// est with the correction shrunk toward `prior` (EVAL_DEEP_PRIOR) instead of toward 0
+    fn est_p(&self, prior: f64) -> f64 {
+        let ms = self.sum / self.st.len().max(1) as f64;
+        if self.deep.is_empty() { return ms + prior; }
+        let (k, k0) = (self.deep.len() as f64, deep_k0());
+        ms + (self.deep.iter().enumerate().map(|(q, d)| d.v - self.nat[q]).sum::<f64>() + k0 * prior) / (k + k0)
     }
     fn var_st(&self) -> f64 { let n = self.st.len() as f64; if n < 2.0 { 0.0 } else { ((self.sq - self.sum * self.sum / n) / (n - 1.0)).max(0.0) } }
     fn var_err(&self) -> Option<f64> {
@@ -62,7 +86,10 @@ impl Cell {
 }
 pub struct Node { b: Battle, pub msw: Vec<[PChoice; 2]>, pub tsw: Vec<[PChoice; 2]>, mns: Vec<usize>, tns: Vec<usize>,
     cells: BTreeMap<(usize, usize), Cell>, pub x: Vec<f64>, pub y: Vec<f64>, pub rv: Vec<f64>, pub cv: Vec<f64>, pub v: f64,
-    depth: usize, key: u64, base: usize, dirty: bool, act: (Option<usize>, Option<usize>) }
+    depth: usize, key: u64, base: usize, dirty: bool, act: (Option<usize>, Option<usize>),
+    /// EVAL_DEEP_PRIOR's priors, worked out at each solve: on (the flag set for the searching side), the node's mean correction, each
+    /// row's and column's departure from it
+    pon: bool, pm: f64, pr: Vec<f64>, pc: Vec<f64> }
 #[derive(Clone, Copy, PartialEq, Eq, PartialOrd, Ord)]
 enum Act { Roll(usize, usize), Deep(usize, usize) }
 struct Cand { pri: f64, path: Vec<(usize, usize, usize)>, act: Act }
@@ -78,7 +105,8 @@ impl Node {
         if msw.is_empty() || tsw.is_empty() { return None; }
         let mns: Vec<usize> = (0..msw.len()).filter(|&i| no_sw(&msw[i])).collect();
         let tns: Vec<usize> = (0..tsw.len()).filter(|&j| no_sw(&tsw[j])).collect();
-        let mut n = Node { b, msw, tsw, mns, tns, cells: BTreeMap::new(), x: vec![], y: vec![], rv: vec![], cv: vec![], v: 0.5, depth, key, base, dirty: true, act: (None, None) };
+        let mut n = Node { b, msw, tsw, mns, tns, cells: BTreeMap::new(), x: vec![], y: vec![], rv: vec![], cv: vec![], v: 0.5, depth, key, base, dirty: true, act: (None, None),
+                           pon: false, pm: 0.0, pr: vec![], pc: vec![] };
         st.nodes += 1; n.solve(cfg, st);
         Some(n)
     }
@@ -105,7 +133,29 @@ impl Node {
     }
     fn get(&mut self, cfg: &Cfg, i: usize, j: usize, st: &mut Stats) -> f64 {
         while self.cells.get(&(i, j)).map(|c| c.st.len()).unwrap_or(0) < self.base { self.roll(cfg, i, j, st); }
-        self.cells[&(i, j)].est()
+        self.est(i, j)
+    }
+    /// cell (i, j)'s estimate: as before, or with EVAL_DEEP_PRIOR its correction shrunk toward the row's and column's prior
+    fn est(&self, i: usize, j: usize) -> f64 {
+        let c = &self.cells[&(i, j)];
+        if !self.pon { return c.est(); }
+        c.est_p(self.pm + self.pr.get(i).copied().unwrap_or(0.0) + self.pc.get(j).copied().unwrap_or(0.0))
+    }
+    /// EVAL_DEEP_PRIOR's priors from the corrections the node's deep rolls have now
+    fn priors(&mut self) {
+        let mode = deep_prior()[crate::plan::cur_side()];
+        self.pon = mode != 0; if !self.pon { return; }
+        let (nm, nt) = (self.msw.len(), self.tsw.len());
+        let (mut rs, mut rn, mut cs, mut cn) = (vec![0.0; nm], vec![0usize; nm], vec![0.0; nt], vec![0usize; nt]);
+        let (mut s, mut n) = (0.0, 0usize);
+        for (&(i, j), c) in &self.cells {
+            for (q, d) in c.deep.iter().enumerate() { let e = d.v - c.nat[q]; s += e; n += 1; rs[i] += e; rn[i] += 1; cs[j] += e; cn[j] += 1; }
+        }
+        self.pm = if n > 0 { s / n as f64 } else { 0.0 };
+        let (m, sh) = (self.pm, deep_k0().max(1.0));
+        let dep = |sum: f64, cnt: usize| if cnt == 0 { 0.0 } else { (sum - cnt as f64 * m) / (cnt as f64 + sh) };
+        self.pc = if mode & 1 != 0 { (0..nt).map(|j| dep(cs[j], cn[j])).collect() } else { vec![0.0; nt] };
+        self.pr = if mode & 2 != 0 { (0..nm).map(|i| dep(rs[i], rn[i])).collect() } else { vec![0.0; nm] };
     }
     /// the cell's next deep roll: roll K's position after the turn searched as a node one turn shallower
     fn deepen(&mut self, cfg: &Cfg, i: usize, j: usize, p: &Params, st: &mut Stats) {
@@ -123,6 +173,7 @@ impl Node {
     }
     /// solve the table at the cells' current estimates (as evalpos's solve), and the node's value from it
     fn solve(&mut self, cfg: &Cfg, st: &mut Stats) {
+        self.priors();
         let (nm, nt) = (self.msw.len(), self.tsw.len());
         let (mns, tns) = (self.mns.clone(), self.tns.clone());
         let mut table = |me: &mut Node, rows: &[usize], cols: &[usize]| -> Vec<Vec<f64>> {
@@ -146,7 +197,7 @@ impl Node {
     /// estimate (None where it was never rolled) and its static rolls
     pub fn table(&self) -> (Vec<Vec<Option<f64>>>, Vec<Vec<usize>>) {
         let (nm, nt) = (self.msw.len(), self.tsw.len());
-        ((0..nm).map(|i| (0..nt).map(|j| self.cells.get(&(i, j)).map(|c| c.est())).collect()).collect(),
+        ((0..nm).map(|i| (0..nt).map(|j| self.cells.get(&(i, j)).map(|_| self.est(i, j))).collect()).collect(),
          (0..nm).map(|i| (0..nt).map(|j| self.cells.get(&(i, j)).map(|c| c.st.len()).unwrap_or(0)).collect()).collect())
     }
     /// cell (i, j) brought to at least n static rolls (the staged search's matrix pass); solve again with resolve()

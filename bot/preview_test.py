@@ -8,6 +8,8 @@ their real lead and back as it showed, an unseen back filled from the sheet), on
 Both arms play the same opposing four with the same luck (battle_starts.js SEED_PER_JOB with the job's seed_index; champ battle's turn
 and planning seeds from their four), both sides on the bot's search (pssim/exact_bot.sh's settings) with champ-battle-v57 (the bot's
 engine). A job where B picks the same lead pair and back pair as A is the same game: B - A = 0 there, and it isn't played again.
+Only jobs where the bring model knows all twelve species are played (covered(): it was fitted on M-C, and 304 of the first 600 M-D
+jobs have a species it lacks, mostly Heatran, the Regis and the Latis; preview_engine makes no pick there).
 Reads only |player| (hashed) / |poke| / |showteam| / |switch| / |drag| / |request| / |turn| lines through rain_study.lines; never chat.
   .venv/bin/python3 bot/preview_test.py build [--n N] [--since ISO]   jobs from the logs -> pssim/results/preview_test/jobs.json
   .venv/bin/python3 bot/preview_test.py pick [threads]                 arm B's picks (resumable; progress card)
@@ -101,9 +103,16 @@ def pick(threads=2):
 
 def same(a, b): return a and b and set(a[:2]) == set(b[:2]) and set(a[2:]) == set(b[2:])
 
+def covered(j):
+    """whether the bring model knows every species of both sixes: otherwise preview_engine makes no pick (the bring model was fitted on
+    M-C and lacks M-D's additions such as Heatran, the Regis and the Latis), so the pairing can't be compared and arm A skips it"""
+    import preview_engine as PE
+    return all(PE.Fx.canon(x['species']) is not None for x in j['mine6'] + j['theirs6'])
+
 def starts(arms='AB'):
     J = json.load(open(JOBS)); L = {'A': [], 'B': []}
     for i, j in enumerate(J):
+        if not covered(j): continue
         theirs = [j['theirs6'][x] for x in j['theirs4']]
         meta = {**j['meta'], 'idx': i}
         L['A'].append({'mine': [j['mine6'][x] for x in j['a']], 'theirs': theirs, 'meta': meta})

@@ -1849,6 +1849,26 @@ registrations since its second version) and checks reachability of real logs in 
   its arm A reused (v58 flag off is checked against it on two jobs first), arm B side 0 EVAL_DEEP_PRIOR_0=both, 2 threads (~8
   thread-hours), started by a waiter once the M-D sheet run has been gone 10 min on AC, frozen on battery (teamsearch/cloud/
   pause_on_batt.sh). Report: `pssim/deep_prior_bot.sh report`. `bin/champ-battle-v58.sha256`, `src_battle_v58.tar.gz`.
+- **Lead check and the engine-scored team preview (2026-12-15; not on the bots, self-play test queued).** The lead check (the user asked,
+  after a losing night against one opponent) used 2,311 M-D Bo3 games where the bot brought two or more different fours / leads with the
+  same team against the same six. The engine's turn-1 value (the bot's own first decision) differs between those picks by sd 8.5 points
+  beyond 6.7 points of noise (a within-cell shuffle never came close: 2.83 vs a null max of 1.57). Within a cell, 1 point of value is
+  worth 0.94 +- 0.11 points of win rate. Taking the best of the picks it already used would be worth ~4.6 points of value a game
+  (noise-shrunk).
+  - Worst picks: leading Garchomp (-5.4 +- 1.5 value, -7 +- 5 results) or bringing it at all (-9.4).
+  - Best picks: Staraptor leads (+9.2 value, +25 +- 8 results).
+  - The picks come from Team search's bring model (fitted on M-C human Bo3 choices); the engine never scored them.
+  - bot/preview_engine.py: the bring model's top K of ours (10) against its top M of theirs (4), each pair a turn-1 position
+    (battle_starts.js) scored by evalpos (budget 10,000, depth 2, the bot's net and terms).
+  - mode br: the pick with the best value against the model's weights for theirs. This is what the test plays.
+  - mode eq: the K x M game's equilibrium. Its pick jumped between budgets on the same game (noise), so it isn't tested.
+  - bot/preview_test.py + pssim/preview_test.sh: the 600 most recent open-sheet pairings (302 Bo3 matches, 298 Bo1).
+    - Arm A: our real four. Arm B: the engine's pick from both sixes.
+    - Both arms face their real four with the same luck, on the bot's search with champ-battle-v57.
+    - B is played only where it differs from A; elsewhere B - A = 0.
+  - A waiter starts it once the sheet run has been gone 10 min on AC; it is frozen on battery or while the sheet run runs.
+  - Report: `.venv/bin/python3 bot/preview_test.py report`.
+  - A live version would cost ~15-30 s of team preview with 2 threads; needs the user's yes.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

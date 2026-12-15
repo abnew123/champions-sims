@@ -1,0 +1,13 @@
+M-D bring fit (2026-12-15): 14750 train / 4345 held-out human decisions (held out by player pair), 16205 rated M-D Bo3 games Dec 02-Dec 15
+held-out decisions whose own six has an M-D species the M-C fit lacks: 3098 of 4345 (the bots fall back to the pool team's recorded four there); opposing six has one: 2491 of 4345
+
+                                                   n  bring top-1 / top-3 (of 15)   lead top-1 / top-3 (of 6)   four+lead top-1 (of 90)   log-lik per choice
+random                                                0.067 / 0.200                0.167 / 0.500               0.011                     -4.50
+M-D fit, all held-out                           4345  0.122 / 0.317                0.329 / 0.737               0.046                     -4.23
+M-C fit + M-D sets, all held-out                4345  0.094 / 0.289                0.283 / 0.694               0.032                     -4.41
+M-D fit, own six known to M-C                   1247  0.131 / 0.326                0.322 / 0.733               0.059                     -4.17
+M-C fit + M-D sets, own six known to M-C        1247  0.109 / 0.286                0.367 / 0.721               0.047                     -4.31
+M-C fit as live today, own six known to M-C     1247  0.114 / 0.335                0.366 / 0.718               0.052                     -4.31
+
+M-D bring weights (x feature SD): species_prior +0.63, defense +0.34, trick_room -0.34, two_megas -0.32, mega +0.26, cov_tr +0.19, offense +0.19, tr_slow +0.17, speed +0.14, exposure +0.13, weather_syn +0.13, terrain_syn +0.10, cov +0.09, tailwind +0.06, redirect +0.06, speed_ctrl -0.04, fake_out -0.03, perish +0.03, intimidate +0.02
+M-D lead weights  (x feature SD): species_lead_prior +0.82, lead_trick_room -0.26, lead_cov_tr +0.15, lead_redirect +0.09, tr_slow_back +0.08, lead_weather +0.07, lead_offense +0.06, lead_fake_out +0.05, lead_intimidate -0.04, lead_terrain -0.03, lead_speed +0.03, lead_mega -0.02, lead_cov +0.02, lead_tailwind -0.01, lead_speed_ctrl +0.01, lead_perish -0.01

@@ -17,6 +17,15 @@ for _sp, _s in json.load(open(os.path.join(L.ROOT, 'regionals', 'smogon_mc_sets.
     for _name in {_sp, _base}:
         if _name not in CANON and L.idf(_sp) in DEX['species']:
             G['smogon:' + _sp] = dict(_s, species=_base if DEX['species'][L.idf(_sp)]['isMega'] else _sp); CANON[_name] = 'smogon:' + _sp
+# TS_BRING_MD=1 (off by default; the bots import this file): species with no set above get their most common M-D ladder open-sheet
+# set (md_sets.json from md_previews.py: Heatran, Regidrago, Regieleki, Latias, ...); no one-on-one cells, so they count through
+# typing, Speed and roles only. policy.model() then defaults to bring_model_md.json (fit.py --md).
+MD = bool(os.environ.get('TS_BRING_MD'))
+MD_SPECIES = set()
+if MD:
+    for _sp, _s in json.load(open(os.path.join(HERE, 'md_sets.json'))).items():
+        if _sp not in CANON and L.idf(_sp) in DEX['species']:
+            G['md:' + _sp] = {k: _s[k] for k in ('species', 'item', 'ability', 'nature', 'evs', 'moves')}; CANON[_sp] = 'md:' + _sp; MD_SPECIES.add(_sp)
 THREATS = ["Rillaboom", "Sneasler", "M-Salamence", "Incineroar", "Kingambit", "Basculegion", "M-Floette", "Farigiraf", "M-Golisopod",
            "Pelipper", "Indeedee-F", "Gholdengo", "Arcanine-H", "Sylveon", "Whimsicott", "Archaludon", "M-Tyranitar", "M-Baxcalibur",
            "Garchomp", "M-Garchomp Z", "Milotic", "M-Charizard Y", "M-Gardevoir", "M-Raichu Y", "M-Staraptor", "M-Metagross", "Volcarona",

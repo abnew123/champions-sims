@@ -1,0 +1,1278 @@
+{
+ "Heatran": {
+  "species": "Heatran",
+  "item": "Shuca Berry",
+  "ability": "Flash Fire",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Earth Power",
+   "Flash Cannon",
+   "Heat Wave",
+   "Protect"
+  ],
+  "n": 2490,
+  "of": 9329
+ },
+ "Regidrago": {
+  "species": "Regidrago",
+  "item": "Life Orb",
+  "ability": "Dragon's Maw",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Draco Meteor",
+   "Dragon Energy",
+   "Earth Power",
+   "Protect"
+  ],
+  "n": 1717,
+  "of": 4771
+ },
+ "Regieleki": {
+  "species": "Regieleki",
+  "item": "Focus Sash",
+  "ability": "Transistor",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Electroweb",
+   "Protect",
+   "Thunderbolt",
+   "Volt Switch"
+  ],
+  "n": 1456,
+  "of": 4423
+ },
+ "Latias": {
+  "species": "Latias",
+  "item": "Latiasite",
+  "ability": "Levitate",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Draco Meteor",
+   "Mist Ball",
+   "Protect",
+   "Tailwind"
+  ],
+  "n": 201,
+  "of": 1138
+ },
+ "Dondozo": {
+  "species": "Dondozo",
+  "item": "Leftovers",
+  "ability": "Unaware",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Earthquake",
+   "Order Up",
+   "Protect",
+   "Wave Crash"
+  ],
+  "n": 242,
+  "of": 1128
+ },
+ "Tatsugiri": {
+  "species": "Tatsugiri",
+  "item": "Tatsugirinite",
+  "ability": "Commander",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Draco Meteor",
+   "Icy Wind",
+   "Muddy Water",
+   "Protect"
+  ],
+  "n": 124,
+  "of": 996
+ },
+ "Latios": {
+  "species": "Latios",
+  "item": "Life Orb",
+  "ability": "Levitate",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Draco Meteor",
+   "Luster Purge",
+   "Protect",
+   "Tailwind"
+  ],
+  "n": 307,
+  "of": 945
+ },
+ "Terrakion": {
+  "species": "Terrakion",
+  "item": "Life Orb",
+  "ability": "Justified",
+  "nature": "Jolly",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Close Combat",
+   "High Horsepower",
+   "Protect",
+   "Rock Slide"
+  ],
+  "n": 77,
+  "of": 531
+ },
+ "Zangoose": {
+  "species": "Zangoose",
+  "item": "Toxic Orb",
+  "ability": "Toxic Boost",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Close Combat",
+   "Facade",
+   "Fake Out",
+   "Knock Off"
+  ],
+  "n": 90,
+  "of": 410
+ },
+ "Flamigo": {
+  "species": "Flamigo",
+  "item": "Focus Sash",
+  "ability": "Scrappy",
+  "nature": "Jolly",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Close Combat",
+   "Detect",
+   "Dual Wingbeat",
+   "Wide Guard"
+  ],
+  "n": 44,
+  "of": 379
+ },
+ "Tatsugiri-Droopy": {
+  "species": "Tatsugiri-Droopy",
+  "item": "Tatsugirinite",
+  "ability": "Commander",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Draco Meteor",
+   "Icy Wind",
+   "Muddy Water",
+   "Protect"
+  ],
+  "n": 47,
+  "of": 306
+ },
+ "Registeel": {
+  "species": "Registeel",
+  "item": "Leftovers",
+  "ability": "Clear Body",
+  "nature": "Careful",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Body Press",
+   "Heavy Slam",
+   "Iron Defense",
+   "Protect"
+  ],
+  "n": 57,
+  "of": 251
+ },
+ "Regirock": {
+  "species": "Regirock",
+  "item": "Grassy Seed",
+  "ability": "Clear Body",
+  "nature": "Impish",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Body Press",
+   "Iron Defense",
+   "Protect",
+   "Rock Slide"
+  ],
+  "n": 149,
+  "of": 207
+ },
+ "Regice": {
+  "species": "Regice",
+  "item": "Weakness Policy",
+  "ability": "Ice Body",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Blizzard",
+   "Ice Beam",
+   "Protect",
+   "Thunderbolt"
+  ],
+  "n": 36,
+  "of": 184
+ },
+ "Tatsugiri-Stretchy": {
+  "species": "Tatsugiri-Stretchy",
+  "item": "Tatsugirinite",
+  "ability": "Commander",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Draco Meteor",
+   "Icy Wind",
+   "Muddy Water",
+   "Protect"
+  ],
+  "n": 27,
+  "of": 179
+ },
+ "Cobalion": {
+  "species": "Cobalion",
+  "item": "Grassy Seed",
+  "ability": "Justified",
+  "nature": "Impish",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Body Press",
+   "Iron Defense",
+   "Iron Head",
+   "Protect"
+  ],
+  "n": 32,
+  "of": 168
+ },
+ "Regigigas": {
+  "species": "Regigigas",
+  "item": "Leftovers",
+  "ability": "Slow Start",
+  "nature": "Careful",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Body Slam",
+   "Drain Punch",
+   "Knock Off",
+   "Protect"
+  ],
+  "n": 6,
+  "of": 162
+ },
+ "Porygon-Z": {
+  "species": "Porygon-Z",
+  "item": "Life Orb",
+  "ability": "Download",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Ice Beam",
+   "Protect",
+   "Thunderbolt",
+   "Tri Attack"
+  ],
+  "n": 11,
+  "of": 87
+ },
+ "Luxray": {
+  "species": "Luxray",
+  "item": "Sitrus Berry",
+  "ability": "Intimidate",
+  "nature": "Sassy",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Ice Fang",
+   "Protect",
+   "Volt Switch",
+   "Wild Charge"
+  ],
+  "n": 43,
+  "of": 51
+ },
+ "Grafaiai": {
+  "species": "Grafaiai",
+  "item": "Focus Sash",
+  "ability": "Prankster",
+  "nature": "Serious",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Encore",
+   "Helping Hand",
+   "Poison Jab",
+   "Toxic"
+  ],
+  "n": 5,
+  "of": 47
+ },
+ "Virizion": {
+  "species": "Virizion",
+  "item": "Life Orb",
+  "ability": "Justified",
+  "nature": "Jolly",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Horn Leech",
+   "Protect",
+   "Sacred Sword",
+   "Swords Dance"
+  ],
+  "n": 13,
+  "of": 39
+ },
+ "Flygon": {
+  "species": "Flygon",
+  "item": "Life Orb",
+  "ability": "Levitate",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Dragon Claw",
+   "Earthquake",
+   "First Impression",
+   "Protect"
+  ],
+  "n": 4,
+  "of": 37
+ },
+ "Arbok": {
+  "species": "Arbok",
+  "item": "Focus Sash",
+  "ability": "Unnerve",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Gunk Shot",
+   "Haze",
+   "Knock Off",
+   "Stomping Tantrum"
+  ],
+  "n": 19,
+  "of": 23
+ },
+ "Grumpig": {
+  "species": "Grumpig",
+  "item": "Rocky Helmet",
+  "ability": "Thick Fat",
+  "nature": "Calm",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Helping Hand",
+   "Icy Wind",
+   "Light Screen",
+   "Trick Room"
+  ],
+  "n": 3,
+  "of": 18
+ },
+ "Emolga": {
+  "species": "Emolga",
+  "item": "Focus Sash",
+  "ability": "Motor Drive",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Encore",
+   "Protect",
+   "Tailwind",
+   "Thunderbolt"
+  ],
+  "n": 3,
+  "of": 16
+ },
+ "Kecleon": {
+  "species": "Kecleon",
+  "item": "Assault Vest",
+  "ability": "Protean",
+  "nature": "Impish",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Fake Out",
+   "Fire Punch",
+   "Sucker Punch",
+   "Thunder Punch"
+  ],
+  "n": 2,
+  "of": 10
+ },
+ "Trevenant": {
+  "species": "Trevenant",
+  "item": "Sitrus Berry",
+  "ability": "Harvest",
+  "nature": "Brave",
+  "evs": [
+   32,
+   32,
+   0,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Poltergeist",
+   "Protect",
+   "Trick Room",
+   "Wood Hammer"
+  ],
+  "n": 3,
+  "of": 10
+ },
+ "Toucannon": {
+  "species": "Toucannon",
+  "item": "Life Orb",
+  "ability": "Skill Link",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Beak Blast",
+   "Bullet Seed",
+   "Protect",
+   "Rock Blast"
+  ],
+  "n": 2,
+  "of": 8
+ },
+ "Beartic": {
+  "species": "Beartic",
+  "item": "Life Orb",
+  "ability": "Slush Rush",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Crunch",
+   "Ice Punch",
+   "Protect",
+   "Superpower"
+  ],
+  "n": 3,
+  "of": 8
+ },
+ "Florges": {
+  "species": "Florges",
+  "item": "Grassy Seed",
+  "ability": "Flower Veil",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Helping Hand",
+   "Moonblast",
+   "Pollen Puff",
+   "Synthesis"
+  ],
+  "n": 3,
+  "of": 6
+ },
+ "Flapple": {
+  "species": "Flapple",
+  "item": "King's Rock",
+  "ability": "Hustle",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Dragon Rush",
+   "Grav Apple",
+   "Protect",
+   "Sucker Punch"
+  ],
+  "n": 3,
+  "of": 6
+ },
+ "Swalot": {
+  "species": "Swalot",
+  "item": "Sitrus Berry",
+  "ability": "Liquid Ooze",
+  "nature": "Calm",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Acid Armor",
+   "Body Press",
+   "Clear Smog",
+   "Gastro Acid"
+  ],
+  "n": 2,
+  "of": 5
+ },
+ "Avalugg-Hisui": {
+  "species": "Avalugg-Hisui",
+  "item": "Assault Vest",
+  "ability": "Ice Body",
+  "nature": "Impish",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Body Press",
+   "Mountain Gale",
+   "Recover",
+   "Rock Slide"
+  ],
+  "n": 2,
+  "of": 5
+ },
+ "Machamp": {
+  "species": "Machamp",
+  "item": "Choice Band",
+  "ability": "No Guard",
+  "nature": "Brave",
+  "evs": [
+   32,
+   32,
+   0,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Dynamic Punch",
+   "Earthquake",
+   "High Horsepower",
+   "Stone Edge"
+  ],
+  "n": 2,
+  "of": 5
+ },
+ "Appletun": {
+  "species": "Appletun",
+  "item": "Weakness Policy",
+  "ability": "Thick Fat",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Apple Acid",
+   "Dragon Pulse",
+   "Giga Drain",
+   "Recover"
+  ],
+  "n": 2,
+  "of": 4
+ },
+ "Cryogonal": {
+  "species": "Cryogonal",
+  "item": "Light Clay",
+  "ability": "Levitate",
+  "nature": "Timid",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Freeze-Dry",
+   "Icy Wind",
+   "Light Screen",
+   "Reflect"
+  ],
+  "n": 2,
+  "of": 4
+ },
+ "Aromatisse": {
+  "species": "Aromatisse",
+  "item": "Babiri Berry",
+  "ability": "Aroma Veil",
+  "nature": "Quiet",
+  "evs": [
+   32,
+   0,
+   0,
+   32,
+   2,
+   0
+  ],
+  "moves": [
+   "Moonblast",
+   "Protect",
+   "Thunderbolt",
+   "Trick Room"
+  ],
+  "n": 3,
+  "of": 4
+ },
+ "Gourgeist-Small": {
+  "species": "Gourgeist-Small",
+  "item": "Focus Sash",
+  "ability": "Frisk",
+  "nature": "Jolly",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Explosion",
+   "Leech Seed",
+   "Poltergeist",
+   "Will-O-Wisp"
+  ],
+  "n": 4,
+  "of": 4
+ },
+ "Gourgeist-Super": {
+  "species": "Gourgeist-Super",
+  "item": "Wide Lens",
+  "ability": "Frisk",
+  "nature": "Careful",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Explosion",
+   "Hypnosis",
+   "Power Whip",
+   "Will-O-Wisp"
+  ],
+  "n": 2,
+  "of": 4
+ },
+ "Castform": {
+  "species": "Castform",
+  "item": "Life Orb",
+  "ability": "Forecast",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Hurricane",
+   "Protect",
+   "Thunder",
+   "Weather Ball"
+  ],
+  "n": 2,
+  "of": 4
+ },
+ "Sandaconda": {
+  "species": "Sandaconda",
+  "item": "Expert Belt",
+  "ability": "Sand Spit",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Drill Run",
+   "Glare",
+   "Protect",
+   "Rock Slide"
+  ],
+  "n": 3,
+  "of": 3
+ },
+ "Ariados": {
+  "species": "Ariados",
+  "item": "Focus Sash",
+  "ability": "Insomnia",
+  "nature": "Impish",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Poison Jab",
+   "Protect",
+   "Rage Powder",
+   "String Shot"
+  ],
+  "n": 2,
+  "of": 3
+ },
+ "Polteageist-Antique": {
+  "species": "Polteageist-Antique",
+  "item": "White Herb",
+  "ability": "Cursed Body",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Protect",
+   "Shadow Ball",
+   "Shell Smash",
+   "Stored Power"
+  ],
+  "n": 3,
+  "of": 3
+ },
+ "Forretress": {
+  "species": "Forretress",
+  "item": "Light Clay",
+  "ability": "Sturdy",
+  "nature": "Impish",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Body Press",
+   "Helping Hand",
+   "Light Screen",
+   "Reflect"
+  ],
+  "n": 2,
+  "of": 3
+ },
+ "Flareon": {
+  "species": "Flareon",
+  "item": "Toxic Orb",
+  "ability": "Guts",
+  "nature": "Brave",
+  "evs": [
+   32,
+   32,
+   0,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Detect",
+   "Facade",
+   "Flare Blitz",
+   "Superpower"
+  ],
+  "n": 3,
+  "of": 3
+ },
+ "Dedenne": {
+  "species": "Dedenne",
+  "item": "Sitrus Berry",
+  "ability": "Cheek Pouch",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Dazzling Gleam",
+   "Nuzzle",
+   "Play Rough",
+   "Protect"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Simipour": {
+  "species": "Simipour",
+  "item": "Sitrus Berry",
+  "ability": "Torrent",
+  "nature": "Bold",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Fake Out",
+   "Hydro Pump",
+   "Icy Wind",
+   "Protect"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Qwilfish": {
+  "species": "Qwilfish",
+  "item": "Choice Scarf",
+  "ability": "Intimidate",
+  "nature": "Timid",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Flip Turn",
+   "Haze",
+   "Icy Wind",
+   "Toxic"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Stunfisk": {
+  "species": "Stunfisk",
+  "item": "Weakness Policy",
+  "ability": "Sand Veil",
+  "nature": "Sassy",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Earth Power",
+   "Electroweb",
+   "Protect",
+   "Yawn"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Simisear": {
+  "species": "Simisear",
+  "item": "Choice Band",
+  "ability": "Blaze",
+  "nature": "Jolly",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Flare Blitz",
+   "Gunk Shot",
+   "Low Kick",
+   "Rock Slide"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Seviper": {
+  "species": "Seviper",
+  "item": "Life Orb",
+  "ability": "Shed Skin",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Feint",
+   "Fire Fang",
+   "Knock Off",
+   "Poison Jab"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Tyrantrum": {
+  "species": "Tyrantrum",
+  "item": "Choice Band",
+  "ability": "Strong Jaw",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Close Combat",
+   "Crunch",
+   "Head Smash",
+   "Psychic Fangs"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Avalugg": {
+  "species": "Avalugg",
+  "item": "Leftovers",
+  "ability": "Sturdy",
+  "nature": "Careful",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Body Press",
+   "Frost Breath",
+   "Protect",
+   "Wide Guard"
+  ],
+  "n": 2,
+  "of": 2
+ },
+ "Florges-White": {
+  "species": "Florges-White",
+  "item": "Mirror Herb",
+  "ability": "Flower Veil",
+  "nature": "Bold",
+  "evs": [
+   32,
+   0,
+   32,
+   0,
+   2,
+   0
+  ],
+  "moves": [
+   "Baton Pass",
+   "Moonblast",
+   "Pollen Puff",
+   "Protect"
+  ],
+  "n": 1,
+  "of": 1
+ },
+ "Florges-Yellow": {
+  "species": "Florges-Yellow",
+  "item": "Sitrus Berry",
+  "ability": "Symbiosis",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Helping Hand",
+   "Moonblast",
+   "Pollen Puff",
+   "Psychic Noise"
+  ],
+  "n": 1,
+  "of": 1
+ },
+ "Stunfisk-Galar": {
+  "species": "Stunfisk-Galar",
+  "item": "Leftovers",
+  "ability": "Mimicry",
+  "nature": "Modest",
+  "evs": [
+   2,
+   0,
+   0,
+   32,
+   0,
+   32
+  ],
+  "moves": [
+   "Earth Power",
+   "Iron Defense",
+   "Protect",
+   "Terrain Pulse"
+  ],
+  "n": 1,
+  "of": 1
+ },
+ "Garbodor": {
+  "species": "Garbodor",
+  "item": "Weakness Policy",
+  "ability": "Weak Armor",
+  "nature": "Careful",
+  "evs": [
+   32,
+   0,
+   2,
+   0,
+   32,
+   0
+  ],
+  "moves": [
+   "Drain Punch",
+   "Explosion",
+   "Poison Jab",
+   "Stockpile"
+  ],
+  "n": 1,
+  "of": 1
+ },
+ "Furfrou": {
+  "species": "Furfrou",
+  "item": "Assault Vest",
+  "ability": "Fur Coat",
+  "nature": "Adamant",
+  "evs": [
+   2,
+   32,
+   0,
+   0,
+   0,
+   32
+  ],
+  "moves": [
+   "Fire Fang",
+   "Ice Fang",
+   "Last Resort",
+   "Wild Charge"
+  ],
+  "n": 1,
+  "of": 1
+ }
+}

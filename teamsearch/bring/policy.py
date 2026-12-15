@@ -30,14 +30,16 @@ def opp_six(arch, min_w=0.05):
     out = [(Fx.canon(sp), round(x, 3)) for sp, x in sorted(w.items(), key=lambda t: -t[1]) if x >= min_w]
     return tuple((g, x) for g, x in out if g)
 
+DEFAULT_MODEL = os.path.join(HERE, 'bring_model_md.json' if Fx.MD else 'bring_model.json')   # TS_BRING_MD=1: the M-D fit
+
 @functools.lru_cache(maxsize=None)
-def model(path=os.path.join(HERE, 'bring_model.json')):
-    m = json.load(open(path)); pb, pl = m['prior_bring'], m['prior_lead']
+def model(path=None):
+    m = json.load(open(path or DEFAULT_MODEL)); pb, pl = m['prior_bring'], m['prior_lead']
     if os.environ.get('TS_PRIOR_ZERO'):                                # species whose fitted priors would leak later data (the M-B backtest)
         z = set(json.load(open(os.environ['TS_PRIOR_ZERO']))); pb = {k: v for k, v in pb.items() if k not in z}; pl = {k: v for k, v in pl.items() if k not in z}
     return (np.array(list(m['bring'].values())), np.array(list(m['lead'].values())), pb, pl)
 
-def choose(team, arch, path=os.path.join(HERE, 'bring_model.json')):
+def choose(team, arch, path=None):
     """team: 6 grid ids -> (lead gids, back gids, log-prob of that choice)"""
     wB, wL, pb, pl = model(path)
     m = Fx.Matchup(list(team), list(opp_six(arch)))
@@ -54,7 +56,7 @@ def choose(team, arch, path=os.path.join(HERE, 'bring_model.json')):
     v, Lp, back = best
     return [team[i] for i in Lp], [team[i] for i in back], float(v)
 
-def matrix_score(team, path=os.path.join(HERE, 'bring_model.json')):
+def matrix_score(team, path=None):
     """cheap team strength for pre-filtering: archetype-weighted one-on-one coverage and exposure of the chosen four"""
     tot = 0.0
     for arch, sh in ARCH_SHARE.items():

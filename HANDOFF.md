@@ -1852,7 +1852,7 @@ registrations since its second version) and checks reachability of real logs in 
   Result (done 2026-12-16 1:29 am): side 0's B - A +2.4 +- 3.4 points on 300 starts (A 43.7%, B 46.1%; 193 the same, 57 B better,
   50 A better). Bo1 starts +12.3 +- 5.3 (124), Bo3 openers -4.5 +- 4.3 (176): opposite signs, most likely chance after the split.
   Self-play plays every game out, so the forfeit-check shift above is untested. Kept off the bots.
-- **Lead check and the engine-scored team preview (2026-12-15; not on the bots; self-play +6.1 +- 2.6 with the M-D fit).** The lead check (the user asked,
+- **Lead check and the engine-scored team preview (2026-12-15; self-play +6.1 +- 2.6 with the M-D fit; on both bots since 2026-12-16).** The lead check (the user asked,
   after a losing night against one opponent) used 2,311 M-D Bo3 games where the bot brought two or more different fours / leads with the
   same team against the same six. The engine's turn-1 value (the bot's own first decision) differs between those picks by sd 8.5 points
   beyond 6.7 points of noise (a within-cell shuffle never came close: 2.83 vs a null max of 1.57). Within a cell, 1 point of value is
@@ -1883,6 +1883,12 @@ registrations since its second version) and checks reachability of real logs in 
     - Arm A's self-play record 256-344.
     - Caveat: the engine that scores the picks also plays both sides, so some of M's gain may be the engine agreeing with itself.
   - Pick time (2 threads, machine busy): median 26 s, p90 40 s.
+  - Live (2026-12-16, the user: "yes, put it on both bots with the fallback"): brain.engine_pick runs `bot/preview_engine.py live`
+    (arm M's settings, TS_BRING_MD=1 in that process only) for any team without a sheet pick, stopped after limits.json
+    engine_preview[format].timeout (45 s; Showdown's team preview clock is 90 s). Timeout, failure or a species the M-D fit lacks: the
+    M-C bring model's pick as before. threads 4 (same scores as 2, about half the time: ~24 s with a VM using 8 cores). Bo1 games
+    without open sheets use bo1.inject's guessed sets (not in the self-play test). Each preview: bot/out/preview_engine.jsonl (room,
+    format, how, seconds, four); join with games.jsonl on room to compare on the ladder.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

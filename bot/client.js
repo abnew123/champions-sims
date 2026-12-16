@@ -62,6 +62,11 @@ const MATCHES = path.join(OUT, LOCAL ? `matches_${TAG}.jsonl` : 'matches.jsonl')
 // server's copy, which has no |request| or |bot-choice| lines)
 const readRooms = f => { try { return fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l).room; } catch (e) { return null; } }); } catch (e) { return []; } };
 const finished = new Set([...readRooms(GAMES), ...readRooms(MATCHES)].filter(Boolean));
+// a battle hidden after it ended is renamed <id>-<password>pw (see renamedTo): it is the game recorded under <id>. A client that did not
+// see the rename (started later, while another connection of the account was still in the room) would otherwise rejoin it after login,
+// replay it to the end and record the game a second time
+{ const has = finished.has.bind(finished), PW = /-[a-z0-9]+pw$/;
+  finished.has = r => has(r) || (typeof r === 'string' && PW.test(r) && has(r.replace(PW, ''))); }
 const games = () => allGames().filter(x => (x.format || 'gen9championsvgc2026regmcbo3') === FORMAT);   // this client's format (caps, stops, experiment)
 let myRating = null;
 function mayPlay(reason) {

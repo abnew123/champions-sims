@@ -1820,6 +1820,16 @@ registrations since its second version) and checks reachability of real logs in 
   checked every 30). The 70 minutes off from 8:12 pm fell short; off from 11:18 pm, the session was gone by 12:28 am. After it: 0 games
   listed, 3 Bo3 and 3 Bo1 games finished in 14 minutes, no popup, finished rooms left. If it returns (status file: popups gamesLimit,
   `listed` full of recorded games): stop both clients, wait until a guest `/cmd userdetails` answer has no "group", start them.
+- **Client: a battle hidden after it ends (2026-12-16, c365f42, 43cdbf4).** From 10:41 am, each of the 7 Bo1 games against one
+  opponent was followed by a 16-18 minute gap; no game against anyone else was. The status file showed busy, 0 games, 1 open room.
+  Hiding a battle (/hideroom) renames its room to `<id>-<31 letters>pw` with no alias (rooms.ts setPrivate, rename), so the client's
+  /leave to the old name went nowhere. The renamed room's next line looked like a new unfinished game, so the client waited the
+  15-minute stale window before searching. The client now follows |noinit|rename| and leaves the new name once the game is over. It
+  counts `<id>-...pw` as finished when `<id>` was recorded, and status_<tag>.json lists the open room ids (openIds). Tested on a local
+  server with a scripted opponent that hid the battle: hidden after the win, the old client stayed in the room and the new one left it;
+  hidden mid-game, the new client recorded the game under its new name and left. Both clients were stopped together at 2:02 pm, so no
+  old connection still held a renamed room, then started. The server listed 0 games after login, and both formats finished a game by
+  2:05 pm.
 - **The bots' M-D pool rotates (2026-12-13; the user: "play the worst teams less. also, I think we should drop the worst performing 10
   teams each day, and add ten common ladder teams somehow").** Both bots now draw M-D teams from bot/out/md_pool_live.json, kept by
   bot/md_rotate.py (process battlesim-mdrotate, `loop`), not from Team search's bot/out/md_pool.json, which is its seed and is no longer

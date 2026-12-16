@@ -122,8 +122,16 @@ function writeStatus(x) {
 }
 let ws, me = null, searching = false, inGames = 0, pmReplied = new Set(), loginAt = 0, joinSent = new Set(), lastIdleLog = 0;
 const rooms = {};   // room id -> {lines, side, req, done, oppRating, turn}
+// a room the server renamed: a player hid the battle (/hideroom gives it a password suffix) and every connection moved to the new name
+// (|noinit|rename|<new id>|). The client knew only the old name: a finished game's renamed room came back as a new unfinished game, so
+// the client waited the 15 minutes below before searching again, and it never left the room (2026-12-16: every Bo1 game against one
+// opponent from 10:41 am was followed by a 16-18 minute gap). Sends to the old name go to the new one
+const renamedTo = {};   // old room id -> new room id
+const cur = room => { for (let i = 0; i < 9 && renamedTo[room]; i++) room = renamedTo[room]; return room; };
+const endedOther = new Set();   // the other client's rooms whose game is over (left 8 s after it ends; see below)
 function send(s) {   // a send while the socket is down (a reconnect after the Mac slept, 2026-10-13) is dropped, not thrown: it crashed the Bo3 client
   if (!ws || ws.readyState !== WebSocket.OPEN) { log('not connected, dropped:', s.split('|').slice(-1)[0].slice(0, 40)); return; }
+  { const r0 = s.split('|')[0]; if (r0 && renamedTo[r0]) s = cur(r0) + s.slice(r0.length); }
   // a choice sent in a battle: from now on we wait on the opponent (the idle timer below; cleared when a request gives us the turn)
   const sp = s.split('|'); if (rooms[sp[0]] && /^\/(choose|team) /.test(sp[1] || '')) rooms[sp[0]].waitingSince = Date.now();
   ws.send(s); }
@@ -195,13 +203,23 @@ async function onMessage(m) {
           if (!r.includes(currentTeam.name)) { r.push(currentTeam.name); fs.writeFileSync(rf, JSON.stringify(r)); }
           log('team rejected, will not use it again:', currentTeam.name); currentTeam = null; searching = false; } }
     } else {
+      if (p[1] === 'noinit' && p[2] === 'rename' && p[3]) {   // the room has a new name (see renamedTo): carry its state over
+        const nu = p[3]; renamedTo[room] = nu; delete renamedTo[nu];   // the new name is current (a hide, then an unhide, renames it back)
+        const had = rooms[room]; if (had) rooms[nu] = had; delete rooms[room];
+        if (finished.has(room)) finished.add(nu);
+        if (endedOther.has(room)) endedOther.add(nu);
+        log('room renamed', room.slice(-12), '->', nu.slice(-12));
+        // the game is over and its leave was already sent (to the old name, which the server no longer knows): leave the new one
+        if (!had && (finished.has(room) || endedOther.has(room))) setTimeout(() => { send(`${nu}|/leave`); delete rooms[nu]; }, 3000);
+        continue;
+      }
       if (p[1] === 'deinit' || p[1] === 'noinit') { delete rooms[room]; continue; }   // we left the room (or it is gone): forget it
       if (!rooms[room] && !((room.startsWith('battle-') || room.startsWith('game-')) && (MINE(room) || LOCAL))) {   // only this format's battle and match rooms
         // the other client's game: the server joins every connection of the account to it, and /leave takes out only the connection that
         // sends it, so this one stayed in each finished room. A login puts every game room the account is still in back on its game list,
         // and Showdown refuses any search, in either format, above 5 listed games (2026-12-09: 11 finished Bo3 games were left so, and
         // neither bot played from 2:57 to 8:09 pm). Leave once it is over, never before
-        if ((p[1] === 'win' || p[1] === 'tie') && /^(battle|game)-/.test(room)) setTimeout(() => send(`${room}|/leave`), 8000);
+        if ((p[1] === 'win' || p[1] === 'tie') && /^(battle|game)-/.test(room)) { endedOther.add(room); setTimeout(() => send(`${room}|/leave`), 8000); }
         continue;
       }
       const R = rooms[room] || (rooms[room] = {lines: [], side: null, req: null, done: finished.has(room), oppRating: null, turn: 0});
@@ -382,7 +400,7 @@ async function onReady() {
     // line is older is stale: the bot would otherwise wait on it forever)
     const open = Object.entries(rooms).filter(([k, r]) => !r.done && Date.now() - (r.last || 0) < 15 * 60e3);
     const busy = inGames > 0 || open.length > 0;
-    const why = mayPlay(); writeStatus({busy, openRooms: open.length, notPlaying: why});
+    const why = mayPlay(); writeStatus({busy, openRooms: open.length, openIds: open.map(([k]) => k.slice(-24)), notPlaying: why});
     // an opponent idle for limits.json idle_timer_minutes (the user, 2026-10-15: 5, maybe 3 later) since our choice gets the battle
     // timer turned on, once a game: the bot never starts it on a player who is moving, but a game held open for an hour (a Bo1 opponent
     // stopped at turn 3 at 1:08 am, 2026-10-15) blocked the bot, which does not search while a game is open
@@ -467,7 +485,7 @@ async function handleRequest(room, R) {
 }
 function onEnd(room, R, winner) {
   if (R.done) return; R.done = true;
-  if (finished.has(room)) { setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; }, 5000); return; }   // recorded before (see finished)
+  if (finished.has(room)) { setTimeout(() => { send(`${room}|/leave`); delete rooms[cur(room)]; }, 5000); return; }   // recorded before (see finished)
   finished.add(room);
   const won = winner && me && winner.toLowerCase() === me.toLowerCase();
   const mm = R.lines.map(l => /game-bestof\d-[a-z0-9]+-(\d+)/.exec(l)).find(Boolean);   // the best-of-3 this game belongs to (Bo1: the game itself)
@@ -476,6 +494,6 @@ function onEnd(room, R, winner) {
     wc: R.wc || []};   // the bot's win chance per turn (above)
   fs.appendFileSync(GAMES, JSON.stringify(g) + '\n'); fs.writeFileSync(path.join(OUT, room + '.log'), R.lines.join('\n') + '\n');
   log('game over', room.slice(-12), won ? 'won' : winner ? 'lost' : 'tie', 'turns', R.turn, 'opp', R.oppRating, 'me', myRating);
-  setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; }, 5000);
+  setTimeout(() => { send(`${room}|/leave`); delete rooms[cur(room)]; }, 5000);
 }
 connect();

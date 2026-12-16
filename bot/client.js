@@ -133,7 +133,7 @@ const rooms = {};   // room id -> {lines, side, req, done, oppRating, turn}
 // opponent from 10:41 am was followed by a 16-18 minute gap). Sends to the old name go to the new one
 const renamedTo = {};   // old room id -> new room id
 const cur = room => { for (let i = 0; i < 9 && renamedTo[room]; i++) room = renamedTo[room]; return room; };
-const endedOther = new Set();   // the other client's rooms whose game is over (left 8 s after it ends; see below)
+const endedOther = new Set(), leavePending = new Set();   // the other client's rooms whose game is over; those whose 8-s leave (below) is not sent yet
 function send(s) {   // a send while the socket is down (a reconnect after the Mac slept, 2026-10-13) is dropped, not thrown: it crashed the Bo3 client
   if (!ws || ws.readyState !== WebSocket.OPEN) { log('not connected, dropped:', s.split('|').slice(-1)[0].slice(0, 40)); return; }
   { const r0 = s.split('|')[0]; if (r0 && renamedTo[r0]) s = cur(r0) + s.slice(r0.length); }
@@ -215,7 +215,8 @@ async function onMessage(m) {
         if (endedOther.has(room)) endedOther.add(nu);
         log('room renamed', room.slice(-12), '->', nu.slice(-12));
         // the game is over and its leave was already sent (to the old name, which the server no longer knows): leave the new one
-        if (!had && (finished.has(room) || endedOther.has(room))) setTimeout(() => { send(`${nu}|/leave`); delete rooms[nu]; }, 3000);
+        // (a leave still pending goes to the new name by itself; a second one drew a popup for each such room, 2026-12-16)
+        if (!had && !leavePending.has(room) && (finished.has(room) || endedOther.has(room))) setTimeout(() => { send(`${nu}|/leave`); delete rooms[nu]; }, 3000);
         continue;
       }
       if (p[1] === 'deinit' || p[1] === 'noinit') { delete rooms[room]; continue; }   // we left the room (or it is gone): forget it
@@ -224,7 +225,7 @@ async function onMessage(m) {
         // sends it, so this one stayed in each finished room. A login puts every game room the account is still in back on its game list,
         // and Showdown refuses any search, in either format, above 5 listed games (2026-12-09: 11 finished Bo3 games were left so, and
         // neither bot played from 2:57 to 8:09 pm). Leave once it is over, never before
-        if ((p[1] === 'win' || p[1] === 'tie') && /^(battle|game)-/.test(room)) { endedOther.add(room); setTimeout(() => send(`${room}|/leave`), 8000); }
+        if ((p[1] === 'win' || p[1] === 'tie') && /^(battle|game)-/.test(room)) { endedOther.add(room); leavePending.add(room); setTimeout(() => { leavePending.delete(room); send(`${room}|/leave`); }, 8000); }
         continue;
       }
       const R = rooms[room] || (rooms[room] = {lines: [], side: null, req: null, done: finished.has(room), oppRating: null, turn: 0});

@@ -1,0 +1,4190 @@
+{
+ "leads": {
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Kingambit+Sneasler",
+      0.672216074121952,
+      0.5548542123723498,
+      0.5841946778097503,
+      6
+     ]
+    ]
+   }
+  },
+  "Balance: Dondozo + Rillaboom + Tatsugiri": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Kingambit",
+      0.6044051403468783,
+      0.5497769861146699,
+      0.563434024672722,
+      3
+     ]
+    ]
+   }
+  },
+  "Balance: Floette + Incineroar + Rillaboom (no Basculegion)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Rillaboom+Sneasler",
+      0.5674877449175797,
+      0.49817640906380944,
+      0.5155042430272521,
+      2
+     ]
+    ]
+   }
+  },
+  "Indeedee TR: Armarouge + Indeedee-F": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Basculegion",
+      0.5666189853570329,
+      0.5153273266037238,
+      0.5281502412920511,
+      1
+     ]
+    ]
+   }
+  },
+  "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Kingambit+Basculegion",
+      0.6747061080837952,
+      0.48861454774789725,
+      0.5351374378318717,
+      1
+     ]
+    ]
+   }
+  },
+  "Indeedee TR: Gardevoir + Indeedee-F + Sneasler": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Basculegion",
+      0.6566334404200967,
+      0.5155521208574265,
+      0.5508224507480941,
+      1
+     ]
+    ]
+   }
+  },
+  "Other Balance": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Regidrago+Sneasler",
+      0.6115667078881266,
+      0.5110205913449095,
+      0.5361571204807138,
+      6
+     ]
+    ]
+   }
+  },
+  "Other Perish": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Rillaboom",
+      0.5074449897551158,
+      0.45957431272889215,
+      0.47154198198544806,
+      2
+     ]
+    ]
+   }
+  },
+  "Other Snow": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Sneasler",
+      0.6229729880326438,
+      0.5538833715040504,
+      0.5711557756361987,
+      6
+     ]
+    ]
+   }
+  },
+  "Other Sun": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Sneasler+Basculegion",
+      0.5877973779762117,
+      0.5480738082681169,
+      0.5580047006951406,
+      5
+     ]
+    ]
+   }
+  },
+  "Other Tailwind": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Regidrago",
+      0.6425659611452789,
+      0.5341136568881014,
+      0.5612267329523958,
+      6
+     ]
+    ]
+   }
+  },
+  "Other Trick Room": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Kingambit+Sneasler",
+      0.5874966136282073,
+      0.50306386331049,
+      0.5241720508899194,
+      6
+     ]
+    ]
+   }
+  },
+  "Rain: Archaludon + Grimmsnarl + Pelipper": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Regidrago+Sneasler",
+      0.6284303770042456,
+      0.558109620921817,
+      0.5756898099424241,
+      4
+     ]
+    ]
+   }
+  },
+  "Rain: Archaludon + Pelipper (no Grimmsnarl)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Regidrago+Kingambit",
+      0.6284058923937496,
+      0.5289782271773428,
+      0.5538351434814445,
+      4
+     ]
+    ]
+   }
+  },
+  "Rain: Archaludon + Politoed": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Regidrago+Basculegion",
+      0.4965716139653721,
+      0.44380524899111484,
+      0.4569968402346791,
+      1
+     ]
+    ]
+   }
+  },
+  "Sand: Excadrill + Salamence + Tyranitar": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Kingambit",
+      0.6412114499959183,
+      0.5818811689171737,
+      0.5967137391868598,
+      3
+     ]
+    ]
+   }
+  },
+  "Sand: Excadrill + Tyranitar (no Salamence)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Kingambit",
+      0.6400313446414434,
+      0.5495298144030781,
+      0.5721551969626695,
+      3
+     ]
+    ]
+   }
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Regidrago",
+      0.5736875469498104,
+      0.5140700378618621,
+      0.5289744151338491,
+      6
+     ]
+    ]
+   }
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Kingambit",
+      0.6111203873319047,
+      0.5188482455858713,
+      0.5419162810223797,
+      6
+     ]
+    ]
+   }
+  },
+  "Snow: Heatran + Latios + Ninetales-Alola": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Rillaboom+Basculegion",
+      0.5852191039725467,
+      0.5550899614015814,
+      0.5626222470443227,
+      3
+     ]
+    ]
+   }
+  },
+  "Sun: Charizard + Venusaur": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Regidrago",
+      0.5791241424692672,
+      0.5774696792309721,
+      0.5778832950405459,
+      1
+     ]
+    ]
+   }
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Basculegion",
+      0.5726625459914412,
+      0.5242073464618668,
+      0.5363211463442604,
+      6
+     ]
+    ]
+   }
+  },
+  "Tailwind: Dondozo + Tatsugiri (no Rillaboom)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Basculegion",
+      0.42170324965947226,
+      0.35271804617041297,
+      0.3699643470426778,
+      1
+     ]
+    ]
+   }
+  },
+  "Tailwind: Dragapult + Heatran + Staraptor": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Raichu+Kingambit",
+      0.6184963940346152,
+      0.5770435738743603,
+      0.587406778914424,
+      1
+     ]
+    ]
+   }
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Kingambit+Sneasler",
+      0.6066064757469722,
+      0.5522065871667857,
+      0.5658065593118323,
+      6
+     ]
+    ]
+   }
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Kingambit+Sneasler",
+      0.5588426940169522,
+      0.4753730855925642,
+      0.4962404876986612,
+      6
+     ]
+    ]
+   }
+  },
+  "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Kingambit+Rillaboom",
+      0.48310731607719126,
+      0.3919615106459957,
+      0.4147479620037946,
+      1
+     ]
+    ]
+   }
+  },
+  "Trick Room: Delphox + Kingambit + Sneasler": {
+   "all": {
+    "weights": null,
+    "vals": [
+     [
+      "Regidrago+Sneasler",
+      0.6510304963402825,
+      0.5590420507845236,
+      0.5820391621734634,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "plans": {
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)||Raichu+Regidrago||Froslass + Heatran": {
+   "lines": null,
+   "pop": 0.6265029717226092,
+   "worst": 0.512509926999125,
+   "full": [
+    0.6259539458391967,
+    0.5180531224564063
+   ],
+   "reader": [
+    [
+     0.6137815750287727,
+     "Froslass: Protect | Heatran: Earth Power -> Raichu"
+    ],
+    [
+     0.2989951615973395,
+     "Froslass: Blizzard | Heatran: Protect"
+    ]
+   ],
+   "share": 0.0794,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     35,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Other Sun||Sneasler+Basculegion||Charizard + Garchomp": {
+   "lines": null,
+   "pop": 0.6131376662357909,
+   "worst": 0.5606909876868333,
+   "full": [
+    0.6144627562809978,
+    0.5654208827169207
+   ],
+   "reader": [
+    [
+     0.7030972860765984,
+     "Charizard: Protect | Garchomp: Stomping Tantrum -> Sneasler"
+    ],
+    [
+     0.29690271392340195,
+     "Charizard: Heat Wave | Garchomp: Protect"
+    ]
+   ],
+   "share": 0.0263,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     70,
+     "Sneasler: Fake Out -> Garchomp | Basculegion: Wave Crash -> Charizard"
+    ],
+    [
+     30,
+     "Sneasler: Close Combat -> Garchomp | Basculegion: Last Respects -> Garchomp"
+    ]
+   ]
+  },
+  "Snow: Heatran + Latios + Ninetales-Alola||Rillaboom+Basculegion||Latios + Raichu": {
+   "lines": null,
+   "pop": 0.5920628342972112,
+   "worst": 0.5466388710832345,
+   "full": [
+    0.5932132066637841,
+    0.560909422752865
+   ],
+   "reader": [
+    [
+     0.32391495411262367,
+     "Latios: Protect | Raichu: Fake Out -> Rillaboom"
+    ],
+    [
+     0.24230988724353159,
+     "Latios: switch | Raichu: Protect"
+    ],
+    [
+     0.2159285868659657,
+     "Latios: Tailwind | Raichu: Protect"
+    ]
+   ],
+   "share": 0.1025,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Rillaboom: Fake Out -> Raichu | Basculegion: Last Respects -> Latios"
+    ],
+    [
+     30,
+     "Rillaboom: switch -> Raichu | Basculegion: Wave Crash -> Raichu"
+    ],
+    [
+     25,
+     "Rillaboom: Grassy Glide -> Latios | Basculegion: Last Respects -> Latios"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Pelipper (no Grimmsnarl)||Regidrago+Kingambit||Archaludon + Pelipper": {
+   "lines": null,
+   "pop": 0.5761497904368534,
+   "worst": 0.4715233221485241,
+   "full": [
+    0.5748271961859884,
+    0.4736675357342669
+   ],
+   "reader": [
+    [
+     0.5111899694381011,
+     "Archaludon: Dragon Pulse -> Regidrago | Pelipper: Wide Guard"
+    ],
+    [
+     0.2767142939063332,
+     "Archaludon: Electro Shot -> Kingambit | Pelipper: Weather Ball -> Kingambit"
+    ],
+    [
+     0.17636131743436947,
+     "Archaludon: Dragon Pulse -> Regidrago | Pelipper: Tailwind"
+    ]
+   ],
+   "share": 0.1135,
+   "back": [
+    "Raichu",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     35,
+     "Regidrago: Dragon Energy | Kingambit: Sucker Punch -> Archaludon"
+    ],
+    [
+     35,
+     "Regidrago: Dragon Pulse -> Pelipper | Kingambit: Low Kick -> Archaludon"
+    ],
+    [
+     30,
+     "Regidrago: Dragon Pulse -> Pelipper | Kingambit: switch -> Raichu"
+    ]
+   ]
+  },
+  "Sand: Excadrill + Salamence + Tyranitar||Raichu+Kingambit||Salamence + Sneasler": {
+   "lines": null,
+   "pop": 0.678352522685982,
+   "worst": 0.6253732766322629,
+   "full": [
+    0.678352522685982,
+    0.6253732766322629
+   ],
+   "reader": [
+    [
+     0.5801072449988749,
+     "Salamence: Tailwind | Sneasler: Close Combat -> Raichu"
+    ],
+    [
+     0.41989275500112516,
+     "Salamence: Tailwind | Sneasler: Fake Out -> Raichu"
+    ]
+   ],
+   "share": 0.0894,
+   "back": [
+    "Rillaboom",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Sneasler (Mega) | Kingambit: Kowtow Cleave -> Sneasler"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler||Raichu+Kingambit||Regieleki + Sneasler": {
+   "lines": null,
+   "pop": 0.6817885290683666,
+   "worst": 0.535688019299777,
+   "full": [
+    0.6802051942327233,
+    0.5440989857049794
+   ],
+   "reader": [
+    [
+     0.49254748443528507,
+     "Regieleki: Protect | Sneasler: Fake Out -> Raichu"
+    ],
+    [
+     0.273243478245202,
+     "Regieleki: Thunderbolt -> Kingambit | Sneasler: Protect"
+    ],
+    [
+     0.12611925515706104,
+     "Regieleki: Protect | Sneasler: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.0576,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Raichu: Fake Out -> Sneasler (Mega) | Kingambit: Kowtow Cleave -> Regieleki"
+    ],
+    [
+     15,
+     "Raichu: Fake Out -> Sneasler (Mega) | Kingambit: Kowtow Cleave -> Sneasler"
+    ]
+   ]
+  },
+  "Indeedee TR: Gardevoir + Indeedee-F + Sneasler||Raichu+Basculegion||Gardevoir + Indeedee-F": {
+   "lines": null,
+   "pop": 0.6566334404200967,
+   "worst": 0.5155521208574265,
+   "full": [
+    0.6566334404200967,
+    0.5155521208574265
+   ],
+   "reader": [
+    [
+     0.9823294399900773,
+     "Gardevoir: Hyper Voice | Indeedee-F: Follow Me"
+    ]
+   ],
+   "share": 0.2389,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": true,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Zap Cannon -> Gardevoir (Mega) | Basculegion: Flip Turn -> Gardevoir"
+    ]
+   ]
+  },
+  "Other Trick Room||Kingambit+Sneasler||Heatran + Raichu": {
+   "lines": null,
+   "pop": 0.49633723253477235,
+   "worst": 0.4399105759517259,
+   "full": [
+    0.49537021705534273,
+    0.44152037777529696
+   ],
+   "reader": [
+    [
+     0.7855303386214143,
+     "Heatran: Magma Storm -> Kingambit | Raichu: Fake Out -> Sneasler"
+    ],
+    [
+     0.21446966137858578,
+     "Heatran: Earth Power -> Kingambit | Raichu: Zap Cannon -> Kingambit"
+    ]
+   ],
+   "share": 0.0192,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Protect"
+    ],
+    [
+     35,
+     "Kingambit: switch -> Raichu | Sneasler: Close Combat -> Heatran"
+    ]
+   ]
+  },
+  "Other Balance||Regidrago+Sneasler||Raichu + Rillaboom": {
+   "lines": null,
+   "pop": 0.580110864215117,
+   "worst": 0.459364162802048,
+   "full": [
+    0.588133424485605,
+    0.46248980861835765
+   ],
+   "reader": [
+    [
+     0.8286549134110652,
+     "Raichu: Fake Out -> Sneasler | Rillaboom: Fake Out -> Regidrago"
+    ]
+   ],
+   "share": 0.0166,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Rillaboom"
+    ]
+   ]
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)||Kingambit+Sneasler||Regidrago + Whimsicott": {
+   "lines": null,
+   "pop": 0.5823637302218864,
+   "worst": 0.5445333426026623,
+   "full": [
+    0.5794551950466754,
+    0.5487343990017318
+   ],
+   "reader": [
+    [
+     0.32692126340425626,
+     "Regidrago: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.21387002746119804,
+     "Regidrago: Protect | Whimsicott: switch"
+    ],
+    [
+     0.19954253624286303,
+     "Regidrago: switch | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.1969,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     80,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Fake Out -> Regidrago"
+    ],
+    [
+     20,
+     "Kingambit: Kowtow Cleave -> Regidrago | Sneasler: Fake Out -> Regidrago"
+    ]
+   ]
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)||Kingambit+Sneasler||Gholdengo + Whimsicott": {
+   "lines": null,
+   "pop": 0.6436467735119815,
+   "worst": 0.5302292585885369,
+   "full": [
+    0.6439402381366579,
+    0.5371219783391756
+   ],
+   "reader": [
+    [
+     0.49777022641795354,
+     "Gholdengo: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.49531333830564206,
+     "Gholdengo: Make It Rain | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.0413,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Kingambit: Kowtow Cleave -> Gholdengo | Sneasler: Dire Claw -> Whimsicott"
+    ],
+    [
+     35,
+     "Kingambit: Kowtow Cleave -> Gholdengo | Sneasler: Protect"
+    ],
+    [
+     20,
+     "Kingambit: Sucker Punch -> Gholdengo | Sneasler: Dire Claw -> Whimsicott"
+    ]
+   ]
+  },
+  "Other Balance||Regidrago+Sneasler||Raichu + Sneasler": {
+   "lines": null,
+   "pop": 0.5783817819298431,
+   "worst": 0.4342921354349296,
+   "full": [
+    0.5384605740222697,
+    0.45013306493516586
+   ],
+   "reader": [
+    [
+     0.7053882957057673,
+     "Raichu: Fake Out -> Sneasler | Sneasler: Fake Out -> Regidrago"
+    ],
+    [
+     0.10477875478813717,
+     "Raichu: Fake Out -> Regidrago | Sneasler: Swords Dance"
+    ]
+   ],
+   "share": 0.0155,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Sneasler"
+    ]
+   ]
+  },
+  "Other Trick Room||Kingambit+Sneasler||Farigiraf + Primarina": {
+   "lines": null,
+   "pop": 0.585596145400628,
+   "worst": 0.5120387449591077,
+   "full": [
+    0.5696434790387249,
+    0.5242397979841372
+   ],
+   "reader": [
+    [
+     0.29852679645227476,
+     "Farigiraf: Protect | Primarina: switch"
+    ],
+    [
+     0.2528710068680383,
+     "Farigiraf: Psychic -> Sneasler | Primarina: Protect"
+    ],
+    [
+     0.23523936843941795,
+     "Farigiraf: Trick Room | Primarina: Protect"
+    ]
+   ],
+   "share": 0.0188,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Protect"
+    ],
+    [
+     45,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Dire Claw -> Primarina"
+    ],
+    [
+     5,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Close Combat -> Primarina"
+    ]
+   ]
+  },
+  "Tailwind: Dondozo + Tatsugiri (no Rillaboom)||Raichu+Basculegion||Dondozo + Tatsugiri": {
+   "lines": null,
+   "pop": 0.4217032496594723,
+   "worst": 0.35271804617041297,
+   "full": [
+    0.4214266891339775,
+    0.35406352454807155
+   ],
+   "reader": [
+    [
+     0.8201715528437492,
+     "Dondozo: Protect | Tatsugiri: (commanding)"
+    ],
+    [
+     0.1798284471562508,
+     "Dondozo: Earthquake | Tatsugiri: (commanding)"
+    ]
+   ],
+   "share": 0.0941,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Dondozo | Basculegion: Flip Turn -> Tatsugiri"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler||Raichu+Kingambit||Froslass + Heatran": {
+   "lines": null,
+   "pop": 0.6052753284434216,
+   "worst": 0.5058284697956834,
+   "full": [
+    0.5966806400439704,
+    0.517186493979678
+   ],
+   "reader": [
+    [
+     0.45802082073060607,
+     "Froslass: Blizzard | Heatran: Protect"
+    ],
+    [
+     0.24667763892680553,
+     "Froslass: Aurora Veil | Heatran: Heat Wave"
+    ],
+    [
+     0.15898523656019478,
+     "Froslass: Protect | Heatran: Heat Wave"
+    ]
+   ],
+   "share": 0.0519,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Kingambit: Kowtow Cleave -> Froslass"
+    ],
+    [
+     40,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Kingambit: Low Kick -> Heatran"
+    ],
+    [
+     20,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Kingambit: Low Kick -> Heatran"
+    ]
+   ]
+  },
+  "Sand: Excadrill + Salamence + Tyranitar||Raichu+Kingambit||Excadrill + Tyranitar": {
+   "lines": null,
+   "pop": 0.6144976372294764,
+   "worst": 0.5544023723557421,
+   "full": [
+    0.6135755607607015,
+    0.5576958736447393
+   ],
+   "reader": [
+    [
+     0.647927611948182,
+     "Excadrill: High Horsepower -> Kingambit | Tyranitar: Protect"
+    ],
+    [
+     0.32008361611083125,
+     "Excadrill: Protect | Tyranitar: Rock Slide"
+    ]
+   ],
+   "share": 0.2294,
+   "back": [
+    "Rillaboom",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Raichu: Fake Out -> Excadrill (Mega) | Kingambit: Low Kick -> Tyranitar"
+    ],
+    [
+     35,
+     "Raichu: Fake Out -> Excadrill | Kingambit: Kowtow Cleave -> Excadrill"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Pelipper (no Grimmsnarl)||Regidrago+Kingambit||Basculegion + Pelipper": {
+   "lines": null,
+   "pop": 0.7514832460278438,
+   "worst": 0.6239836477052437,
+   "full": [
+    0.7514832460278438,
+    0.6239836477052437
+   ],
+   "reader": [
+    [
+     0.8467450672859224,
+     "Basculegion: switch | Pelipper: Protect"
+    ],
+    [
+     0.15325493271407753,
+     "Basculegion: Wave Crash -> Regidrago | Pelipper: Tailwind"
+    ]
+   ],
+   "share": 0.0513,
+   "back": [
+    "Raichu",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Regidrago: Dragon Energy | Kingambit: Sucker Punch -> Basculegion"
+    ]
+   ]
+  },
+  "Snow: Heatran + Latios + Ninetales-Alola||Rillaboom+Basculegion||Ninetales-Alola + Raichu": {
+   "lines": null,
+   "pop": 0.5184789742365702,
+   "worst": 0.5040816233957858,
+   "full": [
+    0.520873860947722,
+    0.5120313681366352
+   ],
+   "reader": [
+    [
+     0.4295389563069569,
+     "Ninetales-Alola: Blizzard | Raichu: Fake Out -> Rillaboom"
+    ],
+    [
+     0.3188588770704795,
+     "Ninetales-Alola: Aurora Veil | Raichu: Protect"
+    ],
+    [
+     0.20831070387393646,
+     "Ninetales-Alola: Aurora Veil | Raichu: Zap Cannon -> Basculegion"
+    ]
+   ],
+   "share": 0.1373,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Rillaboom: switch -> Raichu | Basculegion: Wave Crash -> Ninetales-Alola"
+    ],
+    [
+     35,
+     "Rillaboom: Fake Out -> Raichu | Basculegion: Wave Crash -> Raichu"
+    ],
+    [
+     25,
+     "Rillaboom: Grassy Glide -> Ninetales-Alola | Basculegion: Wave Crash -> Ninetales-Alola"
+    ]
+   ]
+  },
+  "Other Sun||Sneasler+Basculegion||Garchomp + Whimsicott": {
+   "lines": null,
+   "pop": 0.5208234607428229,
+   "worst": 0.4955799511606056,
+   "full": [
+    0.5202775250189623,
+    0.4967023437220185
+   ],
+   "reader": [
+    [
+     0.5448595318798196,
+     "Garchomp: Earthquake | Whimsicott: Tailwind"
+    ],
+    [
+     0.3985546957822116,
+     "Garchomp: Protect | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.0266,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Sneasler: Fake Out -> Garchomp | Basculegion: Last Respects -> Whimsicott"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)||Raichu+Regidrago||Froslass + Primarina": {
+   "lines": null,
+   "pop": 0.5939562103623797,
+   "worst": 0.5305660548004592,
+   "full": [
+    0.594626602698322,
+    0.5346241647882474
+   ],
+   "reader": [
+    [
+     0.5199832180023736,
+     "Froslass: Blizzard | Primarina: Protect"
+    ],
+    [
+     0.3154588872862872,
+     "Froslass: Protect | Primarina: Moonblast -> Raichu"
+    ],
+    [
+     0.16455789471133936,
+     "Froslass: Protect | Primarina: Moonblast -> Regidrago"
+    ]
+   ],
+   "share": 0.0505,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Raichu: Zap Cannon -> Primarina (Mega) | Regidrago: Protect"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     25,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Protect"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom||Kingambit+Sneasler||Farigiraf + Rillaboom": {
+   "lines": null,
+   "pop": 0.5036490827666387,
+   "worst": 0.4576468772343511,
+   "full": [
+    0.5058879533736803,
+    0.46026616465349746
+   ],
+   "reader": [
+    [
+     0.7222694995328682,
+     "Farigiraf: Trick Room | Rillaboom: Fake Out -> Sneasler"
+    ],
+    [
+     0.2777305004671318,
+     "Farigiraf: Trick Room | Rillaboom: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.1971,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Dire Claw -> Rillaboom"
+    ],
+    [
+     35,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Protect"
+    ]
+   ]
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)||Kingambit+Sneasler||Heatran + Whimsicott": {
+   "lines": null,
+   "pop": 0.5922854194524589,
+   "worst": 0.5634867489748852,
+   "full": [
+    0.5918054755351737,
+    0.5660024058382329
+   ],
+   "reader": [
+    [
+     0.45357620169282103,
+     "Heatran: switch | Whimsicott: Protect"
+    ],
+    [
+     0.291571404385559,
+     "Heatran: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.23140974646367057,
+     "Heatran: Earth Power -> Sneasler | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.0303,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     75,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Fake Out -> Heatran"
+    ],
+    [
+     15,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     10,
+     "Kingambit: Low Kick -> Heatran | Sneasler: Fake Out -> Heatran"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom||Kingambit+Sneasler||Incineroar + Raichu": {
+   "lines": null,
+   "pop": 0.5542144259636864,
+   "worst": 0.4385801346703462,
+   "full": [
+    0.5553577485982804,
+    0.43858013467034623
+   ],
+   "reader": [
+    [
+     0.55771982806851,
+     "Incineroar: Fake Out -> Sneasler | Raichu: Fake Out -> Kingambit"
+    ],
+    [
+     0.20037267368366724,
+     "Incineroar: Flare Blitz -> Kingambit | Raichu: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.0486,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     90,
+     "Kingambit: Sucker Punch -> Raichu | Sneasler: Fake Out -> Incineroar"
+    ],
+    [
+     10,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Fake Out -> Incineroar"
+    ]
+   ]
+  },
+  "Other Trick Room||Kingambit+Sneasler||Farigiraf + Heatran": {
+   "lines": null,
+   "pop": 0.5652948997635152,
+   "worst": 0.48557205963101324,
+   "full": [
+    0.5651374880789055,
+    0.4857832044030573
+   ],
+   "reader": [
+    [
+     0.5875154821655318,
+     "Farigiraf: Psychic -> Sneasler | Heatran: Protect"
+    ],
+    [
+     0.41248451783446816,
+     "Farigiraf: Psychic -> Sneasler | Heatran: Flamethrower -> Kingambit"
+    ]
+   ],
+   "share": 0.0272,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     60,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     40,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Protect"
+    ]
+   ]
+  },
+  "Other Snow||Raichu+Sneasler||Froslass + Sneasler": {
+   "lines": null,
+   "pop": 0.5806974537868924,
+   "worst": 0.5024319070721375,
+   "full": [
+    0.5808254361202565,
+    0.5025910675963109
+   ],
+   "reader": [
+    [
+     0.751663095570617,
+     "Froslass: Blizzard | Sneasler: Fake Out -> Raichu"
+    ],
+    [
+     0.24833690442938305,
+     "Froslass: Protect | Sneasler: Fake Out -> Sneasler"
+    ]
+   ],
+   "share": 0.0517,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     95,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Sneasler: Fake Out -> Sneasler"
+    ],
+    [
+     5,
+     "Raichu: Zap Cannon -> Sneasler (Mega) | Sneasler: Fake Out -> Sneasler"
+    ]
+   ]
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott||Raichu+Basculegion||Regidrago + Whimsicott": {
+   "lines": null,
+   "pop": 0.5277266270519115,
+   "worst": 0.4994941111494547,
+   "full": [
+    0.5260224589964408,
+    0.5030630406033344
+   ],
+   "reader": [
+    [
+     0.7049038794536473,
+     "Regidrago: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.2950961205463527,
+     "Regidrago: Dragon Energy | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.1982,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Regidrago (Mega) | Basculegion: Last Respects -> Whimsicott"
+    ]
+   ]
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom||Kingambit+Sneasler||Raichu + Rillaboom": {
+   "lines": null,
+   "pop": 0.6052333895110695,
+   "worst": 0.47034274853058267,
+   "full": [
+    0.6068031020645417,
+    0.4704060740108748
+   ],
+   "reader": [
+    [
+     0.9482168684063187,
+     "Raichu: Fake Out -> Sneasler | Rillaboom: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.0548,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Fake Out -> Raichu"
+    ],
+    [
+     30,
+     "Kingambit: switch -> Raichu | Sneasler: Dire Claw -> Rillaboom"
+    ],
+    [
+     20,
+     "Kingambit: Kowtow Cleave -> Rillaboom | Sneasler: Fake Out -> Raichu"
+    ]
+   ]
+  },
+  "Other Tailwind||Raichu+Regidrago||Primarina + Raichu": {
+   "lines": null,
+   "pop": 0.6560276478946295,
+   "worst": 0.47272616973358694,
+   "full": [
+    0.651074816263696,
+    0.4769985037530624
+   ],
+   "reader": [
+    [
+     0.8586237278185604,
+     "Primarina: Moonblast -> Regidrago | Raichu: Fake Out -> Raichu"
+    ]
+   ],
+   "share": 0.0241,
+   "back": [
+    "Sneasler",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Zap Cannon -> Primarina (Mega) | Regidrago: Dragon Pulse -> Raichu"
+    ]
+   ]
+  },
+  "Other Snow||Raichu+Sneasler||Heatran + Rillaboom": {
+   "lines": null,
+   "pop": 0.621759195593975,
+   "worst": 0.6042745668835202,
+   "full": [
+    0.621421060147551,
+    0.6050979694736397
+   ],
+   "reader": [
+    [
+     0.2978321578154781,
+     "Heatran: Protect | Rillaboom: Fake Out -> Raichu"
+    ],
+    [
+     0.21857007268294193,
+     "Heatran: Earth Power -> Sneasler | Rillaboom: U-turn -> Sneasler"
+    ],
+    [
+     0.17798628667562807,
+     "Heatran: Protect | Rillaboom: switch"
+    ]
+   ],
+   "share": 0.0202,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Raichu: Fake Out -> Rillaboom (Mega) | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Rillaboom (Mega) | Sneasler: Fake Out -> Rillaboom"
+    ],
+    [
+     25,
+     "Raichu: Fake Out -> Rillaboom (Mega) | Sneasler: Dire Claw -> Rillaboom"
+    ]
+   ]
+  },
+  "Other Tailwind||Raichu+Regidrago||Salamence + Sneasler": {
+   "lines": null,
+   "pop": 0.6164422819774653,
+   "worst": 0.5511970642067746,
+   "full": [
+    0.6197515437304781,
+    0.5735916890828494
+   ],
+   "reader": [
+    [
+     0.3491476828226657,
+     "Salamence: Draco Meteor -> Raichu | Sneasler: Protect"
+    ],
+    [
+     0.2372730016369417,
+     "Salamence: Protect | Sneasler: Close Combat -> Regidrago"
+    ],
+    [
+     0.17802253598751155,
+     "Salamence: Draco Meteor -> Regidrago | Sneasler: Close Combat -> Regidrago"
+    ]
+   ],
+   "share": 0.0386,
+   "back": [
+    "Sneasler",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Raichu: Fake Out -> Salamence (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     40,
+     "Raichu: Zap Cannon -> Sneasler (Mega) | Regidrago: Protect"
+    ],
+    [
+     15,
+     "Raichu: Fake Out -> Sneasler (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Balance: Floette + Incineroar + Rillaboom (no Basculegion)||Rillaboom+Sneasler||Floette-Eternal + Incineroar": {
+   "lines": null,
+   "pop": 0.595091204311465,
+   "worst": 0.5078506815176682,
+   "full": [
+    0.5861395876617123,
+    0.5233889014508467
+   ],
+   "reader": [
+    [
+     0.36883143609646246,
+     "Floette-Eternal: Protect | Incineroar: Fake Out -> Sneasler"
+    ],
+    [
+     0.337577417613667,
+     "Floette-Eternal: Dazzling Gleam | Incineroar: switch"
+    ],
+    [
+     0.11670634783606021,
+     "Floette-Eternal: Protect | Incineroar: switch"
+    ]
+   ],
+   "share": 0.1309,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Rillaboom: Fake Out -> Incineroar | Sneasler: Dire Claw -> Floette-Eternal"
+    ],
+    [
+     35,
+     "Rillaboom: Fake Out -> Incineroar | Sneasler: Close Combat -> Incineroar"
+    ],
+    [
+     15,
+     "Rillaboom: switch -> Raichu | Sneasler: Dire Claw -> Floette-Eternal"
+    ]
+   ]
+  },
+  "Balance: Floette + Incineroar + Rillaboom (no Basculegion)||Rillaboom+Sneasler||Floette-Eternal + Rillaboom": {
+   "lines": null,
+   "pop": 0.5103153899387888,
+   "worst": 0.47813903146554837,
+   "full": [
+    0.51618377498858,
+    0.48118110744312725
+   ],
+   "reader": [
+    [
+     0.7677550158162175,
+     "Floette-Eternal: switch | Rillaboom: Fake Out -> Sneasler"
+    ]
+   ],
+   "share": 0.0632,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Rillaboom: switch -> Basculegion | Sneasler: Fake Out -> Floette-Eternal"
+    ],
+    [
+     35,
+     "Rillaboom: Wood Hammer -> Floette-Eternal | Sneasler: Fake Out -> Rillaboom"
+    ],
+    [
+     15,
+     "Rillaboom: Wood Hammer -> Floette-Eternal | Sneasler: Fake Out -> Floette-Eternal"
+    ]
+   ]
+  },
+  "Other Snow||Raichu+Sneasler||Ninetales-Alola + Rillaboom": {
+   "lines": null,
+   "pop": 0.6187355359615406,
+   "worst": 0.5673062703068614,
+   "full": [
+    0.6109532412469189,
+    0.5723588666206655
+   ],
+   "reader": [
+    [
+     0.21321900121388446,
+     "Ninetales-Alola: Blizzard | Rillaboom: switch"
+    ],
+    [
+     0.1604758930080238,
+     "Ninetales-Alola: Blizzard | Rillaboom: Fake Out -> Raichu"
+    ],
+    [
+     0.15829770559695472,
+     "Ninetales-Alola: Protect | Rillaboom: Fake Out -> Sneasler"
+    ]
+   ],
+   "share": 0.0201,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     70,
+     "Raichu: Zap Cannon -> Ninetales-Alola (Mega) | Sneasler: Fake Out -> Rillaboom"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Rillaboom (Mega) | Sneasler: Fake Out -> Rillaboom"
+    ]
+   ]
+  },
+  "Trick Room: Delphox + Kingambit + Sneasler||Regidrago+Sneasler||Kingambit + Sneasler": {
+   "lines": null,
+   "pop": 0.6510304963402825,
+   "worst": 0.5590420507845236,
+   "full": [
+    0.646637129987308,
+    0.5613717773696572
+   ],
+   "reader": [
+    [
+     0.6875005113987736,
+     "Kingambit: Swords Dance | Sneasler: Fake Out -> Sneasler"
+    ],
+    [
+     0.2992927021294165,
+     "Kingambit: switch | Sneasler: Fake Out -> Regidrago"
+    ]
+   ],
+   "share": 0.209,
+   "back": [
+    "Rillaboom",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Regidrago: Dragon Energy | Sneasler: Close Combat -> Kingambit"
+    ]
+   ]
+  },
+  "Other Tailwind||Raichu+Regidrago||Rillaboom + Salamence": {
+   "lines": null,
+   "pop": 0.6517072963992291,
+   "worst": 0.48162176866372397,
+   "full": [
+    0.6463591533708405,
+    0.492792606233344
+   ],
+   "reader": [
+    [
+     0.41241620253067846,
+     "Rillaboom: High Horsepower -> Raichu | Salamence: Protect"
+    ],
+    [
+     0.3132765864754906,
+     "Rillaboom: Fake Out -> Regidrago | Salamence: Draco Meteor -> Regidrago"
+    ],
+    [
+     0.1906364413289641,
+     "Rillaboom: High Horsepower -> Raichu | Salamence: Draco Meteor -> Regidrago"
+    ]
+   ],
+   "share": 0.0273,
+   "back": [
+    "Sneasler",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     35,
+     "Raichu: Fake Out -> Rillaboom | Regidrago: Dragon Energy"
+    ],
+    [
+     35,
+     "Raichu: Zap Cannon -> Salamence (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     30,
+     "Raichu: Fake Out -> Salamence | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom||Kingambit+Sneasler||Basculegion + Floette-Eternal": {
+   "lines": null,
+   "pop": 0.6951840512633976,
+   "worst": 0.6372582917539554,
+   "full": [
+    0.6959078298938401,
+    0.6422703900274507
+   ],
+   "reader": [
+    [
+     0.43680053856368983,
+     "Basculegion: switch | Floette-Eternal: Protect"
+    ],
+    [
+     0.30690176688961,
+     "Basculegion: Liquidation -> Sneasler | Floette-Eternal: Protect"
+    ],
+    [
+     0.17054771732442653,
+     "Basculegion: switch | Floette-Eternal: Dazzling Gleam"
+    ]
+   ],
+   "share": 0.0542,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Kingambit: Sucker Punch -> Basculegion | Sneasler: Dire Claw -> Basculegion"
+    ],
+    [
+     40,
+     "Kingambit: Kowtow Cleave -> Basculegion | Sneasler: Dire Claw -> Floette-Eternal"
+    ],
+    [
+     15,
+     "Kingambit: Iron Head -> Floette-Eternal | Sneasler: Protect"
+    ]
+   ]
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott||Raichu+Basculegion||Sneasler + Whimsicott": {
+   "lines": null,
+   "pop": 0.6278110759981235,
+   "worst": 0.5611596602315524,
+   "full": [
+    0.6291263215211043,
+    0.5634891425338378
+   ],
+   "reader": [
+    [
+     0.44613402412221115,
+     "Sneasler: switch | Whimsicott: Protect"
+    ],
+    [
+     0.37470376918262477,
+     "Sneasler: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.15828200386341462,
+     "Sneasler: Fake Out -> Raichu | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.1005,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Raichu: Zap Cannon -> Whimsicott (Mega) | Basculegion: Wave Crash -> Sneasler"
+    ],
+    [
+     40,
+     "Raichu: Fake Out -> Whimsicott (Mega) | Basculegion: Wave Crash -> Sneasler"
+    ],
+    [
+     10,
+     "Raichu: Zap Cannon -> Sneasler (Mega) | Basculegion: Last Respects -> Whimsicott"
+    ]
+   ]
+  },
+  "Other Snow||Raichu+Sneasler||Froslass + Rillaboom": {
+   "lines": null,
+   "pop": 0.5905915110650188,
+   "worst": 0.5248872748695973,
+   "full": [
+    0.5970071460446023,
+    0.5267893943888173
+   ],
+   "reader": [
+    [
+     0.31232260347207574,
+     "Froslass: Protect | Rillaboom: Fake Out -> Sneasler"
+    ],
+    [
+     0.2783431305691804,
+     "Froslass: Blizzard | Rillaboom: switch"
+    ],
+    [
+     0.22960888139419558,
+     "Froslass: Blizzard | Rillaboom: High Horsepower -> Raichu"
+    ]
+   ],
+   "share": 0.0468,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Sneasler: Fake Out -> Rillaboom"
+    ],
+    [
+     10,
+     "Raichu: Zap Cannon -> Rillaboom (Mega) | Sneasler: Dire Claw -> Rillaboom"
+    ],
+    [
+     5,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Sneasler: Close Combat -> Rillaboom"
+    ]
+   ]
+  },
+  "Other Trick Room||Kingambit+Sneasler||Primarina + Raichu": {
+   "lines": null,
+   "pop": 0.5710613542022328,
+   "worst": 0.5392265032595339,
+   "full": [
+    0.5829834424049464,
+    0.564299873886894
+   ],
+   "reader": [
+    [
+     0.4254781194392246,
+     "Primarina: Hyper Voice | Raichu: Fake Out -> Sneasler"
+    ],
+    [
+     0.2630769510622666,
+     "Primarina: Hyper Voice | Raichu: Zap Cannon -> Sneasler"
+    ],
+    [
+     0.1803412607248175,
+     "Primarina: Hyper Voice | Raichu: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.0222,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Dire Claw -> Primarina"
+    ],
+    [
+     30,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Protect"
+    ],
+    [
+     25,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: switch -> Raichu"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom||Kingambit+Sneasler||Camerupt + Farigiraf": {
+   "lines": null,
+   "pop": 0.5380131011326597,
+   "worst": 0.4413276037271704,
+   "full": [
+    0.5389970657153887,
+    0.44396473678557336
+   ],
+   "reader": [
+    [
+     0.620460572599702,
+     "Camerupt: Earth Power -> Kingambit | Farigiraf: Psychic -> Sneasler"
+    ],
+    [
+     0.332070979990958,
+     "Camerupt: Protect | Farigiraf: Trick Room"
+    ]
+   ],
+   "share": 0.0576,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Kingambit: Kowtow Cleave -> Camerupt | Sneasler: Close Combat -> Camerupt"
+    ],
+    [
+     45,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Protect"
+    ],
+    [
+     5,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Dire Claw -> Farigiraf"
+    ]
+   ]
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)||Kingambit+Sneasler||Charizard + Whimsicott": {
+   "lines": null,
+   "pop": 0.5880292255121934,
+   "worst": 0.5552988822760828,
+   "full": [
+    0.5831360779980119,
+    0.5579540598444985
+   ],
+   "reader": [
+    [
+     0.44235253759063803,
+     "Charizard: switch | Whimsicott: Protect"
+    ],
+    [
+     0.35548892086550604,
+     "Charizard: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.15757971495291753,
+     "Charizard: Heat Wave | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.0229,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Fake Out -> Charizard"
+    ],
+    [
+     15,
+     "Kingambit: Kowtow Cleave -> Charizard | Sneasler: Fake Out -> Charizard"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom||Kingambit+Sneasler||Farigiraf + Incineroar": {
+   "lines": null,
+   "pop": 0.5858737227870047,
+   "worst": 0.4773467507277258,
+   "full": [
+    0.5848102960366137,
+    0.48190170618386957
+   ],
+   "reader": [
+    [
+     0.5865425286866228,
+     "Farigiraf: Protect | Incineroar: Fake Out -> Sneasler"
+    ],
+    [
+     0.25946129099794846,
+     "Farigiraf: Trick Room | Incineroar: Fake Out -> Sneasler"
+    ],
+    [
+     0.1029925584837615,
+     "Farigiraf: Trick Room | Incineroar: Flare Blitz -> Kingambit"
+    ]
+   ],
+   "share": 0.2474,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     55,
+     "Kingambit: Low Kick -> Incineroar | Sneasler: Close Combat -> Incineroar"
+    ],
+    [
+     40,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Protect"
+    ],
+    [
+     5,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Close Combat -> Incineroar"
+    ]
+   ]
+  },
+  "Other Tailwind||Raichu+Regidrago||Rillaboom + Sneasler": {
+   "lines": null,
+   "pop": 0.5776136990979595,
+   "worst": 0.5220470556980044,
+   "full": [
+    0.5798282956489382,
+    0.5335449091418881
+   ],
+   "reader": [
+    [
+     0.35368835694766265,
+     "Rillaboom: Fake Out -> Regidrago | Sneasler: Close Combat -> Regidrago"
+    ],
+    [
+     0.3412211840039361,
+     "Rillaboom: Wood Hammer -> Raichu | Sneasler: Protect"
+    ],
+    [
+     0.13099095899854965,
+     "Rillaboom: Fake Out -> Regidrago | Sneasler: Close Combat -> Raichu"
+    ]
+   ],
+   "share": 0.0285,
+   "back": [
+    "Sneasler",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     80,
+     "Raichu: Protect (Mega) | Regidrago: Protect"
+    ],
+    [
+     15,
+     "Raichu: Fake Out -> Sneasler (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     5,
+     "Raichu: Zap Cannon -> Rillaboom (Mega) | Regidrago: Protect"
+    ]
+   ]
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott||Raichu+Basculegion||Charizard + Whimsicott": {
+   "lines": null,
+   "pop": 0.5926240354721422,
+   "worst": 0.5651358243942695,
+   "full": [
+    0.592054835936683,
+    0.570963719136545
+   ],
+   "reader": [
+    [
+     0.7664208482007385,
+     "Charizard: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.14425443427403256,
+     "Charizard: Weather Ball -> Raichu | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.0809,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     70,
+     "Raichu: Fake Out -> Whimsicott (Mega) | Basculegion: Wave Crash -> Charizard"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Whimsicott (Mega) | Basculegion: Last Respects -> Whimsicott"
+    ]
+   ]
+  },
+  "Other Snow||Raichu+Sneasler||Heatran + Ninetales-Alola": {
+   "lines": null,
+   "pop": 0.6684916723598417,
+   "worst": 0.5963099596728616,
+   "full": [
+    0.6665033995628794,
+    0.598605009686518
+   ],
+   "reader": [
+    [
+     0.5314211429973029,
+     "Heatran: Protect | Ninetales-Alola: Blizzard"
+    ],
+    [
+     0.27803647365752465,
+     "Heatran: switch | Ninetales-Alola: Protect"
+    ],
+    [
+     0.19054238334517243,
+     "Heatran: Heat Wave | Ninetales-Alola: Protect"
+    ]
+   ],
+   "share": 0.0417,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Raichu: Zap Cannon -> Ninetales-Alola (Mega) | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     40,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Sneasler: Fake Out -> Ninetales-Alola"
+    ],
+    [
+     15,
+     "Raichu: Zap Cannon -> Ninetales-Alola (Mega) | Sneasler: Fake Out -> Ninetales-Alola"
+    ]
+   ]
+  },
+  "Other Trick Room||Kingambit+Sneasler||Farigiraf + Rillaboom": {
+   "lines": null,
+   "pop": 0.5091841875205984,
+   "worst": 0.45320972645385843,
+   "full": [
+    0.5157614541140119,
+    0.45714500944065667
+   ],
+   "reader": [
+    [
+     0.36050436300112076,
+     "Farigiraf: Trick Room | Rillaboom: High Horsepower -> Sneasler"
+    ],
+    [
+     0.3430966012163933,
+     "Farigiraf: Trick Room | Rillaboom: Fake Out -> Sneasler"
+    ],
+    [
+     0.29639903578248594,
+     "Farigiraf: Trick Room | Rillaboom: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.0527,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Dire Claw -> Rillaboom"
+    ],
+    [
+     35,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Protect"
+    ]
+   ]
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom||Kingambit+Sneasler||Regirock + Rillaboom": {
+   "lines": null,
+   "pop": 0.5493994784859405,
+   "worst": 0.5004119651062585,
+   "full": [
+    0.5459959751693062,
+    0.5018107761502582
+   ],
+   "reader": [
+    [
+     0.43708951052469625,
+     "Regirock: Body Press -> Kingambit | Rillaboom: Wood Hammer -> Sneasler"
+    ],
+    [
+     0.3831960884116905,
+     "Regirock: Body Press -> Kingambit | Rillaboom: Fake Out -> Kingambit"
+    ],
+    [
+     0.17246318232901114,
+     "Regirock: Body Press -> Kingambit | Rillaboom: Fake Out -> Sneasler"
+    ]
+   ],
+   "share": 0.0515,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     70,
+     "Kingambit: Kowtow Cleave -> Rillaboom | Sneasler: Fake Out -> Regirock"
+    ],
+    [
+     30,
+     "Kingambit: Iron Head -> Regirock | Sneasler: Dire Claw -> Rillaboom"
+    ]
+   ]
+  },
+  "Balance: Dondozo + Rillaboom + Tatsugiri||Raichu+Kingambit||Gengar + Tatsugiri": {
+   "lines": null,
+   "pop": 0.6705784298952634,
+   "worst": 0.5399215734186771,
+   "full": [
+    0.6681234457435246,
+    0.5448077013633039
+   ],
+   "reader": [
+    [
+     0.521855040582059,
+     "Gengar: Protect | Tatsugiri: Hydro Pump -> Raichu"
+    ],
+    [
+     0.478144959417941,
+     "Gengar: switch | Tatsugiri: Muddy Water"
+    ]
+   ],
+   "share": 0.0942,
+   "back": [
+    "Regidrago",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     95,
+     "Raichu: Zap Cannon -> Gengar (Mega) | Kingambit: Kowtow Cleave -> Tatsugiri"
+    ],
+    [
+     5,
+     "Raichu: Zap Cannon -> Tatsugiri (Mega) | Kingambit: Sucker Punch -> Tatsugiri"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler||Raichu+Kingambit||Froslass + Regieleki": {
+   "lines": null,
+   "pop": 0.6818114594527909,
+   "worst": 0.5672882768689469,
+   "full": [
+    0.6819768373045053,
+    0.5760628503483163
+   ],
+   "reader": [
+    [
+     0.3842661339361147,
+     "Froslass: Blizzard | Regieleki: Protect"
+    ],
+    [
+     0.31107703589473973,
+     "Froslass: Protect | Regieleki: switch"
+    ],
+    [
+     0.2794379314625806,
+     "Froslass: Protect | Regieleki: Volt Switch -> Kingambit"
+    ]
+   ],
+   "share": 0.2241,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     80,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Kingambit: Kowtow Cleave -> Regieleki"
+    ],
+    [
+     20,
+     "Raichu: Zap Cannon -> Froslass | Kingambit: Kowtow Cleave -> Regieleki"
+    ]
+   ]
+  },
+  "Sand: Excadrill + Tyranitar (no Salamence)||Raichu+Kingambit||Milotic + Staraptor": {
+   "lines": null,
+   "pop": 0.7776813645978098,
+   "worst": 0.6270586815672685,
+   "full": [
+    0.7769509397913027,
+    0.629739792107727
+   ],
+   "reader": [
+    [
+     0.6399202998999417,
+     "Milotic: Hypnosis -> Kingambit | Staraptor: Protect"
+    ],
+    [
+     0.3600797001000583,
+     "Milotic: Protect | Staraptor: Close Combat -> Kingambit"
+    ]
+   ],
+   "share": 0.0436,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Raichu: Zap Cannon -> Staraptor (Mega) | Kingambit: Kowtow Cleave -> Milotic"
+    ],
+    [
+     35,
+     "Raichu: Zap Cannon -> Milotic (Mega) | Kingambit: Kowtow Cleave -> Milotic"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Grimmsnarl + Pelipper||Regidrago+Sneasler||Archaludon + Grimmsnarl": {
+   "lines": null,
+   "pop": 0.6287211073265254,
+   "worst": 0.5664271676516677,
+   "full": [
+    0.6274517447268982,
+    0.5698105220753794
+   ],
+   "reader": [
+    [
+     0.5148868834161116,
+     "Archaludon: Draco Meteor -> Sneasler | Grimmsnarl: Spirit Break -> Regidrago"
+    ],
+    [
+     0.3909706739917932,
+     "Archaludon: Draco Meteor -> Regidrago | Grimmsnarl: Reflect"
+    ]
+   ],
+   "share": 0.2161,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     80,
+     "Regidrago: Dragon Energy | Sneasler: Close Combat -> Archaludon"
+    ],
+    [
+     20,
+     "Regidrago: Dragon Energy | Sneasler: Dire Claw -> Grimmsnarl"
+    ]
+   ]
+  },
+  "Sun: Charizard + Venusaur||Raichu+Regidrago||Charizard + Venusaur": {
+   "lines": null,
+   "pop": 0.5791241424692672,
+   "worst": 0.5774696792309721,
+   "full": [
+    0.5797760180870127,
+    0.5799780750946787
+   ],
+   "reader": [
+    [
+     0.6243643078291226,
+     "Charizard: Heat Wave | Venusaur: Sleep Powder -> Regidrago"
+    ],
+    [
+     0.28039061096431006,
+     "Charizard: Heat Wave | Venusaur: Sleep Powder -> Raichu"
+    ]
+   ],
+   "share": 0.2315,
+   "back": [
+    "Rillaboom",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Raichu: Zap Cannon -> Charizard (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     35,
+     "Raichu: Fake Out -> Charizard | Regidrago: Dragon Energy"
+    ],
+    [
+     25,
+     "Raichu: Fake Out -> Venusaur | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Other Sun||Sneasler+Basculegion||Charizard + Whimsicott": {
+   "lines": null,
+   "pop": 0.5954386949940819,
+   "worst": 0.5692454272210548,
+   "full": [
+    0.5902231970946952,
+    0.5744546224718842
+   ],
+   "reader": [
+    [
+     0.5141123612511298,
+     "Charizard: Protect | Whimsicott: switch"
+    ],
+    [
+     0.220692819467289,
+     "Charizard: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.13962347018666255,
+     "Charizard: Heat Wave | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.0862,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     60,
+     "Sneasler: Fake Out -> Whimsicott | Basculegion: Wave Crash -> Charizard"
+    ],
+    [
+     25,
+     "Sneasler: Close Combat -> Whimsicott | Basculegion: Last Respects -> Whimsicott"
+    ],
+    [
+     15,
+     "Sneasler: Dire Claw -> Whimsicott | Basculegion: Wave Crash -> Charizard"
+    ]
+   ]
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom||Kingambit+Sneasler||Floette-Eternal + Incineroar": {
+   "lines": null,
+   "pop": 0.7284874823545985,
+   "worst": 0.5944969210753103,
+   "full": [
+    0.719567274143916,
+    0.6089216916557233
+   ],
+   "reader": [
+    [
+     0.2850119260591084,
+     "Floette-Eternal: Dazzling Gleam | Incineroar: Fake Out -> Kingambit"
+    ],
+    [
+     0.19827889037618443,
+     "Floette-Eternal: Dazzling Gleam | Incineroar: Fake Out -> Sneasler"
+    ],
+    [
+     0.18321725524765317,
+     "Floette-Eternal: Protect | Incineroar: switch"
+    ]
+   ],
+   "share": 0.1819,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     90,
+     "Kingambit: Iron Head -> Floette-Eternal | Sneasler: Fake Out -> Incineroar"
+    ],
+    [
+     10,
+     "Kingambit: Kowtow Cleave -> Incineroar | Sneasler: Fake Out -> Floette-Eternal"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom||Kingambit+Sneasler||Primarina + Raichu": {
+   "lines": null,
+   "pop": 0.5299736278955403,
+   "worst": 0.4622007218136044,
+   "full": [
+    0.5092730880622629,
+    0.4803974453283414
+   ],
+   "reader": [
+    [
+     0.33886784920758234,
+     "Primarina: Hyper Voice | Raichu: Zap Cannon -> Sneasler"
+    ],
+    [
+     0.2842196858283391,
+     "Primarina: switch | Raichu: Protect"
+    ],
+    [
+     0.16029725107063275,
+     "Primarina: Hyper Voice | Raichu: Zap Cannon -> Kingambit"
+    ]
+   ],
+   "share": 0.0606,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     55,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Dire Claw -> Primarina"
+    ],
+    [
+     30,
+     "Kingambit: Kowtow Cleave -> Raichu | Sneasler: Protect"
+    ],
+    [
+     15,
+     "Kingambit: Sucker Punch -> Raichu | Sneasler: Protect"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom||Kingambit+Sneasler||Farigiraf + Primarina": {
+   "lines": null,
+   "pop": 0.6741066696696494,
+   "worst": 0.5935726681940705,
+   "full": [
+    0.6738600055989703,
+    0.5940867174179009
+   ],
+   "reader": [
+    [
+     0.6477301159551256,
+     "Farigiraf: Trick Room | Primarina: Protect"
+    ],
+    [
+     0.35226988404487436,
+     "Farigiraf: Protect | Primarina: Hyper Voice"
+    ]
+   ],
+   "share": 0.0639,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Dire Claw -> Primarina"
+    ],
+    [
+     35,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Close Combat -> Farigiraf"
+    ]
+   ]
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom||Kingambit+Sneasler||Floette-Eternal + Rillaboom": {
+   "lines": null,
+   "pop": 0.6704120018321823,
+   "worst": 0.5413677276237483,
+   "full": [
+    0.6712084148144634,
+    0.5423938681289155
+   ],
+   "reader": [
+    [
+     0.4526110418975613,
+     "Floette-Eternal: Protect | Rillaboom: Fake Out -> Sneasler"
+    ],
+    [
+     0.14649352057475454,
+     "Floette-Eternal: Moonblast -> Sneasler | Rillaboom: Fake Out -> Sneasler"
+    ],
+    [
+     0.11828749032582994,
+     "Floette-Eternal: Protect | Rillaboom: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.1124,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     75,
+     "Kingambit: Iron Head -> Floette-Eternal | Sneasler: Fake Out -> Rillaboom"
+    ],
+    [
+     25,
+     "Kingambit: Kowtow Cleave -> Rillaboom | Sneasler: Fake Out -> Rillaboom"
+    ]
+   ]
+  },
+  "Other Tailwind||Raichu+Regidrago||Heatran + Salamence": {
+   "lines": null,
+   "pop": 0.7393435265777946,
+   "worst": 0.6296583478817608,
+   "full": [
+    0.7393705473642944,
+    0.6298223106793662
+   ],
+   "reader": [
+    [
+     0.6980061114305086,
+     "Heatran: Protect | Salamence: Double-Edge -> Regidrago"
+    ],
+    [
+     0.3019938885694914,
+     "Heatran: Earth Power -> Raichu | Salamence: Protect"
+    ]
+   ],
+   "share": 0.0224,
+   "back": [
+    "Sneasler",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     70,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Salamence (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Tailwind: Dragapult + Heatran + Staraptor||Raichu+Kingambit||Dragapult + Glimmora": {
+   "lines": null,
+   "pop": 0.6184963940346152,
+   "worst": 0.5770435738743603,
+   "full": [
+    0.6233171152752282,
+    0.5842220818271706
+   ],
+   "reader": [
+    [
+     0.31940389967902943,
+     "Dragapult: Light Screen | Glimmora: Earth Power -> Kingambit"
+    ],
+    [
+     0.23589031655379725,
+     "Dragapult: Draco Meteor -> Raichu | Glimmora: Earth Power -> Kingambit"
+    ],
+    [
+     0.20155107083389895,
+     "Dragapult: Draco Meteor -> Raichu | Glimmora: Spiky Shield"
+    ]
+   ],
+   "share": 0.1276,
+   "back": [
+    "Regidrago",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     80,
+     "Raichu: Fake Out -> Glimmora | Kingambit: Kowtow Cleave -> Dragapult"
+    ],
+    [
+     10,
+     "Raichu: Zap Cannon -> Dragapult (Mega) | Kingambit: Sucker Punch -> Dragapult"
+    ],
+    [
+     10,
+     "Raichu: Protect (Mega) | Kingambit: Kowtow Cleave -> Dragapult"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Grimmsnarl + Pelipper||Regidrago+Sneasler||Charizard + Venusaur": {
+   "lines": null,
+   "pop": 0.594667736165523,
+   "worst": 0.552203405972031,
+   "full": [
+    0.5947006789776385,
+    0.5587916767808307
+   ],
+   "reader": [
+    [
+     0.5058121710769438,
+     "Charizard: Heat Wave | Venusaur: Sleep Powder -> Regidrago"
+    ],
+    [
+     0.37290823147543095,
+     "Charizard: Weather Ball -> Regidrago | Venusaur: Sleep Powder -> Regidrago"
+    ],
+    [
+     0.12127959744762237,
+     "Charizard: Weather Ball -> Sneasler | Venusaur: Sleep Powder -> Regidrago"
+    ]
+   ],
+   "share": 0.088,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Venusaur"
+    ],
+    [
+     50,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Charizard"
+    ]
+   ]
+  },
+  "Sand: Excadrill + Tyranitar (no Salamence)||Raichu+Kingambit||Gholdengo + Staraptor": {
+   "lines": null,
+   "pop": 0.772977696111261,
+   "worst": 0.6622971653814205,
+   "full": [
+    0.7728917367834552,
+    0.6628738889559767
+   ],
+   "reader": [
+    [
+     0.442650996640145,
+     "Gholdengo: Protect | Staraptor: switch"
+    ],
+    [
+     0.2761176053341761,
+     "Gholdengo: Make It Rain | Staraptor: Protect"
+    ],
+    [
+     0.1982384092985104,
+     "Gholdengo: Protect | Staraptor: Close Combat -> Kingambit"
+    ]
+   ],
+   "share": 0.0468,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     55,
+     "Raichu: Zap Cannon -> Staraptor (Mega) | Kingambit: Kowtow Cleave -> Gholdengo"
+    ],
+    [
+     35,
+     "Raichu: Focus Blast -> Staraptor (Mega) | Kingambit: Kowtow Cleave -> Gholdengo"
+    ],
+    [
+     10,
+     "Raichu: Zap Cannon -> Staraptor (Mega) | Kingambit: Kowtow Cleave -> Staraptor"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler||Raichu+Kingambit||Froslass + Sneasler": {
+   "lines": null,
+   "pop": 0.576651174686066,
+   "worst": 0.5116864720828507,
+   "full": [
+    0.5725348764254917,
+    0.5209324303484181
+   ],
+   "reader": [
+    [
+     0.4226206352781117,
+     "Froslass: Aurora Veil | Sneasler: Fake Out -> Raichu"
+    ],
+    [
+     0.29556064541789073,
+     "Froslass: Aurora Veil | Sneasler: switch"
+    ],
+    [
+     0.2140231126297913,
+     "Froslass: Protect | Sneasler: Fake Out -> Raichu"
+    ]
+   ],
+   "share": 0.1247,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     90,
+     "Raichu: Fake Out -> Sneasler (Mega) | Kingambit: Kowtow Cleave -> Froslass"
+    ],
+    [
+     10,
+     "Raichu: Zap Cannon -> Sneasler (Mega) | Kingambit: Kowtow Cleave -> Froslass"
+    ]
+   ]
+  },
+  "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)||Kingambit+Rillaboom||Farigiraf + Rillaboom": {
+   "lines": null,
+   "pop": 0.48310731607719126,
+   "worst": 0.3919615106459957,
+   "full": [
+    0.48310731607719126,
+    0.3919615106459957
+   ],
+   "reader": [
+    [
+     1.0,
+     "Farigiraf: Trick Room | Rillaboom: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.2457,
+   "back": [
+    "Regidrago",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Rillaboom: Wood Hammer -> Farigiraf"
+    ]
+   ]
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom||Kingambit+Sneasler||Floette-Eternal + Sneasler": {
+   "lines": null,
+   "pop": 0.6422592983910235,
+   "worst": 0.4911526942163641,
+   "full": [
+    0.6423889312167934,
+    0.49646118116634863
+   ],
+   "reader": [
+    [
+     0.5000001444944453,
+     "Floette-Eternal: Protect | Sneasler: Close Combat -> Kingambit"
+    ],
+    [
+     0.3353821041775927,
+     "Floette-Eternal: Dazzling Gleam | Sneasler: Fake Out -> Kingambit"
+    ],
+    [
+     0.16461775132796133,
+     "Floette-Eternal: Dazzling Gleam | Sneasler: Fake Out -> Sneasler"
+    ]
+   ],
+   "share": 0.0428,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     70,
+     "Kingambit: Iron Head -> Floette-Eternal | Sneasler: Fake Out -> Sneasler"
+    ],
+    [
+     20,
+     "Kingambit: Kowtow Cleave -> Sneasler | Sneasler: Dire Claw -> Floette-Eternal"
+    ],
+    [
+     10,
+     "Kingambit: Iron Head -> Floette-Eternal | Sneasler: Dire Claw -> Floette-Eternal"
+    ]
+   ]
+  },
+  "Other Trick Room||Kingambit+Sneasler||Farigiraf + Incineroar": {
+   "lines": null,
+   "pop": 0.7311668255680756,
+   "worst": 0.5728779511570816,
+   "full": [
+    0.7311668255680756,
+    0.5728779511570816
+   ],
+   "reader": [
+    [
+     0.9992826649571099,
+     "Farigiraf: Psyshock -> Sneasler | Incineroar: Fake Out -> Kingambit"
+    ]
+   ],
+   "share": 0.0479,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Kingambit: Kowtow Cleave -> Farigiraf | Sneasler: Close Combat -> Incineroar"
+    ]
+   ]
+  },
+  "Other Tailwind||Raichu+Regidrago||Heatran + Raichu": {
+   "lines": null,
+   "pop": 0.6461329585830262,
+   "worst": 0.5479543999822926,
+   "full": [
+    0.6463416486064387,
+    0.5531355159120782
+   ],
+   "reader": [
+    [
+     0.8576223135760975,
+     "Heatran: Earth Power -> Raichu | Raichu: Fake Out -> Regidrago"
+    ],
+    [
+     0.14237768642384754,
+     "Heatran: Earth Power -> Raichu | Raichu: Fake Out -> Raichu"
+    ]
+   ],
+   "share": 0.033,
+   "back": [
+    "Sneasler",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Regidrago: Dragon Energy"
+    ],
+    [
+     15,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Regidrago: Protect"
+    ]
+   ]
+  },
+  "Other Snow||Raichu+Sneasler||Froslass + Heatran": {
+   "lines": null,
+   "pop": 0.6807572931696935,
+   "worst": 0.5828914347784033,
+   "full": [
+    0.6817665179316859,
+    0.5879281492800217
+   ],
+   "reader": [
+    [
+     0.5316253758670254,
+     "Froslass: Blizzard | Heatran: Protect"
+    ],
+    [
+     0.4683746241329746,
+     "Froslass: Protect | Heatran: switch"
+    ]
+   ],
+   "share": 0.0331,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     35,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Sneasler: Dire Claw -> Froslass"
+    ]
+   ]
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott||Raichu+Basculegion||Gholdengo + Whimsicott": {
+   "lines": null,
+   "pop": 0.5521540565780687,
+   "worst": 0.5213372211527977,
+   "full": [
+    0.5549767575485293,
+    0.5251725103467287
+   ],
+   "reader": [
+    [
+     0.5476939376701992,
+     "Gholdengo: Shadow Ball -> Raichu | Whimsicott: Tailwind"
+    ],
+    [
+     0.24266842596155602,
+     "Gholdengo: Shadow Ball -> Basculegion | Whimsicott: Tailwind"
+    ],
+    [
+     0.20963763636824473,
+     "Gholdengo: Make It Rain | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.0564,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Raichu: Fake Out -> Whimsicott | Basculegion: Wave Crash -> Gholdengo"
+    ],
+    [
+     15,
+     "Raichu: Zap Cannon -> Gholdengo (Mega) | Basculegion: switch -> Kingambit"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Grimmsnarl + Pelipper||Regidrago+Sneasler||Garchomp + Grimmsnarl": {
+   "lines": null,
+   "pop": 0.6825932360880707,
+   "worst": 0.5327669349430435,
+   "full": [
+    0.6825932360880707,
+    0.5327669349430435
+   ],
+   "reader": [
+    [
+     0.7572107355139156,
+     "Garchomp: Protect | Grimmsnarl: Reflect"
+    ],
+    [
+     0.16705844010677687,
+     "Garchomp: Earth Power -> Sneasler | Grimmsnarl: Reflect"
+    ]
+   ],
+   "share": 0.0689,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Regidrago: Dragon Energy | Sneasler: Dire Claw -> Grimmsnarl"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Politoed||Regidrago+Basculegion||Gengar + Incineroar": {
+   "lines": null,
+   "pop": 0.49657161396537214,
+   "worst": 0.44380524899111484,
+   "full": [
+    0.4795138835112497,
+    0.4513154098296237
+   ],
+   "reader": [
+    [
+     0.522443224552855,
+     "Gengar: Perish Song | Incineroar: Fake Out -> Regidrago"
+    ],
+    [
+     0.38654680066790637,
+     "Gengar: Shadow Ball -> Basculegion | Incineroar: Fake Out -> Regidrago"
+    ]
+   ],
+   "share": 0.1351,
+   "back": [
+    "Raichu",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Regidrago: Protect | Basculegion: Last Respects -> Gengar"
+    ],
+    [
+     35,
+     "Regidrago: Dragon Energy | Basculegion: Flip Turn -> Incineroar"
+    ]
+   ]
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)||Kingambit+Sneasler||Staraptor + Whimsicott": {
+   "lines": null,
+   "pop": 0.6773499526645564,
+   "worst": 0.6269951641720376,
+   "full": [
+    0.6760819653487504,
+    0.6284197334594555
+   ],
+   "reader": [
+    [
+     0.6909628946445111,
+     "Staraptor: Close Combat -> Sneasler | Whimsicott: Protect"
+    ],
+    [
+     0.2774481726915333,
+     "Staraptor: Protect | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.0396,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Fake Out -> Staraptor"
+    ],
+    [
+     15,
+     "Kingambit: Kowtow Cleave -> Staraptor | Sneasler: Fake Out -> Staraptor"
+    ]
+   ]
+  },
+  "Other Sun||Sneasler+Basculegion||Floette-Eternal + Whimsicott": {
+   "lines": null,
+   "pop": 0.6511726009471862,
+   "worst": 0.5840184017482846,
+   "full": [
+    0.6511922870187956,
+    0.584460356013707
+   ],
+   "reader": [
+    [
+     0.6777525976434745,
+     "Floette-Eternal: Protect | Whimsicott: Moonblast -> Sneasler"
+    ],
+    [
+     0.16282928013104664,
+     "Floette-Eternal: switch | Whimsicott: Protect"
+    ],
+    [
+     0.1594181222254788,
+     "Floette-Eternal: Dazzling Gleam | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.0274,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     85,
+     "Sneasler: Dire Claw -> Whimsicott | Basculegion: Wave Crash -> Floette-Eternal"
+    ],
+    [
+     15,
+     "Sneasler: Fake Out -> Whimsicott | Basculegion: Wave Crash -> Floette-Eternal"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)||Raichu+Regidrago||Froslass + Garchomp": {
+   "lines": null,
+   "pop": 0.5181947814905163,
+   "worst": 0.44367304593540025,
+   "full": [
+    0.5306152041329047,
+    0.4723966223404259
+   ],
+   "reader": [
+    [
+     0.3749694795716627,
+     "Froslass: Protect | Garchomp: Stomping Tantrum -> Raichu"
+    ],
+    [
+     0.32916689584848446,
+     "Froslass: Blizzard | Garchomp: Dragon Claw -> Regidrago"
+    ],
+    [
+     0.1063714486265167,
+     "Froslass: Blizzard | Garchomp: Stomping Tantrum -> Raichu"
+    ]
+   ],
+   "share": 0.039,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Protect"
+    ],
+    [
+     35,
+     "Raichu: Protect (Mega) | Regidrago: Protect"
+    ],
+    [
+     20,
+     "Raichu: Protect (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Indeedee TR: Armarouge + Indeedee-F||Raichu+Basculegion||Armarouge + Basculegion": {
+   "lines": null,
+   "pop": 0.5666189853570329,
+   "worst": 0.5153273266037238,
+   "full": [
+    0.5652937331110903,
+    0.5225026545727983
+   ],
+   "reader": [
+    [
+     0.5232965756502194,
+     "Armarouge: Endure | Basculegion: Wave Crash -> Raichu"
+    ],
+    [
+     0.3347514728131472,
+     "Armarouge: Expanding Force -> Raichu | Basculegion: Flip Turn -> Basculegion"
+    ],
+    [
+     0.11905557240742895,
+     "Armarouge: Endure | Basculegion: Flip Turn -> Basculegion"
+    ]
+   ],
+   "share": 0.1042,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Raichu: Protect (Mega) | Basculegion: Wave Crash -> Armarouge"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Armarouge (Mega) | Basculegion: Last Respects -> Basculegion"
+    ],
+    [
+     20,
+     "Raichu: Protect (Mega) | Basculegion: Last Respects -> Basculegion"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)||Raichu+Regidrago||Froslass + Regieleki": {
+   "lines": null,
+   "pop": 0.5740772722696994,
+   "worst": 0.5418376343318669,
+   "full": [
+    0.5730117360649226,
+    0.5442376953032354
+   ],
+   "reader": [
+    [
+     0.40393712622778843,
+     "Froslass: Protect | Regieleki: switch"
+    ],
+    [
+     0.2890726157501749,
+     "Froslass: Blizzard | Regieleki: Electroweb"
+    ],
+    [
+     0.23514774952527756,
+     "Froslass: Blizzard | Regieleki: Protect"
+    ]
+   ],
+   "share": 0.2353,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Protect"
+    ],
+    [
+     35,
+     "Raichu: Focus Blast -> Regieleki | Regidrago: switch -> Kingambit"
+    ],
+    [
+     15,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Pelipper (no Grimmsnarl)||Regidrago+Kingambit||Pelipper + Swampert": {
+   "lines": null,
+   "pop": 0.5457033187319555,
+   "worst": 0.47461786461978794,
+   "full": [
+    0.5371336967119933,
+    0.4782197181756731
+   ],
+   "reader": [
+    [
+     0.5332083838985338,
+     "Pelipper: Weather Ball -> Kingambit | Swampert: Ice Punch -> Regidrago"
+    ],
+    [
+     0.32938605272623583,
+     "Pelipper: Tailwind | Swampert: Ice Punch -> Regidrago"
+    ],
+    [
+     0.12451617816446324,
+     "Pelipper: Tailwind | Swampert: Ice Punch -> Kingambit"
+    ]
+   ],
+   "share": 0.0332,
+   "back": [
+    "Raichu",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     80,
+     "Regidrago: Protect | Kingambit: Kowtow Cleave -> Pelipper"
+    ],
+    [
+     20,
+     "Regidrago: Dragon Energy | Kingambit: Kowtow Cleave -> Swampert"
+    ]
+   ]
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott||Raichu+Basculegion||Rillaboom + Sneasler": {
+   "lines": null,
+   "pop": 0.6786856742869808,
+   "worst": 0.5055518262409152,
+   "full": [
+    0.6786856742869808,
+    0.5055518262409152
+   ],
+   "reader": [
+    [
+     0.5478420630208464,
+     "Rillaboom: Fake Out -> Raichu | Sneasler: Protect"
+    ],
+    [
+     0.2896862806725175,
+     "Rillaboom: High Horsepower -> Basculegion | Sneasler: Protect"
+    ]
+   ],
+   "share": 0.0424,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Rillaboom (Mega) | Basculegion: Wave Crash -> Sneasler"
+    ]
+   ]
+  },
+  "Other Balance||Regidrago+Sneasler||Rillaboom + Sneasler": {
+   "lines": null,
+   "pop": 0.5855687278863704,
+   "worst": 0.496254539839461,
+   "full": [
+    0.5865291303780912,
+    0.5022435437272029
+   ],
+   "reader": [
+    [
+     0.7049751576830953,
+     "Rillaboom: High Horsepower -> Sneasler | Sneasler: Fake Out -> Regidrago"
+    ],
+    [
+     0.11727629203990282,
+     "Rillaboom: Fake Out -> Sneasler | Sneasler: Fake Out -> Regidrago"
+    ]
+   ],
+   "share": 0.0196,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Regidrago: Dragon Energy | Sneasler: Dire Claw -> Rillaboom"
+    ],
+    [
+     35,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Sneasler"
+    ],
+    [
+     25,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Rillaboom"
+    ]
+   ]
+  },
+  "Other Balance||Regidrago+Sneasler||Heatran + Raichu": {
+   "lines": null,
+   "pop": 0.6133679912792562,
+   "worst": 0.5313373243642987,
+   "full": [
+    0.6151694329493612,
+    0.5514189780864329
+   ],
+   "reader": [
+    [
+     0.3395869586470825,
+     "Heatran: Protect | Raichu: Fake Out -> Regidrago"
+    ],
+    [
+     0.2874127192639171,
+     "Heatran: Earth Power -> Sneasler | Raichu: Protect"
+    ],
+    [
+     0.18158537335377775,
+     "Heatran: Protect | Raichu: Zap Cannon -> Regidrago"
+    ]
+   ],
+   "share": 0.0218,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     45,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Raichu"
+    ],
+    [
+     45,
+     "Regidrago: Dragon Pulse -> Raichu | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     10,
+     "Regidrago: Dragon Energy | Sneasler: Close Combat -> Raichu"
+    ]
+   ]
+  },
+  "Other Perish||Raichu+Rillaboom||Gengar + Incineroar": {
+   "lines": null,
+   "pop": 0.5446291038690664,
+   "worst": 0.5179901512447692,
+   "full": [
+    0.5386951441314478,
+    0.5247222390958995
+   ],
+   "reader": [
+    [
+     0.4227635170922457,
+     "Gengar: Protect | Incineroar: switch"
+    ],
+    [
+     0.40506621904298096,
+     "Gengar: Perish Song | Incineroar: switch"
+    ],
+    [
+     0.13266530709479354,
+     "Gengar: Perish Song | Incineroar: Fake Out -> Raichu"
+    ]
+   ],
+   "share": 0.1629,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     60,
+     "Raichu: Zap Cannon -> Gengar (Mega) | Rillaboom: Fake Out -> Incineroar"
+    ],
+    [
+     40,
+     "Raichu: Zap Cannon -> Incineroar (Mega) | Rillaboom: Fake Out -> Incineroar"
+    ]
+   ]
+  },
+  "Balance: Dondozo + Rillaboom + Tatsugiri||Raichu+Kingambit||Dondozo + Tatsugiri": {
+   "lines": null,
+   "pop": 0.49999999999999994,
+   "worst": 0.5,
+   "full": [
+    0.49999999999999994,
+    0.5
+   ],
+   "reader": [
+    [
+     0.7830580731896387,
+     "Dondozo: Order Up -> Kingambit | Tatsugiri: (commanding)"
+    ],
+    [
+     0.21694192681036129,
+     "Dondozo: Earthquake | Tatsugiri: (commanding)"
+    ]
+   ],
+   "share": 0.0727,
+   "back": [
+    "Regidrago",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Dondozo | Kingambit: Sucker Punch -> Tatsugiri"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler||Raichu+Kingambit||Rillaboom + Sneasler": {
+   "lines": null,
+   "pop": 0.48043715254730074,
+   "worst": 0.39755332500842533,
+   "full": [
+    0.4800001356709722,
+    0.3998534094563684
+   ],
+   "reader": [
+    [
+     0.3941695846834938,
+     "Rillaboom: High Horsepower -> Raichu | Sneasler: Swords Dance"
+    ],
+    [
+     0.3193298763034882,
+     "Rillaboom: High Horsepower -> Raichu | Sneasler: Close Combat -> Kingambit"
+    ],
+    [
+     0.19464538894752587,
+     "Rillaboom: Fake Out -> Raichu | Sneasler: Close Combat -> Kingambit"
+    ]
+   ],
+   "share": 0.0768,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Raichu: Fake Out -> Rillaboom (Mega) | Kingambit: Kowtow Cleave -> Rillaboom"
+    ],
+    [
+     30,
+     "Raichu: Zap Cannon -> Sneasler (Mega) | Kingambit: Sucker Punch -> Sneasler"
+    ],
+    [
+     30,
+     "Raichu: Fake Out -> Sneasler (Mega) | Kingambit: Kowtow Cleave -> Rillaboom"
+    ]
+   ]
+  },
+  "Sand: Excadrill + Tyranitar (no Salamence)||Raichu+Kingambit||Excadrill + Tyranitar": {
+   "lines": null,
+   "pop": 0.5699830345045663,
+   "worst": 0.49991508297531234,
+   "full": [
+    0.5650797930400152,
+    0.529216960259522
+   ],
+   "reader": [
+    [
+     0.4156876381260213,
+     "Excadrill: Protect | Tyranitar: switch"
+    ],
+    [
+     0.2310489705731501,
+     "Excadrill: High Horsepower -> Raichu | Tyranitar: Protect"
+    ],
+    [
+     0.1544912131310254,
+     "Excadrill: Protect | Tyranitar: Rock Slide"
+    ]
+   ],
+   "share": 0.1745,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Excadrill | Kingambit: Low Kick -> Tyranitar"
+    ]
+   ]
+  },
+  "Sand: Excadrill + Salamence + Tyranitar||Raichu+Kingambit||Excadrill + Salamence": {
+   "lines": null,
+   "pop": 0.6749988958458593,
+   "worst": 0.6109478536519926,
+   "full": [
+    0.6706447278841483,
+    0.6226733208949653
+   ],
+   "reader": [
+    [
+     0.44289243702376574,
+     "Excadrill: High Horsepower -> Raichu | Salamence: Protect"
+    ],
+    [
+     0.33138269610625193,
+     "Excadrill: Protect | Salamence: Tailwind"
+    ],
+    [
+     0.18589047676327902,
+     "Excadrill: Protect | Salamence: Draco Meteor -> Raichu"
+    ]
+   ],
+   "share": 0.0831,
+   "back": [
+    "Rillaboom",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     55,
+     "Raichu: Zap Cannon -> Salamence (Mega) | Kingambit: Kowtow Cleave -> Excadrill"
+    ],
+    [
+     35,
+     "Raichu: Fake Out -> Excadrill | Kingambit: Low Kick -> Excadrill"
+    ],
+    [
+     10,
+     "Raichu: Zap Cannon -> Salamence (Mega) | Kingambit: Sucker Punch -> Excadrill"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler||Raichu+Kingambit||Froslass + Rillaboom": {
+   "lines": null,
+   "pop": 0.5310868149251535,
+   "worst": 0.50456702317657,
+   "full": [
+    0.5309983695750459,
+    0.5046829591785869
+   ],
+   "reader": [
+    [
+     0.42224667810249183,
+     "Froslass: Protect | Rillaboom: Wood Hammer -> Raichu"
+    ],
+    [
+     0.37358152879582973,
+     "Froslass: Aurora Veil | Rillaboom: High Horsepower -> Kingambit"
+    ],
+    [
+     0.19490711127103685,
+     "Froslass: Aurora Veil | Rillaboom: High Horsepower -> Raichu"
+    ]
+   ],
+   "share": 0.0659,
+   "back": [
+    "Regidrago",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Rillaboom | Kingambit: Kowtow Cleave -> Froslass"
+    ]
+   ]
+  },
+  "Balance: Dondozo + Rillaboom + Tatsugiri||Raichu+Kingambit||Gengar + Incineroar": {
+   "lines": null,
+   "pop": 0.6229650559113131,
+   "worst": 0.6119817298424266,
+   "full": [
+    0.6305232355634369,
+    0.6177247875054823
+   ],
+   "reader": [
+    [
+     0.4197582067974998,
+     "Gengar: Protect | Incineroar: Fake Out -> Raichu"
+    ],
+    [
+     0.3066825431618016,
+     "Gengar: Perish Song | Incineroar: Fake Out -> Raichu"
+    ],
+    [
+     0.25130354825714774,
+     "Gengar: Protect | Incineroar: switch"
+    ]
+   ],
+   "share": 0.0731,
+   "back": [
+    "Regidrago",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Raichu: Fake Out -> Incineroar (Mega) | Kingambit: Kowtow Cleave -> Gengar"
+    ],
+    [
+     35,
+     "Raichu: Fake Out -> Incineroar (Mega) | Kingambit: Low Kick -> Incineroar"
+    ]
+   ]
+  },
+  "Other Balance||Regidrago+Sneasler||Heatran + Rillaboom": {
+   "lines": null,
+   "pop": 0.6277926612431207,
+   "worst": 0.5607308080907113,
+   "full": [
+    0.6262968455277281,
+    0.565634167477068
+   ],
+   "reader": [
+    [
+     0.3941540888059483,
+     "Heatran: Earth Power -> Sneasler | Rillaboom: Fake Out -> Regidrago"
+    ],
+    [
+     0.3756205518434183,
+     "Heatran: Earth Power -> Sneasler | Rillaboom: Fake Out -> Sneasler"
+    ],
+    [
+     0.2302253593506328,
+     "Heatran: Protect | Rillaboom: Fake Out -> Regidrago"
+    ]
+   ],
+   "share": 0.0255,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     50,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Rillaboom"
+    ],
+    [
+     25,
+     "Regidrago: Dragon Energy | Sneasler: Protect"
+    ],
+    [
+     25,
+     "Regidrago: Dragon Energy | Sneasler: Close Combat -> Heatran"
+    ]
+   ]
+  },
+  "Other Perish||Raichu+Rillaboom||Gengar + Rillaboom": {
+   "lines": null,
+   "pop": 0.44892042754098455,
+   "worst": 0.3676328625430334,
+   "full": [
+    0.46507466920188634,
+    0.39810073182645545
+   ],
+   "reader": [
+    [
+     0.5111128970964522,
+     "Gengar: Perish Song | Rillaboom: Fake Out -> Raichu"
+    ],
+    [
+     0.38027637693296534,
+     "Gengar: Sludge Bomb -> Rillaboom | Rillaboom: Fake Out -> Raichu"
+    ],
+    [
+     0.10152816180297586,
+     "Gengar: Perish Song | Rillaboom: switch"
+    ]
+   ],
+   "share": 0.1035,
+   "back": [
+    "Regidrago",
+    "Kingambit"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Raichu: Fake Out -> Rillaboom (Mega) | Rillaboom: Wood Hammer -> Gengar"
+    ],
+    [
+     30,
+     "Raichu: switch -> Kingambit | Rillaboom: Wood Hammer -> Gengar"
+    ],
+    [
+     30,
+     "Raichu: Fake Out -> Rillaboom (Mega) | Rillaboom: switch -> Kingambit"
+    ]
+   ]
+  },
+  "Other Balance||Regidrago+Sneasler||Heatran + Sneasler": {
+   "lines": null,
+   "pop": 0.671296979848826,
+   "worst": 0.5452111423330162,
+   "full": [
+    0.67127543740022,
+    0.5507986258157438
+   ],
+   "reader": [
+    [
+     0.584382278760052,
+     "Heatran: Protect | Sneasler: Fake Out -> Regidrago"
+    ],
+    [
+     0.2516526012203514,
+     "Heatran: Earth Power -> Sneasler | Sneasler: Protect"
+    ],
+    [
+     0.1639651200195983,
+     "Heatran: Earth Power -> Sneasler | Sneasler: Fake Out -> Sneasler"
+    ]
+   ],
+   "share": 0.0183,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     55,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Sneasler"
+    ],
+    [
+     30,
+     "Regidrago: Dragon Energy | Sneasler: Close Combat -> Heatran"
+    ],
+    [
+     15,
+     "Regidrago: Protect | Sneasler: Close Combat -> Heatran"
+    ]
+   ]
+  },
+  "Sun: Regidrago + Sneasler + Whimsicott||Raichu+Basculegion||Metagross + Whimsicott": {
+   "lines": null,
+   "pop": 0.5301568115619709,
+   "worst": 0.4928226129093305,
+   "full": [
+    0.5319412969626457,
+    0.4959706430611235
+   ],
+   "reader": [
+    [
+     0.5228827670601557,
+     "Metagross: Stomping Tantrum -> Raichu | Whimsicott: Tailwind"
+    ],
+    [
+     0.47711723293984437,
+     "Metagross: Protect | Whimsicott: Tailwind"
+    ]
+   ],
+   "share": 0.0374,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Raichu: Fake Out -> Metagross | Basculegion: Last Respects -> Whimsicott"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Pelipper (no Grimmsnarl)||Regidrago+Kingambit||Archaludon + Basculegion": {
+   "lines": null,
+   "pop": 0.7034193773540741,
+   "worst": 0.6385692647837051,
+   "full": [
+    0.7079542146549631,
+    0.6456660246734894
+   ],
+   "reader": [
+    [
+     0.66170090833883,
+     "Archaludon: Dragon Pulse -> Regidrago | Basculegion: Aqua Jet -> Regidrago"
+    ],
+    [
+     0.2436598319299887,
+     "Archaludon: switch | Basculegion: Wave Crash -> Kingambit"
+    ]
+   ],
+   "share": 0.0315,
+   "back": [
+    "Raichu",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     75,
+     "Regidrago: Dragon Energy | Kingambit: Kowtow Cleave -> Basculegion"
+    ],
+    [
+     25,
+     "Regidrago: Protect | Kingambit: Kowtow Cleave -> Basculegion"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)||Raichu+Regidrago||Froslass + Rillaboom": {
+   "lines": null,
+   "pop": 0.4629945741548003,
+   "worst": 0.4167542066047266,
+   "full": [
+    0.46181910685491384,
+    0.4207126271710726
+   ],
+   "reader": [
+    [
+     0.42478559045531294,
+     "Froslass: Blizzard | Rillaboom: Fake Out -> Raichu"
+    ],
+    [
+     0.30663736045597295,
+     "Froslass: Aurora Veil | Rillaboom: Fake Out -> Raichu"
+    ],
+    [
+     0.15775013061177345,
+     "Froslass: Aurora Veil | Rillaboom: switch"
+    ]
+   ],
+   "share": 0.0876,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     75,
+     "Raichu: Protect (Mega) | Regidrago: Protect"
+    ],
+    [
+     20,
+     "Raichu: Fake Out -> Rillaboom | Regidrago: Dragon Energy"
+    ],
+    [
+     5,
+     "Raichu: Zap Cannon -> Froslass (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)||Kingambit+Basculegion||Gardevoir + Indeedee-F": {
+   "lines": null,
+   "pop": 0.674706108083795,
+   "worst": 0.48861454774789725,
+   "full": [
+    0.674706108083795,
+    0.48861454774789725
+   ],
+   "reader": [
+    [
+     0.9268602001789479,
+     "Gardevoir: Hyper Voice | Indeedee-F: Follow Me"
+    ]
+   ],
+   "share": 0.2128,
+   "back": [
+    "Raichu",
+    "Rillaboom"
+   ],
+   "itemMix": true,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Kingambit: Kowtow Cleave -> Indeedee-F | Basculegion: Wave Crash -> Gardevoir"
+    ]
+   ]
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)||Raichu+Regidrago||Heatran + Regieleki": {
+   "lines": null,
+   "pop": 0.7493472700782413,
+   "worst": 0.6220447831961009,
+   "full": [
+    0.7287097683243579,
+    0.6352683898075905
+   ],
+   "reader": [
+    [
+     0.5882515757795662,
+     "Heatran: Protect | Regieleki: Ancient Power -> Raichu"
+    ],
+    [
+     0.16058769830817515,
+     "Heatran: Flash Cannon -> Regidrago | Regieleki: Protect"
+    ],
+    [
+     0.1263636122382619,
+     "Heatran: Earth Power -> Raichu | Regieleki: Electroweb"
+    ]
+   ],
+   "share": 0.0373,
+   "back": [
+    "Kingambit",
+    "Sneasler"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     75,
+     "Raichu: Fake Out -> Heatran | Regidrago: Dragon Energy"
+    ],
+    [
+     25,
+     "Raichu: Zap Cannon -> Heatran (Mega) | Regidrago: Dragon Energy"
+    ]
+   ]
+  },
+  "Other Sun||Sneasler+Basculegion||Basculegion + Whimsicott": {
+   "lines": null,
+   "pop": 0.5485303221736376,
+   "worst": 0.4945348317419736,
+   "full": [
+    0.5504102401018397,
+    0.5008919173255941
+   ],
+   "reader": [
+    [
+     0.474298338689415,
+     "Basculegion: Last Respects -> Basculegion | Whimsicott: Tailwind"
+    ],
+    [
+     0.2777884356954116,
+     "Basculegion: Last Respects -> Basculegion | Whimsicott: Protect"
+    ],
+    [
+     0.24791322561517334,
+     "Basculegion: Wave Crash -> Sneasler | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.0326,
+   "back": [
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     65,
+     "Sneasler: Fake Out -> Whimsicott | Basculegion: Last Respects -> Basculegion"
+    ],
+    [
+     30,
+     "Sneasler: Fake Out -> Whimsicott | Basculegion: Flip Turn -> Basculegion"
+    ],
+    [
+     5,
+     "Sneasler: Dire Claw -> Basculegion | Basculegion: Last Respects -> Basculegion"
+    ]
+   ]
+  },
+  "Snow: Heatran + Latios + Ninetales-Alola||Rillaboom+Basculegion||Annihilape + Ninetales-Alola": {
+   "lines": null,
+   "pop": 0.6751440503537525,
+   "worst": 0.6387210088598841,
+   "full": [
+    0.6751440503537525,
+    0.6387210088598841
+   ],
+   "reader": [
+    [
+     1.0000000000000007,
+     "Annihilape: Rage Fist -> Basculegion | Ninetales-Alola: Blizzard"
+    ]
+   ],
+   "share": 0.0941,
+   "back": [
+    "Raichu",
+    "Regidrago"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     100,
+     "Rillaboom: Grassy Glide -> Ninetales-Alola | Basculegion: Wave Crash -> Ninetales-Alola"
+    ]
+   ]
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)||Kingambit+Sneasler||Terrakion + Whimsicott": {
+   "lines": null,
+   "pop": 0.6477943759481863,
+   "worst": 0.5219627711782182,
+   "full": [
+    0.6412050823272389,
+    0.5575485804238074
+   ],
+   "reader": [
+    [
+     0.49774148793688944,
+     "Terrakion: Protect | Whimsicott: Tailwind"
+    ],
+    [
+     0.34460610535935043,
+     "Terrakion: High Horsepower -> Sneasler | Whimsicott: Protect"
+    ]
+   ],
+   "share": 0.0316,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     40,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Fake Out -> Terrakion"
+    ],
+    [
+     35,
+     "Kingambit: Iron Head -> Terrakion | Sneasler: Dire Claw -> Whimsicott"
+    ],
+    [
+     25,
+     "Kingambit: Iron Head -> Whimsicott | Sneasler: Protect"
+    ]
+   ]
+  },
+  "Rain: Archaludon + Grimmsnarl + Pelipper||Regidrago+Sneasler||Grimmsnarl + Pelipper": {
+   "lines": null,
+   "pop": 0.6155222983253642,
+   "worst": 0.5654518800315025,
+   "full": [
+    0.627439685474471,
+    0.582488116023041
+   ],
+   "reader": [
+    [
+     0.43664570604456066,
+     "Grimmsnarl: Light Screen | Pelipper: Wide Guard"
+    ],
+    [
+     0.2607755806002391,
+     "Grimmsnarl: switch | Pelipper: Wide Guard"
+    ],
+    [
+     0.2535497142890339,
+     "Grimmsnarl: Light Screen | Pelipper: Hurricane -> Sneasler"
+    ]
+   ],
+   "share": 0.0638,
+   "back": [
+    "Raichu",
+    "Basculegion"
+   ],
+   "itemMix": false,
+   "trCredit": null,
+   "mix": [
+    [
+     55,
+     "Regidrago: Dragon Pulse -> Pelipper | Sneasler: Fake Out -> Grimmsnarl"
+    ],
+    [
+     45,
+     "Regidrago: Dragon Energy | Sneasler: Fake Out -> Grimmsnarl"
+    ]
+   ]
+  }
+ }
+}

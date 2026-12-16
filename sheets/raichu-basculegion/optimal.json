@@ -1,0 +1,1066 @@
+{
+ "Sun: Regidrago + Sneasler + Whimsicott": {
+  "lead": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "back": [
+   "Kingambit",
+   "Sneasler"
+  ],
+  "v": 0.233,
+  "replay_v": 0.233,
+  "answers": [
+   {
+    "six": "Charizard, Gholdengo, Regidrago, Rillaboom, Sneasler, Whimsicott",
+    "weight": 0.642,
+    "their_four": "Regidrago+Rillaboom+Gholdengo+Sneasler",
+    "v": 0.281
+   },
+   {
+    "six": "Charizard, Indeedee-F, Metagross, Regidrago, Sneasler, Whimsicott",
+    "weight": 0.224,
+    "their_four": "Regidrago+Whimsicott+Indeedee-F+Sneasler",
+    "v": 0.125
+   },
+   {
+    "six": "Basculegion-F, Indeedee-F, Metagross, Regidrago, Sneasler, Whimsicott",
+    "weight": 0.097,
+    "their_four": "Metagross+Whimsicott+Indeedee-F+Sneasler",
+    "v": 0.156
+   },
+   {
+    "six": "Gardevoir, Gengar, Indeedee-F, Regidrago, Sneasler, Whimsicott",
+    "weight": 0.037,
+    "their_four": "Gengar+Indeedee-F+Regidrago+Sneasler",
+    "v": 0.25
+   }
+  ]
+ },
+ "Tailwind: Regidrago + Whimsicott (no Sneasler)": {
+  "lead": [
+   "Kingambit",
+   "Sneasler"
+  ],
+  "back": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "v": 0.388,
+  "replay_v": 0.388,
+  "answers": [
+   {
+    "six": "Glimmora, Primarina, Regidrago, Tsareena, Typhlosion-Hisui, Whimsicott",
+    "weight": 0.31,
+    "their_four": "Tsareena+Typhlosion-Hisui+Glimmora+Whimsicott",
+    "v": 0.5
+   },
+   {
+    "six": "Armarouge, Gholdengo, Indeedee-F, Regidrago, Staraptor, Whimsicott",
+    "weight": 0.269,
+    "their_four": "Indeedee-F+Regidrago+Gholdengo+Whimsicott",
+    "v": 0.062
+   },
+   {
+    "six": "Basculegion, Gholdengo, Incineroar, Raichu, Regidrago, Whimsicott",
+    "weight": 0.215,
+    "their_four": "Basculegion+Regidrago+Raichu+Whimsicott",
+    "v": 0.469
+   },
+   {
+    "six": "Gholdengo, Incineroar, Raichu, Regidrago, Staraptor, Whimsicott",
+    "weight": 0.206,
+    "their_four": "Gholdengo+Staraptor+Raichu+Whimsicott",
+    "v": 0.562
+   }
+  ]
+ },
+ "Snow: Froslass + Regieleki + Rillaboom + Sneasler": {
+  "lead": [
+   "Raichu",
+   "Kingambit"
+  ],
+  "back": [
+   "Regidrago",
+   "Rillaboom"
+  ],
+  "v": 0.271,
+  "replay_v": 0.271,
+  "answers": [
+   {
+    "six": "Froslass, Heatran, Primarina, Regieleki, Rillaboom, Sneasler",
+    "weight": 0.42,
+    "their_four": "Froslass+Rillaboom+Primarina+Sneasler",
+    "v": 0.312
+   },
+   {
+    "six": "Froslass, Garchomp, Heatran, Regieleki, Rillaboom, Sneasler",
+    "weight": 0.257,
+    "their_four": "Garchomp+Heatran+Froslass+Rillaboom",
+    "v": 0.188
+   },
+   {
+    "six": "Basculegion, Froslass, Heatran, Regieleki, Rillaboom, Sneasler",
+    "weight": 0.175,
+    "their_four": "Froslass+Rillaboom+Basculegion+Sneasler",
+    "v": 0.312
+   },
+   {
+    "six": "Froslass, Heatran, Regieleki, Rillaboom, Salamence, Sneasler",
+    "weight": 0.149,
+    "their_four": "Heatran+Sneasler+Rillaboom+Salamence",
+    "v": 0.25
+   }
+  ]
+ },
+ "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)": {
+  "lead": [
+   "Raichu",
+   "Regidrago"
+  ],
+  "back": [
+   "Kingambit",
+   "Sneasler"
+  ],
+  "v": 0.448,
+  "replay_v": 0.448,
+  "answers": [
+   {
+    "six": "Froslass, Garchomp, Heatran, Primarina, Regieleki, Rillaboom",
+    "weight": 0.854,
+    "their_four": "Garchomp+Rillaboom+Froslass+Regieleki",
+    "v": 0.438
+   },
+   {
+    "six": "Froslass, Heatran, Primarina, Regieleki, Rillaboom, Salamence",
+    "weight": 0.051,
+    "their_four": "Froslass+Rillaboom+Heatran+Regieleki",
+    "v": 0.375
+   },
+   {
+    "six": "Froslass, Heatran, Latias, Primarina, Regieleki, Rillaboom",
+    "weight": 0.051,
+    "their_four": "Froslass+Primarina+Heatran+Regieleki",
+    "v": 0.656
+   },
+   {
+    "six": "Farigiraf, Froslass, Heatran, Primarina, Regieleki, Rillaboom",
+    "weight": 0.045,
+    "their_four": "Farigiraf+Rillaboom+Heatran+Primarina",
+    "v": 0.5
+   }
+  ]
+ },
+ "Balance: Basculegion + Floette + Incineroar + Rillaboom": {
+  "lead": [
+   "Kingambit",
+   "Sneasler"
+  ],
+  "back": [
+   "Raichu",
+   "Regidrago"
+  ],
+  "v": 0.455,
+  "replay_v": 0.455,
+  "answers": [
+   {
+    "six": "Basculegion, Floette-Eternal, Incineroar, Raichu, Regirock, Rillaboom",
+    "weight": 0.535,
+    "their_four": "Basculegion+Incineroar+Floette-Eternal+Rillaboom",
+    "v": 0.531
+   },
+   {
+    "six": "Basculegion, Floette-Eternal, Heatran, Incineroar, Raichu, Rillaboom",
+    "weight": 0.235,
+    "their_four": "Heatran+Raichu+Basculegion+Rillaboom",
+    "v": 0.5
+   },
+   {
+    "six": "Basculegion, Floette-Eternal, Incineroar, Rillaboom, Salamence, Sneasler",
+    "weight": 0.127,
+    "their_four": "Rillaboom+Sneasler+Floette-Eternal+Salamence",
+    "v": 0.344
+   },
+   {
+    "six": "Basculegion, Floette-Eternal, Incineroar, Regieleki, Rillaboom, Sneasler",
+    "weight": 0.103,
+    "their_four": "Rillaboom+Sneasler+Basculegion+Floette-Eternal",
+    "v": 0.094
+   }
+  ]
+ },
+ "Balance: Floette + Incineroar + Rillaboom (no Basculegion)": {
+  "lead": [
+   "Rillaboom",
+   "Sneasler"
+  ],
+  "back": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "v": 0.454,
+  "replay_v": 0.454,
+  "answers": [
+   {
+    "six": "Floette-Eternal, Gholdengo, Incineroar, Rillaboom, Sneasler, Tatsugiri-Stretchy",
+    "weight": 0.4,
+    "their_four": "Gholdengo+Sneasler+Floette-Eternal+Rillaboom",
+    "v": 0.531
+   },
+   {
+    "six": "Floette-Eternal, Garchomp, Incineroar, Kingambit, Rillaboom, Sneasler",
+    "weight": 0.333,
+    "their_four": "Garchomp+Rillaboom+Kingambit+Sneasler",
+    "v": 0.438
+   },
+   {
+    "six": "Floette-Eternal, Garchomp, Gholdengo, Incineroar, Rillaboom, Whimsicott",
+    "weight": 0.133,
+    "their_four": "Garchomp+Incineroar+Gholdengo+Rillaboom",
+    "v": 0.312
+   },
+   {
+    "six": "Floette-Eternal, Incineroar, Raichu, Registeel, Rillaboom, Terrakion",
+    "weight": 0.133,
+    "their_four": "Raichu+Terrakion+Incineroar+Rillaboom",
+    "v": 0.406
+   }
+  ]
+ },
+ "Rain: Archaludon + Grimmsnarl + Pelipper": {
+  "lead": [
+   "Regidrago",
+   "Sneasler"
+  ],
+  "back": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "v": 0.616,
+  "replay_v": 0.616,
+  "answers": [
+   {
+    "six": "Archaludon, Basculegion, Garchomp, Grimmsnarl, Meganium, Pelipper",
+    "weight": 0.431,
+    "their_four": "Grimmsnarl+Pelipper+Archaludon+Basculegion",
+    "v": 0.625
+   },
+   {
+    "six": "Archaludon, Charizard, Garchomp, Grimmsnarl, Pelipper, Venusaur",
+    "weight": 0.241,
+    "their_four": "Charizard+Grimmsnarl+Archaludon+Garchomp",
+    "v": 0.625
+   },
+   {
+    "six": "Archaludon, Charizard, Grimmsnarl, Pelipper, Swampert, Venusaur",
+    "weight": 0.222,
+    "their_four": "Charizard+Venusaur+Archaludon+Pelipper",
+    "v": 0.75
+   },
+   {
+    "six": "Archaludon, Basculegion, Garchomp, Golisopod, Grimmsnarl, Pelipper",
+    "weight": 0.106,
+    "their_four": "Golisopod+Grimmsnarl+Garchomp+Pelipper",
+    "v": 0.281
+   }
+  ]
+ },
+ "Rain: Archaludon + Pelipper (no Grimmsnarl)": {
+  "lead": [
+   "Regidrago",
+   "Kingambit"
+  ],
+  "back": [
+   "Raichu",
+   "Sneasler"
+  ],
+  "v": 0.291,
+  "replay_v": 0.291,
+  "answers": [
+   {
+    "six": "Archaludon, Basculegion-F, Golisopod, Pelipper, Raichu, Sneasler",
+    "weight": 0.396,
+    "their_four": "Golisopod+Raichu+Pelipper+Sneasler",
+    "v": 0.219
+   },
+   {
+    "six": "Archaludon, Basculegion, Golisopod, Pelipper, Regieleki, Sneasler",
+    "weight": 0.275,
+    "their_four": "Archaludon+Golisopod+Regieleki+Sneasler",
+    "v": 0.312
+   },
+   {
+    "six": "Archaludon, Basculegion-F, Pelipper, Regieleki, Swampert, Tsareena",
+    "weight": 0.165,
+    "their_four": "Pelipper+Swampert+Basculegion-F+Tsareena",
+    "v": 0.281
+   },
+   {
+    "six": "Archaludon, Gengar, Incineroar, Pelipper, Sinistcha, Swampert",
+    "weight": 0.165,
+    "their_four": "Pelipper+Swampert+Incineroar+Sinistcha",
+    "v": 0.438
+   }
+  ]
+ },
+ "Sand: Excadrill + Salamence + Tyranitar": {
+  "lead": [
+   "Raichu",
+   "Kingambit"
+  ],
+  "back": [
+   "Rillaboom",
+   "Basculegion"
+  ],
+  "v": 0.457,
+  "replay_v": 0.457,
+  "answers": [
+   {
+    "six": "Excadrill, Primarina, Rillaboom, Salamence, Sneasler, Tyranitar",
+    "weight": 0.275,
+    "their_four": "Excadrill+Sneasler+Primarina+Rillaboom",
+    "v": 0.375
+   },
+   {
+    "six": "Excadrill, Heatran, Primarina, Salamence, Sinistcha, Tyranitar",
+    "weight": 0.248,
+    "their_four": "Excadrill+Sinistcha+Heatran+Tyranitar",
+    "v": 0.531
+   },
+   {
+    "six": "Excadrill, Heatran, Primarina, Rillaboom, Salamence, Tyranitar",
+    "weight": 0.248,
+    "their_four": "Excadrill+Heatran+Rillaboom+Salamence",
+    "v": 0.375
+   },
+   {
+    "six": "Excadrill, Heatran, Milotic, Rillaboom, Salamence, Tyranitar",
+    "weight": 0.228,
+    "their_four": "Heatran+Rillaboom+Milotic+Salamence",
+    "v": 0.562
+   }
+  ]
+ },
+ "Sand: Excadrill + Tyranitar (no Salamence)": {
+  "lead": [
+   "Raichu",
+   "Kingambit"
+  ],
+  "back": [
+   "Regidrago",
+   "Rillaboom"
+  ],
+  "v": 0.51,
+  "replay_v": 0.51,
+  "answers": [
+   {
+    "six": "Excadrill, Gholdengo, Milotic, Sinistcha, Staraptor, Tyranitar",
+    "weight": 0.689,
+    "their_four": "Excadrill+Sinistcha+Staraptor+Tyranitar",
+    "v": 0.531
+   },
+   {
+    "six": "Excadrill, Gholdengo, Primarina, Sinistcha, Staraptor, Tyranitar",
+    "weight": 0.108,
+    "their_four": "Excadrill+Sinistcha+Staraptor+Tyranitar",
+    "v": 0.594
+   },
+   {
+    "six": "Excadrill, Gholdengo, Milotic, Rillaboom, Staraptor, Tyranitar",
+    "weight": 0.101,
+    "their_four": "Excadrill+Gholdengo+Rillaboom+Staraptor",
+    "v": 0.594
+   },
+   {
+    "six": "Excadrill, Indeedee-F, Rotom-Heat, Sceptile, Sneasler, Tyranitar",
+    "weight": 0.101,
+    "their_four": "Excadrill+Tyranitar+Indeedee-F+Sneasler",
+    "v": 0.188
+   }
+  ]
+ },
+ "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom": {
+  "lead": [
+   "Kingambit",
+   "Sneasler"
+  ],
+  "back": [
+   "Regidrago",
+   "Rillaboom"
+  ],
+  "v": 0.511,
+  "replay_v": 0.511,
+  "answers": [
+   {
+    "six": "Camerupt, Farigiraf, Incineroar, Primarina, Raichu, Rillaboom",
+    "weight": 0.832,
+    "their_four": "Camerupt+Farigiraf+Incineroar+Primarina",
+    "v": 0.531
+   },
+   {
+    "six": "Camerupt, Dragapult, Farigiraf, Primarina, Rillaboom, Sneasler",
+    "weight": 0.068,
+    "their_four": "Camerupt+Farigiraf+Rillaboom+Sneasler",
+    "v": 0.25
+   },
+   {
+    "six": "Camerupt, Farigiraf, Primarina, Raichu, Regidrago, Rillaboom",
+    "weight": 0.062,
+    "their_four": "Camerupt+Farigiraf+Raichu+Regidrago",
+    "v": 0.531
+   },
+   {
+    "six": "Camerupt, Farigiraf, Heatran, Primarina, Raichu, Rillaboom",
+    "weight": 0.037,
+    "their_four": "Camerupt+Farigiraf+Heatran+Rillaboom",
+    "v": 0.5
+   }
+  ]
+ },
+ "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)": {
+  "lead": [
+   "Kingambit",
+   "Rillaboom"
+  ],
+  "back": [
+   "Regidrago",
+   "Sneasler"
+  ],
+  "v": 0.454,
+  "replay_v": 0.454,
+  "answers": [
+   {
+    "six": "Camerupt, Farigiraf, Incineroar, Raichu, Rillaboom, Sylveon",
+    "weight": 0.668,
+    "their_four": "Camerupt+Incineroar+Farigiraf+Sylveon",
+    "v": 0.531
+   },
+   {
+    "six": "Basculegion, Camerupt, Farigiraf, Floette-Eternal, Regieleki, Rillaboom",
+    "weight": 0.117,
+    "their_four": "Camerupt+Farigiraf+Basculegion+Regieleki",
+    "v": 0.656
+   },
+   {
+    "six": "Camerupt, Farigiraf, Heatran, Regidrago, Rillaboom, Staraptor",
+    "weight": 0.117,
+    "their_four": "Heatran+Staraptor+Farigiraf+Regidrago",
+    "v": 0.062
+   },
+   {
+    "six": "Camerupt, Farigiraf, Froslass, Kingambit, Rillaboom, Sneasler",
+    "weight": 0.098,
+    "their_four": "Froslass+Sneasler+Camerupt+Farigiraf",
+    "v": 0.156
+   }
+  ]
+ },
+ "Balance: Dondozo + Rillaboom + Tatsugiri": {
+  "lead": [
+   "Raichu",
+   "Kingambit"
+  ],
+  "back": [
+   "Regidrago",
+   "Sneasler"
+  ],
+  "v": 0.872,
+  "replay_v": 0.872,
+  "answers": [
+   {
+    "six": "Dondozo, Flamigo, Gengar, Incineroar, Rillaboom, Tatsugiri",
+    "weight": 0.437,
+    "their_four": "Dondozo+Incineroar+Gengar+Rillaboom",
+    "v": 0.906
+   },
+   {
+    "six": "Dondozo, Gengar, Incineroar, Ninetales-Alola, Rillaboom, Tatsugiri",
+    "weight": 0.295,
+    "their_four": "Dondozo+Tatsugiri+Incineroar+Ninetales-Alola",
+    "v": 0.844
+   },
+   {
+    "six": "Dondozo, Gengar, Incineroar, Kingambit, Rillaboom, Tatsugiri",
+    "weight": 0.157,
+    "their_four": "Gengar+Tatsugiri+Dondozo+Kingambit",
+    "v": 0.875
+   },
+   {
+    "six": "Dondozo, Gengar, Incineroar, Rillaboom, Sneasler, Tatsugiri",
+    "weight": 0.112,
+    "their_four": "Dondozo+Sneasler+Gengar+Tatsugiri",
+    "v": 0.812
+   }
+  ]
+ },
+ "Tailwind: Dondozo + Tatsugiri (no Rillaboom)": {
+  "lead": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "back": [
+   "Kingambit",
+   "Rillaboom"
+  ],
+  "v": 0.727,
+  "replay_v": 0.727,
+  "answers": [
+   {
+    "six": "Dondozo, Glimmora, Heatran, Raichu, Staraptor, Tatsugiri",
+    "weight": 0.368,
+    "their_four": "Dondozo+Raichu+Staraptor+Tatsugiri",
+    "v": 0.875
+   },
+   {
+    "six": "Armarouge, Beedrill, Dondozo, Indeedee-F, Primarina, Tatsugiri",
+    "weight": 0.316,
+    "their_four": "Armarouge+Tatsugiri+Dondozo+Indeedee-F",
+    "v": 0.719
+   },
+   {
+    "six": "Charizard, Dondozo, Garchomp, Glimmora, Tatsugiri, Whimsicott",
+    "weight": 0.158,
+    "their_four": "Charizard+Glimmora+Garchomp+Whimsicott",
+    "v": 0.438
+   },
+   {
+    "six": "Dondozo, Froslass, Glimmora, Pawmot, Talonflame, Tatsugiri",
+    "weight": 0.158,
+    "their_four": "Pawmot+Talonflame+Dondozo+Froslass",
+    "v": 0.688
+   }
+  ]
+ },
+ "Indeedee TR: Gardevoir + Indeedee-F + Sneasler": {
+  "lead": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "back": [
+   "Kingambit",
+   "Rillaboom"
+  ],
+  "v": 0.402,
+  "replay_v": 0.402,
+  "answers": [
+   {
+    "six": "Armarouge, Gardevoir, Indeedee-F, Kingambit, Regidrago, Sneasler",
+    "weight": 0.32,
+    "their_four": "Indeedee-F+Sneasler+Kingambit+Regidrago",
+    "v": 0.344
+   },
+   {
+    "six": "Gardevoir, Indeedee-F, Regidrago, Sinistcha, Sneasler, Talonflame",
+    "weight": 0.254,
+    "their_four": "Regidrago+Talonflame+Indeedee-F+Sinistcha",
+    "v": 0.312
+   },
+   {
+    "six": "Armarouge, Blastoise, Gardevoir, Indeedee-F, Sneasler, Whimsicott",
+    "weight": 0.213,
+    "their_four": "Armarouge+Blastoise+Indeedee-F+Whimsicott",
+    "v": 0.688
+   },
+   {
+    "six": "Dragapult, Gardevoir, Incineroar, Indeedee-F, Sneasler, Staraptor",
+    "weight": 0.213,
+    "their_four": "Incineroar+Staraptor+Indeedee-F+Sneasler",
+    "v": 0.312
+   }
+  ]
+ },
+ "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)": {
+  "lead": [
+   "Kingambit",
+   "Basculegion"
+  ],
+  "back": [
+   "Raichu",
+   "Rillaboom"
+  ],
+  "v": 0.353,
+  "replay_v": 0.353,
+  "answers": [
+   {
+    "six": "Basculegion, Garchomp, Gardevoir, Indeedee-F, Regidrago, Talonflame",
+    "weight": 0.647,
+    "their_four": "Indeedee-F+Regidrago+Garchomp+Talonflame",
+    "v": 0.312
+   },
+   {
+    "six": "Corviknight, Dragalge, Gardevoir, Heatran, Indeedee-F, Milotic",
+    "weight": 0.118,
+    "their_four": "Gardevoir+Milotic+Heatran+Indeedee-F",
+    "v": 0.688
+   },
+   {
+    "six": "Basculegion, Gardevoir, Houndoom, Indeedee-F, Kommo-o, Whimsicott",
+    "weight": 0.118,
+    "their_four": "Kommo-o+Whimsicott+Houndoom+Indeedee-F",
+    "v": 0.25
+   },
+   {
+    "six": "Archaludon, Armarouge, Gardevoir, Indeedee-F, Milotic, Regidrago",
+    "weight": 0.118,
+    "their_four": "Armarouge+Indeedee-F+Archaludon+Regidrago",
+    "v": 0.344
+   }
+  ]
+ },
+ "Indeedee TR: Armarouge + Indeedee-F": {
+  "lead": [
+   "Raichu",
+   "Basculegion"
+  ],
+  "back": [
+   "Regidrago",
+   "Rillaboom"
+  ],
+  "v": 0.379,
+  "replay_v": 0.379,
+  "answers": [
+   {
+    "six": "Armarouge, Basculegion, Indeedee-F, Salamence, Sneasler, Sylveon",
+    "weight": 0.555,
+    "their_four": "Basculegion+Salamence+Sneasler+Sylveon",
+    "v": 0.406
+   },
+   {
+    "six": "Armarouge, Indeedee-F, Primarina, Regidrago, Salamence, Sneasler",
+    "weight": 0.238,
+    "their_four": "Regidrago+Salamence+Indeedee-F+Primarina",
+    "v": 0.281
+   },
+   {
+    "six": "Armarouge, Floette-Eternal, Indeedee-F, Kingambit, Latios, Sneasler",
+    "weight": 0.128,
+    "their_four": "Kingambit+Latios+Floette-Eternal+Indeedee-F",
+    "v": 0.406
+   },
+   {
+    "six": "Armarouge, Basculegion, Camerupt, Indeedee-F, Rillaboom, Sylveon",
+    "weight": 0.079,
+    "their_four": "Armarouge+Rillaboom+Indeedee-F+Sylveon",
+    "v": 0.438
+   }
+  ]
+ },
+ "Snow: Heatran + Latios + Ninetales-Alola": {
+  "lead": [
+   "Rillaboom",
+   "Basculegion"
+  ],
+  "back": [
+   "Raichu",
+   "Regidrago"
+  ],
+  "v": 0.403,
+  "replay_v": 0.403,
+  "answers": [
+   {
+    "six": "Annihilape, Heatran, Latios, Ninetales-Alola, Raichu, Rillaboom",
+    "weight": 0.644,
+    "their_four": "Heatran+Ninetales-Alola+Annihilape+Rillaboom",
+    "v": 0.438
+   },
+   {
+    "six": "Basculegion, Heatran, Latios, Ninetales-Alola, Raichu, Rillaboom",
+    "weight": 0.267,
+    "their_four": "Raichu+Rillaboom+Basculegion+Ninetales-Alola",
+    "v": 0.281
+   },
+   {
+    "six": "Basculegion, Heatran, Latios, Ninetales-Alola, Primarina, Registeel",
+    "weight": 0.044,
+    "their_four": "Heatran+Latios+Ninetales-Alola+Registeel",
+    "v": 0.688
+   },
+   {
+    "six": "Heatran, Latios, Ninetales-Alola, Raichu, Rillaboom, Sneasler",
+    "weight": 0.044,
+    "their_four": "Ninetales-Alola+Sneasler+Raichu+Rillaboom",
+    "v": 0.344
+   }
+  ]
+ },
+ "Rain: Archaludon + Politoed": {
+  "lead": [
+   "Regidrago",
+   "Basculegion"
+  ],
+  "back": [
+   "Raichu",
+   "Kingambit"
+  ],
+  "v": 0.469,
+  "replay_v": 0.469,
+  "answers": [
+   {
+    "six": "Archaludon, Gengar, Incineroar, Politoed, Rillaboom, Swampert",
+    "weight": 0.55,
+    "their_four": "Incineroar+Swampert+Politoed+Rillaboom",
+    "v": 0.656
+   },
+   {
+    "six": "Archaludon, Charizard, Garchomp, Golisopod, Grimmsnarl, Politoed",
+    "weight": 0.25,
+    "their_four": "Golisopod+Grimmsnarl+Archaludon+Politoed",
+    "v": 0.031
+   },
+   {
+    "six": "Archaludon, Froslass, Gengar, Incineroar, Politoed, Rillaboom",
+    "weight": 0.1,
+    "their_four": "Gengar+Incineroar+Politoed+Rillaboom",
+    "v": 0.781
+   },
+   {
+    "six": "Archaludon, Basculegion-F, Farigiraf, Golisopod, Grimmsnarl, Politoed",
+    "weight": 0.1,
+    "their_four": "Golisopod+Grimmsnarl+Basculegion-F+Farigiraf",
+    "v": 0.219
+   }
+  ]
+ },
+ "Tailwind: Dragapult + Heatran + Staraptor": {
+  "lead": [
+   "Raichu",
+   "Kingambit"
+  ],
+  "back": [
+   "Regidrago",
+   "Sneasler"
+  ],
+  "v": 0.525,
+  "replay_v": 0.525,
+  "answers": [
+   {
+    "six": "Dragapult, Glimmora, Heatran, Primarina, Rillaboom, Staraptor",
+    "weight": 0.673,
+    "their_four": "Primarina+Rillaboom+Dragapult+Staraptor",
+    "v": 0.562
+   },
+   {
+    "six": "Dragapult, Heatran, Primarina, Raichu, Rillaboom, Staraptor",
+    "weight": 0.284,
+    "their_four": "Heatran+Rillaboom+Dragapult+Raichu",
+    "v": 0.406
+   },
+   {
+    "six": "Dragapult, Heatran, Ninetales-Alola, Regieleki, Sinistcha-Masterpiece, Staraptor",
+    "weight": 0.022,
+    "their_four": "Heatran+Ninetales-Alola+Regieleki+Staraptor",
+    "v": 0.719
+   },
+   {
+    "six": "Dragapult, Farigiraf, Glimmora, Heatran, Ninetales-Alola, Staraptor",
+    "weight": 0.022,
+    "their_four": "Dragapult+Glimmora+Farigiraf+Ninetales-Alola",
+    "v": 0.719
+   }
+  ]
+ },
+ "Sun: Charizard + Venusaur": {
+  "lead": [
+   "Raichu",
+   "Regidrago"
+  ],
+  "back": [
+   "Rillaboom",
+   "Basculegion"
+  ],
+  "v": 0.33,
+  "replay_v": 0.33,
+  "answers": [
+   {
+    "six": "Charizard, Garchomp, Incineroar, Sylveon, Toxapex, Venusaur",
+    "weight": 0.408,
+    "their_four": "Charizard+Sylveon+Garchomp+Incineroar",
+    "v": 0.344
+   },
+   {
+    "six": "Charizard, Farigiraf, Garchomp, Incineroar, Sylveon, Venusaur",
+    "weight": 0.204,
+    "their_four": "Garchomp+Sylveon+Farigiraf+Incineroar",
+    "v": 0.188
+   },
+   {
+    "six": "Annihilape, Charizard, Garchomp, Heatran, Incineroar, Venusaur",
+    "weight": 0.204,
+    "their_four": "Garchomp+Venusaur+Charizard+Heatran",
+    "v": 0.438
+   },
+   {
+    "six": "Charizard, Farigiraf, Incineroar, Mudsdale, Sylveon, Venusaur",
+    "weight": 0.183,
+    "their_four": "Farigiraf+Sylveon+Charizard+Venusaur",
+    "v": 0.338
+   }
+  ]
+ },
+ "Trick Room: Delphox + Kingambit + Sneasler": {
+  "lead": [
+   "Regidrago",
+   "Sneasler"
+  ],
+  "back": [
+   "Rillaboom",
+   "Basculegion"
+  ],
+  "v": 0.297,
+  "replay_v": 0.297,
+  "answers": [
+   {
+    "six": "Delphox, Floette-Eternal, Incineroar, Kingambit, Sinistcha, Sneasler",
+    "weight": 0.676,
+    "their_four": "Delphox+Floette-Eternal+Kingambit+Sneasler",
+    "v": 0.312
+   },
+   {
+    "six": "Basculegion, Delphox, Garchomp, Kingambit, Latias, Sneasler",
+    "weight": 0.162,
+    "their_four": "Delphox+Garchomp+Kingambit+Sneasler",
+    "v": 0.25
+   },
+   {
+    "six": "Basculegion, Delphox, Floette-Eternal, Kingambit, Sneasler, Whimsicott",
+    "weight": 0.081,
+    "their_four": "Delphox+Kingambit+Basculegion+Whimsicott",
+    "v": 0.219
+   },
+   {
+    "six": "Delphox, Incineroar, Kingambit, Regieleki, Rillaboom, Sneasler",
+    "weight": 0.081,
+    "their_four": "Delphox+Kingambit+Incineroar+Sneasler",
+    "v": 0.344
+   }
+  ]
+ },
+ "Other Tailwind": {
+  "lead": [
+   "Raichu",
+   "Regidrago"
+  ],
+  "back": [
+   "Sneasler",
+   "Basculegion"
+  ],
+  "v": 0.517,
+  "replay_v": 0.517,
+  "answers": [
+   {
+    "six": "Heatran, Primarina, Raichu, Rillaboom, Salamence, Sneasler",
+    "weight": 0.69,
+    "their_four": "Heatran+Raichu+Rillaboom+Salamence",
+    "v": 0.562
+   },
+   {
+    "six": "Basculegion, Floette-Eternal, Heatran, Rillaboom, Salamence, Sneasler",
+    "weight": 0.107,
+    "their_four": "Basculegion+Floette-Eternal+Rillaboom+Salamence",
+    "v": 0.375
+   },
+   {
+    "six": "Gholdengo, Heatran, Primarina, Raichu, Rillaboom, Staraptor",
+    "weight": 0.104,
+    "their_four": "Gholdengo+Rillaboom+Raichu+Staraptor",
+    "v": 0.5
+   },
+   {
+    "six": "Heatran, Kingambit, Primarina, Raichu, Rillaboom, Staraptor",
+    "weight": 0.098,
+    "their_four": "Heatran+Raichu+Kingambit+Rillaboom",
+    "v": 0.375
+   }
+  ]
+ },
+ "Other Sun": {
+  "lead": [
+   "Sneasler",
+   "Basculegion"
+  ],
+  "back": [
+   "Kingambit",
+   "Rillaboom"
+  ],
+  "v": 0.458,
+  "replay_v": 0.458,
+  "answers": [
+   {
+    "six": "Basculegion, Charizard, Floette-Eternal, Garchomp, Kingambit, Whimsicott",
+    "weight": 0.406,
+    "their_four": "Charizard+Whimsicott+Garchomp+Kingambit",
+    "v": 0.5
+   },
+   {
+    "six": "Basculegion, Charizard, Floette-Eternal, Garchomp, Incineroar, Whimsicott",
+    "weight": 0.293,
+    "their_four": "Garchomp+Whimsicott+Basculegion+Charizard",
+    "v": 0.531
+   },
+   {
+    "six": "Charizard, Froslass, Garchomp, Kingambit, Sneasler, Whimsicott",
+    "weight": 0.155,
+    "their_four": "Charizard+Garchomp+Kingambit+Sneasler",
+    "v": 0.344
+   },
+   {
+    "six": "Basculegion, Charizard, Garchomp, Kingambit, Sneasler, Whimsicott",
+    "weight": 0.146,
+    "their_four": "Garchomp+Whimsicott+Charizard+Kingambit",
+    "v": 0.312
+   }
+  ]
+ },
+ "Other Balance": {
+  "lead": [
+   "Regidrago",
+   "Sneasler"
+  ],
+  "back": [
+   "Kingambit",
+   "Rillaboom"
+  ],
+  "v": 0.483,
+  "replay_v": 0.483,
+  "answers": [
+   {
+    "six": "Dragapult, Floette-Eternal, Heatran, Regieleki, Rillaboom, Sneasler",
+    "weight": 0.302,
+    "their_four": "Floette-Eternal+Rillaboom+Heatran+Sneasler",
+    "v": 0.344
+   },
+   {
+    "six": "Basculegion, Kingambit, Latias, Lycanroc-Dusk, Meganium, Sneasler",
+    "weight": 0.298,
+    "their_four": "Basculegion+Sneasler+Lycanroc-Dusk+Meganium",
+    "v": 0.5
+   },
+   {
+    "six": "Heatran, Latias, Primarina, Raichu, Rillaboom, Sneasler",
+    "weight": 0.213,
+    "their_four": "Raichu+Sneasler+Heatran+Latias",
+    "v": 0.531
+   },
+   {
+    "six": "Basculegion, Floette-Eternal, Heatran, Raichu, Rillaboom, Zangoose",
+    "weight": 0.187,
+    "their_four": "Floette-Eternal+Raichu+Rillaboom+Zangoose",
+    "v": 0.625
+   }
+  ]
+ },
+ "Other Snow": {
+  "lead": [
+   "Raichu",
+   "Sneasler"
+  ],
+  "back": [
+   "Regidrago",
+   "Kingambit"
+  ],
+  "v": 0.502,
+  "replay_v": 0.502,
+  "answers": [
+   {
+    "six": "Basculegion, Garchomp, Heatran, Ninetales-Alola, Regieleki, Rillaboom",
+    "weight": 0.394,
+    "their_four": "Garchomp+Ninetales-Alola+Basculegion+Regieleki",
+    "v": 0.531
+   },
+   {
+    "six": "Basculegion, Farigiraf, Heatran, Ninetales-Alola, Regidrago, Staraptor",
+    "weight": 0.298,
+    "their_four": "Basculegion+Farigiraf+Heatran+Ninetales-Alola",
+    "v": 0.531
+   },
+   {
+    "six": "Basculegion, Froslass, Heatran, Rillaboom, Salamence, Sneasler",
+    "weight": 0.178,
+    "their_four": "Salamence+Sneasler+Heatran+Rillaboom",
+    "v": 0.594
+   },
+   {
+    "six": "Basculegion, Froslass, Heatran, Kingambit, Rillaboom, Staraptor",
+    "weight": 0.131,
+    "their_four": "Basculegion+Froslass+Kingambit+Rillaboom",
+    "v": 0.219
+   }
+  ]
+ },
+ "Other Trick Room": {
+  "lead": [
+   "Kingambit",
+   "Sneasler"
+  ],
+  "back": [
+   "Raichu",
+   "Regidrago"
+  ],
+  "v": 0.489,
+  "replay_v": 0.489,
+  "answers": [
+   {
+    "six": "Farigiraf, Heatran, Primarina, Raichu, Rillaboom, Staraptor",
+    "weight": 0.426,
+    "their_four": "Farigiraf+Raichu+Heatran+Staraptor",
+    "v": 0.531
+   },
+   {
+    "six": "Farigiraf, Heatran, Primarina, Regidrago, Rillaboom, Staraptor",
+    "weight": 0.316,
+    "their_four": "Farigiraf+Staraptor+Regidrago+Rillaboom",
+    "v": 0.5
+   },
+   {
+    "six": "Aerodactyl, Farigiraf, Floette-Eternal, Heatran, Latios, Rillaboom",
+    "weight": 0.13,
+    "their_four": "Farigiraf+Heatran+Floette-Eternal+Rillaboom",
+    "v": 0.406
+   },
+   {
+    "six": "Farigiraf, Heatran, Primarina, Raichu, Rillaboom, Salamence",
+    "weight": 0.128,
+    "their_four": "Farigiraf+Raichu+Primarina+Rillaboom",
+    "v": 0.406
+   }
+  ]
+ },
+ "Other Perish": {
+  "lead": [
+   "Raichu",
+   "Rillaboom"
+  ],
+  "back": [
+   "Regidrago",
+   "Kingambit"
+  ],
+  "v": 0.48,
+  "replay_v": 0.48,
+  "answers": [
+   {
+    "six": "Gengar, Kingambit, Ninetales-Alola, Regidrago, Rillaboom, Sneasler",
+    "weight": 0.3,
+    "their_four": "Regidrago+Sneasler+Kingambit+Ninetales-Alola",
+    "v": 0.469
+   },
+   {
+    "six": "Gengar, Incineroar, Kingambit, Regidrago, Rillaboom, Sneasler",
+    "weight": 0.25,
+    "their_four": "Regidrago+Sneasler+Incineroar+Rillaboom",
+    "v": 0.344
+   },
+   {
+    "six": "Gengar, Incineroar, Kommo-o, Primarina, Raichu, Rillaboom",
+    "weight": 0.25,
+    "their_four": "Incineroar+Kommo-o+Primarina+Raichu",
+    "v": 0.438
+   },
+   {
+    "six": "Farigiraf, Gengar, Kingambit, Latios, Rhyperior, Sableye",
+    "weight": 0.2,
+    "their_four": "Farigiraf+Kingambit+Gengar+Rhyperior",
+    "v": 0.719
+   }
+  ]
+ }
+}

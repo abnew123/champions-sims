@@ -26,16 +26,12 @@
    "Modest"
   ],
   [
-   "Froslass-Mega",
-   "Modest"
-  ],
-  [
-   "Regieleki",
-   "Modest"
-  ],
-  [
    "Regieleki",
    "Timid"
+  ],
+  [
+   "Regieleki",
+   "Modest"
   ],
   [
    "Farigiraf",
@@ -48,6 +44,18 @@
   [
    "Farigiraf",
    "Quiet"
+  ],
+  [
+   "Raichu-Mega-Y",
+   "Hasty"
+  ],
+  [
+   "Froslass-Mega",
+   "Modest"
+  ],
+  [
+   "Staraptor-Mega",
+   "Adamant"
   ],
   [
    "Heatran-Mega",
@@ -74,6 +82,14 @@
    "Careful"
   ],
   [
+   "Archaludon",
+   "Timid"
+  ],
+  [
+   "Pelipper",
+   "Calm"
+  ],
+  [
    "Tatsugiri-Curly-Mega",
    "Timid"
   ],
@@ -82,40 +98,8 @@
    "Modest"
   ],
   [
-   "Tatsugiri-Curly-Mega",
-   "Bold"
-  ],
-  [
-   "Staraptor-Mega",
-   "Adamant"
-  ],
-  [
-   "Pelipper",
-   "Calm"
-  ],
-  [
-   "Archaludon",
-   "Timid"
-  ],
-  [
    "Sinistcha",
    "Calm"
-  ],
-  [
-   "Sinistcha",
-   "Sassy"
-  ],
-  [
-   "Terrakion",
-   "Jolly"
-  ],
-  [
-   "Terrakion",
-   "Adamant"
-  ],
-  [
-   "Sylveon",
-   "Quiet"
   ]
  ],
  "order": "fastest-first",
@@ -135,7 +119,7 @@
   [
    200,
    "",
-   "Mega Gengar (Timid)",
+   "Mega Raichu Y (Hasty)",
    ""
   ],
   [
@@ -147,7 +131,7 @@
   [
    190,
    "Mega Raichu",
-   "Mega Raichu Y",
+   "Mega Raichu Y (Timid)",
    "Tie"
   ],
   [
@@ -158,9 +142,9 @@
   ],
   [
    184,
-   "Whimsicott",
+   "",
    "Whimsicott (Timid)",
-   "Tie"
+   ""
   ],
   [
    178,
@@ -169,9 +153,9 @@
    ""
   ],
   [
-   176,
+   177,
    "",
-   "Terrakion (Jolly)",
+   "Ninetales-Alola",
    ""
   ],
   [
@@ -179,12 +163,6 @@
    "Sneasler",
    "Sneasler (Adamant), Mega Froslass (Modest), Mega Salamence (Modest)",
    "Tie"
-  ],
-  [
-   170,
-   "",
-   "Mega Gengar (Modest)",
-   ""
   ],
   [
    169,
@@ -202,12 +180,6 @@
    162,
    "",
    "Mega Staraptor (Adamant)",
-   ""
-  ],
-  [
-   160,
-   "",
-   "Terrakion (Adamant)",
    ""
   ],
   [
@@ -237,7 +209,7 @@
   [
    144,
    "",
-   "Mega Charizard Y (Modest), Mega Tatsugiri-Curly (Modest, Bold)",
+   "Mega Charizard Y (Modest), Mega Tatsugiri-Curly (Modest)",
    ""
   ],
   [
@@ -259,6 +231,12 @@
    ""
   ],
   [
+   135,
+   "",
+   "Mega Tyranitar (Jolly)",
+   ""
+  ],
+  [
    132,
    "",
    "Regidrago (Modest)",
@@ -277,6 +255,12 @@
    ""
   ],
   [
+   122,
+   "",
+   "Sinistcha (Calm)",
+   ""
+  ],
+  [
    119,
    "",
    "Mega Heatran (Modest)",
@@ -289,6 +273,12 @@
    ""
   ],
   [
+   116,
+   "",
+   "Archaludon (Calm)",
+   ""
+  ],
+  [
    108,
    "",
    "Archaludon (Modest)",
@@ -297,7 +287,7 @@
   [
    105,
    "Rillaboom",
-   "Rillaboom, Indeedee F (Bold, Calm), Archaludon (Bold)",
+   "Rillaboom, Indeedee F (Bold, Calm)",
    "Tie"
   ],
   [
@@ -315,7 +305,7 @@
   [
    95,
    "",
-   "Dondozo (Jolly), Sylveon (Modest)",
+   "Dondozo (Jolly)",
    ""
   ],
   [
@@ -325,15 +315,57 @@
    ""
   ],
   [
+   91,
+   "",
+   "Mega Tyranitar (Adamant)",
+   ""
+  ],
+  [
    90,
    "",
    "Sinistcha (Bold)",
    ""
   ],
   [
-   "87 or less",
+   87,
    "",
-   "Everything slower, including Incineroar, Farigiraf, Primarina, Mega Heatran (Quiet), Kingambit (Brave), Dondozo (Adamant, Impish, Careful), Sinistcha (Relaxed, Sassy), Sylveon (Quiet)",
+   "Dondozo (Adamant, Impish, Careful)",
+   ""
+  ],
+  [
+   80,
+   "",
+   "Incineroar (Careful, Adamant, Impish), Primarina (Modest), Farigiraf (Calm, Bold)",
+   ""
+  ],
+  [
+   78,
+   "",
+   "Mega Heatran (Quiet)",
+   ""
+  ],
+  [
+   72,
+   "",
+   "Incineroar (Brave, Relaxed, Sassy), Primarina (Quiet), Farigiraf (Sassy, Relaxed, Quiet)",
+   ""
+  ],
+  [
+   70,
+   "Kingambit",
+   "",
+   ""
+  ],
+  [
+   63,
+   "",
+   "Kingambit (Brave)",
+   ""
+  ],
+  [
+   "40 or less",
+   "",
+   "Everything slower, including Mega Camerupt",
    ""
   ]
  ]

@@ -1,0 +1,695 @@
+{
+ "plans": {
+  "Sun: Regidrago + Sneasler + Whimsicott": {
+   "lines": [
+    "Turn two: attack with both 48%, one switch 45% (mostly Raichu out for Kingambit).",
+    "Kingambit comes in around turn 4; Sneasler comes in around turn 3.",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "a Protect": 0.056,
+     "one switch": 0.452,
+     "attack with both": 0.478,
+     "double switch": 0.015
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.498,
+    "games": 192
+   }
+  },
+  "Tailwind: Regidrago + Whimsicott (no Sneasler)": {
+   "lines": [
+    "Turn two: attack with both 39%, one switch 32% (mostly Sneasler out for Raichu), a Protect 27%.",
+    "Raichu comes in around turn 4; Basculegion comes in around turn 5 (85% of games).",
+    "Raichu Mega Evolves around turn 4 (83% of games).",
+    "Losing Kingambit by turn three (13% of games) drops you to 17%: keep it safe early.",
+    "Hardest when they bring Charizard (28% won)."
+   ],
+   "facts": {
+    "turn2": {
+     "one switch": 0.315,
+     "a Protect": 0.271,
+     "attack with both": 0.394,
+     "double switch": 0.02
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.647,
+    "games": 192
+   }
+  },
+  "Snow: Froslass + Regieleki + Rillaboom + Sneasler": {
+   "lines": [
+    "Turn two: attack with both 39%, one switch 34%, a Protect 14%.",
+    "Regidrago comes in around turn 3; Rillaboom comes in around turn 4.",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.394,
+     "a Protect": 0.144,
+     "double switch": 0.119,
+     "one switch": 0.343
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.455,
+    "games": 192
+   }
+  },
+  "Snow: Froslass + Regieleki + Rillaboom (no Sneasler)": {
+   "lines": [
+    "Turn two: attack with both 62%, one switch 24%, a Protect 14%.",
+    "Sneasler comes in around turn 4 (89% of games); Kingambit comes in around turn 3 (83% of games).",
+    "Raichu Mega Evolves on turn 1.",
+    "Losing Regidrago by turn three (17% of games) drops you to 29%: keep it safe early."
+   ],
+   "facts": {
+    "turn2": {
+     "a Protect": 0.135,
+     "attack with both": 0.615,
+     "one switch": 0.244,
+     "double switch": 0.005
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.564,
+    "games": 192
+   }
+  },
+  "Balance: Basculegion + Floette + Incineroar + Rillaboom": {
+   "lines": [
+    "Turn two: attack with both 56%, one switch 30% (mostly Kingambit out for Regidrago), a Protect 14%.",
+    "Regidrago comes in around turn 3; Raichu comes in around turn 4 (84% of games).",
+    "Raichu Mega Evolves around turn 4 (78% of games).",
+    "Losing Sneasler by turn three (23% of games) drops you to 49%: keep it safe early."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.56,
+     "one switch": 0.299,
+     "double switch": 0.003,
+     "a Protect": 0.137
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.638,
+    "games": 192
+   }
+  },
+  "Balance: Floette + Incineroar + Rillaboom (no Basculegion)": {
+   "lines": [
+    "Turn two: attack with both 62%, one switch 19%, a Protect 12%.",
+    "Raichu comes in around turn 3 (90% of games); Basculegion comes in around turn 4 (88% of games).",
+    "Raichu Mega Evolves around turn 3 (82% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.624,
+     "double switch": 0.063,
+     "a Protect": 0.124,
+     "one switch": 0.188
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.656,
+    "games": 64
+   }
+  },
+  "Rain: Archaludon + Grimmsnarl + Pelipper": {
+   "lines": [
+    "Turn two: attack with both 84%.",
+    "Raichu comes in around turn 4 (84% of games); Basculegion comes in around turn 5 (66% of games).",
+    "Raichu Mega Evolves around turn 4 (82% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "one switch": 0.079,
+     "attack with both": 0.842,
+     "a Protect": 0.079
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.865,
+    "games": 128
+   }
+  },
+  "Rain: Archaludon + Pelipper (no Grimmsnarl)": {
+   "lines": [
+    "Turn two: attack with both 60%, one switch 30% (mostly Regidrago out for Raichu).",
+    "Raichu comes in around turn 4; Sneasler comes in around turn 4 (86% of games).",
+    "Raichu Mega Evolves around turn 4 (88% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "a Protect": 0.083,
+     "attack with both": 0.597,
+     "one switch": 0.295,
+     "double switch": 0.024
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.573,
+    "games": 128
+   }
+  },
+  "Sand: Excadrill + Salamence + Tyranitar": {
+   "lines": [
+    "Turn two: attack with both 52%, one switch 29%.",
+    "Rillaboom comes in around turn 3; Basculegion comes in around turn 4 (89% of games).",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.522,
+     "a Protect": 0.095,
+     "one switch": 0.294,
+     "double switch": 0.089
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.601,
+    "games": 96
+   }
+  },
+  "Sand: Excadrill + Tyranitar (no Salamence)": {
+   "lines": [
+    "Turn two: attack with both 56%, one switch 38% (mostly Raichu out for Rillaboom).",
+    "Rillaboom comes in around turn 3; Regidrago comes in around turn 4 (88% of games).",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "one switch": 0.378,
+     "attack with both": 0.56,
+     "double switch": 0.031,
+     "a Protect": 0.031
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.714,
+    "games": 96
+   }
+  },
+  "Trick Room: Camerupt + Farigiraf + Primarina + Rillaboom": {
+   "lines": [
+    "Turn two: attack with both 60%, one switch 27%.",
+    "Regidrago comes in around turn 3 (89% of games); Rillaboom comes in around turn 3 (85% of games).",
+    "With Trick Room up on turn two you win 8%; without it 71%."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.598,
+     "one switch": 0.274,
+     "a Protect": 0.075,
+     "double switch": 0.053
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.222,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.49,
+    "win": 0.566,
+    "games": 192
+   }
+  },
+  "Trick Room: Camerupt + Farigiraf + Rillaboom (no Primarina)": {
+   "lines": [
+    "Turn two: attack with both 62%, one switch 28% (mostly Rillaboom out for Regidrago).",
+    "Regidrago comes in around turn 3; Sneasler comes in around turn 4 (81% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.625,
+     "one switch": 0.281,
+     "a Protect": 0.094
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.156,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.69,
+    "win": 0.531,
+    "games": 32
+   }
+  },
+  "Balance: Dondozo + Rillaboom + Tatsugiri": {
+   "lines": [
+    "Turn two: attack with both 53%, one switch 43%.",
+    "Regidrago comes in around turn 4 (85% of games); Sneasler comes in around turn 3 (81% of games).",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.534,
+     "a Protect": 0.031,
+     "one switch": 0.435
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.874,
+    "games": 96
+   }
+  },
+  "Tailwind: Dondozo + Tatsugiri (no Rillaboom)": {
+   "lines": [
+    "Turn two: attack with both 81%, one switch 19% (mostly Basculegion out for Kingambit).",
+    "Rillaboom comes in around turn 2; Kingambit comes in around turn 5.",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.813,
+     "one switch": 0.187
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 1.0,
+    "games": 32
+   }
+  },
+  "Indeedee TR: Gardevoir + Indeedee-F + Sneasler": {
+   "lines": [
+    "Turn two: attack with both 72%, one switch 16%.",
+    "Rillaboom comes in around turn 2; Kingambit comes in around turn 4.",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.719,
+     "double switch": 0.094,
+     "one switch": 0.156,
+     "a Protect": 0.031
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.281,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.94,
+    "win": 0.688,
+    "games": 32
+   }
+  },
+  "Indeedee TR: Gardevoir + Indeedee-F (no Sneasler)": {
+   "lines": [
+    "Turn two: attack with both 69%, one switch 28% (mostly Kingambit out for Rillaboom).",
+    "Rillaboom comes in around turn 2; Raichu comes in around turn 3.",
+    "Raichu Mega Evolves around turn 4."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.688,
+     "one switch": 0.281,
+     "a Protect": 0.031
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.19,
+    "win": 0.781,
+    "games": 32
+   }
+  },
+  "Indeedee TR: Armarouge + Indeedee-F": {
+   "lines": [
+    "Turn two: attack with both 59%, one switch 34%.",
+    "Regidrago comes in around turn 2; Rillaboom comes in around turn 3.",
+    "Raichu Mega Evolves around turn 2 (81% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.594,
+     "one switch": 0.344,
+     "a Protect": 0.062
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.19,
+    "win": 0.719,
+    "games": 32
+   }
+  },
+  "Snow: Heatran + Latios + Ninetales-Alola": {
+   "lines": [
+    "Turn two: attack with both 50%, one switch 46% (mostly Basculegion out for Raichu).",
+    "Raichu comes in around turn 3; Regidrago comes in around turn 5.",
+    "Raichu Mega Evolves around turn 3."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.496,
+     "one switch": 0.461,
+     "a Protect": 0.035,
+     "double switch": 0.009
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.572,
+    "games": 96
+   }
+  },
+  "Rain: Archaludon + Politoed": {
+   "lines": [
+    "Turn two: attack with both 66%, one switch 28% (mostly Basculegion out for Raichu).",
+    "Raichu comes in around turn 3; Kingambit comes in around turn 5.",
+    "Raichu Mega Evolves around turn 3."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.656,
+     "a Protect": 0.062,
+     "one switch": 0.281
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.781,
+    "games": 32
+   }
+  },
+  "Tailwind: Dragapult + Heatran + Staraptor": {
+   "lines": [
+    "Turn two: attack with both 62%, one switch 28% (mostly Kingambit out for Regidrago).",
+    "Regidrago comes in around turn 4; Sneasler comes in around turn 4 (84% of games).",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.625,
+     "one switch": 0.281,
+     "a Protect": 0.094
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.688,
+    "games": 32
+   }
+  },
+  "Sun: Charizard + Venusaur": {
+   "lines": [
+    "Turn two: one switch 44% (mostly Raichu out for Rillaboom), a Protect 31%, attack with both 22%.",
+    "Basculegion comes in around turn 5; Rillaboom comes in around turn 4 (75% of games).",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.219,
+     "one switch": 0.438,
+     "a Protect": 0.312,
+     "double switch": 0.031
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.344,
+    "games": 32
+   }
+  },
+  "Trick Room: Delphox + Kingambit + Sneasler": {
+   "lines": [
+    "Turn two: one switch 59%, attack with both 31%.",
+    "Rillaboom comes in around turn 3; Basculegion comes in around turn 4."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.312,
+     "one switch": 0.594,
+     "a Protect": 0.062,
+     "double switch": 0.031
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.25,
+    "games": 32
+   }
+  },
+  "Other Tailwind": {
+   "lines": [
+    "Turn two: attack with both 58%, a Protect 27%, one switch 14%.",
+    "Sneasler comes in around turn 4 (88% of games); Basculegion comes in around turn 4 (79% of games).",
+    "Raichu Mega Evolves on turn 1.",
+    "Hardest when they bring Raichu (47% won)."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.578,
+     "a Protect": 0.272,
+     "one switch": 0.14,
+     "double switch": 0.01
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.596,
+    "games": 192
+   }
+  },
+  "Other Sun": {
+   "lines": [
+    "Turn two: one switch 47% (mostly Sneasler out for Rillaboom), attack with both 39%.",
+    "Rillaboom comes in around turn 3; Kingambit comes in around turn 4 (88% of games).",
+    "Losing Sneasler by turn three (16% of games) drops you to 24%: keep it safe early."
+   ],
+   "facts": {
+    "turn2": {
+     "one switch": 0.473,
+     "attack with both": 0.387,
+     "double switch": 0.097,
+     "a Protect": 0.043
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.512,
+    "games": 160
+   }
+  },
+  "Other Balance": {
+   "lines": [
+    "Turn two: attack with both 52%, a Protect 23%, one switch 23% (mostly Sneasler out for Rillaboom).",
+    "Rillaboom comes in around turn 3; Kingambit comes in around turn 5 (84% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "a Protect": 0.233,
+     "attack with both": 0.516,
+     "one switch": 0.229,
+     "double switch": 0.021
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.667,
+    "games": 192
+   }
+  },
+  "Other Snow": {
+   "lines": [
+    "Turn two: attack with both 50%, one switch 33% (mostly Raichu out for Kingambit), a Protect 15%.",
+    "Regidrago comes in around turn 4; Kingambit comes in around turn 4 (85% of games).",
+    "Raichu Mega Evolves on turn 1.",
+    "Losing Sneasler by turn three (23% of games) drops you to 41%: keep it safe early."
+   ],
+   "facts": {
+    "turn2": {
+     "attack with both": 0.501,
+     "one switch": 0.333,
+     "a Protect": 0.154,
+     "double switch": 0.012
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.0,
+    "win": 0.593,
+    "games": 192
+   }
+  },
+  "Other Trick Room": {
+   "lines": [
+    "Turn two: attack with both 62%, one switch 27%, a Protect 12%.",
+    "Raichu comes in around turn 4; Regidrago comes in around turn 3.",
+    "Raichu Mega Evolves around turn 4 (83% of games)."
+   ],
+   "facts": {
+    "turn2": {
+     "one switch": 0.266,
+     "attack with both": 0.618,
+     "a Protect": 0.116
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.084,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.47,
+    "win": 0.691,
+    "games": 192
+   }
+  },
+  "Other Perish": {
+   "lines": [
+    "Turn two: attack with both 80%, a Protect 18%.",
+    "Kingambit comes in around turn 5; Regidrago comes in around turn 3.",
+    "Raichu Mega Evolves on turn 1."
+   ],
+   "facts": {
+    "turn2": {
+     "a Protect": 0.177,
+     "attack with both": 0.804,
+     "one switch": 0.019
+    },
+    "tr_turn1": 0.0,
+    "tr_up_turn2": 0.0,
+    "tr_set_later": 0.0,
+    "their_tr_per_game": 0.08,
+    "win": 0.761,
+    "games": 64
+   }
+  }
+ },
+ "tells": [
+  {
+   "them": "Basculegion",
+   "mine": [
+    [
+     "Kingambit",
+     4
+    ]
+   ],
+   "teams": 19
+  },
+  {
+   "them": "Regieleki",
+   "mine": [
+    [
+     "Kingambit",
+     8
+    ],
+    [
+     "Sneasler",
+     -5
+    ],
+    [
+     "Basculegion",
+     -7
+    ]
+   ],
+   "teams": 5
+  },
+  {
+   "them": "Raichu",
+   "mine": [
+    [
+     "Rillaboom",
+     5
+    ]
+   ],
+   "teams": 15
+  },
+  {
+   "them": "Ninetales-Alola",
+   "mine": [
+    [
+     "Kingambit",
+     5
+    ],
+    [
+     "Basculegion",
+     -7
+    ]
+   ],
+   "teams": 7
+  },
+  {
+   "them": "Salamence",
+   "mine": [
+    [
+     "Raichu",
+     7
+    ],
+    [
+     "Rillaboom",
+     -4
+    ]
+   ],
+   "teams": 6
+  },
+  {
+   "them": "Staraptor",
+   "mine": [
+    [
+     "Raichu",
+     5
+    ]
+   ],
+   "teams": 5
+  },
+  {
+   "them": "Golisopod",
+   "mine": [
+    [
+     "Kingambit",
+     7
+    ],
+    [
+     "Rillaboom",
+     -10
+    ]
+   ],
+   "teams": 4
+  },
+  {
+   "them": "Swampert",
+   "mine": [
+    [
+     "Rillaboom",
+     7
+    ],
+    [
+     "Kingambit",
+     -7
+    ]
+   ],
+   "teams": 3
+  }
+ ],
+ "made": {
+  "setup": "v51-md-full",
+  "games": 32,
+  "g0": 7000
+ }
+}

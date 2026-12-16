@@ -1852,7 +1852,7 @@ registrations since its second version) and checks reachability of real logs in 
   Result (done 2026-12-16 1:29 am): side 0's B - A +2.4 +- 3.4 points on 300 starts (A 43.7%, B 46.1%; 193 the same, 57 B better,
   50 A better). Bo1 starts +12.3 +- 5.3 (124), Bo3 openers -4.5 +- 4.3 (176): opposite signs, most likely chance after the split.
   Self-play plays every game out, so the forfeit-check shift above is untested. Kept off the bots.
-- **Lead check and the engine-scored team preview (2026-12-15; not on the bots, self-play test queued).** The lead check (the user asked,
+- **Lead check and the engine-scored team preview (2026-12-15; not on the bots; self-play +6.1 +- 2.6 with the M-D fit).** The lead check (the user asked,
   after a losing night against one opponent) used 2,311 M-D Bo3 games where the bot brought two or more different fours / leads with the
   same team against the same six. The engine's turn-1 value (the bot's own first decision) differs between those picks by sd 8.5 points
   beyond 6.7 points of noise (a within-cell shuffle never came close: 2.83 vs a null max of 1.57). Within a cell, 1 point of value is
@@ -1872,6 +1872,17 @@ registrations since its second version) and checks reachability of real logs in 
   - A waiter starts it once the sheet run has been gone 10 min on AC; it is frozen on battery or while the sheet run runs.
   - Report: `.venv/bin/python3 bot/preview_test.py report`.
   - A live version would cost ~15-30 s of team preview with 2 threads; needs the user's yes.
+  - Half the pairings had a species the M-C bring model lacks (Heatran, the Regis, the Latis, ...), so Team search refit it on M-D
+    (TS_BRING_MD=1, bring_model_md.json). The test was rebuilt: arm A = our real four (A on the 296 pairings the M-C fit covers, A2 on
+    the other 304), arm M = the engine's pick from the M-D fit's candidates, arm C = the M-D fit's own sampled pick (the switch alone).
+    Arm B (M-C candidates) was stopped at 148 picks and is not reported.
+  - Result (done 2026-12-16 9:26 am, 600 pairings, paired against A):
+    - M - A +6.1 +- 2.6 points of win rate (Bo3 +5.9 +- 3.6, Bo1 +6.4 +- 3.8); M-C-covered pairings +10.6 +- 3.8, pairings with new
+      M-D species +1.8 +- 3.6 (the M-D fit has no one-on-one cells for them, so its candidates there are weaker).
+    - C - A +1.1 +- 2.6 (Bo3 -1.5 +- 3.7, Bo1 +3.7 +- 3.7): the refit alone changes little.
+    - Arm A's self-play record 256-344.
+    - Caveat: the engine that scores the picks also plays both sides, so some of M's gain may be the engine agreeing with itself.
+  - Pick time (2 threads, machine busy): median 26 s, p90 40 s.
 
 ## The climb's simulator against the bot's ladder games (2026-10-16; the user: check the sim before trusting what the climb finds)
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,

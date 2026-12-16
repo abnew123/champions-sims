@@ -1828,7 +1828,7 @@ registrations since its second version) and checks reachability of real logs in 
   (bot/out/md_pool_dropped.json) and the 10 sixes with the most human players on the M-D Bo3 ladder over 7 days join ("md ladder-MMDD
   #k", from the replay collector's saves, spreads from sets_lib.fill_spread). First rotation 2:10 am Dec 13; the client draws by team
   weight from the restart after it. Log bot/out/md_rotate.log, pool copies bot/out/md_pool_hist/.
-- **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, self-play test queued.** An opponent asked whether the Bo1
+- **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1
   bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
   loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /
   Moonblast / Protect / Tailwind, and no Tickle appears on any of ~1,800 Whimsicott sheets in set_prior / set_prior_md, so the opponent's
@@ -1849,6 +1849,9 @@ registrations since its second version) and checks reachability of real logs in 
   its arm A reused (v58 flag off is checked against it on two jobs first), arm B side 0 EVAL_DEEP_PRIOR_0=both, 2 threads (~8
   thread-hours), started by a waiter once the M-D sheet run has been gone 10 min on AC, frozen on battery (teamsearch/cloud/
   pause_on_batt.sh). Report: `pssim/deep_prior_bot.sh report`. `bin/champ-battle-v58.sha256`, `src_battle_v58.tar.gz`.
+  Result (done 2026-12-16 1:29 am): side 0's B - A +2.4 +- 3.4 points on 300 starts (A 43.7%, B 46.1%; 193 the same, 57 B better,
+  50 A better). Bo1 starts +12.3 +- 5.3 (124), Bo3 openers -4.5 +- 4.3 (176): opposite signs, most likely chance after the split.
+  Self-play plays every game out, so the forfeit-check shift above is untested. Kept off the bots.
 - **Lead check and the engine-scored team preview (2026-12-15; not on the bots, self-play test queued).** The lead check (the user asked,
   after a losing night against one opponent) used 2,311 M-D Bo3 games where the bot brought two or more different fours / leads with the
   same team against the same six. The engine's turn-1 value (the bot's own first decision) differs between those picks by sd 8.5 points

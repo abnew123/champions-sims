@@ -5,7 +5,7 @@
 Team preview: Team search's bring heuristic against the opponent's open team sheet (|showteam| in the log). Turns: the position is built
 from the room log plus our own |request| (bot/position.py; the Eval bar thread's live builder for the opponent's side), evaluated by
 champ evalpos with the kit's setup, and a joint action is sampled from the planner's mix. Never prints anything else to stdout."""
-import json, os, sys, subprocess, random, re, traceback, math
+import json, os, sys, subprocess, random, re, traceback, math, time, signal
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); PS = os.path.join(ROOT, 'pssim')
 sys.path.insert(0, PS); sys.path.insert(0, os.path.join(ROOT, 'bot'))
 sys.path.insert(0, os.path.join(ROOT, 'evalbar'))
@@ -52,6 +52,36 @@ def sheet_pick(sheet, team, theirs):
     try: four = [team[names.index(sp)] for sp in lead + back]
     except ValueError: return None, None
     return four, f'sheet pick for {g} ({how}){tag_}'
+# The engine-scored team preview (2026-12-16, the user: "yes, put it on both bots with the fallback"): bot/preview_engine.py live in its
+# own process (the bring model's M-D fit, TS_BRING_MD=1, while this process keeps the M-C fit the fallback uses), stopped after
+# limits.json engine_preview[format].timeout seconds (45: Showdown's team preview clock is 90 s, the open-sheet wait up to 8 s). On a
+# timeout, a failure, or a species the M-D fit lacks, the pick is the bring model's as before. Self-play on 600 open-sheet M-D pairings:
+# +6.1 +- 2.6 points of win rate over the bot's own picks (bot/preview_test.py arm M); Bo1 games without open sheets were not in that
+# test (here the opponent's sets are bo1.inject's guess). Each preview goes to bot/out/preview_engine.jsonl (room, format, how, seconds,
+# species), to compare on the ladder.
+def engine_pick(team, theirs, fmt, cfg=None):
+    if cfg is None: cfg = (json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('engine_preview') or {}).get(fmt or '')
+    if not cfg: return None, None
+    limit = float(cfg.get('timeout', 45)); idx = None
+    env = {k: os.environ[k] for k in ('PATH', 'HOME', 'LANG', 'TMPDIR') if k in os.environ}; env['TS_BRING_MD'] = '1'
+    p = subprocess.Popen(['zsh', '-c', 'exec -a "$0" "$@"', 'battlesim-botpreview', sys.executable, os.path.join(ROOT, 'bot', 'preview_engine.py'), 'live'],
+                         stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, env=env, cwd=ROOT, start_new_session=True)
+    try:
+        o, e = p.communicate(json.dumps({'mine': team, 'theirs': theirs, 'threads': int(cfg.get('threads', 2))}), timeout=limit)
+        if p.returncode:
+            how = 'engine failed'; err('engine preview failed: ' + (e or '')[-800:])
+        else:
+            r = json.loads(o); idx = r.get('four')
+            how = 'engine pick' if idx else 'engine: a species the M-D fit lacks'
+    except subprocess.TimeoutExpired:
+        try: os.killpg(p.pid, signal.SIGKILL)
+        except ProcessLookupError: pass
+        p.communicate(); how = f'engine timed out at {limit:.0f} s'
+    except Exception as x:
+        how = 'engine failed'; err('engine preview failed: ' + repr(x))
+        try: os.killpg(p.pid, signal.SIGKILL)
+        except ProcessLookupError: pass
+    return idx, how
 def preview(msg):
     team = msg['team']['sets']; opp_side = 'p2' if msg['side'] == 'p1' else 'p1'
     theirs = showteam(msg['log'], opp_side)
@@ -59,13 +89,23 @@ def preview(msg):
     if theirs and msg['team'].get('sheet'):
         four, why = sheet_pick(msg['team']['sheet'], team, theirs)
         if four: return {'order': [team.index(x) + 1 for x in four], 'note': 'bring ' + '/'.join(x['species'] for x in four) + f' ({why})'}
-    import play_server as P
-    rnd = random.Random()
-    four = P.planner_bring(team, theirs, rnd) if theirs else None
+    room = msg.get('room') or ''; fmt = room.split('-')[1] if room.count('-') >= 2 else None   # battle-<format>-<id>
+    t0 = time.time(); idx, how = engine_pick(team, theirs, fmt) if theirs else (None, None)
+    if idx: four = [team[i] for i in idx]
+    else:
+        import play_server as P
+        rnd = random.Random()
+        four = P.planner_bring(team, theirs, rnd) if theirs else None
     if not four:   # no sheet seen: the first four
         four = team[:4]
+    if how:
+        try:
+            with open(os.path.join(ROOT, 'bot', 'out', 'preview_engine.jsonl'), 'a') as f:
+                f.write(json.dumps({'when': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'room': room, 'format': fmt, 'how': how,
+                                    'engine': bool(idx), 's': round(time.time() - t0, 1), 'four': [x['species'] for x in four]}) + '\n')
+        except Exception as x: err('preview_engine.jsonl: ' + repr(x))
     order = [team.index(x) + 1 for x in four]
-    return {'order': order, 'note': 'bring ' + '/'.join(x['species'] for x in four) + ('' if theirs else ' (no sheet seen)')}
+    return {'order': order, 'note': 'bring ' + '/'.join(x['species'] for x in four) + ('' if theirs else ' (no sheet seen)') + (f' ({how})' if how else '')}
 # the Bo1 net A/B (2026-10-21, the user: "set up the bo1 A/B"): the deployed net against the one fitted on the depth-at-4x search's values
 # (pssim/drift_nets.py: it removes most of the drift by kind of play, after Fake Out -3.0 -> -0.8 and Protect +2.2 -> +0.2, the leak the
 # Eval bar's ledger found; the same log loss against results). limits.json "net_ab": {format: {odd / even: {name, EG_VNET, cal}}}: a game's

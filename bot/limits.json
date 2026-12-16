@@ -81,5 +81,15 @@
       "seeds": 8,
       "threads": 2
     }
+  },
+  "engine_preview": {
+    "gen9championsvgc2026regmdbo3": {
+      "timeout": 45,
+      "threads": 4
+    },
+    "gen9championsvgc2026regmd": {
+      "timeout": 45,
+      "threads": 4
+    }
   }
 }

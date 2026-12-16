@@ -7,7 +7,7 @@ built as a turn-1 position (native/battle_starts.js, explicit mode) and scored b
 then solved:
   mode "eq": the zero-sum game's equilibrium (the opponent assumed to pick well among its M candidates), our pick sampled from our mix
   mode "br": the pick with the best value against the bring model's own weights for their M candidates
-Nothing here reads chat or names. Used offline by bot/preview_test.py; not on the live bot."""
+Nothing here reads chat or names. Used offline by bot/preview_test.py, and live by bot/brain.py through `preview_engine.py live` (below)."""
 import json, os, sys, math, subprocess, tempfile, random
 import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -98,3 +98,25 @@ def pick(mine, theirs, rng=None, mode='eq', **kw):
             'ours': [[round(p, 3), list(L_), list(B_)] for p, L_, B_ in ours], 'theirs': [[round(p, 3), list(L_), list(B_)] for p, L_, B_ in them],
             'V': [[round(float(t), 4) for t in row] for row in V]}
     return list(L) + list(B), info
+
+# The live bots' settings (2026-12-16, the user: "yes, put it on both bots with the fallback"): bot/preview_test.py's arm M as tested,
+# +6.1 +- 2.6 points of win rate over the bot's own picks in self-play on 600 open-sheet M-D pairings. The bring model's M-D fit's
+# candidates (run with TS_BRING_MD=1), K 10 of ours x M 4 of theirs, evalpos budget 10,000 on champ-battle-v57, mode br.
+LIVE_BIN = os.path.join(ROOT, 'native', 'champ', 'bin', 'battlesim-champ-preview')   # -> champ-battle-v57
+LIVE_K, LIVE_M, LIVE_BUDGET = 10, 4, 10000
+LIVE_ENV = dict(RACE_TIES='avg', RACE='1', TRSYM='1', EG_MEGA_TIE='0', GRID_DIR=os.path.join(ROOT, 'bot', 'out', 'preview_grid'),
+                CALC_DATA='../native/champions_data_full.json', RACE_PRIO='1', FEATS22='1', EG_VALUE='egvalue9_sym2.json',
+                EG_VNET=os.path.join(ROOT, 'bot', 'value', 'vnet_h64_search_acc.json'), VNET_PERISH='1', VNET_PROGRESS='1', PERISH_DOOM='1',
+                TR_HEAD=os.path.join(ROOT, 'bot', 'value', 'trhead_v41.json'), BALANCE_DEC2='1', TOXIC_BOOST='2', EG_LAST_PROTECT='0',
+                EG_NO_DOUBLE_PROTECT='0', EVAL_SEEDS='32', EVAL_ADAPT='1', EVAL_DEPTH='2', EVAL_DEEP_K0='2')
+
+def live():
+    """bot/brain.py's engine pick, one process per team preview (the brain cuts it off at its time limit):
+    {"mine": [6 sets], "theirs": [6 sets], "threads": 2} on stdin -> {"four": [lead, lead, back, back indices into mine] or null, "info"}"""
+    req = json.load(sys.stdin)
+    os.makedirs(LIVE_ENV['GRID_DIR'], exist_ok=True)
+    four, info = pick(req['mine'], req['theirs'], rng=random.Random(), mode='br', K=LIVE_K, M=LIVE_M, env=LIVE_ENV, bin_=LIVE_BIN,
+                      threads=int(req.get('threads', 2)), budget=LIVE_BUDGET)
+    json.dump({'four': four, 'info': info, 'md_fit': bool(getattr(Fx, 'MD', False))}, sys.stdout)
+
+if __name__ == '__main__' and sys.argv[1:2] == ['live']: live()

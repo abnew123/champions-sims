@@ -114,7 +114,14 @@ function oppSet(arch, sp, extraMoves) {
   if (!raw) throw new Error('no set for ' + sp);
   let [item, ability, nature, mv] = raw.split('|');
   for (const o of (process.env.ITEM_OVERRIDE || '').split(',').filter(Boolean)) { const [k, v] = o.split('='); if (k === sp) item = v; }
-  const moves = [...new Set([...mv.split('/'), ...(extraMoves || []).map(toID)])];
+  // the turn-one moves seen with this lead (most common first) join the card's set, which keeps four: the four most common of those, then
+  // the set's own moves in order (a fifth move made `move 5` fail in Showdown, so every cell clicking it was empty; TR sheet, 2026-12-16)
+  // An Assault Vest set takes no status move (Protect clicked by players with other items: Showdown rejects the choice)
+  const av = toID(item) === 'assaultvest';
+  const keep = [...new Set((extraMoves || []).map(toID))].filter(m => !(av && dex.moves.get(m).category === 'Status')).slice(0, 4); const moves = mv.split('/');
+  for (const m of keep) { if (moves.includes(m)) continue;
+    if (moves.length < 4) { moves.push(m); continue; }
+    for (let i = moves.length - 1; i >= 0; i--) if (!keep.includes(moves[i])) { moves[i] = m; break; } }
   return {species: sp, item, ability, moves, nature, evs: evsFor(sp, item, nature), level: 50};
 }
 function toSet(o) { return {name: o.species, species: o.species, item: o.item, ability: o.ability, moves: o.moves, nature: o.nature, gender: '',
@@ -152,7 +159,8 @@ function theirOptions(arch, sp, dist, foeSpecies, pos, set, megaOK) {
     if (p < 0.045) continue;
     if (mvName === '(switch)') { out.push({label: `${sp}: switch`, choice: 'switch 3', group: `${sp}:switch`, p}); continue; }
     const id = toID(mvName); const slot = set.moves.indexOf(id) + 1; if (slot <= 0) continue;
-    const mv = dex.moves.get(id); const mega = megaOK && isMega(set) ? ' mega' : '';
+    const mv = dex.moves.get(id); if (toID(set.item) === 'assaultvest' && mv.category === 'Status') continue;
+    const mega = megaOK && isMega(set) ? ' mega' : '';
     if (FOE_TARGETS.has(mv.target)) { let n = 0;
       for (let t = 1; t <= 2; t++) { const eff = typeMult(mv.type === 'Normal' && /pixilate|aerilate/.test(set.ability) ? (set.ability === 'pixilate' ? 'Fairy' : 'Flying') : mv.type, foeSpecies[t - 1]);
         if (eff === 0 && dex.moves.get(id).category !== 'Status') continue; n++;
@@ -160,6 +168,12 @@ function theirOptions(arch, sp, dist, foeSpecies, pos, set, megaOK) {
       if (!n) out.push({label: `${sp}: ${mv.name} -> ${foeSpecies[0]}`, choice: `move ${slot} 1${mega}`, group: `${sp}:${mv.name}`, p});
     } else if (mv.target === 'adjacentAlly') out.push({label: `${sp}: ${mv.name}`, choice: `move ${slot} ${pos === 1 ? -2 : -1}${mega}`, group: `${sp}:${mv.name}`, p});
     else out.push({label: `${sp}: ${mv.name}`, choice: `move ${slot}${mega}`, group: `${sp}:${mv.name}`, p});
+  }
+  // a Tatsugiri commanding its Dondozo from the lead never acts (its turn one reads "(none)" in the replays): Showdown takes "pass" for it.
+  // Any other Pokemon with no turn-one action is an error, named here rather than as an empty matrix later (TR sheet, 2026-12-16)
+  if (!out.length) {
+    if (toID(set.ability) !== 'commander') throw new Error(`no turn-one action for ${sp} in ${arch}`);
+    out.push({label: `${sp}: (commanding)`, choice: 'pass', group: `${sp}:(commanding)`, p: 1});
   }
   // renormalise group probabilities over what survived
   const groups = {}; out.forEach(o => groups[o.group] = o.p); const tot = Object.values(groups).reduce((a, b) => a + b, 0);

@@ -55,13 +55,23 @@ async function refreshMyRating() {
 const GAMES = path.join(OUT, LOCAL ? `games_${TAG}.jsonl` : 'games.jsonl');
 const allGames = () => fs.existsSync(GAMES) ? fs.readFileSync(GAMES, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)) : [];
 const MATCHES = path.join(OUT, LOCAL ? `matches_${TAG}.jsonl` : 'matches.jsonl');
+// games against the owner's account (2026-12-18, the user: "I'd like to be able to play both the bo1 and bo3 bot"): its challenges are
+// accepted (onChallengePM); those unrated games and matches, and their room logs, go to bot/out/challenge/, apart from the ladder record
+// above and from the room logs in bot/out/ that bot/*.py and evalbar/*.py read (set priors, rotation, reports). The owner's name is in the
+// git-ignored bot/account.json ("owner"); --owner <name> on a local server
+const OWNER = String(ARG('--owner') || acct.owner || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const CHDIR = path.join(OUT, 'challenge'); fs.mkdirSync(CHDIR, {recursive: true});
+const CH_GAMES = path.join(CHDIR, LOCAL ? `games_${TAG}.jsonl` : 'games.jsonl'), CH_MATCHES = path.join(CHDIR, LOCAL ? `matches_${TAG}.jsonl` : 'matches.jsonl');
+const MATCH_ID = /game-bestof\d-[a-z0-9]+-(\d+)/;
+const ownerMatches = new Set((() => { try { return fs.readFileSync(CH_GAMES, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l).match); } catch (e) { return []; } })());
+const matchFile = room => { const m = MATCH_ID.exec(room); return m && ownerMatches.has(m[1]) ? CH_MATCHES : MATCHES; };
 // every game and match room already recorded (games.jsonl, matches.jsonl, and each one finished since start): such a room never holds
 // the bot, is never rejoined and is never recorded or written again (2026-12-09: Showdown listed four finished Bo1 games, 9:33 pm to
 // 12:35 am, again from about 3:49 am; the client drops a room 5 s after its end, so they read as unfinished and held the Bo1 client
 // three hours; its restart then rejoined them, saw |win| again, added each to games.jsonl a second time and overwrote its log with the
 // server's copy, which has no |request| or |bot-choice| lines)
 const readRooms = f => { try { return fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map(l => { try { return JSON.parse(l).room; } catch (e) { return null; } }); } catch (e) { return []; } };
-const finished = new Set([...readRooms(GAMES), ...readRooms(MATCHES)].filter(Boolean));
+const finished = new Set([...readRooms(GAMES), ...readRooms(MATCHES), ...readRooms(CH_GAMES), ...readRooms(CH_MATCHES)].filter(Boolean));
 // a battle hidden after it ended is renamed <id>-<password>pw (see renamedTo): it is the game recorded under <id>. A client that did not
 // see the rename (started later, while another connection of the account was still in the room) would otherwise rejoin it after login,
 // replay it to the end and record the game a second time
@@ -240,11 +250,13 @@ async function onMessage(m) {
       R.lines.push(line);
       if (p[1] === 'player' && p[3] && me && p[3].toLowerCase() === me.toLowerCase()) R.side = p[2];
       if (p[1] === 'player' && p[3] && me && p[3].toLowerCase() !== me.toLowerCase() && p[5]) R.oppRating = +p[5];
+      if (p[1] === 'player' && p[3] && OWNER && p[3].toLowerCase().replace(/[^a-z0-9]/g, '') === OWNER) R.vsOwner = true;
+      if (p[1] === 'rated') R.rated = true;
       if (p[1] === 'turn') R.turn = +p[2];
       if (p[1] === 'turn' && LOCAL && process.env.BOT_TEST_DROP && +p[2] === +process.env.BOT_TEST_DROP && !R.dropped) { R.dropped = true; log('test: closing the socket at turn', p[2]); setTimeout(() => ws.close(), 500); }   // reconnect test, local server only
       if (room.startsWith('game-bestof')) {   // the match room: confirm each game's start when asked, note the match result
         if (line.includes('/confirmready') || (p[1] === 'inactive' && me && line.includes(me) && line.includes('confirm'))) { if (!R.confirmed) { R.confirmed = true; setTimeout(() => { send(`${room}|/confirmready`); R.confirmed = false; }, 2000); } }
-        if (p[1] === 'win' && !R.done) { R.done = true; finished.add(room); const won = me && p[2].toLowerCase() === me.toLowerCase(); log('match over', room.slice(-16), won ? 'won' : 'lost'); fs.appendFileSync(MATCHES, JSON.stringify({when: new Date().toISOString(), room, won: !!won, games: R.lines.filter(l => l.startsWith('|uhtml|game')).length, team: currentTeam && currentTeam.name, arm: currentTeam && currentTeam.arm}) + '\n'); setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; refreshMyRating(); }, 8000); }
+        if (p[1] === 'win' && !R.done) { R.done = true; finished.add(room); const won = me && p[2].toLowerCase() === me.toLowerCase(); log('match over', room.slice(-16), won ? 'won' : 'lost'); fs.appendFileSync(matchFile(room), JSON.stringify({when: new Date().toISOString(), room, won: !!won, games: R.lines.filter(l => l.startsWith('|uhtml|game')).length, team: currentTeam && currentTeam.name, arm: currentTeam && currentTeam.arm}) + '\n'); setTimeout(() => { send(`${room}|/leave`); delete rooms[room]; refreshMyRating(); }, 8000); }
         continue;
       }
       // Bo1's optional open team sheets (2026-10-12, the user: accept them): when both players accept, the server shows both sheets and the
@@ -284,12 +296,28 @@ function autoPause(room) {
   log(`auto-paused: a chat message asked for a pause (${room ? 'battle room' : 'private message'}); no new searches until the user unpauses`);
 }
 function onPM(from, to, text) {
-  const who = from.replace(/^[^A-Za-z0-9]/, '').trim(); if (!me || who.toLowerCase() === me.toLowerCase() || SECONDARY) return;
+  const who = from.replace(/^[^A-Za-z0-9]/, '').trim(); if (!me || who.toLowerCase() === me.toLowerCase()) return;
+  if (text.startsWith('/challenge')) { onChallengePM(who, text); return; }   // each client: those in its own format
+  if (SECONDARY) return;
   noteChat('', who, text);
-  if (text.startsWith('/challenge')) return;   // handled by updatechallenges
   if ('~&@%#'.includes(from.trim()[0])) return;   // no canned "I'm a bot" reply to staff (the registration ticket's ~Staff, moderators)
   if (pmReplied.has(who.toLowerCase())) return; pmReplied.add(who.toLowerCase());
   send(`|/pm ${who}, ${limits().pm_reply}`);
+}
+// a challenge (2026-12-18): Showdown now sends it as a private message to both players, |pm|<challenger>|<challenged>|/challenge
+// <format>|<team format>|<message>|..., again as it changes, and a bare "/challenge" once it is withdrawn or answered (the
+// |updatechallenges| line onChallenges reads is gone). The client whose format it is accepts the owner's (above) with the team it would
+// ladder with, unless the bots are paused, whatever the hourly cap; anyone else's in its format is turned down
+const chAnswered = new Map();   // challenger -> when this client last answered one (the repeats of one challenge get no second answer)
+function onChallengePM(who, text) {
+  const fmt = text.slice('/challenge'.length).trim().split('|')[0].split('@@@')[0];
+  if (!fmt || fmt !== FORMAT) return;
+  const id = who.toLowerCase().replace(/[^a-z0-9]/g, ''), now = Date.now();
+  if (now - (chAnswered.get(id) || 0) < 20000) return; chAnswered.set(id, now);
+  if (!OWNER || id !== OWNER || (DRY && !LOCAL)) { send(`|/reject ${who}`); log('turned down a challenge (not from the owner)'); return; }
+  if (limits().paused) { send(`|/reject ${who}`); log("turned down the owner's challenge: the bots are paused"); return; }
+  pickTeam().then(t => { if (!t) { send(`|/reject ${who}`); return; }
+    return searchWithTeam(`|/accept ${who}`).then(ok => { if (ok) log("accepted the owner's challenge"); else send(`|/reject ${who}`); }); });
 }
 function onChallenges(json) {
   let c; try { c = JSON.parse(json); } catch (e) { return; }
@@ -498,8 +526,10 @@ function onEnd(room, R, winner) {
   const g = {when: new Date().toISOString(), room, side: R.side, won: winner ? !!won : null, turns: R.turn, oppRating: R.oppRating, myRating, team: currentTeam && currentTeam.name, arm: currentTeam && currentTeam.arm, match: mm ? mm[1] : room, format: FORMAT,
     ots: R.lines.some(l => l.startsWith('|showteam|')),   // open team sheets shown (Bo3 always; Bo1 when both accepted: the user compares at 100 Bo1 games)
     wc: R.wc || []};   // the bot's win chance per turn (above)
-  fs.appendFileSync(GAMES, JSON.stringify(g) + '\n'); fs.writeFileSync(path.join(OUT, room + '.log'), R.lines.join('\n') + '\n');
-  log('game over', room.slice(-12), won ? 'won' : winner ? 'lost' : 'tie', 'turns', R.turn, 'opp', R.oppRating, 'me', myRating);
+  const ch = R.vsOwner && !R.rated;   // a challenge game against the owner (above): kept apart
+  if (ch && mm) ownerMatches.add(mm[1]);
+  fs.appendFileSync(ch ? CH_GAMES : GAMES, JSON.stringify(g) + '\n'); fs.writeFileSync(path.join(ch ? CHDIR : OUT, room + '.log'), R.lines.join('\n') + '\n');
+  log(ch ? 'challenge game over' : 'game over', room.slice(-12), won ? 'won' : winner ? 'lost' : 'tie', 'turns', R.turn, 'opp', R.oppRating, 'me', myRating);
   setTimeout(() => { send(`${room}|/leave`); delete rooms[cur(room)]; }, 5000);
 }
 connect();

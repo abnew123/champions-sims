@@ -1829,7 +1829,17 @@ registrations since its second version) and checks reachability of real logs in 
   server with a scripted opponent that hid the battle: hidden after the win, the old client stayed in the room and the new one left it;
   hidden mid-game, the new client recorded the game under its new name and left. Both clients were stopped together at 2:02 pm, so no
   old connection still held a renamed room, then started. The server listed 0 games after login, and both formats finished a game by
-  2:05 pm.
+  2:05 pm. A follow-up (aeac8e9): while the other client's 8-s leave for a room is still pending, a rename of that room no longer sends
+  a second leave. The double leave drew a server popup for each Bo1 game that opponent hid.
+- **Client: the owner's challenges (2026-12-18, 7100163; the user: "I'd like to be able to play both the bo1 and bo3 bot").** Showdown
+  now sends a challenge as a private message, `|pm|<from>|<to>|/challenge <format>|...`, then a bare `/challenge` once it is answered.
+  The `|updatechallenges|` line that onChallenges reads is gone, so every challenge went unanswered. Each client now answers the
+  challenges in its own format, so the Bo3 client takes regmdbo3 and the Bo1 client regmd. It accepts the owner's challenge with its
+  usual team pick unless limits.json is paused, and it ignores the hourly cap for these. It turns down anyone else's. The owner's name is in
+  the git-ignored bot/account.json ("owner"; `--owner` on a local server). Unrated games against the owner, their best-of-3 results
+  and their room logs go to bot/out/challenge/ (games.jsonl, matches.jsonl, *.log). That keeps them out of the ladder record, the
+  caps, the rotation and the room-log globs in bot/*.py and evalbar/*.py. Tested on a local server with a scripted challenger: a
+  stranger was turned down, and the owner's single game and best-of-3 (`@@@bestof=3`) were accepted and recorded apart.
 - **The bots' M-D pool rotates (2026-12-13; the user: "play the worst teams less. also, I think we should drop the worst performing 10
   teams each day, and add ten common ladder teams somehow").** Both bots now draw M-D teams from bot/out/md_pool_live.json, kept by
   bot/md_rotate.py (process battlesim-mdrotate, `loop`), not from Team search's bot/out/md_pool.json, which is its seed and is no longer

@@ -86,6 +86,14 @@ def preview(msg):
     team = msg['team']['sets']; opp_side = 'p2' if msg['side'] == 'p1' else 'p1'
     theirs = showteam(msg['log'], opp_side)
     four = None
+    # a team's own fixed bring (the meme teams, bot/meme_teams.json, the user 2026-12-18): {lead: [2 species], back: [2 species]},
+    # whatever the opponent brings, so the gimmick's pieces come together (Starmie with Regigigas, Grafaiai with Zangoose, ...)
+    bring = msg['team'].get('bring')
+    if bring:
+        names = [x['species'] for x in team]
+        try: four = [team[names.index(sp)] for sp in bring['lead'] + bring['back']]
+        except (ValueError, KeyError, TypeError): four = None
+        if four: return {'order': [team.index(x) + 1 for x in four], 'note': 'bring ' + '/'.join(x['species'] for x in four) + " (the team's own bring)"}
     if theirs and msg['team'].get('sheet'):
         four, why = sheet_pick(msg['team']['sheet'], team, theirs)
         if four: return {'order': [team.index(x) + 1 for x in four], 'note': 'bring ' + '/'.join(x['species'] for x in four) + f' ({why})'}
@@ -134,7 +142,7 @@ def turn(msg):
     specs, info = POS.build(msg['log'], req, msg['side'], topk=POS.back_row_k(fmt), team=(msg.get('team') or {}).get('sets'),
                             back=POS.back_engine_of(fmt), room=msg.get('room'))   # back: off unless limits.json back_engine has the format
     cap = json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('protect_chain_cap')
-    choice, note, value = POS.decide(specs, req, msg['side'], log=msg['log'], cap=cap, fmt=fmt)
+    choice, note, value = POS.decide(specs, req, msg['side'], log=msg['log'], cap=cap, fmt=fmt, opening=(msg.get('team') or {}).get('opening'))
     # a lost game is forfeited rather than played out (the user: Protect-stalling a lost position is what would annoy people most):
     # the planner's value rescaled to a real win chance as the eval bar does (log-odds x CAL), under limits.json's forfeit_below. CAL is
     # the Eval bar's, fitted for the engine and net the bot runs (live.CAL: 0.676 for v31 + the h64 net); until the outside review

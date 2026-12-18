@@ -17,6 +17,15 @@
         "pssim/play_server.py"
       ],
       "port": 8765
+    },
+    {
+      "name": "meme-replays",
+      "runtimeExecutable": "zsh",
+      "runtimeArgs": [
+        "-c",
+        "exec -a battlesim-replays python3 -m http.server 8770 --bind 127.0.0.1 --directory bot/out/meme_replays"
+      ],
+      "port": 8770
     }
   ]
 }

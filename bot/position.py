@@ -206,13 +206,45 @@ def fresh_tag(kind, rqid):
         if os.path.exists(os.path.join(OUT, tag + '.eval.jsonl')): continue
         try: os.close(os.open(os.path.join(OUT, tag + '.pos.jsonl'), os.O_CREAT | os.O_EXCL | os.O_WRONLY)); return tag
         except FileExistsError: continue
-def decide(specs, request, side, threads=2, seeds=32, log=None, cap=None, fmt=None):
+def opening_live(opening, request, side, log):
+    """a meme team's opening (bot/meme_teams.json 'opening', the user 2026-12-18: play the combo as the ladder's players do, both
+    slots on it the turn the pieces first stand together): the slot specs by species when both its Pokemon are in, no Pokemon of
+    ours has used the opener's move yet, and it is turn 3 or before; None otherwise"""
+    if not opening or log is None: return None
+    text = '\n'.join(log) if isinstance(log, list) else (log or '')
+    turn = max([int(x) for x in re.findall(r'^\|turn\|(\d+)', text, re.M)] or [0])
+    if turn > 3: return None
+    act = request.get('active') or []; mons = request['side']['pokemon']
+    here = [toid(mons[i]['details'].split(',')[0]) for i in range(min(len(act), len(mons))) if not mons[i]['condition'].endswith(' fnt')]
+    if not all(any(h.startswith(toid(sp)) for h in here) for sp in opening): return None
+    opener = next((v['move'] for v in opening.values() if v.get('move') and v.get('target')), None) or next((v['move'] for v in opening.values() if v.get('move')), None)
+    if opener and re.search(r'^\|move\|' + side + r'[ab]: [^|]*\|' + re.escape(opener) + r'\|', text, re.M): return None
+    return opening
+def opening_pick(opening, joint, request):
+    """the listed joint option that plays the opening (each slot's move, ally target, Mega, moves it must not use), best valued; None if none"""
+    can_mega = {toid(m['details'].split(',')[0]): bool(a.get('canMegaEvo')) for a, m in zip(request.get('active') or [], request['side']['pokemon'])}
+    def ok(label):
+        parts = [p.split(': ', 1) for p in label.split(' | ')]
+        for sp, spec in opening.items():
+            act = next((a for m, a in parts if toid(m).startswith(toid(sp))), None)
+            if act is None: return False
+            mv = act.split(' -> ')[0].replace(' (Mega)', '')
+            if act.startswith('switch to') or mv in (spec.get('not') or []): return False
+            if spec.get('move') and mv != spec['move']: return False
+            if spec.get('target') and '-> ally' not in act: return False
+            if spec.get('mega') and ' (Mega)' not in act and any(v for k, v in can_mega.items() if k.startswith(toid(sp))): return False
+        return True
+    cands = [j for j in joint if ok(j['label'])]
+    return max(cands, key=lambda j: j.get('v', 0.0)) if cands else None
+def decide(specs, request, side, threads=2, seeds=32, log=None, cap=None, fmt=None, opening=None):
     tag = fresh_tag('t', request.get('rqid', 0))
     posf = os.path.join(OUT, tag + '.pos.jsonl'); outf = os.path.join(OUT, tag + '.eval.jsonl')
     ps = LV.positions(specs, posf)
     c = contempt_of(fmt); multi = len(specs) > 1
     srch = search_of(fmt) if not multi else {}   # the tree search gives the matrix contempt reads (v36)
-    run_eval(posf, outf, max(threads, len(specs)) if multi else threads, seeds, {**({'EVAL_MATRIX': '1'} if c > 0 or multi else {}), **srch} or None)
+    force = opening_live(opening, request, side, log)
+    run_eval(posf, outf, max(threads, len(specs)) if multi else threads, seeds, {**({'EVAL_MATRIX': '1'} if c > 0 or multi else {}), **srch,
+                                                                               **({'EVAL_TOP': '999'} if force else {})} or None)
     rows = {r['name']: r for r in map(json.loads, open(outf)) if 'error' not in r}
     w0, spec0 = specs[0]; name = spec0['name'] + ' p1'
     r = rows.get(name) or next(iter(rows.values()))
@@ -240,6 +272,9 @@ def decide(specs, request, side, threads=2, seeds=32, log=None, cap=None, fmt=No
             return False
         kept = [j for j in joint if not capped(j)]
         if kept and len(kept) < len(joint): joint = kept
+    if force:
+        op = opening_pick(force, s0['joint'], request)
+        if op: joint = [{**op, 'w': 1.0}]; how += ", the team's opening"
     # map the engine's slots to Showdown's positions: the engine lists only living actives (a lone Pokemon is slot 0 even when it
     # stands in position b), Showdown's request lists every position; a fainted position gets 'pass'
     act = request.get('active') or []; team_now = request['side']['pokemon']

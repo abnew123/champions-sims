@@ -941,15 +941,30 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
     let p = b.p(a); let ab = p.ability; let boosted = p.boosts.iter().any(|x| *x > 0);
     match mid {
         "decorate" | "afteryou" | "speedswap" | "healpulse" | "soak" | "skillswap" | "entrainment" | "roar" => true,
-        "charm" | "faketears" | "partingshot" => ab == "contrary",
+        // v61 (the user, 2026-12-18, a meme team from the ladder's Whimsicott + Mega Staraptor: 421 games, 64%): a partner whose Mega
+        // Evolution has Contrary counts too, as it Mega Evolves before any move that turn
+        "charm" | "faketears" | "partingshot" => ab == "contrary" || mega_ab0(b, a) == Some("contrary"),
         "psychup" => boosted,
         "simplebeam" => boosted || ["truant", "slowstart", "defeatist", "klutz"].contains(&ab),
-        "uturn" | "grassyglide" => ab == "weakarmor" || ab == "stamina",
+        // v61 (the ladder's Primarina Aqua Jet / Latios Flip Turn into Weak Armor Armarouge, ~490 games, 58-67%): Aqua Jet and Flip Turn too
+        "uturn" | "grassyglide" | "aquajet" | "flipturn" => ab == "weakarmor" || ab == "stamina",
         "beatup" if partner_extra() => {
             let dark_se = p.types.iter().chain(std::iter::once(&p.added_type)).filter(|t| !t.is_empty()).map(|t| b.dex.effectiveness("Dark", t)).sum::<i64>() > 0;
             ab == "justified" || ab == "stamina" || p.move_slots.iter().any(|x| x.id == "ragefist") || (p.item == "weaknesspolicy" && dark_se)
         }
         "instruct" if partner_extra() => true,
+        // v59 (the user, 2026-12-18, the bots' meme teams: Grafaiai's Prankster Toxic onto its Toxic Boost Zangoose, Sableye's
+        // Prankster Will-O-Wisp onto its Guts Conkeldurr): a status onto a partner that gains from it, while it has none and its type
+        // allows it. Toxic: Toxic Boost, Poison Heal, Guts, Quick Feet, Marvel Scale; Will-O-Wisp: Guts, Quick Feet, Marvel Scale, Flare
+        // Boost. PARTNER_STATUS=0 turns it off.
+        "toxic" | "willowisp" if partner_status() => {
+            let has = |t: &str| p.types.iter().any(|x| *x == t) || p.added_type == t;
+            p.status.is_empty() && if mid == "toxic" {
+                ["toxicboost", "poisonheal", "guts", "quickfeet", "marvelscale"].contains(&ab) && !has("Poison") && !has("Steel")
+            } else {
+                ["guts", "quickfeet", "marvelscale", "flareboost"].contains(&ab) && !has("Fire")
+            }
+        }
         // PARTNER_WATERCOMP=1 (Team search, 2026-12-02, for Mega Heatran's Water Compaction in M-D): a damaging Water move into a
         // partner with Water Compaction (+2 Def a hit; Water Shuriken's hits each count), or one whose Mega Evolution has it
         _ if partner_watercomp() && { let mv = &b.dex.mv(mid).tmpl; mv.mtype == "Water" && mv.category != "Status" } => {
@@ -959,8 +974,14 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
         _ => false,
     }
 }
+/// the first ability of the species a Pokemon would Mega Evolve into (None without a stone it can use)
+fn mega_ab0(b: &Battle, a: MonRef) -> Option<&'static str> {
+    b.p(a).can_mega_evo.and_then(|sp| b.dex.species.get(sp)).and_then(|x| x.abilities.iter().find(|(k, _)| *k == "0").map(|x| x.1))   // ids, as partner_watercomp reads them
+}
 /// PARTNER_WATERCOMP=1: damaging Water moves also aimed at a Water Compaction partner (partner_target); unset or anything else, not
 fn partner_watercomp() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_WATERCOMP").as_deref() == Ok("1")) }
+/// PARTNER_STATUS: Toxic and Will-O-Wisp also aimed at a partner that gains from the status (partner_target, v59); on unless "0"
+fn partner_status() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_STATUS").as_deref() != Ok("0")) }
 /// PARTNER_EXTRA=1: Beat Up and Instruct also aimed at the partner (partner_target); unset or anything else, not
 fn partner_extra() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_EXTRA").as_deref() == Ok("1")) }
 /// MEGA_ACC=1 (v52; Team search, 2026-12-03: in 1,866 self-play games of the Mega Raichu-Y six, v51n1 used Zap Cannon 68 times and

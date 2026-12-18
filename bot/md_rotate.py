@@ -17,6 +17,16 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            as the sheet among its players' that best agrees with the six's most common sets. Sheets don't show spreads, so each set
            takes sets_lib.fill_spread (Smogon's M-C spread for the forme and nature, else the nature's role default). A six already
            in the pool (the same six species holding the same items) or dropped before is skipped. Names: "md ladder-MMDD #k".
+  memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
+           rotation): bot/out/meme_pool_live.json, MEME_SLOTS teams from bot/meme_teams.json in its order, each with its own fixed
+           bring (brain.preview), weight 1, drawn as their own pool (bot/experiment.json, arm 'meme', pool weight 0.05: each meme team
+           about as often as one main-pool team). Never dropped for a bad record; at each daily rotation, once a team has MEME_MIN
+           games (Bo1 games and Bo3 games): promoted into the main pool when its edge is at least the main pool's average (results as
+           the main pool counts them: Bo1 games and finished Bo3 matches against their Elo expectations; it then rotates like any team,
+           its meme results counted), removed when it has won MEME_DEAD or fewer ("meme teams aren't that interesting if they can't
+           at least pop off now and then"); either way the next unused design takes the slot. bot/out/meme_state.json lists the
+           promoted and removed (with their records); a team the server rejects counts as removed. `python3 bot/md_rotate.py memes`
+           prints each meme team's record.
   loop     weights every 30 min, the rotation at ROTATE_HOUR each day (md_rotate_state.json holds the last rotation's date).
 Logs to bot/out/md_rotate.log; each rotation first copies the pool to bot/out/md_pool_hist/. Prints counts and team names only.
   python3 bot/md_rotate.py weights | rotate [--dry] | loop        (the loop runs as battlesim-mdrotate)
@@ -28,6 +38,8 @@ import sets_lib as L
 LIVE, SEED = os.path.join(OUT, 'md_pool_live.json'), os.path.join(OUT, 'md_pool.json')
 DROPPED, STATE, LOG = os.path.join(OUT, 'md_pool_dropped.json'), os.path.join(OUT, 'md_rotate_state.json'), os.path.join(OUT, 'md_rotate.log')
 HIST = os.path.join(OUT, 'md_pool_hist')
+MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path.join(OUT, 'meme_pool_live.json'), os.path.join(OUT, 'meme_state.json')
+MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 2, 100
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
 HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
@@ -47,13 +59,18 @@ def load_pool():
     return json.load(open(LIVE))
 
 # ---- each team's shrunk edge ----
-def units():
-    """team name -> [(won, expected)] from the md arm: Bo1 games, finished Bo3 matches"""
+def meme_state():
+    return json.load(open(MEME_STATE)) if os.path.exists(MEME_STATE) else {'promoted': [], 'removed': []}
+
+def units(arm='md'):
+    """team name -> [(won, expected)] from the md arm (with a promoted meme team's meme results) or from the meme arm: Bo1 games,
+    finished Bo3 matches"""
     u = collections.defaultdict(list); m = collections.defaultdict(list)
+    promoted = {x['name'] for x in meme_state()['promoted']} if arm == 'md' else set()
     for l in open(os.path.join(OUT, 'games.jsonl')):
         try: g = json.loads(l)
         except ValueError: continue
-        if g.get('arm') != 'md' or not g.get('myRating') or not g.get('oppRating'): continue
+        if not (g.get('arm') == arm or (g.get('arm') == 'meme' and g.get('team') in promoted)) or not g.get('myRating') or not g.get('oppRating'): continue
         p = 1 / (1 + 10 ** ((g['oppRating'] - g['myRating']) / 400))
         if str(g.get('format', '')).endswith('bo3'): m[(g['team'], g.get('match') or g['room'])].append((g['when'], g['won'], p))
         else: u[g['team']].append((bool(g['won']), p))
@@ -160,19 +177,69 @@ def to_set(s):
 
 def key_of(sets): return sorted([s['species'], s['item'] or ''] for s in sets)
 
+def meme_games():
+    """meme team name -> [games, wins], every game (Bo1 games and each Bo3 game)"""
+    c = collections.defaultdict(lambda: [0, 0])
+    for l in open(os.path.join(OUT, 'games.jsonl')):
+        try: g = json.loads(l)
+        except ValueError: continue
+        if g.get('arm') == 'meme': c[g.get('team')][0] += 1; c[g.get('team')][1] += bool(g.get('won'))
+    return c
+
+def meme_records():
+    """meme team name -> dict(games, wins, n, raw, post, avg): post is the edge over the main pool's average, shrunk as the main pool's"""
+    st, (mu, tau) = edges([t['name'] for t in load_pool()]); U = units('meme'); G = meme_games(); out = {}
+    for t, (ng, nw) in list(G.items()) + [(k, [0, 0]) for k in U if k not in G]:
+        x = U.get(t, []); n = len(x); a = sum(w for w, _ in x); e = sum(p for _, p in x); v = sum(p * (1 - p) for _, p in x)
+        raw = (a - e) / n if n else 0.0; var = v / n / n if n and v > 0 else None
+        out[t] = dict(games=ng, wins=nw, n=n, raw=raw, post=(raw - mu) * tau ** 2 / (tau ** 2 + var) if var else 0.0, avg=mu)
+    return out
+
+def do_memes(dry=False, rotate=True):
+    """fill the meme slots; with rotate, first promote and remove (MEME_MIN games: edge at least the main pool's average -> main pool;
+    MEME_DEAD wins or fewer -> out). Returns the teams promoted."""
+    designs = json.load(open(MEME_DEF))['teams']; live = json.load(open(MEME_LIVE)) if os.path.exists(MEME_LIVE) else []
+    S = meme_state(); R = meme_records() if live else {}
+    rejected = json.load(open(os.path.join(OUT, 'rejected_teams.json'))) if os.path.exists(os.path.join(OUT, 'rejected_teams.json')) else []
+    promote, keep = [], []; stamp = time.strftime('%Y-%m-%d %H:%M'); tag = 'memes (dry run)' if dry else 'memes'
+    fmt = lambda t, r: f"{t['name']} ({r['wins']} wins in {r['games']} games, edge {r['raw'] * 100:+.1f} vs the pool's {r['avg'] * 100:+.1f})"
+    for t in live:
+        r = R.get(t['name']) or dict(games=0, wins=0, n=0, raw=0.0, post=0.0, avg=0.0)
+        rec = {k: r[k] for k in ('games', 'wins', 'n', 'raw', 'post')}
+        if t['name'] in rejected:
+            say(f"{tag}: {t['name']} out (the server rejected it)"); S['removed'].append({'name': t['name'], 'when': stamp, 'why': 'rejected', 'record': rec})
+        elif rotate and r['games'] >= MEME_MIN and r['wins'] <= MEME_DEAD:
+            say(f"{tag}: {fmt(t, r)} out: {MEME_DEAD} or fewer wins"); S['removed'].append({'name': t['name'], 'when': stamp, 'why': 'no pop-off', 'record': rec})
+        elif rotate and r['games'] >= MEME_MIN and r['n'] and r['post'] >= 0:
+            say(f"{tag}: {fmt(t, r)} promoted into the main pool"); S['promoted'].append({'name': t['name'], 'when': stamp, 'record': rec}); promote.append(t)
+        else: keep.append(t)
+    used = {t['name'] for t in keep} | {x['name'] for x in S['promoted'] + S['removed']} | {t['name'] for t in promote} | set(rejected)
+    for d in designs:
+        if len(keep) >= MEME_SLOTS: break
+        if d['name'] in used: continue
+        keep.append({'name': d['name'], 'sets': d['sets'], 'bring': d['bring'], 'opening': d.get('opening'), 'gimmick': d['gimmick'], 'weight': 1}); used.add(d['name'])
+        say(f"{tag}: {d['name']} in ({d['gimmick']})")
+    if len(keep) < MEME_SLOTS: say(f"{tag}: {MEME_SLOTS - len(keep)} slot(s) empty: bot/meme_teams.json has no unused design left")
+    if dry: return promote
+    save(MEME_LIVE, keep); save(MEME_STATE, S)
+    return promote
+
 def do_rotate(dry=False):
-    now = time.time(); pool = load_pool(); pool, st = do_weights(pool, quiet=True, write=not dry)
+    promoted = do_memes(dry)
+    now = time.time(); pool = load_pool()
+    if promoted and not dry: pool += [{'name': t['name'], 'sets': t['sets'], 'source': 'meme, promoted ' + time.strftime('%Y-%m-%d')} for t in promoted]
+    pool, st = do_weights(pool, quiet=True, write=not dry)
     dropped = json.load(open(DROPPED)) if os.path.exists(DROPPED) else []
     # the DROP lowest shrunk edges (ties: more units first) among teams with MIN_N units or more
     order = sorted(pool, key=lambda t: (st[t['name']]['post'], -st[t['name']]['n']))
-    out = [t for t in order if st[t['name']]['n'] >= MIN_N][:DROP]
+    out = [t for t in order if st[t['name']]['n'] >= MIN_N and t['name'] not in {p['name'] for p in promoted}][:DROP]
     # ADD common ladder sixes not in the pool and never dropped
     sixes, nbots, ngames = ladder_sixes(now)
     have = [key_of(t['sets']) for t in pool if t not in out] + [key_of(d['sets']) for d in dropped] + [key_of(t['sets']) for t in out]
     tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool} | {d['name'] for d in dropped}
     add = []
     for n, key, sheet in sixes:
-        if len(add) >= min(ADD, len(out)): break
+        if len(add) >= min(ADD, max(0, TARGET - (len(pool) - len(out)))): break
         sets = [to_set(s) for s in sheet]
         if None in sets: continue
         its = [s['item'] for s in sets if s['item']]
@@ -196,6 +263,7 @@ def do_rotate(dry=False):
 
 def loop():
     say('loop started: weights every 30 min, rotation daily at %d am' % ROTATE_HOUR)
+    if not os.path.exists(MEME_LIVE): do_memes(rotate=False)
     while True:
         try:
             s = json.load(open(STATE)) if os.path.exists(STATE) else {}
@@ -210,4 +278,10 @@ if __name__ == '__main__':
     if cmd == 'weights': do_weights()
     elif cmd == 'rotate': do_rotate('--dry' in sys.argv)
     elif cmd == 'loop': loop()
+    elif cmd == 'memes':
+        if '--fill' in sys.argv: do_memes(rotate=False)
+        R = meme_records()
+        for t in (json.load(open(MEME_LIVE)) if os.path.exists(MEME_LIVE) else []):
+            r = R.get(t['name'])
+            print(f"{t['name']:28s} " + (f"{r['wins']} wins in {r['games']} games; edge {r['raw'] * 100:+.1f} (pool average {r['avg'] * 100:+.1f})" if r else 'no games yet'))
     else: print(__doc__)

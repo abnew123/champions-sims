@@ -1,0 +1,1405 @@
+{
+ "note": "the bots' meme teams (the user, 2026-12-18): five play at a time from bot/out/meme_pool_live.json; the rest wait here in order (bot/md_rotate.py)",
+ "teams": [
+  {
+   "name": "md meme Slow Start fix",
+   "gimmick": "Mega Starmie's Huge Power goes to Regigigas by Skill Swap (Starmie takes Slow Start); Indeedee-F and Incineroar cover the swap",
+   "bring": {
+    "lead": [
+     "Starmie",
+     "Regigigas"
+    ],
+    "back": [
+     "Indeedee-F",
+     "Incineroar"
+    ]
+   },
+   "opening": {
+    "Starmie": {
+     "move": "Skill Swap",
+     "target": "Regigigas",
+     "mega": true
+    },
+    "Regigigas": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Starmie",
+     "item": "Starminite",
+     "ability": "Natural Cure",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Skill Swap",
+      "Liquidation",
+      "Icy Wind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Regigigas",
+     "item": "Life Orb",
+     "ability": "Slow Start",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Crush Grip",
+      "Knock Off",
+      "Drain Punch",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Psychic Seed",
+     "ability": "Psychic Surge",
+     "nature": "Calm",
+     "evs": [
+      32,
+      0,
+      25,
+      0,
+      9,
+      0
+     ],
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Gholdengo",
+     "item": "Shuca Berry",
+     "ability": "Good as Gold",
+     "nature": "Modest",
+     "evs": [
+      17,
+      0,
+      0,
+      17,
+      0,
+      32
+     ],
+     "moves": [
+      "Make It Rain",
+      "Shadow Ball",
+      "Nasty Plot",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "Wood Hammer",
+      "U-turn"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Status is a buff",
+   "gimmick": "Grafaiai's Prankster Toxic onto Belly Drum Zangoose (Toxic Boost), Sableye's Prankster Will-O-Wisp onto Guts Conkeldurr; Poison Heal Gliscor and Guts Heracross bring their own orbs",
+   "bring": {
+    "lead": [
+     "Grafaiai",
+     "Zangoose"
+    ],
+    "back": [
+     "Sableye",
+     "Conkeldurr"
+    ]
+   },
+   "opening": {
+    "Grafaiai": {
+     "move": "Toxic",
+     "target": "Zangoose"
+    },
+    "Zangoose": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Grafaiai",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Toxic",
+      "Knock Off",
+      "Encore",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Zangoose",
+     "item": "Sitrus Berry",
+     "ability": "Toxic Boost",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Facade",
+      "Belly Drum",
+      "Quick Attack",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sableye",
+     "item": "Mental Herb",
+     "ability": "Prankster",
+     "nature": "Careful",
+     "evs": [
+      32,
+      2,
+      0,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Will-O-Wisp",
+      "Fake Out",
+      "Foul Play",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Conkeldurr",
+     "item": "Life Orb",
+     "ability": "Guts",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Facade",
+      "Mach Punch",
+      "Drain Punch",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Gliscor",
+     "item": "Toxic Orb",
+     "ability": "Poison Heal",
+     "nature": "Jolly",
+     "evs": [
+      1,
+      32,
+      0,
+      0,
+      1,
+      32
+     ],
+     "moves": [
+      "High Horsepower",
+      "Knock Off",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Heracross",
+     "item": "Flame Orb",
+     "ability": "Guts",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Facade",
+      "Close Combat",
+      "Megahorn",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme All Steel",
+   "gimmick": "six Steel types, no weakness shared by more than four: Perrserker's Steely Spirit powers every partner's Steel move; Corviknight and Air Balloon Heatran dodge Ground, Aegislash Fighting, Heatran Fire (Empoleon and Archaludon take it neutrally)",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Perrserker",
+     "item": "Sitrus Berry",
+     "ability": "Steely Spirit",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Iron Head",
+      "Close Combat",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Corviknight",
+     "item": "Leftovers",
+     "ability": "Mirror Armor",
+     "nature": "Impish",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Tailwind",
+      "Iron Head",
+      "Brave Bird",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Air Balloon",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Heat Wave",
+      "Flash Cannon",
+      "Earth Power",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Aegislash",
+     "item": "Life Orb",
+     "ability": "Stance Change",
+     "nature": "Quiet",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "King's Shield",
+      "Shadow Ball",
+      "Flash Cannon",
+      "Shadow Sneak"
+     ]
+    },
+    {
+     "species": "Archaludon",
+     "item": "Assault Vest",
+     "ability": "Stamina",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      1,
+      5,
+      25,
+      3
+     ],
+     "moves": [
+      "Flash Cannon",
+      "Draco Meteor",
+      "Dragon Pulse",
+      "Snarl"
+     ]
+    },
+    {
+     "species": "Empoleon",
+     "item": "Mystic Water",
+     "ability": "Competitive",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Hydro Pump",
+      "Flash Cannon",
+      "Icy Wind",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Charm Staraptor",
+   "gimmick": "Prankster Charm from Whimsicott onto its own Mega Staraptor: Contrary turns the -2 into +2 Attack, and Close Combat raises its defenses instead of lowering them (the ladder's most played ally combo: 421 games, 64%)",
+   "bring": {
+    "lead": [
+     "Whimsicott",
+     "Staraptor"
+    ],
+    "back": [
+     "Incineroar",
+     "Regidrago"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Charm",
+      "Moonblast",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Staraptor",
+     "item": "Staraptite",
+     "ability": "Intimidate",
+     "nature": "Jolly",
+     "evs": [
+      29,
+      1,
+      0,
+      0,
+      4,
+      32
+     ],
+     "moves": [
+      "Brave Bird",
+      "Close Combat",
+      "Roost",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Throat Chop"
+     ]
+    },
+    {
+     "species": "Regidrago",
+     "item": "Life Orb",
+     "ability": "Dragon's Maw",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Dragon Energy",
+      "Earth Power",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Gholdengo",
+     "item": "Choice Specs",
+     "ability": "Good as Gold",
+     "nature": "Timid",
+     "evs": [
+      7,
+      0,
+      0,
+      27,
+      0,
+      32
+     ],
+     "moves": [
+      "Make It Rain",
+      "Shadow Ball",
+      "Power Gem",
+      "Trick"
+     ]
+    },
+    {
+     "species": "Raichu",
+     "item": "Raichunite Y",
+     "ability": "Lightning Rod",
+     "nature": "Timid",
+     "evs": [
+      32,
+      0,
+      11,
+      0,
+      0,
+      23
+     ],
+     "moves": [
+      "Fake Out",
+      "Zap Cannon",
+      "Focus Blast",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Weak Armor Armarouge",
+   "gimmick": "Primarina's Aqua Jet into its own Armarouge: Weak Armor gives +2 Speed and the super-effective hit pops Weakness Policy (+2 Attack and Sp. Atk), then Expanding Force and Stored Power in Indeedee's Psychic Terrain (the ladder's Aqua Jet / Flip Turn into Armarouge: ~490 games, 58-67%)",
+   "bring": {
+    "lead": [
+     "Primarina",
+     "Armarouge"
+    ],
+    "back": [
+     "Indeedee-F",
+     "Sneasler"
+    ]
+   },
+   "opening": {
+    "Primarina": {
+     "move": "Aqua Jet",
+     "target": "Armarouge"
+    },
+    "Armarouge": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Primarina",
+     "item": "Assault Vest",
+     "ability": "Liquid Voice",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Aqua Jet",
+      "Hydro Cannon",
+      "Hyper Voice",
+      "Moonblast"
+     ]
+    },
+    {
+     "species": "Armarouge",
+     "item": "Weakness Policy",
+     "ability": "Weak Armor",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Armor Cannon",
+      "Expanding Force",
+      "Stored Power",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Rocky Helmet",
+     "ability": "Psychic Surge",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psyshock",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "Psychic Seed",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Dire Claw",
+      "Throat Chop",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Salamence",
+     "item": "Salamencite",
+     "ability": "Intimidate",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Double-Edge",
+      "Earthquake",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Regidrago",
+     "item": "Dragon Fang",
+     "ability": "Dragon's Maw",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Dragon Energy",
+      "Earth Power",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Kaboom",
+   "gimmick": "everything explodes: Mega Glalie's Ice Explosion (Refrigerate) while Tatsugiri Endures it, then Dondozo comes in beside Tatsugiri for Commander (+2 to every stat); Regieleki and Metagross explode too and Lucario Final Gambits (the ladder's Explosion + Endure Commander teams: 310 games)",
+   "bring": {
+    "lead": [
+     "Glalie",
+     "Tatsugiri-Stretchy"
+    ],
+    "back": [
+     "Dondozo",
+     "Regieleki"
+    ]
+   },
+   "opening": {
+    "Glalie": {
+     "move": "Explosion",
+     "mega": true
+    },
+    "Tatsugiri": {
+     "move": "Endure"
+    }
+   },
+   "sets": [
+    {
+     "species": "Glalie",
+     "item": "Glalitite",
+     "ability": "Inner Focus",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Explosion",
+      "Ice Shard",
+      "Protect",
+      "Taunt"
+     ]
+    },
+    {
+     "species": "Tatsugiri-Stretchy",
+     "item": "Sitrus Berry",
+     "ability": "Commander",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Endure",
+      "Icy Wind",
+      "Muddy Water"
+     ]
+    },
+    {
+     "species": "Dondozo",
+     "item": "Weakness Policy",
+     "ability": "Oblivious",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Order Up",
+      "Earthquake",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Regieleki",
+     "item": "Choice Band",
+     "ability": "Transistor",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Explosion",
+      "Extreme Speed",
+      "Wild Charge",
+      "Electroweb"
+     ]
+    },
+    {
+     "species": "Metagross",
+     "item": "Life Orb",
+     "ability": "Clear Body",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Explosion",
+      "Iron Head",
+      "Psychic Fangs",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Lucario",
+     "item": "Choice Scarf",
+     "ability": "Inner Focus",
+     "nature": "Jolly",
+     "evs": [
+      32,
+      2,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Final Gambit",
+      "Close Combat",
+      "Meteor Mash",
+      "Extreme Speed"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Pika-clones",
+   "gimmick": "the Electric mice: Light Ball Pikachu, Mega Raichu X's Electric Surge, Morpeko's Aura Wheel, Emolga's Tailwind, Dedenne and Pawmot; Emolga and Air Balloon Dedenne dodge Ground (a fixed bring: the bring model has never seen Morpeko)",
+   "bring": {
+    "lead": [
+     "Raichu",
+     "Pikachu"
+    ],
+    "back": [
+     "Morpeko",
+     "Emolga"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Pikachu",
+     "item": "Light Ball",
+     "ability": "Static",
+     "nature": "Timid",
+     "evs": [
+      0,
+      0,
+      2,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Fake Out",
+      "Thunderbolt",
+      "Grass Knot",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Raichu",
+     "item": "Raichunite X",
+     "ability": "Static",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wild Charge",
+      "Brick Break",
+      "Fake Out",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Morpeko",
+     "item": "Life Orb",
+     "ability": "Hunger Switch",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Aura Wheel",
+      "Fake Out",
+      "Parting Shot",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Emolga",
+     "item": "Focus Sash",
+     "ability": "Motor Drive",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Tailwind",
+      "Electroweb",
+      "Encore",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Dedenne",
+     "item": "Air Balloon",
+     "ability": "Cheek Pouch",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Nuzzle",
+      "Super Fang",
+      "Helping Hand",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Pawmot",
+     "item": "Electric Seed",
+     "ability": "Volt Absorb",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Double Shock",
+      "Close Combat",
+      "Mach Punch",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Perish Trap",
+   "gimmick": "Mega Gengar's Shadow Tag keeps them in, Perish Song (Gengar, Politoed, Primarina) counts them down, and our side switches out to reset",
+   "bring": {
+    "lead": [
+     "Gengar",
+     "Incineroar"
+    ],
+    "back": [
+     "Politoed",
+     "Indeedee-F"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Perish Song",
+      "Protect",
+      "Shadow Ball",
+      "Sludge Bomb"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Politoed",
+     "item": "Leftovers",
+     "ability": "Drizzle",
+     "nature": "Calm",
+     "evs": [
+      32,
+      0,
+      24,
+      0,
+      7,
+      3
+     ],
+     "moves": [
+      "Perish Song",
+      "Icy Wind",
+      "Helping Hand",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Psychic Seed",
+     "ability": "Psychic Surge",
+     "nature": "Calm",
+     "evs": [
+      32,
+      0,
+      25,
+      0,
+      9,
+      0
+     ],
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Primarina",
+     "item": "Mystic Water",
+     "ability": "Liquid Voice",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Perish Song",
+      "Hyper Voice",
+      "Moonblast",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Miracle Seed",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "Wood Hammer",
+      "U-turn"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Drum Circle",
+   "gimmick": "Belly Drum everything (Azumarill, Mega Charizard X, Snorlax, Kommo-o) behind two Follow Me users",
+   "bring": {
+    "lead": [
+     "Clefable",
+     "Azumarill"
+    ],
+    "back": [
+     "Indeedee-F",
+     "Charizard"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Clefable",
+     "item": "Leftovers",
+     "ability": "Magic Guard",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Follow Me",
+      "Moonblast",
+      "Helping Hand",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Azumarill",
+     "item": "Sitrus Berry",
+     "ability": "Huge Power",
+     "nature": "Adamant",
+     "evs": [
+      29,
+      32,
+      0,
+      0,
+      2,
+      3
+     ],
+     "moves": [
+      "Belly Drum",
+      "Aqua Jet",
+      "Play Rough",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Psychic Seed",
+     "ability": "Psychic Surge",
+     "nature": "Calm",
+     "evs": [
+      32,
+      0,
+      25,
+      0,
+      9,
+      0
+     ],
+     "moves": [
+      "Follow Me",
+      "Helping Hand",
+      "Psychic",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Charizard",
+     "item": "Charizardite X",
+     "ability": "Blaze",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Belly Drum",
+      "Flare Blitz",
+      "Dragon Claw",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Snorlax",
+     "item": "Lum Berry",
+     "ability": "Thick Fat",
+     "nature": "Adamant",
+     "evs": [
+      31,
+      32,
+      0,
+      0,
+      3,
+      0
+     ],
+     "moves": [
+      "Belly Drum",
+      "Double-Edge",
+      "High Horsepower",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Kommo-o",
+     "item": "Life Orb",
+     "ability": "Bulletproof",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Belly Drum",
+      "Drain Punch",
+      "Dragon Claw",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Imprison Protect",
+   "gimmick": "Prankster Imprison from Grimmsnarl (and Mega Gardevoir, Indeedee-F), all knowing Protect: the opponents can't Protect, into spread moves",
+   "bring": {
+    "lead": [
+     "Grimmsnarl",
+     "Gardevoir"
+    ],
+    "back": [
+     "Heatran",
+     "Garchomp"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Grimmsnarl",
+     "item": "Mental Herb",
+     "ability": "Prankster",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      19,
+      0,
+      15,
+      0
+     ],
+     "moves": [
+      "Imprison",
+      "Protect",
+      "Spirit Break",
+      "Fake Out"
+     ]
+    },
+    {
+     "species": "Gardevoir",
+     "item": "Gardevoirite",
+     "ability": "Telepathy",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Hyper Voice",
+      "Imprison",
+      "Protect",
+      "Psychic"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Heat Wave",
+      "Earth Power",
+      "Flash Cannon",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Life Orb",
+     "ability": "Rough Skin",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Earthquake",
+      "Rock Slide",
+      "Dragon Claw",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Indeedee-F",
+     "item": "Psychic Seed",
+     "ability": "Psychic Surge",
+     "nature": "Calm",
+     "evs": [
+      32,
+      0,
+      25,
+      0,
+      9,
+      0
+     ],
+     "moves": [
+      "Follow Me",
+      "Imprison",
+      "Protect",
+      "Psychic"
+     ]
+    },
+    {
+     "species": "Primarina",
+     "item": "Mystic Water",
+     "ability": "Liquid Voice",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Icy Wind",
+      "Protect"
+     ]
+    }
+   ]
+  }
+ ]
+}

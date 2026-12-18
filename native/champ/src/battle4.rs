@@ -128,6 +128,12 @@ pub(crate) fn rjoint(b: &mut Battle, s: u8) -> Vec<[PChoice; 2]> {
     } }
     out
 }
+/// BATTLE_FORCE_0 (v60, test only): "<turn>;<slot 0 spec>;<slot 1 spec>" (see the turn loop); unset, nothing is forced
+fn force0() -> &'static Option<(i64, [String; 2])> {
+    static F: std::sync::OnceLock<Option<(i64, [String; 2])>> = std::sync::OnceLock::new();
+    F.get_or_init(|| std::env::var("BATTLE_FORCE_0").ok().and_then(|s| { let p: Vec<&str> = s.split(';').collect();
+        if p.len() != 3 { return None; } Some((p[0].trim().parse().ok()?, [p[1].trim().to_string(), p[2].trim().to_string()])) }))
+}
 fn ns() -> usize { std::env::var("BATTLE_NS").ok().and_then(|x| x.parse().ok()).unwrap_or(2) }
 /// BATTLE_NS_0 / BATTLE_NS_1 (2026-10-14, the user: could the climb run on half the luck samples?): one side's own number of luck seeds
 /// a cell (default BATTLE_NS). A cell is played on the larger number; each side averages its first n (the seeds are the same list),
@@ -479,6 +485,38 @@ fn play(start: &Battle, cfg: &Cfg, mut rng: f64, key: u64, keep_log: bool, st_jo
             };
             if let Some(u) = new_mix { if s == 0 { x = u; } else { y = u; } }
         }
+        // BATTLE_FORCE_0="<turn>;<slot 0>;<slot 1>" (v60, test only, 2026-12-18, the user: do the meme teams' combos pay, or does the
+        // engine skip good lines?): on that turn side 0 plays the joint option matching both slot specs ("*" any; else "<move id>",
+        // "@<target>" (Showdown's: 1 / 2 foes, -1 / -2 own slots) and "+mega" / "-mega" optional), the best of several against side 1's
+        // mix. stderr gets one JSON line: the matches, side 0's mix weight on the pick, its value and the mix's against side 1's mix.
+        let forced: Option<usize> = force0().as_ref().and_then(|(ft, specs)| {
+            if *ft != turn as i64 { return None; }
+            let ok = |slot: usize, spec: &str, ch: &PChoice, b: &Battle| -> bool {
+                if spec == "*" { return true; }
+                let PChoice::Move(k, t, mega) = *ch else { return false };
+                let Some(pi) = b.sides[0].active[slot] else { return false };
+                // "!a,b": any move but those (v61); "+mega": any move with the Mega Evolution, "!a+mega" both
+                if let Some(rest) = spec.strip_prefix('!').or(if spec == "+mega" { Some("+mega") } else { None }) {
+                    let (ex, wm) = match rest.strip_suffix("+mega") { Some(x) => (x, true), None => (rest, false) };
+                    let id = b.sides[0].pokemon[pi as usize].move_slots.get(k).map(|m| m.id).unwrap_or("");
+                    return !ex.split(',').any(|x| !x.is_empty() && x == id) && (!wm || mega);
+                }
+                let mut id = spec; let mut want_t: Option<i64> = None; let mut want_mega: Option<bool> = None;
+                if let Some(x) = id.strip_suffix("+mega") { id = x; want_mega = Some(true); } else if let Some(x) = id.strip_suffix("-mega") { id = x; want_mega = Some(false); }
+                if let Some((a, tt)) = id.split_once('@') { id = a; want_t = tt.parse().ok(); }
+                b.sides[0].pokemon[pi as usize].move_slots.get(k).map(|m| m.id == id).unwrap_or(false)
+                    && want_t.map(|w| w == t).unwrap_or(true) && want_mega.map(|w| w == mega).unwrap_or(true)
+            };
+            let m: Vec<usize> = (0..msw.len()).filter(|&i| ok(0, &specs[0], &msw[i][0], &b) && ok(1, &specs[1], &msw[i][1], &b)).collect();
+            let ys: Vec<usize> = (0..tsw.len()).filter(|&j| y[j] > 1e-4).collect(); let wy: f64 = ys.iter().map(|&j| y[j]).sum::<f64>().max(1e-12);
+            let mut row = |i: usize| -> f64 { ys.iter().map(|&j| y[j] * cell2(i, j, &b).0).sum::<f64>() / wy };
+            let vm: f64 = { let xs: Vec<usize> = (0..msw.len()).filter(|&i| x[i] > 1e-4).collect(); let wx: f64 = xs.iter().map(|&i| x[i]).sum::<f64>().max(1e-12);
+                xs.iter().map(|&i| x[i] * row(i)).sum::<f64>() / wx };
+            let best = m.iter().map(|&i| (i, row(i))).fold(None, |acc: Option<(usize, f64)>, (i, v)| match acc { Some((_, bv)) if bv >= v => acc, _ => Some((i, v)) });
+            eprintln!("{}", json!({"force": {"job": st_job, "g": st_g, "turn": turn, "matches": m.len(), "options": msw.len(),
+                "pick_weight": best.map(|(i, _)| x[i]), "v_forced": best.map(|(_, v)| v), "v_mix": vm}}));
+            best.map(|(i, _)| i)
+        });
         let i = match human.as_deref_mut() {
             Some(h) => {   // the turn's solved value (both mixes' supports; those cells are cached), for the page's concede check
                 let xs: Vec<usize> = (0..msw.len()).filter(|&i| x[i] > 1e-4).collect(); let ys: Vec<usize> = (0..tsw.len()).filter(|&j| y[j] > 1e-4).collect();
@@ -492,7 +530,7 @@ fn play(start: &Battle, cfg: &Cfg, mut rng: f64, key: u64, keep_log: bool, st_jo
                     let wins = rs.iter().filter(|&&r| r < 0.25).count(); let draws = rs.iter().filter(|&&r| (0.25..0.75).contains(&r)).count();
                     json!({"type": "verdict", "n": n, "planner_wins": wins, "draws": draws, "value": gv}) };
                 h.choose_turn(&b, turn, &msw, gv, &mut check) }
-            None => sample(&x, &mut rng) };
+            None => match forced { Some(f) => f, None => sample(&x, &mut rng) } };
         let j = sample(&y, &mut rng);
         // BATTLE_MEGA_AUDIT=<jsonl> (2026-10-10, for TR sheet's audit of un-evolved attacking turns): whenever a side's sampled action
         // uses a move without the Mega although the Mega twin was on offer, record the turn with both outcomes against the other

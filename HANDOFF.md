@@ -1124,6 +1124,9 @@ also removes predict-the-switch rows in the anticipation pass, and side 0 never 
   same value does not help (two-turn horizon flat in self-play twice). On Eval bar's 560 held-out real games the static value's log loss is
   0.557 and the one-turn search's 0.523 (turn 1: static 0.704, worse than a coin flip): the static value misses most of what one turn of
   search sees.
+- Packed 2026-12-18 (disk clean-up thread, at the user's request): pssim/results/value/ and value2/ are now packed/pssim/results/value.tar.zst
+  and value2.tar.zst (git-ignored; checked byte for byte). value_fit.py, value_data.py, drift_nets.py and deep_endgames.py read those
+  folders: unpack first, from the repo root: `zstd -dc packed/pssim/results/value.tar.zst | tar -x` (same for value2).
 - Data (`pssim/value_data.py`, results/value/, git-ignored): every turn of the cached Bo3 games rebuilt by evalbar/spots.py (hindsight
   sets) as engine positions with results: fit 28,393 positions / 3,929 games, held out 3,968 / 560 (Eval bar's accuracy games); `search`
   adds the one-turn search value of every position (champ evalpos, 32 seeds staged, sym2; about 2 s a position on one core with the
@@ -1848,6 +1851,63 @@ registrations since its second version) and checks reachability of real logs in 
   (bot/out/md_pool_dropped.json) and the 10 sixes with the most human players on the M-D Bo3 ladder over 7 days join ("md ladder-MMDD
   #k", from the replay collector's saves, spreads from sets_lib.fill_spread). First rotation 2:10 am Dec 13; the client draws by team
   weight from the restart after it. Log bot/out/md_rotate.log, pool copies bot/out/md_pool_hist/.
+  - 2026-12-18 (ea89fa6; the user agreed): a team leaves only after 15 results (Bo1 games + Bo3 matches), and as many ladder sixes join as
+    keep the pool at 100. By Dec 17 the cut had run out of clearly weak teams: it dropped new ladder teams after 1-4 results at -1 to
+    -2 points, mostly noise against a real spread of ~6 points. 64 of the 100 teams qualified that day.
+  - Pool trends on Dec 18 (six rotations, 60 out, 60 ladder sixes in; the pool 57 original, 43 ladder):
+    - Heatran 1% of the seed's teams -> 52% of the ladder sixes -> 22% of the pool; Gholdengo 32% -> 3% -> 18%. No Volcarona or
+      Hisuian Arcanine on any ladder six.
+    - Gone whole: mc8, sp1-mc5, tailwind-regidrago. Untouched: mc9, sp1-mc7. Best since Dec 13: mc4 +17.5 +- 6, mc6 +12.7 +- 5.
+    - Ladder batches Dec 13-15 -7.3 / -3.9 / -3.4, Dec 16-18 +9.1 / +9.3 / +11.6 (small samples). Ladder teams went -5.0 -> +2.6
+      across the engine-scored preview while the originals went +2.5 -> -3.1; maybe the old bring model's gap on Heatran, the Regis
+      and the Latis (1.5-2 sigma).
+- **Meme teams (2026-12-18; the user: "5 dedicated meme slots that don't drop out with bad win rate", with "a cohesive plan or
+  gimmick", then their own rotation).**
+  - bot/meme_teams.json: ten designs with their gimmick in a line, checked against the M-D species, learnset and item lists
+    (teamsearch/backtest/md/showdown_md_2026-12-02.json) and the engine dex. A combo team has a fixed bring (lead + back) and an
+    "opening"; a team without one (All Steel) gets the engine-scored preview.
+    - In play first: Slow Start fix (Mega Starmie's Huge Power Skill Swapped onto Regigigas), Status is a buff (Grafaiai's Prankster
+      Toxic onto Toxic Boost Zangoose, Sableye's Will-O-Wisp onto Guts Conkeldurr), All Steel (Perrserker's Steely Spirit, Corviknight,
+      Air Balloon Heatran, Aegislash, Archaludon, Empoleon: no weakness shared by more than four), Charm Staraptor (Whimsicott's Prankster
+      Charm onto Contrary Mega Staraptor), Weak Armor Armarouge (Primarina's Aqua Jet into Weak Armor + Weakness Policy Armarouge).
+    - Waiting, in order: Kaboom (Mega Glalie explodes while Tatsugiri Endures, then Dondozo's Commander), Pika-clones, Perish Trap,
+      Drum Circle, Imprison Protect. Gravity and Weather war were dropped (the user, 2026-12-18).
+    - Charm Staraptor, Weak Armor Armarouge and the new Kaboom are the ladder's own versions (the user's pick, 2026-12-18): a scan of
+      89,000 public M-D ladder games (human sides) found Whimsicott Charm onto Mega Staraptor in 421 games (64%), Aqua Jet / Flip Turn
+      into Armarouge in ~490 (58-67%), Explosion beside an Enduring Tatsugiri in 310; the same scan found 231 games of Starmie onto
+      Regigigas (53%) and 113 of Grafaiai onto Zangoose (50%). Players fire the combo on turn 1 about half to two-thirds of the time, with
+      the partner attacking that turn (not Protecting).
+  - The opening (bot/position.py opening_live / opening_pick): while both its Pokemon are in, by turn 3, before any Pokemon of ours has
+    used the opener's move, the bot plays the best-valued joint option that matches both slots (move, ally target, Mega, moves it must
+    not use: Protect for the receiver). The engine then lists every joint option (EVAL_TOP 999) for that decision. Otherwise the
+    engine's mix as usual. Openings: Starmie Skill Swap (Mega) onto Regigigas; Grafaiai Toxic onto Zangoose; Primarina Aqua Jet onto
+    Armarouge; Glalie Explosion (Mega) with Tatsugiri's Endure. None for Charm Staraptor: the engine plays the Charm itself.
+  - Tests (v61 self-play, 12 starts each against the same 12 preview_test teams, budget 20,000; engine on both sides, so harsher than
+    the ladder): engine free / turn-1 opening forced (forced value vs the engine's own mix on turn 1):
+    - Charm Staraptor 10/12 (Charm in 6) / 5/12 (38.5% vs 46.2%): no opening.
+    - Weak Armor Armarouge 6/12 / 8/12 (54.3% vs 52.7%). Kaboom 2/12 / 3/12 (44.1% vs 49.8%).
+    - Slow Start fix 4/12 (budget 80,000) / 2/12 with both slots forced (33.8% vs 33.9%): Fake Out flinched Starmie in 5 of 12
+      when only Starmie's slot was forced. Status is a buff 1/12 / 0/12 (10.3% vs 11.0%).
+    - Free play, the rest: All Steel 4/12, Perish Trap 3/12, Drum Circle 4/12, Pika-clones 0/12, Imprison Protect 1/12 (Imprison never
+      used), Gravity 1/12 (Gravity never used), Weather war 0/12. No unsupported mechanics in any game.
+    - v61 vs the live engine (champ-bot-2026-12-07) on 24 recent bot positions at the regmd search settings: identical values and mixes.
+    - Replay pages of combo games: bot/out/meme_replays/ (git-ignored; .claude/launch.json "meme-replays" serves them on port 8770).
+  - bot/out/meme_pool_live.json holds the five in play (weight 1 each), drawn as a third pool in bot/experiment.json (arm "meme", pool
+    weight 0.05: each meme team about as often as one main-pool team). brain.preview plays a team's "bring" when it has one.
+  - bot/md_rotate.py `do_memes`, at each 3 am rotation:
+    - A meme team is never dropped for a weak edge.
+    - At 15+ games (Bo1 games and each Bo3 game), it is promoted into the main pool when its edge over its Elo expectation is at
+      least the main pool's average. Its meme results then count toward the main pool's edge.
+    - At 15+ games with 2 or fewer wins, it is removed: no pop-off.
+    - A team the server rejects is removed.
+    - Either way the next unused design takes the slot. bot/out/meme_state.json records who went where and with what record.
+    - `python3 bot/md_rotate.py memes` prints the records.
+  - Engine v59 (= v58 + partner status): Toxic onto a partner with Toxic Boost, Poison Heal, Guts, Quick Feet or Marvel Scale, and
+    Will-O-Wisp onto one with Guts, Quick Feet, Marvel Scale or Flare Boost, while it has no status and its type allows it (plan.rs
+    partner_target; PARTNER_STATUS=0 turns it off). Skill Swap onto the partner was already offered. v60: BATTLE_FORCE_0 (self-play
+    only, battle4.rs: side 0 plays a given joint option on a given turn, with the forced and free values to stderr). v61: Charm / Fake
+    Tears / Parting Shot onto a partner whose Mega has Contrary; Aqua Jet and Flip Turn into Weak Armor or Stamina (as U-turn already
+    was); BATTLE_FORCE_0 takes "!a,b" (any move but those) and "+mega".
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1
   bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
   loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /

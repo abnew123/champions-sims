@@ -8,8 +8,10 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            each against its Elo expectation from the two ratings, which on the Bo3 ladder are match ratings). A team below the
            average is drawn 2^(edge / 5 points) as often (5 points below: half as often, 10 or more: a quarter); every other team
            1. The client draws by weight in a pool.
-  rotate   once a day: the DROP teams with the lowest shrunk edge leave (kept in md_pool_dropped.json with their records), and
-           ADD common ladder sixes join: the sixes with the most distinct players on Showdown's M-D Bo3 ladder over the last DAYS
+  rotate   once a day: the DROP teams with the lowest shrunk edge leave (kept in md_pool_dropped.json with their records), among
+           teams with at least MIN_N units (the user, 2026-12-18: by Dec 17 the cut had run out of clearly weak teams and was dropping
+           new ladder teams after 1-4 results, at -1 to -2 points, mostly noise against a real spread of ~6), and as many
+           common ladder sixes join (at most ADD): the sixes with the most distinct players on Showdown's M-D Bo3 ladder over the last DAYS
            days, from the replay collector's saves (teamsearch/predictor/replays, rated games only), bot accounts left out (a name
            with "bot" in it, or 10+ games with 90%+ bot opponents, the rule of teamsearch/predictor/ladder_bots.py). Each six joins
            as the sheet among its players' that best agrees with the six's most common sets. Sheets don't show spreads, so each set
@@ -27,7 +29,7 @@ LIVE, SEED = os.path.join(OUT, 'md_pool_live.json'), os.path.join(OUT, 'md_pool.
 DROPPED, STATE, LOG = os.path.join(OUT, 'md_pool_dropped.json'), os.path.join(OUT, 'md_rotate_state.json'), os.path.join(OUT, 'md_rotate.log')
 HIST = os.path.join(OUT, 'md_pool_hist')
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
-DROP, ADD, DAYS, ROTATE_HOUR = 10, 10, 7, 3
+DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
 HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
 UNPORTED = {'revivalblessing'}
 idf = L.idf
@@ -161,16 +163,16 @@ def key_of(sets): return sorted([s['species'], s['item'] or ''] for s in sets)
 def do_rotate(dry=False):
     now = time.time(); pool = load_pool(); pool, st = do_weights(pool, quiet=True, write=not dry)
     dropped = json.load(open(DROPPED)) if os.path.exists(DROPPED) else []
-    # the DROP lowest shrunk edges (ties: more units first)
+    # the DROP lowest shrunk edges (ties: more units first) among teams with MIN_N units or more
     order = sorted(pool, key=lambda t: (st[t['name']]['post'], -st[t['name']]['n']))
-    out = order[:DROP]
+    out = [t for t in order if st[t['name']]['n'] >= MIN_N][:DROP]
     # ADD common ladder sixes not in the pool and never dropped
     sixes, nbots, ngames = ladder_sixes(now)
     have = [key_of(t['sets']) for t in pool if t not in out] + [key_of(d['sets']) for d in dropped] + [key_of(t['sets']) for t in out]
     tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool} | {d['name'] for d in dropped}
     add = []
     for n, key, sheet in sixes:
-        if len(add) == ADD: break
+        if len(add) >= min(ADD, len(out)): break
         sets = [to_set(s) for s in sheet]
         if None in sets: continue
         its = [s['item'] for s in sets if s['item']]

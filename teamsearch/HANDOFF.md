@@ -215,6 +215,7 @@ Usage:
 - **Round 1 restarted fresh** on v3: `tmux` session `climb`, 36×4 = 144 cores, log `round.log` on the box. The other thread may use the other 48.
   - The laptop's partial v2 round 1 (440/642 teams screened) stays in `runs/` for comparison only.
 - **Results** are pulled every 15 min to `teamsearch/cloud_results/` by `cloud/pull_loop.sh` (log `cloud_results/pull.log`). They're kept apart from the local runs/: same folder names, different binary.
+  - **Packed (2026-12-18, disk clean-up the user asked for):** the nine subfolders of `cloud_results/` (arch, bringcheck, pool, runs, synergy, v12, v27, v33, v33_cache) are now `packed/teamsearch/cloud_results/<name>.tar.zst` at the repo root (git-ignored; checked byte for byte before the loose copies were removed). The loose files in `cloud_results/` and all of `teamsearch/runs/` stay. Scripts that read those subfolders (report.py, simcmp.py, archmatch.py, poolbar.py, roundcmp.py, misscheck.py, hurricane.py) need the folder unpacked first; from the repo root: `zstd -dc packed/teamsearch/cloud_results/<name>.tar.zst | tar -x` (puts it back at the same path).
 - **Auto-off:** `~/watchdog.sh` on the box powers off after 45 idle min or 8 h. `~/KEEP_ALIVE` pauses the idle rule.
   - After the user's night: check that the EC2 instance is terminated.
 - **Round 1 done on AWS (7:20 am, v3):** 29 of 50 starts moved; 21 are at a local max.

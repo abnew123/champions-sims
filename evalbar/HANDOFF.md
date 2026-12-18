@@ -78,7 +78,10 @@ the Pokémon that came in and their state. For each player the three most likely
 the leads) are paired, so up to 9 positions a turn (turn 1: about 9 s on one thread). Each turn is built from the log as it was when the
 turn started (`Live.upto`), so nothing later leaks back; the choices made fill in the "played" tags once the turn is over. Files stay in
 `out/live/` (the log has usernames). For watching other people's games only: never on a game the user is playing, and nothing passed
-to a player during their game (the page says so).
+to a player during their game (the page says so). The worktree happy-hawking-473e61's own `evalbar/out/live/` (254,299 files to Nov 30; the main
+checkout's is the watcher's and was not touched) was packed on 2026-12-18, at the user's request, into the main checkout's git-ignored
+`packed/worktrees/happy-hawking-473e61/evalbar/out/live.tar.zst`. Member names start evalbar/out/live/. Restore with
+`zstd -dc <main>/packed/worktrees/happy-hawking-473e61/evalbar/out/live.tar.zst | tar -x -C <folder>`.
 
 **Value file (2026-10-05):** the bar now uses `pssim/egvalue9_sym2.json` (Battle sim: the symmetric value with Trick Room turns tied to
 the HP weight at the real-game ratio), rescale weight 0.7538. On the 560-game set it is no worse overall (log loss 0.5240 against sym's
@@ -359,6 +362,8 @@ expectation) a game from games.jsonl's myRating / oppRating, since 4:26 pm Dec 2
 Showdown's default all game, because no set existed for a species new in M-D (fixed in a8f294b). The user's rule: keep collecting, and
 if Bo1 falls 3 SE below expectation, remove its `back_engine` entry without asking. limits.json is read at every decision, so no restart
 is needed.
+By 2026-12-18 that was settled: Bo1 -0.2 +- 0.7 points a game over 4,238 games (z -0.3), Bo3 +0.6 +- 0.7 over 4,262. Every 4-day stretch
+is within 1.7 SE. The watcher ran in a session's scratchpad and stopped with it; it was not restarted. back_engine stays on for both.
 
 ## Set guesses from the M-D sheets (setguess.py reg='md', 2026-12-03)
 

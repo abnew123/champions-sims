@@ -1892,6 +1892,9 @@ registrations since its second version) and checks reachability of real logs in 
       used), Gravity 1/12 (Gravity never used), Weather war 0/12. No unsupported mechanics in any game.
     - v61 vs the live engine (champ-bot-2026-12-07) on 24 recent bot positions at the regmd search settings: identical values and mixes.
     - Replay pages of combo games: bot/out/meme_replays/ (git-ignored; .claude/launch.json "meme-replays" serves them on port 8770).
+  - Live 2026-12-18 ~7 pm: the bot's engine link native/champ/bin/battlesim-champ29-bot -> champ-bot-2026-12-18 (= champ-battle-v61,
+    sha256 594ea79b...; was champ-bot-2026-12-07 = v57); bot/experiment.json draws the meme pool in both M-D formats; both clients
+    restarted for brain.py / position.py; the md_rotate loop restarted and filled bot/out/meme_pool_live.json.
   - bot/out/meme_pool_live.json holds the five in play (weight 1 each), drawn as a third pool in bot/experiment.json (arm "meme", pool
     weight 0.05: each meme team about as often as one main-pool team). brain.preview plays a team's "bring" when it has one.
   - bot/md_rotate.py `do_memes`, at each 3 am rotation:

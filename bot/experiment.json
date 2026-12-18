@@ -33,6 +33,11 @@
      "pool": "bot/out/md_pool_live.json",
      "arm": "md",
      "weight": 1
+    },
+    {
+     "pool": "bot/out/meme_pool_live.json",
+     "arm": "meme",
+     "weight": 0.05
     }
    ]
   },
@@ -48,6 +53,11 @@
      "pool": "bot/out/md_pool_live.json",
      "arm": "md",
      "weight": 1
+    },
+    {
+     "pool": "bot/out/meme_pool_live.json",
+     "arm": "meme",
+     "weight": 0.05
     }
    ]
   }

@@ -24,7 +24,9 @@ CANNED_PREFIXES = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! I am an ex
 # the second exact one, 2026-12-15)
 CANNED_EXACT = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['Hi! Good luck, have fun!', 'gg! Thanks for playing.']]
 CANNED_ANYWHERE = [re.sub(r'[^a-z0-9]', '', s.lower()) for s in ['is a registered bot', 'This account is a bot',   # second: the user, 2026-12-02
-                                                               'This account is an AI bot']]   # the user, 2026-12-11
+                                                               'This account is an AI bot',   # the user, 2026-12-11
+                                                               # the user, 2026-12-18; Pokémon both ways, since é drops out in matching
+                                                               'This is a registered AI bot', 'a Pokemon battle bot', 'a Pokémon battle bot']]
 # and any message containing these as whole words, case and the spacing or punctuation between them ignored (the user, 2026-11-23)
 CANNED_WORDS = [re.compile(r'\b' + r'\W+'.join(w.split()) + r'\b', re.I) for w in ['I am a bot']]
 def canned(text):

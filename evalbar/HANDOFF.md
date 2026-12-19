@@ -914,6 +914,16 @@ more than a point and 52 lose more than one (the worst Milotic Modest 0.808 -> 0
 The biggest change: Heatran Modest, the third most common, from the generic 2/0/0/32/0/32 to 8/0/20/18/12/8 (0.821 -> 0.951).
 With the table in place, the bot's positions are still byte-identical on the 203 turns (FIT_MD off).
 
+For the bot (Battle sim's ask, the user's yes to measuring and switching if better; Dec 19): Oct 13's damage check on the bot's M-D games,
+with the bot's side at its real sets. 9,050 games, 49,200 hits that all three modes could predict, paired by hit. Share inside the
+predicted range, (a) Smogon / (b) M-C fitted / (c) M-D fitted:
+- Bo3 taken: 0.790 / 0.812 / 0.849 ((c) vs (b) z +10.6).
+- Bo3 dealt: 0.706 / 0.722 / 0.796 (z +20.0).
+- Bo1 taken: 0.744 / 0.732 / 0.729 ((c) vs (a), Bo1's setting, z -4.3).
+- Bo1 dealt: 0.657 / 0.661 / 0.692 (z +10.1).
+By Battle sim's bar (both improve or hold against the format's current setting), Bo3 switches to (c) and Bo1 stays on Smogon; the switch
+is Battle sim's (limits.json, brain.py).
+
 ## Process names (the user asked, 2026-10-06)
 
 Every process this thread starts must show as `evalbar-<program>` in `top` and in Stats (which the user watches; it lists `ps -Aceo comm`), so

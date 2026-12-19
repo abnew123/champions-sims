@@ -24,10 +24,25 @@ import common as C, replay as R, procs as P
 toid = R.toid
 E = json.load(open(os.path.join(C.MAIN, 'native', 'engine_data_full.json')))
 OCR = os.path.join(C.MAIN, 'recordings', 'ocr')
-# the regulation the reader writes in each game's tier line, which live.py reads (the engine's rules, the set guesses, the page's wording):
-# Reg M-D from 2026-12-02 (its first events: the Singapore PBL, Dec 12; Atlanta and Sydney Regionals, Jan 15-17), else M-C.
-# BROADCAST_REG=M-C reads an older M-C video again as M-C
-REG = os.environ.get('BROADCAST_REG') or ('M-D' if time.time() >= 1796187600 else 'M-C')   # 2026-12-02 00:00 on the Mac's clock
+# the regulation the reader writes in each game's tier line, which live.py reads (the engine's rules, the set guesses, the page's wording).
+# Each stream's is fixed when its record is first made, by the record's date, not the clock (Stream watcher, 2026-12-19: the Las Vegas
+# Regional, Dec 4-6, was M-C, and a serve after the switch replays its record): M-D for a record made from 2026-12-07 on (the first M-D
+# streams: Atlanta and Sydney Regionals, Jan 15-17), else M-C. BROADCAST_REG=M-C or M-D overrides (a recording of an older M-C event
+# scanned for the first time after the cutoff needs M-C)
+MD_FROM = 1796619600                                                                   # 2026-12-07 00:00 on the Mac's clock
+def reg_of_record(path):
+    """a stream's regulation, 'M-C' or 'M-D': BROADCAST_REG, else the one kept beside its record (<record>.reg, written on first use), else
+    by when the record was made (the earlier of its birth and last change, so a record restored from an archive keeps its date; now for a
+    record not yet started)"""
+    if os.environ.get('BROADCAST_REG'): return os.environ['BROADCAST_REG']
+    side = re.sub(r'\.ocr\.jsonl$', '', path) + '.reg'
+    if os.path.exists(side): return open(side).read().strip()
+    st = os.stat(path) if os.path.exists(path) else None
+    made = min(getattr(st, 'st_birthtime', st.st_mtime), st.st_mtime) if st else time.time()
+    reg = 'M-D' if made >= MD_FROM else 'M-C'
+    try: open(side, 'w').write(reg + '\n')
+    except OSError: pass
+    return reg
 NAMES = {k: {E[k][i]['name'].upper(): E[k][i]['name'] for i in E[k] if E[k][i].get('name')} for k in ('species', 'moves', 'items', 'abilities')}
 NATURES = {'ADAMANT', 'MODEST', 'TIMID', 'JOLLY', 'BOLD', 'CALM', 'IMPISH', 'CAREFUL', 'BRAVE', 'QUIET', 'RELAXED', 'SASSY', 'HASTY', 'NAIVE',
            'LONELY', 'MILD', 'RASH', 'GENTLE', 'LAX', 'NAUGHTY', 'HARDY', 'DOCILE', 'SERIOUS', 'BASHFUL', 'QUIRKY'}
@@ -187,6 +202,7 @@ class Reader:
         s.board = None; s.match = 0; s.game_in_match = 0; s.prev_end = 0; s.owners = {}; s.t0 = 0; s.pre = []; s.pre_on = False; s.pre_frame = 0; s.p2_label = ''
         s.p2_labels = collections.deque(maxlen=12)   # Player 2's recent name readings (sent out / withdrew), for the lost / won message
         s.run = []; s.gap = 0; s.at_msg = None; s.seen = {'p1': [], 'p2': []}; s.new_game()   # run: the message on screen, kept across games
+        s.reg = os.environ.get('BROADCAST_REG') or 'M-C'                       # the stream's regulation: set from its record (reg_of_record)
     def new_game(s):
         s.out = []; s.games.append(s.out); s.meta.append({}); s.started = False; s.turn = 0; s.in_decision = False; s.ended = False
         s.active = {}; s.hp = {}; s.last_text = None; s.slot_free = {'p1': [], 'p2': []}; s.megas = {'p1': False, 'p2': False}
@@ -206,7 +222,7 @@ class Reader:
         return f"{sd}{sl or 'a'}: {sp.split('-')[0] if sp != 'Floette-Eternal' else 'Floette'}"
     def emit(s, *lines): s.out.extend(lines)
     def header(s, boxes):
-        s.emit('|gametype|doubles', '|player|p1|Player 1|', '|player|p2|Player 2|', f'|tier|[Gen 9 Champions] VGC Reg {REG} (broadcast)')
+        s.emit('|gametype|doubles', '|player|p1|Player 1|', '|player|p2|Player 2|', f'|tier|[Gen 9 Champions] VGC Reg {s.reg} (broadcast)')
         if not s.closed:                                                         # a lead the sheet as read lacks joins it first
             for (sd, sl), (n, p) in sorted(boxes.items()): s.note_seen(sd, s.species(sd, n))
         for sd in ('p1', 'p2'):
@@ -674,10 +690,12 @@ class Reader:
     def logs_meta(s): return [(g, m) for g, m in zip(s.games, s.meta) if any(l.startswith('|turn|') for l in g)]
 class Runner:
     """the reader's games through the live mode, one live.Live per game, served together on one page"""
-    def __init__(s, tag, threads, port, video=None, t0=0):
-        """video: {'id': YouTube id, 'start': seconds, 'live': bool} to embed the player on the page; t0: the video time of the first frame"""
+    def __init__(s, tag, threads, port, video=None, t0=0, record=None):
+        """video: {'id': YouTube id, 'start': seconds, 'live': bool} to embed the player on the page; t0: the video time of the first frame;
+        record: the stream's .ocr.jsonl (out/live/<tag>.ocr.jsonl by default), whose date fixes its regulation"""
         import live as LV
         s.LV = LV; s.tag = tag; s.threads = threads; s.port = port; s.reader = Reader(); s.reader.t0 = t0; s.lives = []; s.written = []; s.video = video
+        s.reader.reg = reg_of_record(record or os.path.join(C.HERE, 'out', 'live', tag + '.ocr.jsonl'))
         os.makedirs(LV.OUT, exist_ok=True); s.serve(); threading.Thread(target=s.refine, daemon=True).start()
     def refine(s):
         """two reads (the user, 2026-10-13, as on the bot page): each turn read quickly as it comes (live.LIVE_SEEDS) is read again at
@@ -763,7 +781,7 @@ def secs(x): return sum(int(v) * 60 ** i for i, v in enumerate(reversed(x.split(
 def replay(ocrf, speed=4.0, threads=2, port=8768, vid=None, start=None):
     """vid, start: the YouTube video and the time its first frame was taken from, to embed the player"""
     rows = sorted(map(json.loads, open(ocrf)), key=lambda x: x['file'])
-    run = Runner(os.path.basename(ocrf).split('.')[0], threads, port, video={'id': vid, 'start': secs(start), 'live': False} if vid else None, t0=secs(start))
+    run = Runner(os.path.basename(ocrf).split('.')[0], threads, port, video={'id': vid, 'start': secs(start), 'live': False} if vid else None, t0=secs(start), record=ocrf)
     t0 = time.time()
     for k, row in enumerate(rows):
         wait = t0 + k / 2 / speed - time.time()
@@ -881,7 +899,7 @@ def serve(url, threads=2, port=8768):
     while True: time.sleep(60)
 def read(ocrf, t0=0):
     """t0: the video time of the file's first frame (a live stream read with follow: its out/live/live_<id>_t0.txt)"""
-    r = Reader(); r.t0 = t0
+    r = Reader(); r.t0 = t0; r.reg = reg_of_record(ocrf)
     for row in sorted(map(json.loads, open(ocrf)), key=lambda x: x['file']): r.feed(row['lines'])
     return r
 def youtube(x):

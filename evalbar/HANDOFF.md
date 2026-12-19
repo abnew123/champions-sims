@@ -884,8 +884,11 @@ Each target's evidence and VOD time is kept in meta['aims'] for spot checks. The
   - EARLIER keeps v39's reads (files _v39, CAL 0.789, depth-at-4x 0.768), so turns read before the switch are not read again.
 - The page data says which regulation a game is: game['reg'] 'M-C' or 'M-D', from the log's tier line (Stream watcher's page.html
   words its subtitle and spread sentence by it). engine.deep_cal (REFINE_CAL) is there when the page has a background read
-  (broadcasts: lv.refines). broadcast.py writes `VGC Reg M-D (broadcast)` from 2026-12-02 on, else M-C. BROADCAST_REG=M-C reads an
-  older M-C video again as M-C. live.FORMATS (the `list` mode) is M-D's.
+  (broadcasts: lv.refines). broadcast.py writes each stream's regulation in its tier line, fixed when its record is first made and kept
+  beside it (out/live/live_<id>.reg). That is M-D for a record made from Dec 7 on, else M-C. It goes by the record's date, not the
+  clock (Stream watcher's catch: the Las Vegas Regional, Dec 4-6, was M-C and is replayed on every serve). The 11 records in
+  out/live were all pinned M-C on Dec 19. BROADCAST_REG=M-C or M-D overrides, for a recording of an old M-C event scanned for the
+  first time. live.FORMATS (the `list` mode) is M-D's.
 
 ## Spreads fitted to Reg M-D (popfit.py md, 2026-12-19)
 

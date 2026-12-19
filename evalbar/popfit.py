@@ -9,13 +9,20 @@ id) are held out: the report compares how much of their evidence Smogon's spread
   python3 evalbar/popfit.py collect k/n [games=N]   share k of n of the replays -> out/popfit/obs_k_of_n.jsonl (resumable, progress card)
   python3 evalbar/popfit.py fit                       -> evalbar/default_spreads.json and a report
   python3 evalbar/popfit.py ctx [B F kappa]           the same by team core and set, held out: how much more of each Pokemon's evidence it fits
-Nothing reads default_spreads.json yet: it is for review first."""
+Since 2026-10-13 the eval bar reads default_spreads.json (spreads.FITTED). With md (2026-12-19), the same on the Reg M-D Bo3 replays the
+matchup predictor collects (teamsearch/predictor/replays): out/popfit_md/ and evalbar/default_spreads_md.json, each species and nature
+starting from its M-C fitted spread (else Smogon's M-C, else spots.evs_for's), the other Pokemon at their M-C fitted ones:
+  python3 evalbar/popfit.py collect k/n md      python3 evalbar/popfit.py fit md"""
 import os, re, sys, json, time, zlib, random, itertools, subprocess, collections
 import common as C, live as L, replay as R, spreads as SPR, procs as P, mega_check as MC
-OUT = os.path.join(C.HERE, 'out', 'popfit'); G = list(range(0, 33, 4)); CAP = 400     # per species, nature and kind, over all shares
+MD = 'md' in sys.argv[1:]                                                      # Reg M-D: its replays, its output
+OUT = os.path.join(C.HERE, 'out', 'popfit_md' if MD else 'popfit'); G = list(range(0, 33, 4)); CAP = 400     # per species, nature and kind, over all shares
+MD_LOGS = os.path.join(C.MAIN, 'teamsearch', 'predictor', 'replays')
 toid = R.toid
 def default(sp, nat):
-    """Smogon's most used spread for this species and nature; without one for the nature, the species' most used of any nature"""
+    """Smogon's most used spread for this species and nature; without one for the nature, the species' most used of any nature.
+    For M-D: the M-C fitted spread first"""
+    if MD and SPR.fitted(sp, nat): return SPR.fitted(sp, nat)
     rk = SPR.ranked(sp, nat)
     if rk: return list(rk[0][1])
     rows = SPR.table().get(toid(sp)) or SPR.table().get(toid(sp.split('-')[0])) or []
@@ -23,20 +30,21 @@ def default(sp, nat):
 def held(rid): return zlib.crc32(rid.encode()) % 5 == 0
 def collect(k, n, limit=None):
     os.makedirs(OUT, exist_ok=True); part = os.path.join(OUT, f'obs_{k}_of_{n}.jsonl'); prog = part[:-6] + '.games'
-    games = sorted(rid for rid, _ in C.games() if 'regmcbo3' in rid); random.Random(7).shuffle(games); games = games[k::n][:limit] if limit else games[k::n]
+    games = sorted(f[:-4] for f in os.listdir(MD_LOGS) if 'regmdbo3' in f and f.endswith('.log')) if MD else sorted(rid for rid, _ in C.games() if 'regmcbo3' in rid)
+    random.Random(7).shuffle(games); games = games[k::n][:limit] if limit else games[k::n]
     done = {l.strip() for l in open(prog)} if os.path.exists(prog) else set()
     count = collections.Counter()
     if os.path.exists(part):
         for l in open(part):
             x = json.loads(l)
             if x['k'] != 'spe': count[(x['sp'], x['nat'], x['k'])] += 1
-    json.dump({'title': f'Fitted default spreads: evidence, share {k + 1} of {n} (games)', 'out': os.path.relpath(prog, os.path.join(C.HERE, 'out')), 'total': len(games),
+    json.dump({'title': f'Fitted default spreads{" (Reg M-D)" if MD else ""}: evidence, share {k + 1} of {n} (games)', 'out': os.path.relpath(prog, os.path.join(C.HERE, 'out')), 'total': len(games),
                'done0': len(done), 'started': time.time(), 'threads': 2, 'seeds': 0, 'staged': False}, open(prog + '.run.json', 'w'))
     cap = CAP // n + 1; qf, of = os.path.join(OUT, f'q{os.getpid()}.json'), os.path.join(OUT, f'r{os.getpid()}.json')
     for rid in games:
         if rid in done: continue
         recs = []
-        try: recs = game_records(rid, open(os.path.join(C.LOGS, rid + '.log')).read(), count, cap, qf, of)
+        try: recs = game_records(rid, open(os.path.join(MD_LOGS if MD else C.LOGS, rid + '.log')).read(), count, cap, qf, of)
         except Exception as e: recs = []
         with open(part, 'a') as fh: fh.writelines(json.dumps(r) + '\n' for r in recs)
         with open(prog, 'a') as fh: fh.write(rid + '\n')
@@ -123,10 +131,11 @@ def fit():
         report.append({'species': sp, 'nature': nat, 'evidence': len(train), 'smogon': base, 'fitted': best,
                        'train_fit': [round(score(T, base) / max(1, sum(N.values())), 3), round(score(T, best) / max(1, sum(N.values())), 3)],
                        'held_out_fit': [round(score(Tt, base) / max(1, tot), 3), round(score(Tt, best) / max(1, tot), 3)] if tot else None, 'held_out_n': tot})
-    json.dump({'spreads': out, 'report': report}, open(os.path.join(C.HERE, 'default_spreads.json'), 'w'), indent=0)
+    dst = os.path.join(C.HERE, 'default_spreads_md.json' if MD else 'default_spreads.json')
+    json.dump({'spreads': out, 'report': report, **({'games': len({r['game'] for r in recs})} if MD else {})}, open(dst + '.tmp', 'w'), indent=0); os.replace(dst + '.tmp', dst)
     ho = [r for r in report if r['held_out_fit'] and r['held_out_n'] >= 20]
-    print(f"{len(report)} species+natures fitted; held out (>= 20 pieces of evidence): Smogon's spread fits {sum(r['held_out_fit'][0] * r['held_out_n'] for r in ho) / max(1, sum(r['held_out_n'] for r in ho)):.3f}, the fitted one {sum(r['held_out_fit'][1] * r['held_out_n'] for r in ho) / max(1, sum(r['held_out_n'] for r in ho)):.3f}")
-    for r in report[:25]: print(f"  {r['species']:18s} {r['nature']:8s} n={r['evidence']:5d}  Smogon {r['smogon']} -> {r['fitted']}  held out {r['held_out_fit']} (n={r['held_out_n']})")
+    print(f"{len(report)} species+natures fitted; held out (>= 20 pieces of evidence): {'the M-C prior' if MD else "Smogon's spread"} fits {sum(r['held_out_fit'][0] * r['held_out_n'] for r in ho) / max(1, sum(r['held_out_n'] for r in ho)):.3f}, the fitted one {sum(r['held_out_fit'][1] * r['held_out_n'] for r in ho) / max(1, sum(r['held_out_n'] for r in ho)):.3f}")
+    for r in report[:25]: print(f"  {r['species']:18s} {r['nature']:8s} n={r['evidence']:5d}  {'prior' if MD else 'Smogon'} {r['smogon']} -> {r['fitted']}  held out {r['held_out_fit']} (n={r['held_out_n']})")
 OFF = {'tp': 0, 'ts': 81, 'dp': 162, 'ds': 171, 'spe': 180}
 MINN = int(os.environ.get('POPFIT_MINN', 40))                           # training Pokemon a species and nature needs (lower only for tests)
 nearest = lambda v: min(G, key=lambda g: abs(g - v))
@@ -219,7 +228,8 @@ def ctx(B=20.0, F=4.0, kappa=2.0, nq=6000, minsh=3):
     return tot
 if __name__ == '__main__':
     P.own(); R.BATON_PASS = R.MEGA_ABIL = True
-    a = sys.argv[1:]
+    if MD: SPR.FITTED = True                                                  # the other Pokemon at their M-C fitted spreads (FIT_MD stays off)
+    a = [x for x in sys.argv[1:] if x != 'md']
     if a and a[0] == 'collect':
         k, n = map(int, a[1].split('/')); collect(k, n, next((int(x[6:]) for x in a if x.startswith('games=')), None))
     elif a and a[0] == 'fit': fit()

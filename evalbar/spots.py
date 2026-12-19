@@ -15,9 +15,9 @@ SM = json.load(open(os.path.join(C.REPO, 'regionals', 'smogon_mc_sets.json')))
 MV = json.load(open(os.path.join(C.PSSIM, 'dex_moves_types.json')))['moves']
 toid = R.toid; ORDER = ['hp', 'atk', 'def', 'spa', 'spd', 'spe']
 def mega_of(species, item): return (E['items'].get(toid(item), {}).get('megaStone') or {}).get(species)
-def evs_for(species, item, nature, moves):
+def evs_for(species, item, nature, moves, reg=None):
     import spreads
-    if spreads.FITTED and spreads.fitted(species, nature): return spreads.fitted(species, nature)   # the eval bar's: fitted to the replays
+    if spreads.FITTED and spreads.fitted(species, nature, reg): return spreads.fitted(species, nature, reg)   # the eval bar's: fitted to the replays (M-D's for reg 'md')
     nat = E['natures'].get(toid(nature), {}); plus = nat.get('plus')
     base = SM.get(mega_of(species, item) or '') or SM.get(species)
     if base and (base['nature'] == nature or E['natures'].get(toid(base['nature']), {}).get('plus') == plus): return list(base['evs'])
@@ -40,28 +40,29 @@ def missing(st):
     if mg and toid(mg) not in E['species']: hard.append(mg)
     if toid(st['ability']) not in E['abilities']: hard.append(st['ability'])
     return hard, [m for m in st['moves'] if toid(m) not in E['moves']] + ([st['item']] if st['item'] and toid(st['item']) not in E['items'] else [])
-def fit_set(st, dropped):
-    """the set as the engine can play it: unknown moves and an unknown item are left out (and listed in dropped); None if that cannot be done"""
+def fit_set(st, dropped, reg=None):
+    """the set as the engine can play it: unknown moves and an unknown item are left out (and listed in dropped); None if that cannot be done.
+    reg 'md': a Reg M-D game's (spreads fitted to M-D, with spreads.FIT_MD)"""
     hard, soft = missing(st)
     if hard: return None, hard
     moves = [m for m in st['moves'] if toid(m) in E['moves']]
     if not moves: return None, soft
     dropped += soft
     item = st['item'] if toid(st['item']) in E['items'] else ''
-    return {**st, 'moves': moves, 'item': item, 'evs': evs_for(st['species'], st['item'], st['nature'], st['moves'])}, []
+    return {**st, 'moves': moves, 'item': item, 'evs': evs_for(st['species'], st['item'], st['nature'], st['moves'], reg)}, []
 def specs(rid, log):
     g = R.parse(log)
     if g['odd']: return [], 'mechanic not rebuilt: ' + ', '.join(g['odd'])
     formes = {m['forme'] for s in g['steps'] if s['state'] for sd in ('p1', 'p2') for m in s['state'][sd]['mons'] if m['forme']}
     if any(toid(x) not in E['species'] for x in formes): return [], 'not in the engine data: ' + ', '.join(sorted(formes))
-    sets = {}; guess = {'p1': [], 'p2': []}; dropped = []
+    sets = {}; guess = {'p1': [], 'p2': []}; dropped = []; import spreads; reg = spreads.reg_of(log)
     for sd in ('p1', 'p2'):
         seen = set()
         for m in g['final'][sd]['mons']:
             key = toid(m['sp']) if toid(m['sp']) in g['sheets'][sd] else toid(m['sp'].split('-')[0])
             sh = g['sheets'][sd].get(key)
             if not sh: return [], 'no team sheet entry'
-            seen.add(key); st, bad = fit_set({'species': m['sp'], 'item': sh['item'], 'ability': sh['ability'], 'nature': sh['nature'], 'moves': sh['moves']}, dropped)
+            seen.add(key); st, bad = fit_set({'species': m['sp'], 'item': sh['item'], 'ability': sh['ability'], 'nature': sh['nature'], 'moves': sh['moves']}, dropped, reg)
             if not st: return [], 'not in the engine data: ' + ', '.join(bad)
             sets[(sd, m['sp'])] = st
         # a brought Pokemon that never came in is unknown even in hindsight: stand in the first unused team-sheet entries the engine knows
@@ -70,7 +71,7 @@ def specs(rid, log):
         rest.sort(key=lambda sh: bool(mega_of(sh['species'], sh['item'])) and megas > 0)          # prefer not to add a second Mega Stone holder
         for sh in rest:
             if len(g['final'][sd]['mons']) + len(guess[sd]) >= 4: break
-            st, bad = fit_set({'species': sh['species'], 'item': sh['item'], 'ability': sh['ability'], 'nature': sh['nature'], 'moves': sh['moves']}, [])
+            st, bad = fit_set({'species': sh['species'], 'item': sh['item'], 'ability': sh['ability'], 'nature': sh['nature'], 'moves': sh['moves']}, [], reg)
             if st: guess[sd].append(st)
         if len(g['final'][sd]['mons']) + len(guess[sd]) < 4: return [], 'a brought Pokemon never appeared and no stand-in is in the engine data'
     import battlestate as BS                                                # the builder every reader uses (it imports this module)

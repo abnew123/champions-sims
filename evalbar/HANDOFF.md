@@ -870,6 +870,41 @@ Each target's evidence and VOD time is kept in meta['aims'] for spot checks. The
   6,381; CAL 0.789 and 0.768 (v34: 0.785, 0.765). EARLIER now carries each engine's depth-at-4x CAL too, so v34's background reads stay
   on the pages with 0.765; no page rebuild (PAGE_V 2).
 - reads.py and uncertain.py stay on v18 so their committed results reproduce.
+- v61 (2026-12-19, for Reg M-D; the first M-D Regionals are Atlanta and Sydney, Jan 15-17). v39 had none of M-D's new mechanics and
+  no balance-patch flags, so the bot page's M-D games from Dec 2 to Dec 19 were read without them. The bar now runs champ-battle-v61
+  (the bot's build since Dec 18) with EVAL_ENV's other settings unchanged. A log whose tier line says Reg M-D (live.reg_of) is read
+  with MD_ENV: BALANCE_DEC2=1 and TOXIC_BOOST=2, as the bot plays and Showdown runs M-D. This covers the quick read, the luck pass and
+  the background read (refine_run's reg). Checks (out/mdcheck/, git-ignored):
+  - 200 M-C hold positions (real_hold.pos.jsonl, unpacked from packed/pssim/results/value2.tar.zst into the scratchpad). 199 are
+    byte-identical to v39 (every option's value and mix). The 200th is 5e-6 apart: a Cute Charm that v39 reported unsupported.
+  - Depth at 4x on 30 of them: 30 identical.
+  - So CALS['v61'] = 0.789 and REFINE_CAL 0.768 stay v39's.
+  - 60 M-D bot positions: v39 left mechanics out in 29 (Assault Vest 26, Choice Specs 4, Transistor 2); v61 with MD_ENV in none.
+    Of the 31 that v39 handled, 26 are identical and 5 differ, all with Rock Slide (95% / 20% under the patch).
+  - EARLIER keeps v39's reads (files _v39, CAL 0.789, depth-at-4x 0.768), so turns read before the switch are not read again.
+- The page data says which regulation a game is: game['reg'] 'M-C' or 'M-D', from the log's tier line (Stream watcher's page.html
+  words its subtitle and spread sentence by it). engine.deep_cal (REFINE_CAL) is there when the page has a background read
+  (broadcasts: lv.refines). broadcast.py writes `VGC Reg M-D (broadcast)` from 2026-12-02 on, else M-C. BROADCAST_REG=M-C reads an
+  older M-C video again as M-C. live.FORMATS (the `list` mode) is M-D's.
+
+## Spreads fitted to Reg M-D (popfit.py md, 2026-12-19)
+
+The fitted default spreads (default_spreads.json) came from M-C replays. Species new in M-D had none, and M-D players may run M-C
+species differently. `popfit.py collect k/n md` and `fit md` do the same fit on the M-D Bo3 replays that the matchup predictor
+collects (teamsearch/predictor/replays: 27,286 on Dec 19) into out/popfit_md/ and default_spreads_md.json.
+- Each species and nature starts from its M-C fitted spread, else Smogon's M-C, else the generic one.
+- The other Pokemon in a hit or turn order are at their M-C fitted spreads.
+- The report's "prior" column is that start.
+
+spreads.fitted(species, nature, reg) reads the M-D table for reg 'md' only when spreads.FIT_MD is set. M-C's table is the fallback for
+a species and nature that the M-D table lacks. live.evalbar_mode sets FIT_MD; the bot's brain.py never does, so the bot reads M-C's
+table as before. reg reaches the spreads through spots.fit_set / evs_for, live.sets_for and spreads.refine (from the log).
+
+Checked: the bot's positions (botpos.bot_position as bot/position.build calls it, with bo1.inject and the bot's own pool team) are
+byte-identical between origin/main's evalbar and this change on all 203 turns of 30 recent M-D games (13 Bo1, 17 Bo3).
+
+The collect waits for AC power: out/popfit_md/run_on_ac.sh runs 2 shares, about 3 cores for about 5 hours, as agreed with Battle sim.
+Until default_spreads_md.json exists, M-D games read the M-C table.
 
 ## Process names (the user asked, 2026-10-06)
 

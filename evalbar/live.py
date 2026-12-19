@@ -19,30 +19,42 @@ import common as C, replay as R, spots as S, recorded as RC, build as B, engine 
 toid = R.toid
 OUT = os.path.join(C.HERE, 'out', 'live'); FEED = os.path.join(C.HERE, 'live_feed.js')
 NODE = [P.exe('node'), '--experimental-websocket', '--no-warnings']
-FORMATS = {'bo1': 'gen9championsvgc2026regmc', 'bo3': 'gen9championsvgc2026regmcbo3'}
+FORMATS = {'bo1': 'gen9championsvgc2026regmd', 'bo3': 'gen9championsvgc2026regmdbo3'}   # Reg M-D on Showdown since 2026-12-02
 TOPK = 3; CAL_V25 = 0.7538                       # the rescale fitted for champ-battle-v25 with egvalue9_sym2 (accuracy.py compare)
 # the engine the eval bar reads with (the user, 2026-10-13: "lets move both over"): champ-battle-v30 (v29 fixed) with the learned value net, set as the
 # bot runs it (Battle sim) but without the bot's own-side rules (EG_LAST_PROTECT, EG_NO_DOUBLE_PROTECT). Its reads go to files named for it
 # (<tag>_eval_<ENGINE>.jsonl, _refined_<ENGINE>, _luck_<ENGINE>); earlier engines' (EARLIER) stay readable, each rescaled with its own CAL, until a
 # turn is read again, and a turn or luck pass read by one is not read again
-ENGINE = 'v39'                                                               # v39 (Battle sim, 2026-11-03): v34's play plus Perish Song in the value (VNET_PERISH,
-                                                                             # v37) and the doomed-side rule (PERISH_DOOM: a side whose every living Pokemon has a count,
-                                                                             # against a side with one that has none, is lost); otherwise v34's values (139 of 139 checked)
+ENGINE = 'v61'                                                               # v61 (2026-12-19, for Reg M-D): v39's values on M-C (see CALS) with M-D's species and
+                                                                             # the balance patch behind flags (MD_ENV, set for M-D logs). v39 (Battle sim, 2026-11-03):
+                                                                             # v34's play plus Perish Song in the value (VNET_PERISH, v37) and the doomed-side rule
+                                                                             # (PERISH_DOOM: a side whose every living Pokemon has a count, against a side with one that
+                                                                             # has none, is lost); otherwise v34's values (139 of 139 checked)
 # each engine's rescale for the bar (accuracy.py compare, 32 seeds staged). v31's and v34's (2026-10-16): Battle sim's rebuild of the 891 hold
 # games through today's spots.specs (pssim/results/value2/real_hold.pos.jsonl, 6,381 positions; on the 560 calibration games alone 0.754 and
 # 0.758). The rebuilt positions predict better: on the 560 games' 3,968, v31 0.5003 against 0.5172 on the Oct 5 build (-0.0169 +- 0.0049);
 # v34 0.4997, -0.0004 +- 0.0003 against v31 on all 6,381. The bar's v31 reads were mostly of positions built this way (live.specs_for, then
 # battlestate from 2026-10-14), so they take the new weight
-CALS = {'v25': CAL_V25, 'v31': 0.782, 'v34': 0.785, 'v39': 0.789}             # v39: v34's runs with the 389 Perish positions read again (log loss
-                                                                             # -0.0022 +- 0.0014 one turn, -0.0019 +- 0.0012 at depth 4x)
+CALS = {'v25': CAL_V25, 'v31': 0.782, 'v34': 0.785, 'v39': 0.789, 'v61': 0.789}             # v39: v34's runs with the 389 Perish positions read again (log loss
+                                                                             # -0.0022 +- 0.0014 one turn, -0.0019 +- 0.0012 at depth 4x); v61: v39's, as on 199 of 200
+                                                                             # M-C hold positions with the bar's settings v61 gives v39's output exactly (every option's
+                                                                             # value and mix), the 200th 5e-6 apart (a Cute Charm v39 left unsupported)
 BAR_CAL = CALS[ENGINE]
-EARLIER = [('', CALS['v25'], None), ('_v31', CALS['v31'], None), ('_v34', CALS['v34'], 0.765)]   # earlier engines' reads (file suffix, CAL, the
+EARLIER = [('', CALS['v25'], None), ('_v31', CALS['v31'], None), ('_v34', CALS['v34'], 0.765), ('_v39', CALS['v39'], 0.768)]   # earlier engines' reads (file suffix, CAL, the
                                                                              # depth-at-4x background read's CAL), oldest first: shown with their own CAL until read again
 CAL = 0.676                                                                  # the bot's, not the bar's: bot/brain.py, position.py, contempt.py and contempt_bot.py read live.CAL (v31's
                                                                              # on the Oct 5 calibration positions, log loss 0.5186); a change here changes the live bot's play
-EVAL_ENV = {'CHAMP_BIN': os.path.join(C.MAIN, 'native', 'champ', 'bin', 'champ-battle-v39'), 'EG_VNET': os.path.join(C.MAIN, 'bot', 'value', 'vnet_h64_search_acc.json'),
+EVAL_ENV = {'CHAMP_BIN': os.path.join(C.MAIN, 'native', 'champ', 'bin', 'champ-battle-v61'), 'EG_VNET': os.path.join(C.MAIN, 'bot', 'value', 'vnet_h64_search_acc.json'),
             'RACE_PRIO': '1', 'FEATS22': '1', 'EG_MEGA_TIE': '0', 'CALC_DATA': '../native/champions_data_full.json', 'CHAMP_DATA': 'engine_data_full.json',
             'VNET_PERISH': '1', 'PERISH_DOOM': '1'}                           # (the Perish term is in EG_VALUE's units: engine.run loads egvalue9_sym2)
+# Reg M-D games (a log whose tier line says Reg M-D) are read under M-D's rules: the Dec 2 balance patch and Toxic Boost x2, as the bot
+# plays them (bot/position.py) and Showdown runs them. v39 had neither flag; v61 (the bot's build since 2026-12-18) has both and the
+# mechanics of the species new in M-D
+MD_ENV = {'BALANCE_DEC2': '1', 'TOXIC_BOOST': '2'}
+def reg_of(log):
+    """'md' for a Reg M-D log (its tier line), else None (M-C)"""
+    return 'md' if log and re.search(r'^\|tier\|.*Reg M-D', log, re.M) else None
+def env_for(reg): return {**EVAL_ENV, **(MD_ENV if reg == 'md' else {})}
 # the full engine data (every species, move, item and ability Showdown knows; needs champ-battle-v17 or later): spectated teams can be
 # anything. v23 (2026-10-09) gives v17's values wherever v17 handled the turn, and handles more abilities, items and moves (Baton Pass too).
 # v25 (the bot's build) also offers a Mega Stone holder's moves without the Mega Evolution, so a player who holds it is not shown as
@@ -98,7 +110,7 @@ def sets_for(g, log, bo3):
     """each player's six as the engine can play them: {side: {species: set or None}}, plus what was left out"""
     six = {sd: [l.split('|')[3].split(',')[0] for l in log.split('\n') if l.startswith(f'|poke|{sd}|')] for sd in ('p1', 'p2')}
     rv = reveals(log); out = {}; dropped = []
-    reg = 'md' if re.search(r'^\|tier\|.*Reg M-D', log, re.M) else None        # setguess's M-D model for M-D games (a Showdown log's tier line)
+    reg = reg_of(log)                                                         # setguess's M-D model for M-D games (a Showdown log's tier line)
     for sd in ('p1', 'p2'):
         out[sd] = {}
         for sp in six[sd]:
@@ -117,13 +129,13 @@ def sets_for(g, log, bo3):
                 gs = SG.best_set(sp, [x for x in six[sd] if x != sp], {**r, 'ability': r['ability'] if r['ability'] in own else ''}, reg=reg)
                 if gs:
                     it, nat, mv = R.camel(gs['item']), gs['nature'], [R.camel(m) for m in gs['moves']]
-                    rk = SPR.candidates(sp, nat, it)
+                    rk = SPR.candidates(sp, nat, it, reg)
                     raw = {'species': sp, 'item': it, 'ability': R.camel(gs['ability']), 'nature': nat, 'moves': mv,
-                           'evs': list(rk[0][1]) if rk else S.evs_for(sp, it, nat, mv)}
+                           'evs': list(rk[0][1]) if rk else S.evs_for(sp, it, nat, mv, reg)}
                 else:
                     raw = base and {**base, 'moves': list(dict.fromkeys(r['moves'] + base['moves']))[:4], 'item': r['item'] or base['item'],
                                     'ability': r['ability'] if r['ability'] in own else base['ability']}
-            st, bad = S.fit_set(raw, dropped) if raw else (None, [sp])
+            st, bad = S.fit_set(raw, dropped, reg) if raw else (None, [sp])
             out[sd][sp] = st
     return six, out, dropped
 def hyps(sd, state, six, sets, leads, topk=TOPK):
@@ -229,6 +241,7 @@ class Live:
                     'cal': c, 'deep_cal': cd} for x, c, cd in EARLIER]           # earlier engines' reads
         s.weights = {}; s.hyp = {}; s.poscache = {}; s.over = False; s.skip = {}
         s.exact = False; s.team = None; s.back = {}; s.bot_side = None; s.held = None; s.spread_why = {}
+        s.reg = 'md' if room and 'regmd' in room else None; s.refines = False   # reg: from the log's tier line once read; refines: the page has a background read
         s.luck = False; s.lf = os.path.join(OUT, f'{s.tag}_luck_{ENGINE}.jsonl'); s.luck_state = None; s.lweights = {}; s.dirty = False; s.page_cache = None
         s.rf = os.path.join(OUT, f'{s.tag}_refined_{REFINED}.jsonl'); s.live_seeds = 32; s.refining = False; s.saved = False   # the two reads (2026-10-13)   # luck: after the game      # a Showdown bot's own log (bot/): its side known from its requests
         s.reads = ([r for p in s.prior for r in [(p['eval'], p['cal'], False), (p['refined'], p['cal'], True)] + ([(p['deep'], p['deep_cal'], True)] if p['deep_cal'] else [])]
@@ -373,6 +386,7 @@ class Live:
         sc = lambda n: (lambda v: C.sig(cal[n] * logit(v)))
         lucks = [(records(s.lf), BAR_CAL)] + [(records(p['luck']), p['cal']) for p in reversed(s.prior)]   # the luck pass: this engine's, else the newest earlier one
         steps = []; ps = {}; CH = s.checks(log); lps = {}
+        s.reg = reg_of(log) or s.reg
         for t in s.lweights: lps.update(records(os.path.join(OUT, f'{s.tag}_t{t}_luckpos.jsonl')))
         for step in g['steps']:
             t = step['turn']
@@ -426,7 +440,8 @@ class Live:
         rating = g['rating']
         game = {'id': s.tag, 'title': 'Live', 'winner': g['winner'], 'forfeit': g['forfeit'], 'perish': g['perish'], 'rating': rating, 'live': True,
                 'steps': steps, 'final': {'wp': None if g['winner'] is None else 1.0 if g['winner'] == 'p1' else 0.0, 'state': g['final']}, 'acc': None,
-                'engine': {'turns': len(steps), 'seeds': 32, 'staged': True, 'bar': True, 'cal': BAR_CAL},
+                'reg': 'M-D' if s.reg == 'md' else 'M-C',                 # the regulation, for the page's wording (Stream watcher, 2026-12-19)
+                'engine': {'turns': len(steps), 'seeds': 32, 'staged': True, 'bar': True, 'cal': BAR_CAL, **({'deep_cal': REFINE_CAL} if s.refines else {})},
                 'luck': {'p1': sum(lk), 'turns': len(lk)} if lk and s.luck_state == 'done' else None}
         d = {'games': [game], 'live': {'url': 'data.json', 'status': s.status, 'format': s.fmt or ('Bo3, open team sheets' if s.bo3 else 'Bo1, closed team sheets')}}
         blob = json.dumps(d, ensure_ascii=False); B.leak_check(blob, [h for h in g['_hidden'] if not re.fullmatch(r'Player [12]', h)])   # the broadcast reader's own labels
@@ -449,7 +464,7 @@ class Live:
             sp = s.at(log, t, hindsight=True)[0]; s.lweights[t] = {x['name'] + ' p1': w for w, x in sp}
             if os.path.exists(posf) and any(all(n in records(p['luck']) for n in s.lweights[t]) for p in s.prior): continue   # an earlier engine's: kept
             positions(sp, posf)                                              # side's actual_v (what its choice cost) comes out
-            with LUCK: EN.run(posf, s.lf, 1, 32, 1, extra={**EVAL_ENV, 'EVAL_MATRIX': '1'}, nice=19)
+            with LUCK: EN.run(posf, s.lf, 1, 32, 1, extra={**env_for(reg_of(log)), 'EVAL_MATRIX': '1'}, nice=19)
             s.dirty = True
         s.dirty = True; s.luck_state = 'done'                                # dirty first: the run loop saves a finished page only once it is rebuilt with the luck
         if s.tag.startswith('bot_'):                                        # the bot page's progress card: one line per game whose luck is done
@@ -464,7 +479,8 @@ class Live:
         have = {n for f, _, _ in s.reads for n in records(f)}
         read = all(x['name'] + ' p1' in have for _, x in sp)                 # a turn read before is not read again (a page rebuilt after a switch
         if not read or not os.path.exists(posf): positions(sp, posf)          # keeps its positions file too)
-        if not read: EN.run(posf, s.evf, s.threads, s.live_seeds, 1, extra=EVAL_ENV)
+        s.reg = reg_of(log) or s.reg
+        if not read: EN.run(posf, s.evf, s.threads, s.live_seeds, 1, extra=env_for(s.reg))
         s.weights[step['turn']] = {x['name']: w for w, x in sp}; s.hyp[step['turn']] = H
         return ''
     def run(s):
@@ -526,9 +542,9 @@ LIVE_SEEDS, REFINE_SEEDS = 8, 128
 # against 4.5 s at REFINE_SEEDS. Its reads go to <tag>_refined_<ENGINE>_d4.jsonl; the 128-roll ones (<tag>_refined_<ENGINE>.jsonl) stay readable
 REFINE_KIND = 'd4'; REFINED = f'{ENGINE}_{REFINE_KIND}'
 REFINE_ENV = {'EVAL_BUDGET': '80000', 'EVAL_DEPTH': '2', 'EVAL_DEEP_K0': '2'}; REFINE_CAL = 0.768   # v39's (v34's 0.765 in EARLIER)
-def refine_run(posf, outf, threads=1):
-    """the background read of a positions file (the caller holds LUCK)"""
-    EN.run(posf, outf, threads, 32, 0, extra={**EVAL_ENV, **REFINE_ENV}, nice=19)
+def refine_run(posf, outf, threads=1, reg=None):
+    """the background read of a positions file (the caller holds LUCK); reg 'md' for a Reg M-D game"""
+    EN.run(posf, outf, threads, 32, 0, extra={**env_for(reg), **REFINE_ENV}, nice=19)
 # the bot page's background read is off (the user, 2026-10-14: hundreds of games re-read take longer than an engine version lasts); its games
 # are read once, at the full 32 rolls, and the page shows no "quick read" note. Streams keep both reads (a stream day is about 3 hours of it)
 BOT_REFINE = False
@@ -551,7 +567,7 @@ def evalbar_mode():
     rest (battlestate.FLAGS). The parser's fixes (Baton Pass, a Mega ending a traced ability) are on by default for every reader since
     2026-10-14; set here too for older code. The streams had none of these until 2026-10-14 (broadcast.py's entry point never set them)"""
     import spreads, battlestate as BS
-    R.BATON_PASS = R.MEGA_ABIL = True; spreads.FITTED = True; spreads.DMG_FLAGS = dict(BS.FLAGS)
+    R.BATON_PASS = R.MEGA_ABIL = True; spreads.FITTED = spreads.FIT_MD = True; spreads.DMG_FLAGS = dict(BS.FLAGS)
 def botfmt(room):
     """the bot page's format line: its Bo1 games (since 2026-10-12) have no team sheets, so the opponent's sets are guessed as a spectator's"""
     return ('Bo3, open team sheets' if 'bo3' in room else 'Bo1, closed team sheets') + ' · the bot is Player 1, its side from its own log'
@@ -610,7 +626,7 @@ class BotRunner:
             for posf in sorted(glob.glob(os.path.join(OUT, f'{tag}_t*_pos.jsonl')), key=lambda f: -int(re.search(r'_t(\d+)_pos', f).group(1))):
                 while (busy := others_busy()) >= BUSY: time.sleep(30)         # the lowest-priority work on the Mac: it waits under the 10-core cap,
                 thr = 3 if busy < 5 else 2 if busy < 7 else 1                  # and takes more threads when the Mac is quiet
-                with LUCK: refine_run(posf, rf, thr)
+                with LUCK: refine_run(posf, rf, thr, 'md' if 'regmd' in old.room else None)
             f = os.path.join(s.dir, old.room + '.log'); pc = os.path.join(OUT, f'{tag}_page.json')
             lv = Live(old.room, s.threads, 0, logfile=f, tag=tag, fmt=botfmt(old.room)); lv.page_cache = pc; lv.exact = True; lv.luck = True; lv.refining = True
             lv.run()                                                         # the old page stays up until the rebuilt one replaces it

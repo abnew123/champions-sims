@@ -24,6 +24,10 @@ import common as C, replay as R, procs as P
 toid = R.toid
 E = json.load(open(os.path.join(C.MAIN, 'native', 'engine_data_full.json')))
 OCR = os.path.join(C.MAIN, 'recordings', 'ocr')
+# the regulation the reader writes in each game's tier line, which live.py reads (the engine's rules, the set guesses, the page's wording):
+# Reg M-D from 2026-12-02 (its first events: the Singapore PBL, Dec 12; Atlanta and Sydney Regionals, Jan 15-17), else M-C.
+# BROADCAST_REG=M-C reads an older M-C video again as M-C
+REG = os.environ.get('BROADCAST_REG') or ('M-D' if time.time() >= 1796187600 else 'M-C')   # 2026-12-02 00:00 on the Mac's clock
 NAMES = {k: {E[k][i]['name'].upper(): E[k][i]['name'] for i in E[k] if E[k][i].get('name')} for k in ('species', 'moves', 'items', 'abilities')}
 NATURES = {'ADAMANT', 'MODEST', 'TIMID', 'JOLLY', 'BOLD', 'CALM', 'IMPISH', 'CAREFUL', 'BRAVE', 'QUIET', 'RELAXED', 'SASSY', 'HASTY', 'NAIVE',
            'LONELY', 'MILD', 'RASH', 'GENTLE', 'LAX', 'NAUGHTY', 'HARDY', 'DOCILE', 'SERIOUS', 'BASHFUL', 'QUIRKY'}
@@ -202,7 +206,7 @@ class Reader:
         return f"{sd}{sl or 'a'}: {sp.split('-')[0] if sp != 'Floette-Eternal' else 'Floette'}"
     def emit(s, *lines): s.out.extend(lines)
     def header(s, boxes):
-        s.emit('|gametype|doubles', '|player|p1|Player 1|', '|player|p2|Player 2|', '|tier|[Gen 9 Champions] VGC Reg M-C (broadcast)')
+        s.emit('|gametype|doubles', '|player|p1|Player 1|', '|player|p2|Player 2|', f'|tier|[Gen 9 Champions] VGC Reg {REG} (broadcast)')
         if not s.closed:                                                         # a lead the sheet as read lacks joins it first
             for (sd, sl), (n, p) in sorted(boxes.items()): s.note_seen(sd, s.species(sd, n))
         for sd in ('p1', 'p2'):
@@ -699,7 +703,7 @@ class Runner:
                            'seeds': 32, 'staged': False, 'proc': 'broadcast.py', 'pid': os.getpid()}, open(prog + '.run.json', 'w')); shown = total
             if not todo: time.sleep(10); continue
             lv, t, posf = todo[0]; tried[(lv.tag, t)] = os.path.getmtime(posf)   # once a version of its positions (a correction writes them again)
-            with LV.LUCK: LV.refine_run(posf, lv.rf)
+            with LV.LUCK: LV.refine_run(posf, lv.rf, reg=lv.reg)
             with open(prog, 'a') as fh: fh.write(f'{lv.tag} t{t}\n')
             lv.dirty = True
     def serve(s):
@@ -751,7 +755,7 @@ class Runner:
             if i >= len(s.lives):
                 closed = (s.reader.logs_meta()[i][1] if i < len(s.reader.logs_meta()) else {}).get('closed')
                 lv = s.LV.Live(None, s.threads, 0, logfile=f, tag=f'{s.tag}_g{i + 1}', fmt='Champions broadcast, ' + ('no team sheets shown' if closed else 'open team sheets'))
-                lv.live_seeds = s.LV.LIVE_SEEDS                                   # the quick read; refine() reads it again
+                lv.live_seeds = s.LV.LIVE_SEEDS; lv.refines = True               # the quick read; refine() reads it again
                 if closed: lv.bo3 = False                                          # each species' most common set, what the game shows laid on top
                 s.lives.append(lv)
                 threading.Thread(target=lv.run, daemon=True).start()

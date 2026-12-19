@@ -1843,6 +1843,10 @@ registrations since its second version) and checks reachability of real logs in 
   and their room logs go to bot/out/challenge/ (games.jsonl, matches.jsonl, *.log). That keeps them out of the ladder record, the
   caps, the rotation and the room-log globs in bot/*.py and evalbar/*.py. Tested on a local server with a scripted challenger: a
   stranger was turned down, and the owner's single game and best-of-3 (`@@@bestof=3`) were accepted and recorded apart.
+  Team for the owner (2026-12-18, the user: "can the bot play meme teams on ladder but real ladder teams vs me"): experiment.json
+  `owner_pools` (a list for every format, or an object by format) is drawn instead of the ladder pools, a pool by weight and then a
+  team evenly; it is bot/out/md_pool_live.json (the M-D rotation's 100 sixes), so the meme draw stays on the ladder only. Without the
+  key the owner gets the ladder draw. Re-read on each challenge.
 - **The bots' M-D pool rotates (2026-12-13; the user: "play the worst teams less. also, I think we should drop the worst performing 10
   teams each day, and add ten common ladder teams somehow").** Both bots now draw M-D teams from bot/out/md_pool_live.json, kept by
   bot/md_rotate.py (process battlesim-mdrotate, `loop`), not from Team search's bot/out/md_pool.json, which is its seed and is no longer

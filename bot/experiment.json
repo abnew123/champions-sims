@@ -12,6 +12,12 @@
   "games": 180
  },
  "pause_when_done": true,
+ "owner_pools": [
+  {
+   "pool": "bot/out/md_pool_live.json",
+   "arm": "md"
+  }
+ ],
  "by_format": {
   "gen9championsvgc2026regmcbo3": {
    "arm": "regional",

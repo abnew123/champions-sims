@@ -316,7 +316,7 @@ function onChallengePM(who, text) {
   if (now - (chAnswered.get(id) || 0) < 20000) return; chAnswered.set(id, now);
   if (!OWNER || id !== OWNER || (DRY && !LOCAL)) { send(`|/reject ${who}`); log('turned down a challenge (not from the owner)'); return; }
   if (limits().paused) { send(`|/reject ${who}`); log("turned down the owner's challenge: the bots are paused"); return; }
-  pickTeam().then(t => { if (!t) { send(`|/reject ${who}`); return; }
+  pickTeam(true).then(t => { if (!t) { send(`|/reject ${who}`); return; }
     return searchWithTeam(`|/accept ${who}`).then(ok => { if (ok) log("accepted the owner's challenge"); else send(`|/reject ${who}`); }); });
 }
 function onChallenges(json) {
@@ -372,8 +372,23 @@ function experimentTeam() {
   const pool = JSON.parse(fs.readFileSync(path.join(ROOT, E.regional.pool))).filter(t => !rejected.includes(t.name));
   return {...pool[Math.floor(Math.random() * pool.length)], arm};
 }
-async function pickTeam() {
-  const ex = experimentTeam();
+// the owner's challenges (2026-12-18, the user: "can the bot play meme teams on ladder but real ladder teams vs me"): experiment.json
+// "owner_pools" (a list for every format, or an object by format) is drawn instead of the ladder's pools: a pool by its weight, then a
+// team evenly (not by md_rotate's weights, so weaker real sixes come up too); without the key, or with every pool empty, the owner gets
+// the ladder draw. Re-read each challenge, so it changes without a restart
+function ownerTeam() {
+  let E; try { E = JSON.parse(fs.readFileSync(path.join(HERE, 'experiment.json'))); } catch (e) { return undefined; }
+  let P = E.owner_pools; if (P && !Array.isArray(P)) P = P[FORMAT]; if (!Array.isArray(P)) return undefined;
+  const rejected = fs.existsSync(path.join(OUT, 'rejected_teams.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'rejected_teams.json'))) : [];
+  const ps = P.map(q => { let t = []; try { t = JSON.parse(fs.readFileSync(path.join(ROOT, q.pool))).filter(x => !rejected.includes(x.name)); } catch (e) {} return {...q, teams: t}; })
+    .filter(q => q.teams.length && (q.weight == null ? 1 : q.weight) > 0);
+  if (!ps.length) return undefined;
+  const w = ps.map(q => q.weight == null ? 1 : q.weight); let r = Math.random() * w.reduce((a, b) => a + b, 0), k = 0;
+  while (k < w.length - 1 && r >= w[k]) { r -= w[k]; k++; }
+  const T = ps[k].teams; return {...T[Math.floor(Math.random() * T.length)], arm: ps[k].arm || 'owner'};
+}
+async function pickTeam(owner) {
+  const ex = (owner && ownerTeam()) || experimentTeam();
   if (ex === null) {   // both arms done
     const L = limits(); if (!L.paused) { L.paused = true; fs.writeFileSync(path.join(HERE, 'limits.json'), JSON.stringify(L, null, 2)); log('experiment complete: paused'); }
     return null;

@@ -1977,6 +1977,9 @@ registrations since its second version) and checks reachability of real logs in 
 bot/ladder_sim.py + pssim/ladder_sim.sh: the bot's 1,128 saved games (689 Bo3, 439 Bo1) rebuilt at turn 1 as the bot saw them (botpos,
 top back-row guess; open sheets in Bo3, guessed sets in Bo1), each played out 4 times with the climb's v33n1 setup. Report:
 pssim/results/ladder_sim_report.txt (git-ignored).
+Packed 2026-12-18 (disk clean-up thread, at the user's request): the climb's v33n1 and v41n1 teamsearch/runs folders are now
+packed/teamsearch/runs/v33n1.tar.zst and v41n1.tar.zst (checked byte for byte). ladder_sim.sh and perish_fix.sh would replay battles
+instead of reusing them: restore first, from the repo root: `zstd -dc packed/teamsearch/runs/v33n1.tar.zst | tar -xk`.
 - **On average the sim is right**: sim 50.9% vs real 50.5% (-0.3 +- 1.6); the Trick Room six 51.7 vs 51.7 (549 games), the regional
   pool teams 49.7 vs 49.8 (530). The sim's favourite won 61.5% of the 849 games it did not call even.
 - **Per game it is overconfident**: real results move 0.62 +- 0.09 per unit of the sim's win chance (the 4-playout noise taken out;

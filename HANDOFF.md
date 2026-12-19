@@ -1847,6 +1847,12 @@ registrations since its second version) and checks reachability of real logs in 
   `owner_pools` (a list for every format, or an object by format) is drawn instead of the ladder pools, a pool by weight and then a
   team evenly; it is bot/out/md_pool_live.json (the M-D rotation's 100 sixes), so the meme draw stays on the ladder only. Without the
   key the owner gets the ladder draw. Re-read on each challenge.
+- **Opponent spreads: the M-D fitted table for Bo3 (2026-12-19, the user: yes to measuring and switching).** bot/limits.json
+  `fitted_spreads` (spreads.FITTED, the Eval bar's M-C table, Bo3 only since 2026-10-13) and now `fitted_spreads_md` (spreads.FIT_MD,
+  evalbar/default_spreads_md.json, fitted to 27,286 M-D Bo3 replays; needs fitted_spreads on), both per format and read every decision
+  in brain.turn. The Eval bar's damage check on the bot's 9,050 M-D games, bot side at its real sets: Bo3 hits taken in the predicted
+  range 81.2% -> 84.9% (net +449, z +10.6), hits dealt 72.2% -> 79.6% (net +916, z +20.0): on. Bo1 hits dealt better (z +10.1) but
+  hits taken worse than Smogon's (74.4% -> 72.9%, z -4.3), as in October: Bo1 stays on Smogon's spreads.
 - **The bots' M-D pool rotates (2026-12-13; the user: "play the worst teams less. also, I think we should drop the worst performing 10
   teams each day, and add ten common ladder teams somehow").** Both bots now draw M-D teams from bot/out/md_pool_live.json, kept by
   bot/md_rotate.py (process battlesim-mdrotate, `loop`), not from Team search's bot/out/md_pool.json, which is its seed and is no longer

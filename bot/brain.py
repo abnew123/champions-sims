@@ -136,7 +136,9 @@ def turn(msg):
     # the Eval bar's fitted default spreads for the opponent (spreads.FITTED), per format from limits.json fitted_spreads, read every
     # decision. On the bot's own 376 games, the bot's side at its real sets (2026-10-13): Bo3 hits dealt observed / predicted 0.985 -> 0.995,
     # in the predicted range 72.0% -> 77.3% (z +3.9), hits taken 0.975 -> 0.991 (z +0.5): on. Bo1 both a little worse (z -0.8, -1.2): off
-    import spreads; spreads.FITTED = bool((json.load(open(os.path.join(ROOT, 'bot', 'limits.json'))).get('fitted_spreads') or {}).get(fmt or '', False))
+    # and (2026-12-19) the Eval bar's M-D table for Reg M-D games (spreads.FIT_MD, limits.json fitted_spreads_md; it needs fitted_spreads too)
+    import spreads; LIM = json.load(open(os.path.join(ROOT, 'bot', 'limits.json')))
+    spreads.FITTED = bool((LIM.get('fitted_spreads') or {}).get(fmt or '', False)); spreads.FIT_MD = bool((LIM.get('fitted_spreads_md') or {}).get(fmt or '', False))
     net_arm(msg, fmt, POS)
     if req.get('forceSwitch'): return {'choice': POS.replacement(req, msg['log'], msg['side'], team=(msg.get('team') or {}).get('sets')), 'note': 'replacement'}
     specs, info = POS.build(msg['log'], req, msg['side'], topk=POS.back_row_k(fmt), team=(msg.get('team') or {}).get('sets'),

@@ -906,8 +906,13 @@ table as before. reg reaches the spreads through spots.fit_set / evs_for, live.s
 Checked: the bot's positions (botpos.bot_position as bot/position.build calls it, with bo1.inject and the bot's own pool team) are
 byte-identical between origin/main's evalbar and this change on all 203 turns of 30 recent M-D games (13 Bo1, 17 Bo3).
 
-The collect waits for AC power: out/popfit_md/run_on_ac.sh runs 2 shares, about 3 cores for about 5 hours, as agreed with Battle sim.
-Until default_spreads_md.json exists, M-D games read the M-C table.
+The fit (Dec 19; collected 2:25 to 4:19 am on 2 shares once on AC power, out/popfit_md/run_on_ac.sh): 27,286 replays read, 26,545 with
+evidence, 387 species and natures, 129 of them not in M-C's table (39 species new to it: the Regis, Greninja-Bond, Porygon-Z, Heatran,
+Dondozo, ...). Held out (a fifth of the games by id, species and natures with 20+ pieces of evidence): the M-C prior fits 0.870 of the
+evidence, the M-D fit 0.889; on the species new to the table 0.766 -> 0.866 (11,478 pieces). Of 275 species and natures, 111 gain
+more than a point and 52 lose more than one (the worst Milotic Modest 0.808 -> 0.776, Gengar Modest 0.855 -> 0.835), as with M-C's fit.
+The biggest change: Heatran Modest, the third most common, from the generic 2/0/0/32/0/32 to 8/0/20/18/12/8 (0.821 -> 0.951).
+With the table in place, the bot's positions are still byte-identical on the 203 turns (FIT_MD off).
 
 ## Process names (the user asked, 2026-10-06)
 

@@ -1,0 +1,14692 @@
+{
+"spreads": {
+"rillaboom|Adamant": [
+20,
+32,
+6,
+0,
+8,
+0
+],
+"incineroar|Careful": [
+30,
+0,
+12,
+4,
+20,
+0
+],
+"heatran|Modest": [
+8,
+0,
+20,
+18,
+12,
+8
+],
+"basculegion|Adamant": [
+0,
+32,
+2,
+0,
+0,
+32
+],
+"floetteeternal|Modest": [
+26,
+0,
+12,
+8,
+0,
+20
+],
+"primarina|Modest": [
+30,
+0,
+16,
+4,
+0,
+16
+],
+"staraptor|Jolly": [
+26,
+8,
+0,
+0,
+0,
+32
+],
+"salamence|Modest": [
+16,
+0,
+0,
+26,
+4,
+20
+],
+"kingambit|Adamant": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"whimsicott|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"raichu|Timid": [
+22,
+0,
+12,
+0,
+0,
+32
+],
+"froslass|Timid": [
+4,
+0,
+8,
+16,
+12,
+26
+],
+"farigiraf|Calm": [
+14,
+0,
+20,
+0,
+32,
+0
+],
+"gholdengo|Modest": [
+26,
+0,
+0,
+16,
+0,
+24
+],
+"salamence|Timid": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"ninetalesalola|Timid": [
+16,
+0,
+4,
+12,
+8,
+26
+],
+"regidrago|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"sylveon|Modest": [
+20,
+4,
+6,
+32,
+4,
+0
+],
+"milotic|Calm": [
+22,
+0,
+24,
+8,
+12,
+0
+],
+"basculegion|Jolly": [
+0,
+26,
+8,
+0,
+0,
+32
+],
+"archaludon|Calm": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"charizard|Modest": [
+16,
+0,
+14,
+4,
+0,
+32
+],
+"froslass|Modest": [
+16,
+0,
+0,
+20,
+0,
+30
+],
+"farigiraf|Bold": [
+6,
+0,
+32,
+0,
+28,
+0
+],
+"garchomp|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"tyranitar|Jolly": [
+12,
+22,
+0,
+0,
+0,
+32
+],
+"archaludon|Modest": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"golisopod|Adamant": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"regidrago|Modest": [
+0,
+0,
+0,
+32,
+4,
+30
+],
+"excadrill|Adamant": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"regieleki|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"dondozo|Adamant": [
+0,
+20,
+16,
+6,
+16,
+8
+],
+"garchomp|Adamant": [
+4,
+32,
+0,
+0,
+4,
+26
+],
+"indeedeef|Bold": [
+30,
+0,
+32,
+0,
+4,
+0
+],
+"incineroar|Adamant": [
+18,
+20,
+12,
+0,
+16,
+0
+],
+"arcaninehisui|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"sinistcha|Bold": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"incineroar|Impish": [
+30,
+0,
+24,
+0,
+12,
+0
+],
+"camerupt|Quiet": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"metagross|Adamant": [
+20,
+24,
+0,
+0,
+4,
+18
+],
+"garchomp|Modest": [
+0,
+2,
+0,
+32,
+0,
+32
+],
+"archaludon|Bold": [
+32,
+0,
+4,
+8,
+22,
+0
+],
+"regieleki|Modest": [
+4,
+0,
+0,
+32,
+4,
+26
+],
+"latias|Timid": [
+20,
+0,
+4,
+10,
+0,
+32
+],
+"volcarona|Modest": [
+24,
+0,
+8,
+8,
+0,
+26
+],
+"primarina|Quiet": [
+30,
+0,
+20,
+12,
+4,
+0
+],
+"farigiraf|Relaxed": [
+28,
+0,
+26,
+0,
+12,
+0
+],
+"venusaur|Modest": [
+4,
+0,
+0,
+30,
+4,
+28
+],
+"sneasler|Jolly": [
+24,
+6,
+0,
+0,
+12,
+24
+],
+"glimmora|Modest": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"charizard|Timid": [
+0,
+0,
+16,
+12,
+8,
+30
+],
+"gengar|Modest": [
+30,
+0,
+8,
+4,
+20,
+4
+],
+"indeedeef|Relaxed": [
+32,
+0,
+30,
+0,
+0,
+4
+],
+"farigiraf|Sassy": [
+26,
+0,
+16,
+0,
+24,
+0
+],
+"tyranitar|Adamant": [
+20,
+22,
+0,
+0,
+0,
+24
+],
+"pelipper|Modest": [
+28,
+0,
+0,
+18,
+0,
+20
+],
+"gengar|Timid": [
+10,
+0,
+4,
+20,
+0,
+32
+],
+"gholdengo|Timid": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"metagross|Jolly": [
+0,
+32,
+0,
+0,
+2,
+32
+],
+"incineroar|Relaxed": [
+30,
+0,
+20,
+0,
+16,
+0
+],
+"basculegionf|Modest": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"delphox|Timid": [
+8,
+0,
+4,
+22,
+0,
+32
+],
+"rillaboom|Jolly": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"incineroar|Brave": [
+22,
+28,
+8,
+0,
+8,
+0
+],
+"excadrill|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"gardevoir|Modest": [
+26,
+0,
+0,
+24,
+0,
+16
+],
+"dondozo|Impish": [
+8,
+4,
+20,
+2,
+24,
+8
+],
+"farigiraf|Quiet": [
+14,
+0,
+32,
+8,
+12,
+0
+],
+"annihilape|Careful": [
+28,
+4,
+0,
+0,
+28,
+6
+],
+"pelipper|Bold": [
+32,
+0,
+12,
+0,
+18,
+4
+],
+"latios|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"glimmora|Timid": [
+0,
+4,
+4,
+26,
+0,
+32
+],
+"tatsugiri|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"golisopod|Brave": [
+26,
+32,
+0,
+0,
+8,
+0
+],
+"sneasler|Adamant": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"incineroar|Sassy": [
+30,
+4,
+12,
+0,
+20,
+0
+],
+"dragapult|Adamant": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"swampert|Adamant": [
+12,
+32,
+0,
+0,
+4,
+18
+],
+"staraptor|Adamant": [
+4,
+16,
+12,
+0,
+20,
+14
+],
+"heatran|Timid": [
+4,
+0,
+0,
+32,
+4,
+26
+],
+"heatran|Quiet": [
+32,
+0,
+0,
+32,
+0,
+2
+],
+"dragapult|Timid": [
+0,
+0,
+2,
+32,
+0,
+32
+],
+"dondozo|Jolly": [
+12,
+20,
+0,
+2,
+0,
+32
+],
+"pelipper|Timid": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"registeel|Impish": [
+32,
+0,
+8,
+6,
+12,
+8
+],
+"grimmsnarl|Careful": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"torkoal|Quiet": [
+30,
+0,
+0,
+32,
+4,
+0
+],
+"milotic|Bold": [
+22,
+4,
+24,
+4,
+8,
+4
+],
+"farigiraf|Modest": [
+6,
+0,
+24,
+16,
+20,
+0
+],
+"regice|Modest": [
+24,
+0,
+12,
+30,
+0,
+0
+],
+"volcarona|Timid": [
+24,
+0,
+14,
+0,
+4,
+24
+],
+"raichu|Jolly": [
+22,
+4,
+4,
+0,
+4,
+32
+],
+"armarouge|Modest": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"floetteeternal|Timid": [
+8,
+0,
+18,
+16,
+0,
+24
+],
+"garchomp|Timid": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"heatran|Bold": [
+32,
+0,
+16,
+10,
+0,
+8
+],
+"gardevoir|Timid": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"rillaboom|Brave": [
+16,
+26,
+8,
+0,
+12,
+4
+],
+"milotic|Modest": [
+32,
+0,
+18,
+8,
+4,
+4
+],
+"dragapult|Modest": [
+0,
+0,
+2,
+32,
+0,
+32
+],
+"dragonite|Modest": [
+0,
+4,
+12,
+28,
+4,
+18
+],
+"dondozo|Careful": [
+24,
+4,
+0,
+6,
+24,
+8
+],
+"rillaboom|Sassy": [
+24,
+4,
+0,
+0,
+30,
+8
+],
+"archaludon|Timid": [
+4,
+0,
+4,
+10,
+16,
+32
+],
+"sinistcha|Calm": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"tatsugiri|Modest": [
+12,
+0,
+12,
+22,
+0,
+20
+],
+"regirock|Impish": [
+20,
+0,
+32,
+2,
+12,
+0
+],
+"terrakion|Jolly": [
+0,
+28,
+0,
+6,
+0,
+32
+],
+"registeel|Careful": [
+32,
+8,
+0,
+6,
+12,
+8
+],
+"heatran|Calm": [
+28,
+0,
+8,
+18,
+8,
+4
+],
+"pelipper|Calm": [
+26,
+0,
+4,
+4,
+32,
+0
+],
+"baxcalibur|Adamant": [
+14,
+12,
+4,
+0,
+16,
+20
+],
+"meganium|Modest": [
+10,
+0,
+12,
+32,
+12,
+0
+],
+"politoed|Calm": [
+32,
+0,
+10,
+4,
+12,
+8
+],
+"dragapult|Jolly": [
+4,
+32,
+0,
+4,
+0,
+26
+],
+"rillaboom|Careful": [
+32,
+12,
+4,
+0,
+18,
+0
+],
+"staraptor|Careful": [
+22,
+0,
+0,
+0,
+32,
+12
+],
+"talonflame|Jolly": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"indeedeef|Sassy": [
+26,
+0,
+12,
+0,
+28,
+0
+],
+"registeel|Bold": [
+32,
+0,
+8,
+18,
+8,
+0
+],
+"dragonite|Adamant": [
+20,
+32,
+0,
+0,
+4,
+10
+],
+"floetteeternal|Bold": [
+30,
+0,
+8,
+4,
+4,
+20
+],
+"annihilape|Adamant": [
+28,
+18,
+0,
+0,
+4,
+16
+],
+"aerodactyl|Jolly": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"cobalion|Impish": [
+16,
+4,
+24,
+10,
+8,
+4
+],
+"politoed|Modest": [
+22,
+0,
+16,
+20,
+8,
+0
+],
+"mamoswine|Adamant": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"whimsicott|Bold": [
+28,
+0,
+28,
+0,
+4,
+6
+],
+"registeel|Relaxed": [
+32,
+4,
+12,
+6,
+12,
+0
+],
+"arcaninehisui|Adamant": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"kingambit|Brave": [
+26,
+28,
+4,
+0,
+8,
+0
+],
+"volcarona|Bold": [
+30,
+0,
+28,
+8,
+0,
+0
+],
+"politoed|Timid": [
+0,
+0,
+10,
+32,
+0,
+24
+],
+"whimsicott|Calm": [
+16,
+0,
+4,
+14,
+28,
+4
+],
+"sylveon|Quiet": [
+16,
+0,
+24,
+26,
+0,
+0
+],
+"scovillain|Bold": [
+30,
+0,
+16,
+0,
+16,
+4
+],
+"salamence|Hasty": [
+8,
+0,
+8,
+20,
+0,
+30
+],
+"latias|Modest": [
+20,
+0,
+4,
+18,
+0,
+24
+],
+"corviknight|Careful": [
+32,
+4,
+0,
+0,
+30,
+0
+],
+"rillaboom|Impish": [
+26,
+8,
+12,
+0,
+20,
+0
+],
+"whimsicott|Modest": [
+0,
+0,
+2,
+32,
+0,
+32
+],
+"tatsugiridroopy|Timid": [
+4,
+0,
+0,
+30,
+0,
+32
+],
+"toxapex|Bold": [
+32,
+0,
+26,
+0,
+8,
+0
+],
+"annihilape|Jolly": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"grimmsnarl|Impish": [
+26,
+0,
+20,
+0,
+20,
+0
+],
+"kommoo|Modest": [
+4,
+0,
+0,
+32,
+8,
+22
+],
+"primarina|Bold": [
+18,
+0,
+24,
+8,
+0,
+16
+],
+"blastoise|Modest": [
+16,
+8,
+4,
+32,
+0,
+6
+],
+"indeedee|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"latias|Calm": [
+32,
+0,
+4,
+6,
+12,
+12
+],
+"lopunny|Jolly": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"sinistcha|Relaxed": [
+22,
+0,
+16,
+0,
+28,
+0
+],
+"clefable|Bold": [
+32,
+0,
+30,
+4,
+0,
+0
+],
+"raichu|Hasty": [
+0,
+12,
+0,
+22,
+0,
+32
+],
+"camerupt|Modest": [
+12,
+0,
+12,
+30,
+12,
+0
+],
+"flamigo|Jolly": [
+4,
+24,
+4,
+2,
+0,
+32
+],
+"latios|Modest": [
+4,
+0,
+8,
+26,
+0,
+28
+],
+"mawile|Adamant": [
+28,
+30,
+4,
+0,
+4,
+0
+],
+"cinderace|Jolly": [
+12,
+28,
+0,
+0,
+0,
+26
+],
+"tatsugiri|Bold": [
+16,
+0,
+32,
+6,
+12,
+0
+],
+"pawmot|Jolly": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"gliscor|Adamant": [
+12,
+30,
+0,
+0,
+4,
+20
+],
+"lucario|Timid": [
+16,
+0,
+0,
+32,
+0,
+18
+],
+"scizor|Adamant": [
+30,
+28,
+0,
+0,
+8,
+0
+],
+"armarouge|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"kangaskhan|Adamant": [
+14,
+32,
+8,
+0,
+12,
+0
+],
+"politoed|Bold": [
+32,
+0,
+26,
+8,
+0,
+0
+],
+"snorlax|Relaxed": [
+24,
+0,
+30,
+0,
+12,
+0
+],
+"sinistchamasterpiece|Relaxed": [
+30,
+0,
+12,
+0,
+24,
+0
+],
+"zangoose|Adamant": [
+0,
+32,
+0,
+2,
+12,
+20
+],
+"zangoose|Jolly": [
+0,
+32,
+0,
+2,
+0,
+32
+],
+"scrafty|Adamant": [
+14,
+32,
+12,
+0,
+8,
+0
+],
+"blaziken|Adamant": [
+4,
+32,
+0,
+18,
+0,
+12
+],
+"indeedee|Modest": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"torkoal|Modest": [
+26,
+0,
+0,
+32,
+8,
+0
+],
+"rillaboom|Relaxed": [
+32,
+6,
+12,
+0,
+12,
+4
+],
+"scovillain|Calm": [
+28,
+0,
+8,
+0,
+26,
+4
+],
+"hatterene|Quiet": [
+18,
+0,
+12,
+28,
+8,
+0
+],
+"tatsugiristretchy|Timid": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"sinistchamasterpiece|Calm": [
+30,
+0,
+8,
+4,
+24,
+0
+],
+"sinistchamasterpiece|Bold": [
+26,
+0,
+32,
+0,
+0,
+8
+],
+"tatsugiridroopy|Modest": [
+16,
+0,
+12,
+10,
+0,
+28
+],
+"grimmsnarl|Sassy": [
+26,
+0,
+20,
+0,
+20,
+0
+],
+"regigigas|Adamant": [
+8,
+32,
+8,
+2,
+16,
+0
+],
+"salamence|Adamant": [
+0,
+20,
+0,
+20,
+4,
+22
+],
+"sceptile|Timid": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"gengar|Calm": [
+20,
+0,
+4,
+8,
+26,
+8
+],
+"primarina|Calm": [
+32,
+0,
+8,
+10,
+16,
+0
+],
+"venusaur|Timid": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"palafin|Adamant": [
+20,
+32,
+0,
+0,
+4,
+10
+],
+"mimikyu|Adamant": [
+0,
+32,
+4,
+0,
+4,
+26
+],
+"venusaur|Bold": [
+20,
+0,
+26,
+8,
+12,
+0
+],
+"ceruledge|Adamant": [
+18,
+12,
+28,
+0,
+8,
+0
+],
+"salamence|Naive": [
+4,
+8,
+0,
+22,
+0,
+32
+],
+"rillaboom|Serious": [
+32,
+22,
+0,
+0,
+12,
+0
+],
+"ninetalesalola|Modest": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"flamigo|Adamant": [
+0,
+28,
+0,
+2,
+4,
+32
+],
+"klefki|Bold": [
+26,
+0,
+20,
+4,
+8,
+8
+],
+"greninja|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"indeedeef|Calm": [
+32,
+0,
+26,
+4,
+4,
+0
+],
+"sinistcha|Modest": [
+32,
+0,
+4,
+14,
+8,
+8
+],
+"mawile|Brave": [
+30,
+32,
+0,
+4,
+0,
+0
+],
+"krookodile|Adamant": [
+8,
+32,
+0,
+0,
+0,
+26
+],
+"rotomheat|Timid": [
+4,
+0,
+4,
+30,
+4,
+24
+],
+"corviknight|Impish": [
+32,
+12,
+8,
+0,
+14,
+0
+],
+"starmie|Jolly": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"blastoise|Quiet": [
+32,
+4,
+0,
+26,
+4,
+0
+],
+"basculegionf|Timid": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"tsareena|Adamant": [
+20,
+32,
+0,
+0,
+4,
+10
+],
+"overqwil|Adamant": [
+4,
+32,
+0,
+8,
+20,
+2
+],
+"tsareena|Jolly": [
+12,
+30,
+0,
+0,
+4,
+20
+],
+"araquanid|Brave": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"runerigus|Careful": [
+32,
+0,
+14,
+0,
+20,
+0
+],
+"greninjabond|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"altaria|Modest": [
+26,
+0,
+4,
+32,
+0,
+4
+],
+"terrakion|Adamant": [
+0,
+20,
+0,
+2,
+12,
+32
+],
+"lucario|Modest": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"gyarados|Adamant": [
+0,
+32,
+16,
+0,
+8,
+10
+],
+"regieleki|Rash": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"rotomwash|Timid": [
+12,
+0,
+8,
+16,
+4,
+26
+],
+"meganium|Timid": [
+0,
+0,
+12,
+32,
+4,
+18
+],
+"toxapex|Relaxed": [
+32,
+4,
+0,
+0,
+30,
+0
+],
+"hippowdon|Careful": [
+28,
+4,
+8,
+0,
+26,
+0
+],
+"typhlosionhisui|Timid": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"espathra|Timid": [
+16,
+0,
+28,
+8,
+14,
+0
+],
+"archaludon|Quiet": [
+32,
+0,
+4,
+8,
+22,
+0
+],
+"mudsdale|Brave": [
+14,
+32,
+0,
+0,
+20,
+0
+],
+"raichu|Modest": [
+0,
+4,
+4,
+28,
+0,
+30
+],
+"volcarona|Calm": [
+18,
+0,
+20,
+0,
+20,
+8
+],
+"blastoise|Timid": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"maushold|Jolly": [
+4,
+20,
+8,
+0,
+8,
+26
+],
+"mamoswine|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"incineroar|Serious": [
+8,
+12,
+18,
+0,
+28,
+0
+],
+"sylveon|Bold": [
+16,
+0,
+30,
+12,
+8,
+0
+],
+"primarina|Sassy": [
+32,
+0,
+16,
+4,
+14,
+0
+],
+"regirock|Careful": [
+28,
+4,
+0,
+2,
+32,
+0
+],
+"azumarill|Adamant": [
+0,
+30,
+12,
+0,
+24,
+0
+],
+"scrafty|Brave": [
+26,
+32,
+4,
+0,
+4,
+0
+],
+"abomasnow|Quiet": [
+28,
+0,
+0,
+30,
+0,
+8
+],
+"meowscarada|Jolly": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"conkeldurr|Adamant": [
+22,
+32,
+4,
+0,
+8,
+0
+],
+"grimmsnarl|Adamant": [
+14,
+20,
+4,
+0,
+12,
+16
+],
+"tinkaton|Adamant": [
+18,
+24,
+8,
+0,
+8,
+8
+],
+"mausholdfour|Jolly": [
+8,
+16,
+20,
+0,
+0,
+22
+],
+"spiritomb|Sassy": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"regice|Calm": [
+28,
+0,
+8,
+18,
+4,
+8
+],
+"regidrago|Quiet": [
+12,
+0,
+4,
+32,
+8,
+10
+],
+"zoroarkhisui|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"annihilape|Brave": [
+20,
+26,
+0,
+0,
+20,
+0
+],
+"hydreigon|Modest": [
+4,
+0,
+0,
+30,
+0,
+32
+],
+"lycanrocdusk|Adamant": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"primarina|Serious": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"scrafty|Careful": [
+30,
+0,
+12,
+0,
+16,
+8
+],
+"salamence|Jolly": [
+4,
+0,
+16,
+6,
+8,
+32
+],
+"rotomwash|Modest": [
+32,
+0,
+4,
+22,
+8,
+0
+],
+"hippowdon|Impish": [
+4,
+0,
+32,
+0,
+30,
+0
+],
+"talonflame|Adamant": [
+0,
+32,
+0,
+0,
+2,
+32
+],
+"toxapex|Sassy": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"cobalion|Jolly": [
+8,
+4,
+0,
+2,
+28,
+24
+],
+"emboar|Adamant": [
+0,
+28,
+12,
+2,
+12,
+12
+],
+"empoleon|Modest": [
+30,
+0,
+0,
+32,
+4,
+0
+],
+"luxray|Sassy": [
+24,
+8,
+0,
+18,
+12,
+4
+],
+"chandelure|Modest": [
+22,
+0,
+16,
+20,
+8,
+0
+],
+"araquanid|Adamant": [
+12,
+30,
+12,
+0,
+8,
+4
+],
+"indeedeef|Serious": [
+32,
+0,
+22,
+4,
+8,
+0
+],
+"tatsugiristretchy|Modest": [
+0,
+0,
+16,
+32,
+0,
+18
+],
+"whimsicott|Serious": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"milotic|Timid": [
+0,
+0,
+6,
+28,
+0,
+32
+],
+"beedrill|Jolly": [
+0,
+20,
+8,
+2,
+4,
+32
+],
+"heatran|Sassy": [
+28,
+0,
+8,
+10,
+20,
+0
+],
+"feraligatr|Adamant": [
+20,
+30,
+8,
+0,
+8,
+0
+],
+"rotomheat|Modest": [
+32,
+0,
+0,
+22,
+0,
+12
+],
+"greninja|Modest": [
+2,
+0,
+4,
+32,
+8,
+20
+],
+"sceptile|Modest": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"regice|Bold": [
+32,
+0,
+32,
+2,
+0,
+0
+],
+"goodra|Modest": [
+22,
+0,
+16,
+16,
+12,
+0
+],
+"golurk|Adamant": [
+0,
+32,
+0,
+0,
+26,
+8
+],
+"klefki|Calm": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"lucario|Jolly": [
+10,
+16,
+8,
+0,
+0,
+32
+],
+"conkeldurr|Brave": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"garchomp|Serious": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"crabominable|Brave": [
+20,
+16,
+0,
+2,
+16,
+12
+],
+"houndstone|Adamant": [
+20,
+22,
+4,
+0,
+4,
+16
+],
+"palafin|Jolly": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"altaria|Calm": [
+26,
+0,
+8,
+8,
+20,
+4
+],
+"slowkinggalar|Sassy": [
+32,
+0,
+16,
+0,
+18,
+0
+],
+"indeedeef|Timid": [
+26,
+0,
+0,
+12,
+4,
+24
+],
+"gallade|Adamant": [
+26,
+32,
+0,
+0,
+0,
+8
+],
+"tinkaton|Jolly": [
+28,
+12,
+0,
+0,
+4,
+22
+],
+"tyranitar|Brave": [
+16,
+30,
+4,
+4,
+12,
+0
+],
+"meowsticf|Timid": [
+16,
+0,
+8,
+10,
+0,
+32
+],
+"ninetales|Timid": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"archaludon|Serious": [
+32,
+0,
+2,
+0,
+32,
+0
+],
+"hippowdon|Adamant": [
+26,
+8,
+0,
+0,
+32,
+0
+],
+"dragonite|Jolly": [
+4,
+32,
+4,
+0,
+0,
+26
+],
+"sinistcha|Sassy": [
+22,
+0,
+0,
+0,
+24,
+20
+],
+"krookodile|Jolly": [
+0,
+32,
+0,
+4,
+0,
+30
+],
+"gliscor|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"toxapex|Calm": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"clefable|Modest": [
+22,
+0,
+12,
+24,
+8,
+0
+],
+"glaceon|Quiet": [
+32,
+0,
+0,
+30,
+4,
+0
+],
+"umbreon|Calm": [
+32,
+0,
+18,
+0,
+16,
+0
+],
+"skeledirge|Modest": [
+32,
+0,
+4,
+14,
+4,
+12
+],
+"aegislash|Brave": [
+16,
+26,
+4,
+0,
+12,
+8
+],
+"chesnaught|Impish": [
+32,
+0,
+10,
+0,
+24,
+0
+],
+"jolteon|Timid": [
+4,
+0,
+0,
+10,
+28,
+24
+],
+"grapploct|Brave": [
+6,
+20,
+12,
+0,
+28,
+0
+],
+"porygonz|Modest": [
+8,
+0,
+8,
+30,
+8,
+12
+],
+"swampert|Jolly": [
+4,
+32,
+0,
+26,
+0,
+4
+],
+"corviknight|Adamant": [
+22,
+24,
+4,
+0,
+12,
+4
+],
+"pyroar|Timid": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"absol|Jolly": [
+0,
+26,
+4,
+0,
+8,
+28
+],
+"virizion|Jolly": [
+4,
+32,
+0,
+2,
+0,
+28
+],
+"hydreigon|Timid": [
+0,
+0,
+8,
+22,
+4,
+32
+],
+"sneasler|Serious": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"incineroar|Calm": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"snorlax|Brave": [
+10,
+20,
+32,
+0,
+4,
+0
+],
+"ceruledge|Jolly": [
+4,
+20,
+0,
+0,
+12,
+30
+],
+"registeel|Serious": [
+16,
+0,
+32,
+2,
+4,
+12
+],
+"sinistcha|Quiet": [
+26,
+0,
+8,
+12,
+20,
+0
+],
+"regigigas|Jolly": [
+8,
+28,
+0,
+2,
+0,
+28
+],
+"dondozo|Sassy": [
+16,
+0,
+0,
+32,
+12,
+6
+],
+"floetteeternal|Serious": [
+4,
+0,
+12,
+26,
+4,
+20
+],
+"primarina|Timid": [
+14,
+0,
+20,
+16,
+0,
+16
+],
+"weavile|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"oranguru|Bold": [
+26,
+0,
+28,
+0,
+12,
+0
+],
+"sinistchamasterpiece|Quiet": [
+22,
+0,
+8,
+20,
+16,
+0
+],
+"arcanine|Adamant": [
+30,
+4,
+4,
+8,
+8,
+12
+],
+"raichu|Adamant": [
+4,
+24,
+28,
+4,
+0,
+6
+],
+"ampharos|Quiet": [
+26,
+0,
+4,
+32,
+4,
+0
+],
+"decidueyehisui|Adamant": [
+30,
+32,
+4,
+0,
+0,
+0
+],
+"steelix|Brave": [
+4,
+26,
+0,
+0,
+28,
+8
+],
+"espathra|Bold": [
+12,
+0,
+24,
+10,
+12,
+8
+],
+"grimmsnarl|Relaxed": [
+30,
+0,
+20,
+0,
+16,
+0
+],
+"regieleki|Hasty": [
+0,
+28,
+0,
+32,
+0,
+6
+],
+"glaceon|Modest": [
+30,
+0,
+0,
+24,
+0,
+12
+],
+"cobalion|Adamant": [
+8,
+8,
+4,
+2,
+12,
+32
+],
+"swampert|Careful": [
+30,
+4,
+16,
+0,
+16,
+0
+],
+"baxcalibur|Jolly": [
+0,
+32,
+2,
+0,
+0,
+32
+],
+"camerupt|Rash": [
+12,
+0,
+4,
+32,
+12,
+6
+],
+"kangaskhan|Brave": [
+22,
+32,
+8,
+0,
+4,
+0
+],
+"audino|Sassy": [
+32,
+0,
+8,
+0,
+26,
+0
+],
+"kangaskhan|Jolly": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"maushold|Impish": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"heatran|Serious": [
+8,
+0,
+20,
+30,
+0,
+8
+],
+"regirock|Brave": [
+24,
+12,
+0,
+18,
+4,
+8
+],
+"registeel|Sassy": [
+24,
+0,
+0,
+6,
+28,
+8
+],
+"aegislash|Adamant": [
+28,
+14,
+12,
+0,
+12,
+0
+],
+"arcanine|Modest": [
+8,
+18,
+20,
+12,
+0,
+8
+],
+"rotomwash|Bold": [
+24,
+0,
+8,
+12,
+16,
+6
+],
+"pincurchin|Quiet": [
+26,
+0,
+8,
+32,
+0,
+0
+],
+"kecleon|Brave": [
+12,
+32,
+0,
+14,
+8,
+0
+],
+"alakazam|Timid": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"chimecho|Calm": [
+32,
+0,
+0,
+2,
+32,
+0
+],
+"kommoo|Timid": [
+0,
+0,
+0,
+32,
+4,
+30
+],
+"typhlosionhisui|Modest": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"heatran|Relaxed": [
+20,
+0,
+20,
+10,
+4,
+12
+],
+"alcremie|Bold": [
+32,
+0,
+32,
+2,
+0,
+0
+],
+"rhyperior|Adamant": [
+6,
+32,
+16,
+0,
+12,
+0
+],
+"kommoo|Bold": [
+20,
+0,
+4,
+16,
+8,
+18
+],
+"dondozo|Serious": [
+0,
+16,
+0,
+14,
+12,
+24
+],
+"oranguru|Relaxed": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"mudsdale|Adamant": [
+14,
+20,
+0,
+0,
+20,
+12
+],
+"heatran|Adamant": [
+28,
+0,
+0,
+30,
+0,
+8
+],
+"heracross|Adamant": [
+8,
+28,
+0,
+14,
+16,
+0
+],
+"clefable|Calm": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"arcanine|Jolly": [
+8,
+26,
+8,
+0,
+8,
+16
+],
+"camerupt|Calm": [
+28,
+0,
+0,
+6,
+28,
+4
+],
+"gholdengo|Calm": [
+12,
+0,
+0,
+20,
+20,
+14
+],
+"latias|Bold": [
+32,
+0,
+4,
+22,
+0,
+8
+],
+"regice|Quiet": [
+24,
+0,
+8,
+32,
+0,
+2
+],
+"porygonz|Timid": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"greninjabond|Modest": [
+18,
+0,
+4,
+32,
+0,
+12
+],
+"tatsugiridroopy|Bold": [
+12,
+0,
+0,
+14,
+20,
+20
+],
+"goodrahisui|Brave": [
+24,
+32,
+0,
+2,
+8,
+0
+],
+"sableye|Bold": [
+30,
+16,
+4,
+0,
+16,
+0
+],
+"zoroarkhisui|Modest": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"sinistcha|Serious": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"gyarados|Jolly": [
+16,
+6,
+0,
+12,
+0,
+32
+],
+"vivillon|Timid": [
+0,
+0,
+0,
+22,
+12,
+32
+],
+"altaria|Timid": [
+30,
+0,
+0,
+28,
+4,
+4
+],
+"hippowdon|Sassy": [
+24,
+8,
+4,
+0,
+30,
+0
+],
+"golisopod|Careful": [
+32,
+18,
+4,
+0,
+12,
+0
+],
+"dragonite|Timid": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"noivern|Serious": [
+0,
+20,
+12,
+2,
+0,
+32
+],
+"slowbro|Quiet": [
+30,
+0,
+8,
+28,
+0,
+0
+],
+"alcremie|Calm": [
+32,
+0,
+0,
+2,
+32,
+0
+]
+},
+"report": [
+{
+"species": "Rillaboom",
+"nature": "Adamant",
+"evidence": 32891,
+"smogon": [
+2,
+24,
+20,
+0,
+20,
+0
+],
+"fitted": [
+20,
+32,
+6,
+0,
+8,
+0
+],
+"train_fit": [
+0.97,
+0.97
+],
+"held_out_fit": [
+0.965,
+0.965
+],
+"held_out_n": 8199
+},
+{
+"species": "Incineroar",
+"nature": "Careful",
+"evidence": 16590,
+"smogon": [
+26,
+0,
+16,
+0,
+24,
+0
+],
+"fitted": [
+30,
+0,
+12,
+4,
+20,
+0
+],
+"train_fit": [
+0.97,
+0.971
+],
+"held_out_fit": [
+0.964,
+0.965
+],
+"held_out_n": 4017
+},
+{
+"species": "Heatran",
+"nature": "Modest",
+"evidence": 14436,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+0,
+20,
+18,
+12,
+8
+],
+"train_fit": [
+0.818,
+0.955
+],
+"held_out_fit": [
+0.821,
+0.951
+],
+"held_out_n": 3582
+},
+{
+"species": "Basculegion",
+"nature": "Adamant",
+"evidence": 12522,
+"smogon": [
+4,
+22,
+12,
+0,
+0,
+28
+],
+"fitted": [
+0,
+32,
+2,
+0,
+0,
+32
+],
+"train_fit": [
+0.929,
+0.933
+],
+"held_out_fit": [
+0.934,
+0.931
+],
+"held_out_n": 3050
+},
+{
+"species": "Floette-Eternal",
+"nature": "Modest",
+"evidence": 10766,
+"smogon": [
+24,
+0,
+16,
+6,
+0,
+20
+],
+"fitted": [
+26,
+0,
+12,
+8,
+0,
+20
+],
+"train_fit": [
+0.931,
+0.932
+],
+"held_out_fit": [
+0.93,
+0.933
+],
+"held_out_n": 2744
+},
+{
+"species": "Primarina",
+"nature": "Modest",
+"evidence": 9616,
+"smogon": [
+22,
+0,
+16,
+8,
+4,
+16
+],
+"fitted": [
+30,
+0,
+16,
+4,
+0,
+16
+],
+"train_fit": [
+0.908,
+0.911
+],
+"held_out_fit": [
+0.918,
+0.916
+],
+"held_out_n": 2418
+},
+{
+"species": "Staraptor",
+"nature": "Jolly",
+"evidence": 8510,
+"smogon": [
+22,
+4,
+0,
+0,
+8,
+32
+],
+"fitted": [
+26,
+8,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.95,
+0.952
+],
+"held_out_fit": [
+0.941,
+0.943
+],
+"held_out_n": 2244
+},
+{
+"species": "Salamence",
+"nature": "Modest",
+"evidence": 8018,
+"smogon": [
+0,
+0,
+4,
+22,
+20,
+20
+],
+"fitted": [
+16,
+0,
+0,
+26,
+4,
+20
+],
+"train_fit": [
+0.939,
+0.948
+],
+"held_out_fit": [
+0.942,
+0.946
+],
+"held_out_n": 2089
+},
+{
+"species": "Kingambit",
+"nature": "Adamant",
+"evidence": 7246,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"train_fit": [
+0.939,
+0.938
+],
+"held_out_fit": [
+0.935,
+0.932
+],
+"held_out_n": 1906
+},
+{
+"species": "Whimsicott",
+"nature": "Timid",
+"evidence": 6739,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.945,
+0.945
+],
+"held_out_fit": [
+0.961,
+0.961
+],
+"held_out_n": 1646
+},
+{
+"species": "Raichu",
+"nature": "Timid",
+"evidence": 6145,
+"smogon": [
+20,
+0,
+12,
+2,
+0,
+32
+],
+"fitted": [
+22,
+0,
+12,
+0,
+0,
+32
+],
+"train_fit": [
+0.918,
+0.918
+],
+"held_out_fit": [
+0.913,
+0.913
+],
+"held_out_n": 1524
+},
+{
+"species": "Froslass",
+"nature": "Timid",
+"evidence": 5473,
+"smogon": [
+16,
+0,
+8,
+14,
+4,
+24
+],
+"fitted": [
+4,
+0,
+8,
+16,
+12,
+26
+],
+"train_fit": [
+0.902,
+0.91
+],
+"held_out_fit": [
+0.898,
+0.901
+],
+"held_out_n": 1488
+},
+{
+"species": "Farigiraf",
+"nature": "Calm",
+"evidence": 5431,
+"smogon": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"fitted": [
+14,
+0,
+20,
+0,
+32,
+0
+],
+"train_fit": [
+0.932,
+0.937
+],
+"held_out_fit": [
+0.931,
+0.929
+],
+"held_out_n": 1375
+},
+{
+"species": "Gholdengo",
+"nature": "Modest",
+"evidence": 4329,
+"smogon": [
+24,
+0,
+0,
+4,
+20,
+18
+],
+"fitted": [
+26,
+0,
+0,
+16,
+0,
+24
+],
+"train_fit": [
+0.812,
+0.851
+],
+"held_out_fit": [
+0.806,
+0.829
+],
+"held_out_n": 1017
+},
+{
+"species": "Salamence",
+"nature": "Timid",
+"evidence": 4265,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"train_fit": [
+0.92,
+0.925
+],
+"held_out_fit": [
+0.927,
+0.929
+],
+"held_out_n": 1047
+},
+{
+"species": "Ninetales-Alola",
+"nature": "Timid",
+"evidence": 4307,
+"smogon": [
+0,
+0,
+20,
+22,
+0,
+24
+],
+"fitted": [
+16,
+0,
+4,
+12,
+8,
+26
+],
+"train_fit": [
+0.881,
+0.899
+],
+"held_out_fit": [
+0.873,
+0.872
+],
+"held_out_n": 990
+},
+{
+"species": "Regidrago",
+"nature": "Timid",
+"evidence": 4247,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.931,
+0.931
+],
+"held_out_fit": [
+0.889,
+0.889
+],
+"held_out_n": 882
+},
+{
+"species": "Sylveon",
+"nature": "Modest",
+"evidence": 3811,
+"smogon": [
+12,
+0,
+30,
+24,
+0,
+0
+],
+"fitted": [
+20,
+4,
+6,
+32,
+4,
+0
+],
+"train_fit": [
+0.848,
+0.886
+],
+"held_out_fit": [
+0.834,
+0.877
+],
+"held_out_n": 918
+},
+{
+"species": "Milotic",
+"nature": "Calm",
+"evidence": 3816,
+"smogon": [
+32,
+0,
+26,
+4,
+4,
+0
+],
+"fitted": [
+22,
+0,
+24,
+8,
+12,
+0
+],
+"train_fit": [
+0.914,
+0.927
+],
+"held_out_fit": [
+0.932,
+0.946
+],
+"held_out_n": 800
+},
+{
+"species": "Basculegion",
+"nature": "Jolly",
+"evidence": 3621,
+"smogon": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"fitted": [
+0,
+26,
+8,
+0,
+0,
+32
+],
+"train_fit": [
+0.904,
+0.905
+],
+"held_out_fit": [
+0.904,
+0.904
+],
+"held_out_n": 950
+},
+{
+"species": "Archaludon",
+"nature": "Calm",
+"evidence": 3631,
+"smogon": [
+32,
+0,
+8,
+0,
+26,
+0
+],
+"fitted": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"train_fit": [
+0.927,
+0.932
+],
+"held_out_fit": [
+0.926,
+0.93
+],
+"held_out_n": 919
+},
+{
+"species": "Charizard",
+"nature": "Modest",
+"evidence": 3425,
+"smogon": [
+12,
+0,
+20,
+2,
+0,
+32
+],
+"fitted": [
+16,
+0,
+14,
+4,
+0,
+32
+],
+"train_fit": [
+0.828,
+0.832
+],
+"held_out_fit": [
+0.82,
+0.816
+],
+"held_out_n": 891
+},
+{
+"species": "Froslass",
+"nature": "Modest",
+"evidence": 3321,
+"smogon": [
+4,
+0,
+0,
+26,
+8,
+28
+],
+"fitted": [
+16,
+0,
+0,
+20,
+0,
+30
+],
+"train_fit": [
+0.855,
+0.876
+],
+"held_out_fit": [
+0.846,
+0.877
+],
+"held_out_n": 871
+},
+{
+"species": "Farigiraf",
+"nature": "Bold",
+"evidence": 3308,
+"smogon": [
+26,
+0,
+24,
+0,
+16,
+0
+],
+"fitted": [
+6,
+0,
+32,
+0,
+28,
+0
+],
+"train_fit": [
+0.911,
+0.914
+],
+"held_out_fit": [
+0.906,
+0.911
+],
+"held_out_n": 844
+},
+{
+"species": "Garchomp",
+"nature": "Jolly",
+"evidence": 3028,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.91,
+0.91
+],
+"held_out_fit": [
+0.904,
+0.904
+],
+"held_out_n": 841
+},
+{
+"species": "Tyranitar",
+"nature": "Jolly",
+"evidence": 2971,
+"smogon": [
+16,
+18,
+0,
+0,
+0,
+32
+],
+"fitted": [
+12,
+22,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.887,
+0.89
+],
+"held_out_fit": [
+0.881,
+0.873
+],
+"held_out_n": 822
+},
+{
+"species": "Archaludon",
+"nature": "Modest",
+"evidence": 2995,
+"smogon": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"fitted": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"train_fit": [
+0.874,
+0.874
+],
+"held_out_fit": [
+0.875,
+0.875
+],
+"held_out_n": 647
+},
+{
+"species": "Golisopod",
+"nature": "Adamant",
+"evidence": 2862,
+"smogon": [
+32,
+30,
+0,
+0,
+4,
+0
+],
+"fitted": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"train_fit": [
+0.894,
+0.909
+],
+"held_out_fit": [
+0.921,
+0.93
+],
+"held_out_n": 744
+},
+{
+"species": "Regidrago",
+"nature": "Modest",
+"evidence": 2901,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+4,
+30
+],
+"train_fit": [
+0.84,
+0.844
+],
+"held_out_fit": [
+0.866,
+0.856
+],
+"held_out_n": 611
+},
+{
+"species": "Excadrill",
+"nature": "Adamant",
+"evidence": 2629,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.901,
+0.901
+],
+"held_out_fit": [
+0.897,
+0.897
+],
+"held_out_n": 594
+},
+{
+"species": "Regieleki",
+"nature": "Timid",
+"evidence": 2590,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.893,
+0.893
+],
+"held_out_fit": [
+0.869,
+0.869
+],
+"held_out_n": 609
+},
+{
+"species": "Dondozo",
+"nature": "Adamant",
+"evidence": 2622,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+20,
+16,
+6,
+16,
+8
+],
+"train_fit": [
+0.666,
+0.78
+],
+"held_out_fit": [
+0.635,
+0.753
+],
+"held_out_n": 534
+},
+{
+"species": "Garchomp",
+"nature": "Adamant",
+"evidence": 2570,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+4,
+32,
+0,
+0,
+4,
+26
+],
+"train_fit": [
+0.852,
+0.867
+],
+"held_out_fit": [
+0.845,
+0.862
+],
+"held_out_n": 573
+},
+{
+"species": "Indeedee-F",
+"nature": "Bold",
+"evidence": 2342,
+"smogon": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"fitted": [
+30,
+0,
+32,
+0,
+4,
+0
+],
+"train_fit": [
+0.899,
+0.902
+],
+"held_out_fit": [
+0.898,
+0.896
+],
+"held_out_n": 492
+},
+{
+"species": "Incineroar",
+"nature": "Adamant",
+"evidence": 2195,
+"smogon": [
+22,
+16,
+12,
+0,
+16,
+0
+],
+"fitted": [
+18,
+20,
+12,
+0,
+16,
+0
+],
+"train_fit": [
+0.856,
+0.863
+],
+"held_out_fit": [
+0.865,
+0.864
+],
+"held_out_n": 601
+},
+{
+"species": "Arcanine-Hisui",
+"nature": "Jolly",
+"evidence": 2201,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.897,
+0.897
+],
+"held_out_fit": [
+0.868,
+0.868
+],
+"held_out_n": 593
+},
+{
+"species": "Sinistcha",
+"nature": "Bold",
+"evidence": 2263,
+"smogon": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"fitted": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"train_fit": [
+0.847,
+0.852
+],
+"held_out_fit": [
+0.826,
+0.813
+],
+"held_out_n": 493
+},
+{
+"species": "Incineroar",
+"nature": "Impish",
+"evidence": 2181,
+"smogon": [
+30,
+0,
+20,
+0,
+16,
+0
+],
+"fitted": [
+30,
+0,
+24,
+0,
+12,
+0
+],
+"train_fit": [
+0.882,
+0.886
+],
+"held_out_fit": [
+0.843,
+0.836
+],
+"held_out_n": 567
+},
+{
+"species": "Camerupt",
+"nature": "Quiet",
+"evidence": 2158,
+"smogon": [
+24,
+0,
+4,
+30,
+8,
+0
+],
+"fitted": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"train_fit": [
+0.89,
+0.9
+],
+"held_out_fit": [
+0.905,
+0.91
+],
+"held_out_n": 546
+},
+{
+"species": "Metagross",
+"nature": "Adamant",
+"evidence": 2127,
+"smogon": [
+26,
+12,
+0,
+0,
+0,
+28
+],
+"fitted": [
+20,
+24,
+0,
+0,
+4,
+18
+],
+"train_fit": [
+0.841,
+0.855
+],
+"held_out_fit": [
+0.841,
+0.839
+],
+"held_out_n": 533
+},
+{
+"species": "Garchomp",
+"nature": "Modest",
+"evidence": 2057,
+"smogon": [
+0,
+2,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+2,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.877,
+0.877
+],
+"held_out_fit": [
+0.852,
+0.852
+],
+"held_out_n": 595
+},
+{
+"species": "Archaludon",
+"nature": "Bold",
+"evidence": 2014,
+"smogon": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"fitted": [
+32,
+0,
+4,
+8,
+22,
+0
+],
+"train_fit": [
+0.879,
+0.88
+],
+"held_out_fit": [
+0.878,
+0.882
+],
+"held_out_n": 485
+},
+{
+"species": "Regieleki",
+"nature": "Modest",
+"evidence": 1923,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+4,
+26
+],
+"train_fit": [
+0.838,
+0.844
+],
+"held_out_fit": [
+0.827,
+0.827
+],
+"held_out_n": 513
+},
+{
+"species": "Latias",
+"nature": "Timid",
+"evidence": 1892,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+20,
+0,
+4,
+10,
+0,
+32
+],
+"train_fit": [
+0.699,
+0.813
+],
+"held_out_fit": [
+0.734,
+0.802
+],
+"held_out_n": 489
+},
+{
+"species": "Volcarona",
+"nature": "Modest",
+"evidence": 1921,
+"smogon": [
+16,
+0,
+16,
+8,
+4,
+22
+],
+"fitted": [
+24,
+0,
+8,
+8,
+0,
+26
+],
+"train_fit": [
+0.864,
+0.865
+],
+"held_out_fit": [
+0.844,
+0.851
+],
+"held_out_n": 437
+},
+{
+"species": "Primarina",
+"nature": "Quiet",
+"evidence": 1900,
+"smogon": [
+32,
+0,
+2,
+32,
+0,
+0
+],
+"fitted": [
+30,
+0,
+20,
+12,
+4,
+0
+],
+"train_fit": [
+0.798,
+0.845
+],
+"held_out_fit": [
+0.807,
+0.852
+],
+"held_out_n": 420
+},
+{
+"species": "Farigiraf",
+"nature": "Relaxed",
+"evidence": 1723,
+"smogon": [
+22,
+0,
+28,
+0,
+16,
+0
+],
+"fitted": [
+28,
+0,
+26,
+0,
+12,
+0
+],
+"train_fit": [
+0.851,
+0.853
+],
+"held_out_fit": [
+0.839,
+0.844
+],
+"held_out_n": 422
+},
+{
+"species": "Venusaur",
+"nature": "Modest",
+"evidence": 1665,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+30,
+4,
+28
+],
+"train_fit": [
+0.771,
+0.786
+],
+"held_out_fit": [
+0.737,
+0.767
+],
+"held_out_n": 438
+},
+{
+"species": "Sneasler",
+"nature": "Jolly",
+"evidence": 1590,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+24,
+6,
+0,
+0,
+12,
+24
+],
+"train_fit": [
+0.624,
+0.765
+],
+"held_out_fit": [
+0.643,
+0.757
+],
+"held_out_n": 470
+},
+{
+"species": "Glimmora",
+"nature": "Modest",
+"evidence": 1585,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"train_fit": [
+0.809,
+0.816
+],
+"held_out_fit": [
+0.811,
+0.811
+],
+"held_out_n": 455
+},
+{
+"species": "Charizard",
+"nature": "Timid",
+"evidence": 1609,
+"smogon": [
+4,
+0,
+20,
+10,
+8,
+24
+],
+"fitted": [
+0,
+0,
+16,
+12,
+8,
+30
+],
+"train_fit": [
+0.738,
+0.758
+],
+"held_out_fit": [
+0.709,
+0.701
+],
+"held_out_n": 381
+},
+{
+"species": "Gengar",
+"nature": "Modest",
+"evidence": 1616,
+"smogon": [
+28,
+0,
+8,
+10,
+12,
+8
+],
+"fitted": [
+30,
+0,
+8,
+4,
+20,
+4
+],
+"train_fit": [
+0.878,
+0.886
+],
+"held_out_fit": [
+0.855,
+0.835
+],
+"held_out_n": 358
+},
+{
+"species": "Indeedee-F",
+"nature": "Relaxed",
+"evidence": 1538,
+"smogon": [
+32,
+0,
+30,
+0,
+0,
+4
+],
+"fitted": [
+32,
+0,
+30,
+0,
+0,
+4
+],
+"train_fit": [
+0.863,
+0.863
+],
+"held_out_fit": [
+0.84,
+0.84
+],
+"held_out_n": 376
+},
+{
+"species": "Farigiraf",
+"nature": "Sassy",
+"evidence": 1529,
+"smogon": [
+26,
+0,
+16,
+0,
+24,
+0
+],
+"fitted": [
+26,
+0,
+16,
+0,
+24,
+0
+],
+"train_fit": [
+0.859,
+0.859
+],
+"held_out_fit": [
+0.835,
+0.835
+],
+"held_out_n": 376
+},
+{
+"species": "Tyranitar",
+"nature": "Adamant",
+"evidence": 1456,
+"smogon": [
+24,
+26,
+4,
+4,
+0,
+8
+],
+"fitted": [
+20,
+22,
+0,
+0,
+0,
+24
+],
+"train_fit": [
+0.805,
+0.839
+],
+"held_out_fit": [
+0.787,
+0.812
+],
+"held_out_n": 446
+},
+{
+"species": "Pelipper",
+"nature": "Modest",
+"evidence": 1463,
+"smogon": [
+4,
+0,
+16,
+22,
+4,
+20
+],
+"fitted": [
+28,
+0,
+0,
+18,
+0,
+20
+],
+"train_fit": [
+0.727,
+0.751
+],
+"held_out_fit": [
+0.711,
+0.744
+],
+"held_out_n": 387
+},
+{
+"species": "Gengar",
+"nature": "Timid",
+"evidence": 1430,
+"smogon": [
+24,
+0,
+0,
+10,
+0,
+32
+],
+"fitted": [
+10,
+0,
+4,
+20,
+0,
+32
+],
+"train_fit": [
+0.783,
+0.827
+],
+"held_out_fit": [
+0.776,
+0.82
+],
+"held_out_n": 416
+},
+{
+"species": "Gholdengo",
+"nature": "Timid",
+"evidence": 1479,
+"smogon": [
+8,
+0,
+4,
+22,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"train_fit": [
+0.832,
+0.868
+],
+"held_out_fit": [
+0.835,
+0.858
+],
+"held_out_n": 352
+},
+{
+"species": "Metagross",
+"nature": "Jolly",
+"evidence": 1461,
+"smogon": [
+0,
+30,
+0,
+0,
+4,
+32
+],
+"fitted": [
+0,
+32,
+0,
+0,
+2,
+32
+],
+"train_fit": [
+0.838,
+0.844
+],
+"held_out_fit": [
+0.873,
+0.892
+],
+"held_out_n": 332
+},
+{
+"species": "Incineroar",
+"nature": "Relaxed",
+"evidence": 1422,
+"smogon": [
+30,
+4,
+20,
+0,
+12,
+0
+],
+"fitted": [
+30,
+0,
+20,
+0,
+16,
+0
+],
+"train_fit": [
+0.899,
+0.9
+],
+"held_out_fit": [
+0.896,
+0.877
+],
+"held_out_n": 366
+},
+{
+"species": "Basculegion-F",
+"nature": "Modest",
+"evidence": 1455,
+"smogon": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"train_fit": [
+0.882,
+0.882
+],
+"held_out_fit": [
+0.892,
+0.892
+],
+"held_out_n": 305
+},
+{
+"species": "Delphox",
+"nature": "Timid",
+"evidence": 1260,
+"smogon": [
+4,
+0,
+8,
+18,
+4,
+32
+],
+"fitted": [
+8,
+0,
+4,
+22,
+0,
+32
+],
+"train_fit": [
+0.833,
+0.826
+],
+"held_out_fit": [
+0.845,
+0.83
+],
+"held_out_n": 400
+},
+{
+"species": "Rillaboom",
+"nature": "Jolly",
+"evidence": 1225,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"train_fit": [
+0.823,
+0.825
+],
+"held_out_fit": [
+0.829,
+0.829
+],
+"held_out_n": 410
+},
+{
+"species": "Incineroar",
+"nature": "Brave",
+"evidence": 1286,
+"smogon": [
+32,
+28,
+0,
+0,
+6,
+0
+],
+"fitted": [
+22,
+28,
+8,
+0,
+8,
+0
+],
+"train_fit": [
+0.863,
+0.867
+],
+"held_out_fit": [
+0.859,
+0.856
+],
+"held_out_n": 348
+},
+{
+"species": "Excadrill",
+"nature": "Jolly",
+"evidence": 1267,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.879,
+0.879
+],
+"held_out_fit": [
+0.885,
+0.885
+],
+"held_out_n": 340
+},
+{
+"species": "Gardevoir",
+"nature": "Modest",
+"evidence": 1309,
+"smogon": [
+28,
+0,
+0,
+22,
+0,
+16
+],
+"fitted": [
+26,
+0,
+0,
+24,
+0,
+16
+],
+"train_fit": [
+0.792,
+0.8
+],
+"held_out_fit": [
+0.747,
+0.768
+],
+"held_out_n": 293
+},
+{
+"species": "Dondozo",
+"nature": "Impish",
+"evidence": 1333,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+4,
+20,
+2,
+24,
+8
+],
+"train_fit": [
+0.57,
+0.801
+],
+"held_out_fit": [
+0.509,
+0.7
+],
+"held_out_n": 267
+},
+{
+"species": "Farigiraf",
+"nature": "Quiet",
+"evidence": 1329,
+"smogon": [
+22,
+0,
+16,
+12,
+16,
+0
+],
+"fitted": [
+14,
+0,
+32,
+8,
+12,
+0
+],
+"train_fit": [
+0.783,
+0.819
+],
+"held_out_fit": [
+0.799,
+0.835
+],
+"held_out_n": 254
+},
+{
+"species": "Annihilape",
+"nature": "Careful",
+"evidence": 1318,
+"smogon": [
+12,
+10,
+12,
+0,
+4,
+28
+],
+"fitted": [
+28,
+4,
+0,
+0,
+28,
+6
+],
+"train_fit": [
+0.661,
+0.826
+],
+"held_out_fit": [
+0.682,
+0.814
+],
+"held_out_n": 264
+},
+{
+"species": "Pelipper",
+"nature": "Bold",
+"evidence": 1270,
+"smogon": [
+30,
+0,
+4,
+0,
+16,
+16
+],
+"fitted": [
+32,
+0,
+12,
+0,
+18,
+4
+],
+"train_fit": [
+0.783,
+0.78
+],
+"held_out_fit": [
+0.743,
+0.783
+],
+"held_out_n": 304
+},
+{
+"species": "Latios",
+"nature": "Timid",
+"evidence": 1337,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.872,
+0.872
+],
+"held_out_fit": [
+0.876,
+0.876
+],
+"held_out_n": 234
+},
+{
+"species": "Glimmora",
+"nature": "Timid",
+"evidence": 1172,
+"smogon": [
+0,
+8,
+0,
+26,
+0,
+32
+],
+"fitted": [
+0,
+4,
+4,
+26,
+0,
+32
+],
+"train_fit": [
+0.835,
+0.839
+],
+"held_out_fit": [
+0.832,
+0.819
+],
+"held_out_n": 238
+},
+{
+"species": "Tatsugiri",
+"nature": "Timid",
+"evidence": 1134,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.847,
+0.847
+],
+"held_out_fit": [
+0.805,
+0.805
+],
+"held_out_n": 272
+},
+{
+"species": "Golisopod",
+"nature": "Brave",
+"evidence": 1088,
+"smogon": [
+30,
+32,
+4,
+0,
+0,
+0
+],
+"fitted": [
+26,
+32,
+0,
+0,
+8,
+0
+],
+"train_fit": [
+0.86,
+0.874
+],
+"held_out_fit": [
+0.881,
+0.898
+],
+"held_out_n": 303
+},
+{
+"species": "Sneasler",
+"nature": "Adamant",
+"evidence": 1148,
+"smogon": [
+8,
+26,
+0,
+0,
+4,
+28
+],
+"fitted": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.634,
+0.639
+],
+"held_out_fit": [
+0.591,
+0.62
+],
+"held_out_n": 237
+},
+{
+"species": "Incineroar",
+"nature": "Sassy",
+"evidence": 1034,
+"smogon": [
+30,
+0,
+12,
+0,
+24,
+0
+],
+"fitted": [
+30,
+4,
+12,
+0,
+20,
+0
+],
+"train_fit": [
+0.878,
+0.889
+],
+"held_out_fit": [
+0.899,
+0.889
+],
+"held_out_n": 296
+},
+{
+"species": "Dragapult",
+"nature": "Adamant",
+"evidence": 1055,
+"smogon": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.87,
+0.882
+],
+"held_out_fit": [
+0.876,
+0.884
+],
+"held_out_n": 258
+},
+{
+"species": "Swampert",
+"nature": "Adamant",
+"evidence": 997,
+"smogon": [
+6,
+32,
+0,
+0,
+4,
+24
+],
+"fitted": [
+12,
+32,
+0,
+0,
+4,
+18
+],
+"train_fit": [
+0.821,
+0.827
+],
+"held_out_fit": [
+0.799,
+0.79
+],
+"held_out_n": 309
+},
+{
+"species": "Staraptor",
+"nature": "Adamant",
+"evidence": 1018,
+"smogon": [
+22,
+12,
+0,
+0,
+4,
+28
+],
+"fitted": [
+4,
+16,
+12,
+0,
+20,
+14
+],
+"train_fit": [
+0.799,
+0.821
+],
+"held_out_fit": [
+0.851,
+0.855
+],
+"held_out_n": 242
+},
+{
+"species": "Heatran",
+"nature": "Timid",
+"evidence": 967,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+4,
+26
+],
+"train_fit": [
+0.86,
+0.869
+],
+"held_out_fit": [
+0.807,
+0.817
+],
+"held_out_n": 202
+},
+{
+"species": "Heatran",
+"nature": "Quiet",
+"evidence": 891,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+0,
+32,
+0,
+2
+],
+"train_fit": [
+0.55,
+0.848
+],
+"held_out_fit": [
+0.609,
+0.805
+],
+"held_out_n": 256
+},
+{
+"species": "Dragapult",
+"nature": "Timid",
+"evidence": 908,
+"smogon": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"fitted": [
+0,
+0,
+2,
+32,
+0,
+32
+],
+"train_fit": [
+0.909,
+0.916
+],
+"held_out_fit": [
+0.933,
+0.938
+],
+"held_out_n": 224
+},
+{
+"species": "Dondozo",
+"nature": "Jolly",
+"evidence": 843,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+20,
+0,
+2,
+0,
+32
+],
+"train_fit": [
+0.699,
+0.796
+],
+"held_out_fit": [
+0.767,
+0.847
+],
+"held_out_n": 262
+},
+{
+"species": "Pelipper",
+"nature": "Timid",
+"evidence": 914,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"train_fit": [
+0.819,
+0.853
+],
+"held_out_fit": [
+0.849,
+0.876
+],
+"held_out_n": 186
+},
+{
+"species": "Registeel",
+"nature": "Impish",
+"evidence": 885,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+8,
+6,
+12,
+8
+],
+"train_fit": [
+0.645,
+0.861
+],
+"held_out_fit": [
+0.557,
+0.807
+],
+"held_out_n": 212
+},
+{
+"species": "Grimmsnarl",
+"nature": "Careful",
+"evidence": 915,
+"smogon": [
+32,
+4,
+18,
+0,
+12,
+0
+],
+"fitted": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"train_fit": [
+0.864,
+0.872
+],
+"held_out_fit": [
+0.815,
+0.837
+],
+"held_out_n": 178
+},
+{
+"species": "Torkoal",
+"nature": "Quiet",
+"evidence": 845,
+"smogon": [
+30,
+0,
+0,
+32,
+4,
+0
+],
+"fitted": [
+30,
+0,
+0,
+32,
+4,
+0
+],
+"train_fit": [
+0.883,
+0.883
+],
+"held_out_fit": [
+0.908,
+0.908
+],
+"held_out_n": 238
+},
+{
+"species": "Milotic",
+"nature": "Bold",
+"evidence": 816,
+"smogon": [
+32,
+4,
+26,
+0,
+0,
+4
+],
+"fitted": [
+22,
+4,
+24,
+4,
+8,
+4
+],
+"train_fit": [
+0.873,
+0.895
+],
+"held_out_fit": [
+0.853,
+0.87
+],
+"held_out_n": 238
+},
+{
+"species": "Farigiraf",
+"nature": "Modest",
+"evidence": 769,
+"smogon": [
+30,
+0,
+28,
+0,
+8,
+0
+],
+"fitted": [
+6,
+0,
+24,
+16,
+20,
+0
+],
+"train_fit": [
+0.72,
+0.771
+],
+"held_out_fit": [
+0.753,
+0.786
+],
+"held_out_n": 271
+},
+{
+"species": "Regice",
+"nature": "Modest",
+"evidence": 811,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+24,
+0,
+12,
+30,
+0,
+0
+],
+"train_fit": [
+0.564,
+0.866
+],
+"held_out_fit": [
+0.594,
+0.84
+],
+"held_out_n": 175
+},
+{
+"species": "Volcarona",
+"nature": "Timid",
+"evidence": 699,
+"smogon": [
+18,
+0,
+28,
+0,
+0,
+20
+],
+"fitted": [
+24,
+0,
+14,
+0,
+4,
+24
+],
+"train_fit": [
+0.797,
+0.837
+],
+"held_out_fit": [
+0.814,
+0.835
+],
+"held_out_n": 279
+},
+{
+"species": "Raichu",
+"nature": "Jolly",
+"evidence": 733,
+"smogon": [
+16,
+14,
+4,
+0,
+0,
+32
+],
+"fitted": [
+22,
+4,
+4,
+0,
+4,
+32
+],
+"train_fit": [
+0.794,
+0.809
+],
+"held_out_fit": [
+0.799,
+0.788
+],
+"held_out_n": 189
+},
+{
+"species": "Armarouge",
+"nature": "Modest",
+"evidence": 748,
+"smogon": [
+8,
+0,
+0,
+26,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"train_fit": [
+0.739,
+0.821
+],
+"held_out_fit": [
+0.758,
+0.861
+],
+"held_out_n": 165
+},
+{
+"species": "Floette-Eternal",
+"nature": "Timid",
+"evidence": 751,
+"smogon": [
+14,
+0,
+24,
+4,
+0,
+24
+],
+"fitted": [
+8,
+0,
+18,
+16,
+0,
+24
+],
+"train_fit": [
+0.794,
+0.819
+],
+"held_out_fit": [
+0.78,
+0.813
+],
+"held_out_n": 150
+},
+{
+"species": "Garchomp",
+"nature": "Timid",
+"evidence": 701,
+"smogon": [
+0,
+2,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"train_fit": [
+0.836,
+0.846
+],
+"held_out_fit": [
+0.799,
+0.78
+],
+"held_out_n": 159
+},
+{
+"species": "Heatran",
+"nature": "Bold",
+"evidence": 608,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+16,
+10,
+0,
+8
+],
+"train_fit": [
+0.594,
+0.883
+],
+"held_out_fit": [
+0.584,
+0.878
+],
+"held_out_n": 245
+},
+{
+"species": "Gardevoir",
+"nature": "Timid",
+"evidence": 684,
+"smogon": [
+0,
+0,
+0,
+26,
+8,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"train_fit": [
+0.797,
+0.803
+],
+"held_out_fit": [
+0.841,
+0.883
+],
+"held_out_n": 145
+},
+{
+"species": "Rillaboom",
+"nature": "Brave",
+"evidence": 697,
+"smogon": [
+30,
+32,
+0,
+0,
+0,
+4
+],
+"fitted": [
+16,
+26,
+8,
+0,
+12,
+4
+],
+"train_fit": [
+0.816,
+0.818
+],
+"held_out_fit": [
+0.788,
+0.808
+],
+"held_out_n": 99
+},
+{
+"species": "Milotic",
+"nature": "Modest",
+"evidence": 576,
+"smogon": [
+26,
+0,
+16,
+16,
+4,
+4
+],
+"fitted": [
+32,
+0,
+18,
+8,
+4,
+4
+],
+"train_fit": [
+0.828,
+0.842
+],
+"held_out_fit": [
+0.808,
+0.776
+],
+"held_out_n": 219
+},
+{
+"species": "Dragapult",
+"nature": "Modest",
+"evidence": 618,
+"smogon": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"fitted": [
+0,
+0,
+2,
+32,
+0,
+32
+],
+"train_fit": [
+0.877,
+0.895
+],
+"held_out_fit": [
+0.886,
+0.886
+],
+"held_out_n": 166
+},
+{
+"species": "Dragonite",
+"nature": "Modest",
+"evidence": 616,
+"smogon": [
+8,
+2,
+0,
+24,
+0,
+32
+],
+"fitted": [
+0,
+4,
+12,
+28,
+4,
+18
+],
+"train_fit": [
+0.75,
+0.773
+],
+"held_out_fit": [
+0.791,
+0.784
+],
+"held_out_n": 148
+},
+{
+"species": "Dondozo",
+"nature": "Careful",
+"evidence": 631,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+24,
+4,
+0,
+6,
+24,
+8
+],
+"train_fit": [
+0.59,
+0.826
+],
+"held_out_fit": [
+0.589,
+0.806
+],
+"held_out_n": 124
+},
+{
+"species": "Rillaboom",
+"nature": "Sassy",
+"evidence": 554,
+"smogon": [
+30,
+4,
+0,
+0,
+32,
+0
+],
+"fitted": [
+24,
+4,
+0,
+0,
+30,
+8
+],
+"train_fit": [
+0.856,
+0.866
+],
+"held_out_fit": [
+0.864,
+0.879
+],
+"held_out_n": 199
+},
+{
+"species": "Archaludon",
+"nature": "Timid",
+"evidence": 585,
+"smogon": [
+6,
+0,
+4,
+24,
+0,
+32
+],
+"fitted": [
+4,
+0,
+4,
+10,
+16,
+32
+],
+"train_fit": [
+0.821,
+0.839
+],
+"held_out_fit": [
+0.842,
+0.835
+],
+"held_out_n": 139
+},
+{
+"species": "Sinistcha",
+"nature": "Calm",
+"evidence": 606,
+"smogon": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"fitted": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"train_fit": [
+0.865,
+0.875
+],
+"held_out_fit": [
+0.781,
+0.838
+],
+"held_out_n": 105
+},
+{
+"species": "Tatsugiri",
+"nature": "Modest",
+"evidence": 598,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+0,
+12,
+22,
+0,
+20
+],
+"train_fit": [
+0.751,
+0.814
+],
+"held_out_fit": [
+0.732,
+0.705
+],
+"held_out_n": 112
+},
+{
+"species": "Regirock",
+"nature": "Impish",
+"evidence": 565,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+20,
+0,
+32,
+2,
+12,
+0
+],
+"train_fit": [
+0.595,
+0.869
+],
+"held_out_fit": [
+0.57,
+0.901
+],
+"held_out_n": 142
+},
+{
+"species": "Terrakion",
+"nature": "Jolly",
+"evidence": 565,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+28,
+0,
+6,
+0,
+32
+],
+"train_fit": [
+0.687,
+0.825
+],
+"held_out_fit": [
+0.704,
+0.824
+],
+"held_out_n": 125
+},
+{
+"species": "Registeel",
+"nature": "Careful",
+"evidence": 542,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+8,
+0,
+6,
+12,
+8
+],
+"train_fit": [
+0.594,
+0.884
+],
+"held_out_fit": [
+0.581,
+0.86
+],
+"held_out_n": 129
+},
+{
+"species": "Heatran",
+"nature": "Calm",
+"evidence": 568,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+0,
+8,
+18,
+8,
+4
+],
+"train_fit": [
+0.625,
+0.842
+],
+"held_out_fit": [
+0.723,
+0.83
+],
+"held_out_n": 94
+},
+{
+"species": "Pelipper",
+"nature": "Calm",
+"evidence": 502,
+"smogon": [
+32,
+0,
+0,
+6,
+28,
+0
+],
+"fitted": [
+26,
+0,
+4,
+4,
+32,
+0
+],
+"train_fit": [
+0.89,
+0.906
+],
+"held_out_fit": [
+0.914,
+0.914
+],
+"held_out_n": 151
+},
+{
+"species": "Baxcalibur",
+"nature": "Adamant",
+"evidence": 493,
+"smogon": [
+20,
+10,
+4,
+0,
+12,
+20
+],
+"fitted": [
+14,
+12,
+4,
+0,
+16,
+20
+],
+"train_fit": [
+0.769,
+0.771
+],
+"held_out_fit": [
+0.755,
+0.735
+],
+"held_out_n": 155
+},
+{
+"species": "Meganium",
+"nature": "Modest",
+"evidence": 499,
+"smogon": [
+20,
+0,
+4,
+30,
+12,
+0
+],
+"fitted": [
+10,
+0,
+12,
+32,
+12,
+0
+],
+"train_fit": [
+0.792,
+0.798
+],
+"held_out_fit": [
+0.803,
+0.762
+],
+"held_out_n": 147
+},
+{
+"species": "Politoed",
+"nature": "Calm",
+"evidence": 534,
+"smogon": [
+32,
+0,
+22,
+0,
+12,
+0
+],
+"fitted": [
+32,
+0,
+10,
+4,
+12,
+8
+],
+"train_fit": [
+0.818,
+0.843
+],
+"held_out_fit": [
+0.882,
+0.871
+],
+"held_out_n": 93
+},
+{
+"species": "Dragapult",
+"nature": "Jolly",
+"evidence": 403,
+"smogon": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"fitted": [
+4,
+32,
+0,
+4,
+0,
+26
+],
+"train_fit": [
+0.811,
+0.814
+],
+"held_out_fit": [
+0.807,
+0.801
+],
+"held_out_n": 171
+},
+{
+"species": "Rillaboom",
+"nature": "Careful",
+"evidence": 475,
+"smogon": [
+30,
+12,
+0,
+0,
+24,
+0
+],
+"fitted": [
+32,
+12,
+4,
+0,
+18,
+0
+],
+"train_fit": [
+0.823,
+0.829
+],
+"held_out_fit": [
+0.844,
+0.812
+],
+"held_out_n": 96
+},
+{
+"species": "Staraptor",
+"nature": "Careful",
+"evidence": 463,
+"smogon": [
+32,
+2,
+0,
+0,
+0,
+32
+],
+"fitted": [
+22,
+0,
+0,
+0,
+32,
+12
+],
+"train_fit": [
+0.713,
+0.851
+],
+"held_out_fit": [
+0.79,
+0.848
+],
+"held_out_n": 105
+},
+{
+"species": "Talonflame",
+"nature": "Jolly",
+"evidence": 492,
+"smogon": [
+4,
+32,
+0,
+0,
+4,
+26
+],
+"fitted": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"train_fit": [
+0.803,
+0.811
+],
+"held_out_fit": [
+0.851,
+0.851
+],
+"held_out_n": 74
+},
+{
+"species": "Indeedee-F",
+"nature": "Sassy",
+"evidence": 411,
+"smogon": [
+32,
+0,
+20,
+0,
+14,
+0
+],
+"fitted": [
+26,
+0,
+12,
+0,
+28,
+0
+],
+"train_fit": [
+0.698,
+0.725
+],
+"held_out_fit": [
+0.784,
+0.725
+],
+"held_out_n": 153
+},
+{
+"species": "Registeel",
+"nature": "Bold",
+"evidence": 471,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+8,
+18,
+8,
+0
+],
+"train_fit": [
+0.628,
+0.915
+],
+"held_out_fit": [
+0.632,
+0.842
+],
+"held_out_n": 76
+},
+{
+"species": "Dragonite",
+"nature": "Adamant",
+"evidence": 420,
+"smogon": [
+12,
+26,
+0,
+0,
+8,
+20
+],
+"fitted": [
+20,
+32,
+0,
+0,
+4,
+10
+],
+"train_fit": [
+0.771,
+0.805
+],
+"held_out_fit": [
+0.736,
+0.709
+],
+"held_out_n": 110
+},
+{
+"species": "Floette-Eternal",
+"nature": "Bold",
+"evidence": 436,
+"smogon": [
+32,
+0,
+30,
+0,
+0,
+4
+],
+"fitted": [
+30,
+0,
+8,
+4,
+4,
+20
+],
+"train_fit": [
+0.805,
+0.853
+],
+"held_out_fit": [
+0.872,
+0.802
+],
+"held_out_n": 86
+},
+{
+"species": "Annihilape",
+"nature": "Adamant",
+"evidence": 417,
+"smogon": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"fitted": [
+28,
+18,
+0,
+0,
+4,
+16
+],
+"train_fit": [
+0.647,
+0.763
+],
+"held_out_fit": [
+0.612,
+0.757
+],
+"held_out_n": 103
+},
+{
+"species": "Aerodactyl",
+"nature": "Jolly",
+"evidence": 427,
+"smogon": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"fitted": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.801,
+0.801
+],
+"held_out_fit": [
+0.806,
+0.806
+],
+"held_out_n": 93
+},
+{
+"species": "Cobalion",
+"nature": "Impish",
+"evidence": 346,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+16,
+4,
+24,
+10,
+8,
+4
+],
+"train_fit": [
+0.702,
+0.884
+],
+"held_out_fit": [
+0.685,
+0.797
+],
+"held_out_n": 143
+},
+{
+"species": "Politoed",
+"nature": "Modest",
+"evidence": 346,
+"smogon": [
+30,
+0,
+4,
+20,
+4,
+8
+],
+"fitted": [
+22,
+0,
+16,
+20,
+8,
+0
+],
+"train_fit": [
+0.78,
+0.824
+],
+"held_out_fit": [
+0.766,
+0.773
+],
+"held_out_n": 141
+},
+{
+"species": "Mamoswine",
+"nature": "Adamant",
+"evidence": 392,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.849,
+0.849
+],
+"held_out_fit": [
+0.895,
+0.895
+],
+"held_out_n": 95
+},
+{
+"species": "Whimsicott",
+"nature": "Bold",
+"evidence": 336,
+"smogon": [
+22,
+0,
+8,
+12,
+0,
+24
+],
+"fitted": [
+28,
+0,
+28,
+0,
+4,
+6
+],
+"train_fit": [
+0.685,
+0.872
+],
+"held_out_fit": [
+0.716,
+0.885
+],
+"held_out_n": 148
+},
+{
+"species": "Registeel",
+"nature": "Relaxed",
+"evidence": 410,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+4,
+12,
+6,
+12,
+0
+],
+"train_fit": [
+0.568,
+0.898
+],
+"held_out_fit": [
+0.681,
+0.986
+],
+"held_out_n": 69
+},
+{
+"species": "Arcanine-Hisui",
+"nature": "Adamant",
+"evidence": 371,
+"smogon": [
+0,
+32,
+4,
+0,
+0,
+30
+],
+"fitted": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"train_fit": [
+0.83,
+0.873
+],
+"held_out_fit": [
+0.854,
+0.829
+],
+"held_out_n": 82
+},
+{
+"species": "Kingambit",
+"nature": "Brave",
+"evidence": 344,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+26,
+28,
+4,
+0,
+8,
+0
+],
+"train_fit": [
+0.863,
+0.887
+],
+"held_out_fit": [
+0.844,
+0.853
+],
+"held_out_n": 109
+},
+{
+"species": "Volcarona",
+"nature": "Bold",
+"evidence": 316,
+"smogon": [
+30,
+0,
+28,
+8,
+0,
+0
+],
+"fitted": [
+30,
+0,
+28,
+8,
+0,
+0
+],
+"train_fit": [
+0.854,
+0.854
+],
+"held_out_fit": [
+0.803,
+0.803
+],
+"held_out_n": 137
+},
+{
+"species": "Politoed",
+"nature": "Timid",
+"evidence": 346,
+"smogon": [
+14,
+0,
+24,
+0,
+4,
+24
+],
+"fitted": [
+0,
+0,
+10,
+32,
+0,
+24
+],
+"train_fit": [
+0.676,
+0.858
+],
+"held_out_fit": [
+0.612,
+0.845
+],
+"held_out_n": 103
+},
+{
+"species": "Whimsicott",
+"nature": "Calm",
+"evidence": 377,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+16,
+0,
+4,
+14,
+28,
+4
+],
+"train_fit": [
+0.557,
+0.822
+],
+"held_out_fit": [
+0.683,
+0.873
+],
+"held_out_n": 63
+},
+{
+"species": "Sylveon",
+"nature": "Quiet",
+"evidence": 330,
+"smogon": [
+24,
+0,
+14,
+28,
+0,
+0
+],
+"fitted": [
+16,
+0,
+24,
+26,
+0,
+0
+],
+"train_fit": [
+0.764,
+0.794
+],
+"held_out_fit": [
+0.75,
+0.75
+],
+"held_out_n": 108
+},
+{
+"species": "Scovillain",
+"nature": "Bold",
+"evidence": 381,
+"smogon": [
+30,
+0,
+24,
+0,
+12,
+0
+],
+"fitted": [
+30,
+0,
+16,
+0,
+16,
+4
+],
+"train_fit": [
+0.871,
+0.89
+],
+"held_out_fit": [
+0.912,
+0.895
+],
+"held_out_n": 57
+},
+{
+"species": "Salamence",
+"nature": "Hasty",
+"evidence": 346,
+"smogon": [
+4,
+8,
+0,
+22,
+0,
+32
+],
+"fitted": [
+8,
+0,
+8,
+20,
+0,
+30
+],
+"train_fit": [
+0.803,
+0.803
+],
+"held_out_fit": [
+0.852,
+0.875
+],
+"held_out_n": 88
+},
+{
+"species": "Latias",
+"nature": "Modest",
+"evidence": 327,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+20,
+0,
+4,
+18,
+0,
+24
+],
+"train_fit": [
+0.636,
+0.792
+],
+"held_out_fit": [
+0.626,
+0.758
+],
+"held_out_n": 99
+},
+{
+"species": "Corviknight",
+"nature": "Careful",
+"evidence": 317,
+"smogon": [
+32,
+0,
+0,
+0,
+26,
+8
+],
+"fitted": [
+32,
+4,
+0,
+0,
+30,
+0
+],
+"train_fit": [
+0.858,
+0.874
+],
+"held_out_fit": [
+0.922,
+0.893
+],
+"held_out_n": 103
+},
+{
+"species": "Rillaboom",
+"nature": "Impish",
+"evidence": 354,
+"smogon": [
+26,
+8,
+12,
+0,
+20,
+0
+],
+"fitted": [
+26,
+8,
+12,
+0,
+20,
+0
+],
+"train_fit": [
+0.847,
+0.847
+],
+"held_out_fit": [
+0.683,
+0.683
+],
+"held_out_n": 60
+},
+{
+"species": "Whimsicott",
+"nature": "Modest",
+"evidence": 329,
+"smogon": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"fitted": [
+0,
+0,
+2,
+32,
+0,
+32
+],
+"train_fit": [
+0.799,
+0.839
+],
+"held_out_fit": [
+0.843,
+0.843
+],
+"held_out_n": 83
+},
+{
+"species": "Tatsugiri-Droopy",
+"nature": "Timid",
+"evidence": 311,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+30,
+0,
+32
+],
+"train_fit": [
+0.868,
+0.878
+],
+"held_out_fit": [
+0.854,
+0.865
+],
+"held_out_n": 96
+},
+{
+"species": "Toxapex",
+"nature": "Bold",
+"evidence": 325,
+"smogon": [
+32,
+0,
+26,
+0,
+8,
+0
+],
+"fitted": [
+32,
+0,
+26,
+0,
+8,
+0
+],
+"train_fit": [
+0.898,
+0.898
+],
+"held_out_fit": [
+0.859,
+0.859
+],
+"held_out_n": 78
+},
+{
+"species": "Annihilape",
+"nature": "Jolly",
+"evidence": 361,
+"smogon": [
+0,
+26,
+8,
+0,
+0,
+32
+],
+"fitted": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"train_fit": [
+0.759,
+0.767
+],
+"held_out_fit": [
+0.607,
+0.643
+],
+"held_out_n": 28
+},
+{
+"species": "Grimmsnarl",
+"nature": "Impish",
+"evidence": 297,
+"smogon": [
+30,
+4,
+20,
+0,
+12,
+0
+],
+"fitted": [
+26,
+0,
+20,
+0,
+20,
+0
+],
+"train_fit": [
+0.845,
+0.872
+],
+"held_out_fit": [
+0.868,
+0.89
+],
+"held_out_n": 91
+},
+{
+"species": "Kommo-o",
+"nature": "Modest",
+"evidence": 322,
+"smogon": [
+12,
+0,
+0,
+22,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+8,
+22
+],
+"train_fit": [
+0.789,
+0.817
+],
+"held_out_fit": [
+0.807,
+0.719
+],
+"held_out_n": 57
+},
+{
+"species": "Primarina",
+"nature": "Bold",
+"evidence": 314,
+"smogon": [
+26,
+0,
+20,
+12,
+8,
+0
+],
+"fitted": [
+18,
+0,
+24,
+8,
+0,
+16
+],
+"train_fit": [
+0.799,
+0.831
+],
+"held_out_fit": [
+0.8,
+0.769
+],
+"held_out_n": 65
+},
+{
+"species": "Blastoise",
+"nature": "Modest",
+"evidence": 302,
+"smogon": [
+12,
+0,
+0,
+32,
+0,
+22
+],
+"fitted": [
+16,
+8,
+4,
+32,
+0,
+6
+],
+"train_fit": [
+0.775,
+0.811
+],
+"held_out_fit": [
+0.781,
+0.808
+],
+"held_out_n": 73
+},
+{
+"species": "Indeedee",
+"nature": "Timid",
+"evidence": 300,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.797,
+0.797
+],
+"held_out_fit": [
+0.854,
+0.854
+],
+"held_out_n": 48
+},
+{
+"species": "Latias",
+"nature": "Calm",
+"evidence": 286,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+4,
+6,
+12,
+12
+],
+"train_fit": [
+0.51,
+0.853
+],
+"held_out_fit": [
+0.574,
+0.915
+],
+"held_out_n": 47
+},
+{
+"species": "Lopunny",
+"nature": "Jolly",
+"evidence": 258,
+"smogon": [
+0,
+32,
+0,
+2,
+0,
+32
+],
+"fitted": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"train_fit": [
+0.806,
+0.81
+],
+"held_out_fit": [
+0.839,
+0.823
+],
+"held_out_n": 62
+},
+{
+"species": "Sinistcha",
+"nature": "Relaxed",
+"evidence": 261,
+"smogon": [
+32,
+0,
+32,
+2,
+0,
+0
+],
+"fitted": [
+22,
+0,
+16,
+0,
+28,
+0
+],
+"train_fit": [
+0.724,
+0.789
+],
+"held_out_fit": [
+0.754,
+0.772
+],
+"held_out_n": 57
+},
+{
+"species": "Clefable",
+"nature": "Bold",
+"evidence": 279,
+"smogon": [
+32,
+0,
+30,
+4,
+0,
+0
+],
+"fitted": [
+32,
+0,
+30,
+4,
+0,
+0
+],
+"train_fit": [
+0.889,
+0.889
+],
+"held_out_fit": [
+0.914,
+0.914
+],
+"held_out_n": 35
+},
+{
+"species": "Raichu",
+"nature": "Hasty",
+"evidence": 241,
+"smogon": [
+0,
+4,
+0,
+30,
+0,
+32
+],
+"fitted": [
+0,
+12,
+0,
+22,
+0,
+32
+],
+"train_fit": [
+0.793,
+0.822
+],
+"held_out_fit": [
+0.819,
+0.833
+],
+"held_out_n": 72
+},
+{
+"species": "Camerupt",
+"nature": "Modest",
+"evidence": 256,
+"smogon": [
+12,
+0,
+0,
+32,
+16,
+6
+],
+"fitted": [
+12,
+0,
+12,
+30,
+12,
+0
+],
+"train_fit": [
+0.832,
+0.883
+],
+"held_out_fit": [
+0.86,
+0.93
+],
+"held_out_n": 57
+},
+{
+"species": "Flamigo",
+"nature": "Jolly",
+"evidence": 231,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+24,
+4,
+2,
+0,
+32
+],
+"train_fit": [
+0.675,
+0.81
+],
+"held_out_fit": [
+0.763,
+0.868
+],
+"held_out_n": 76
+},
+{
+"species": "Latios",
+"nature": "Modest",
+"evidence": 244,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+8,
+26,
+0,
+28
+],
+"train_fit": [
+0.803,
+0.82
+],
+"held_out_fit": [
+0.763,
+0.814
+],
+"held_out_n": 59
+},
+{
+"species": "Mawile",
+"nature": "Adamant",
+"evidence": 248,
+"smogon": [
+24,
+28,
+4,
+2,
+8,
+0
+],
+"fitted": [
+28,
+30,
+4,
+0,
+4,
+0
+],
+"train_fit": [
+0.835,
+0.859
+],
+"held_out_fit": [
+0.745,
+0.745
+],
+"held_out_n": 51
+},
+{
+"species": "Cinderace",
+"nature": "Jolly",
+"evidence": 223,
+"smogon": [
+4,
+6,
+4,
+0,
+24,
+28
+],
+"fitted": [
+12,
+28,
+0,
+0,
+0,
+26
+],
+"train_fit": [
+0.65,
+0.874
+],
+"held_out_fit": [
+0.707,
+0.92
+],
+"held_out_n": 75
+},
+{
+"species": "Tatsugiri",
+"nature": "Bold",
+"evidence": 237,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+16,
+0,
+32,
+6,
+12,
+0
+],
+"train_fit": [
+0.578,
+0.924
+],
+"held_out_fit": [
+0.685,
+0.963
+],
+"held_out_n": 54
+},
+{
+"species": "Pawmot",
+"nature": "Jolly",
+"evidence": 228,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+0,
+30,
+4,
+0,
+0,
+32
+],
+"train_fit": [
+0.82,
+0.829
+],
+"held_out_fit": [
+0.803,
+0.803
+],
+"held_out_n": 61
+},
+{
+"species": "Gliscor",
+"nature": "Adamant",
+"evidence": 238,
+"smogon": [
+22,
+32,
+0,
+0,
+4,
+8
+],
+"fitted": [
+12,
+30,
+0,
+0,
+4,
+20
+],
+"train_fit": [
+0.798,
+0.832
+],
+"held_out_fit": [
+0.86,
+0.86
+],
+"held_out_n": 50
+},
+{
+"species": "Lucario",
+"nature": "Timid",
+"evidence": 199,
+"smogon": [
+14,
+0,
+0,
+24,
+8,
+20
+],
+"fitted": [
+16,
+0,
+0,
+32,
+0,
+18
+],
+"train_fit": [
+0.844,
+0.884
+],
+"held_out_fit": [
+0.843,
+0.809
+],
+"held_out_n": 89
+},
+{
+"species": "Scizor",
+"nature": "Adamant",
+"evidence": 229,
+"smogon": [
+30,
+28,
+0,
+0,
+8,
+0
+],
+"fitted": [
+30,
+28,
+0,
+0,
+8,
+0
+],
+"train_fit": [
+0.782,
+0.782
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 56
+},
+{
+"species": "Armarouge",
+"nature": "Timid",
+"evidence": 234,
+"smogon": [
+4,
+0,
+0,
+30,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.726,
+0.744
+],
+"held_out_fit": [
+0.796,
+0.857
+],
+"held_out_n": 49
+},
+{
+"species": "Kangaskhan",
+"nature": "Adamant",
+"evidence": 267,
+"smogon": [
+24,
+30,
+8,
+0,
+4,
+0
+],
+"fitted": [
+14,
+32,
+8,
+0,
+12,
+0
+],
+"train_fit": [
+0.775,
+0.787
+],
+"held_out_fit": [
+0.8,
+0.733
+],
+"held_out_n": 15
+},
+{
+"species": "Politoed",
+"nature": "Bold",
+"evidence": 179,
+"smogon": [
+32,
+0,
+26,
+0,
+0,
+8
+],
+"fitted": [
+32,
+0,
+26,
+8,
+0,
+0
+],
+"train_fit": [
+0.894,
+0.911
+],
+"held_out_fit": [
+0.922,
+0.922
+],
+"held_out_n": 103
+},
+{
+"species": "Snorlax",
+"nature": "Relaxed",
+"evidence": 192,
+"smogon": [
+21,
+0,
+31,
+0,
+14,
+0
+],
+"fitted": [
+24,
+0,
+30,
+0,
+12,
+0
+],
+"train_fit": [
+0.948,
+0.953
+],
+"held_out_fit": [
+0.854,
+0.831
+],
+"held_out_n": 89
+},
+{
+"species": "Sinistcha-Masterpiece",
+"nature": "Relaxed",
+"evidence": 241,
+"smogon": [
+32,
+0,
+24,
+0,
+10,
+0
+],
+"fitted": [
+30,
+0,
+12,
+0,
+24,
+0
+],
+"train_fit": [
+0.726,
+0.805
+],
+"held_out_fit": [
+0.838,
+0.811
+],
+"held_out_n": 37
+},
+{
+"species": "Zangoose",
+"nature": "Adamant",
+"evidence": 216,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+32,
+0,
+2,
+12,
+20
+],
+"train_fit": [
+0.528,
+0.69
+],
+"held_out_fit": [
+0.656,
+0.738
+],
+"held_out_n": 61
+},
+{
+"species": "Zangoose",
+"nature": "Jolly",
+"evidence": 211,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+32,
+0,
+2,
+0,
+32
+],
+"train_fit": [
+0.602,
+0.754
+],
+"held_out_fit": [
+0.603,
+0.746
+],
+"held_out_n": 63
+},
+{
+"species": "Scrafty",
+"nature": "Adamant",
+"evidence": 233,
+"smogon": [
+18,
+32,
+4,
+0,
+12,
+0
+],
+"fitted": [
+14,
+32,
+12,
+0,
+8,
+0
+],
+"train_fit": [
+0.768,
+0.755
+],
+"held_out_fit": [
+0.806,
+0.806
+],
+"held_out_n": 36
+},
+{
+"species": "Blaziken",
+"nature": "Adamant",
+"evidence": 218,
+"smogon": [
+4,
+32,
+0,
+16,
+0,
+14
+],
+"fitted": [
+4,
+32,
+0,
+18,
+0,
+12
+],
+"train_fit": [
+0.72,
+0.72
+],
+"held_out_fit": [
+0.778,
+0.778
+],
+"held_out_n": 36
+},
+{
+"species": "Indeedee",
+"nature": "Modest",
+"evidence": 213,
+"smogon": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"fitted": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"train_fit": [
+0.911,
+0.911
+],
+"held_out_fit": [
+0.892,
+0.892
+],
+"held_out_n": 37
+},
+{
+"species": "Torkoal",
+"nature": "Modest",
+"evidence": 235,
+"smogon": [
+32,
+0,
+0,
+30,
+4,
+0
+],
+"fitted": [
+26,
+0,
+0,
+32,
+8,
+0
+],
+"train_fit": [
+0.843,
+0.881
+],
+"held_out_fit": [
+0.9,
+0.7
+],
+"held_out_n": 10
+},
+{
+"species": "Rillaboom",
+"nature": "Relaxed",
+"evidence": 197,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+32,
+6,
+12,
+0,
+12,
+4
+],
+"train_fit": [
+0.772,
+0.868
+],
+"held_out_fit": [
+0.729,
+0.812
+],
+"held_out_n": 48
+},
+{
+"species": "Scovillain",
+"nature": "Calm",
+"evidence": 150,
+"smogon": [
+24,
+0,
+12,
+2,
+28,
+0
+],
+"fitted": [
+28,
+0,
+8,
+0,
+26,
+4
+],
+"train_fit": [
+0.82,
+0.853
+],
+"held_out_fit": [
+0.72,
+0.774
+],
+"held_out_n": 93
+},
+{
+"species": "Hatterene",
+"nature": "Quiet",
+"evidence": 184,
+"smogon": [
+30,
+0,
+4,
+28,
+4,
+0
+],
+"fitted": [
+18,
+0,
+12,
+28,
+8,
+0
+],
+"train_fit": [
+0.842,
+0.87
+],
+"held_out_fit": [
+0.945,
+0.945
+],
+"held_out_n": 55
+},
+{
+"species": "Tatsugiri-Stretchy",
+"nature": "Timid",
+"evidence": 206,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"train_fit": [
+0.723,
+0.733
+],
+"held_out_fit": [
+0.812,
+0.781
+],
+"held_out_n": 32
+},
+{
+"species": "Sinistcha-Masterpiece",
+"nature": "Calm",
+"evidence": 205,
+"smogon": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"fitted": [
+30,
+0,
+8,
+4,
+24,
+0
+],
+"train_fit": [
+0.898,
+0.917
+],
+"held_out_fit": [
+0.727,
+0.758
+],
+"held_out_n": 33
+},
+{
+"species": "Sinistcha-Masterpiece",
+"nature": "Bold",
+"evidence": 212,
+"smogon": [
+32,
+0,
+12,
+0,
+18,
+4
+],
+"fitted": [
+26,
+0,
+32,
+0,
+0,
+8
+],
+"train_fit": [
+0.759,
+0.825
+],
+"held_out_fit": [
+0.75,
+0.667
+],
+"held_out_n": 24
+},
+{
+"species": "Tatsugiri-Droopy",
+"nature": "Modest",
+"evidence": 201,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+16,
+0,
+12,
+10,
+0,
+28
+],
+"train_fit": [
+0.697,
+0.861
+],
+"held_out_fit": [
+0.793,
+0.793
+],
+"held_out_n": 29
+},
+{
+"species": "Grimmsnarl",
+"nature": "Sassy",
+"evidence": 191,
+"smogon": [
+26,
+0,
+20,
+0,
+20,
+0
+],
+"fitted": [
+26,
+0,
+20,
+0,
+20,
+0
+],
+"train_fit": [
+0.869,
+0.869
+],
+"held_out_fit": [
+0.944,
+0.944
+],
+"held_out_n": 36
+},
+{
+"species": "Regigigas",
+"nature": "Adamant",
+"evidence": 191,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+32,
+8,
+2,
+16,
+0
+],
+"train_fit": [
+0.319,
+0.576
+],
+"held_out_fit": [
+0.5,
+0.5
+],
+"held_out_n": 36
+},
+{
+"species": "Salamence",
+"nature": "Adamant",
+"evidence": 177,
+"smogon": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"fitted": [
+0,
+20,
+0,
+20,
+4,
+22
+],
+"train_fit": [
+0.791,
+0.887
+],
+"held_out_fit": [
+0.756,
+0.911
+],
+"held_out_n": 45
+},
+{
+"species": "Sceptile",
+"nature": "Timid",
+"evidence": 173,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"train_fit": [
+0.89,
+0.896
+],
+"held_out_fit": [
+0.822,
+0.822
+],
+"held_out_n": 45
+},
+{
+"species": "Gengar",
+"nature": "Calm",
+"evidence": 193,
+"smogon": [
+16,
+0,
+0,
+22,
+24,
+4
+],
+"fitted": [
+20,
+0,
+4,
+8,
+26,
+8
+],
+"train_fit": [
+0.86,
+0.938
+],
+"held_out_fit": [
+0.88,
+0.88
+],
+"held_out_n": 25
+},
+{
+"species": "Primarina",
+"nature": "Calm",
+"evidence": 155,
+"smogon": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"fitted": [
+32,
+0,
+8,
+10,
+16,
+0
+],
+"train_fit": [
+0.71,
+0.845
+],
+"held_out_fit": [
+0.794,
+0.873
+],
+"held_out_n": 63
+},
+{
+"species": "Venusaur",
+"nature": "Timid",
+"evidence": 189,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"train_fit": [
+0.868,
+0.878
+],
+"held_out_fit": [
+0.926,
+0.926
+],
+"held_out_n": 27
+},
+{
+"species": "Palafin",
+"nature": "Adamant",
+"evidence": 156,
+"smogon": [
+16,
+18,
+0,
+0,
+0,
+32
+],
+"fitted": [
+20,
+32,
+0,
+0,
+4,
+10
+],
+"train_fit": [
+0.712,
+0.827
+],
+"held_out_fit": [
+0.746,
+0.831
+],
+"held_out_n": 59
+},
+{
+"species": "Mimikyu",
+"nature": "Adamant",
+"evidence": 187,
+"smogon": [
+2,
+20,
+16,
+0,
+8,
+20
+],
+"fitted": [
+0,
+32,
+4,
+0,
+4,
+26
+],
+"train_fit": [
+0.802,
+0.872
+],
+"held_out_fit": [
+0.769,
+0.885
+],
+"held_out_n": 26
+},
+{
+"species": "Venusaur",
+"nature": "Bold",
+"evidence": 154,
+"smogon": [
+12,
+0,
+28,
+2,
+24,
+0
+],
+"fitted": [
+20,
+0,
+26,
+8,
+12,
+0
+],
+"train_fit": [
+0.844,
+0.896
+],
+"held_out_fit": [
+0.793,
+0.81
+],
+"held_out_n": 58
+},
+{
+"species": "Ceruledge",
+"nature": "Adamant",
+"evidence": 166,
+"smogon": [
+32,
+8,
+6,
+0,
+0,
+20
+],
+"fitted": [
+18,
+12,
+28,
+0,
+8,
+0
+],
+"train_fit": [
+0.753,
+0.867
+],
+"held_out_fit": [
+0.698,
+0.767
+],
+"held_out_n": 43
+},
+{
+"species": "Salamence",
+"nature": "Naive",
+"evidence": 146,
+"smogon": [
+4,
+8,
+0,
+22,
+0,
+32
+],
+"fitted": [
+4,
+8,
+0,
+22,
+0,
+32
+],
+"train_fit": [
+0.842,
+0.842
+],
+"held_out_fit": [
+0.85,
+0.85
+],
+"held_out_n": 60
+},
+{
+"species": "Rillaboom",
+"nature": "Serious",
+"evidence": 187,
+"smogon": [
+32,
+30,
+0,
+0,
+4,
+0
+],
+"fitted": [
+32,
+22,
+0,
+0,
+12,
+0
+],
+"train_fit": [
+0.818,
+0.866
+],
+"held_out_fit": [
+0.722,
+0.778
+],
+"held_out_n": 18
+},
+{
+"species": "Ninetales-Alola",
+"nature": "Modest",
+"evidence": 192,
+"smogon": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"fitted": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"train_fit": [
+0.786,
+0.812
+],
+"held_out_fit": [
+0.818,
+0.818
+],
+"held_out_n": 11
+},
+{
+"species": "Flamigo",
+"nature": "Adamant",
+"evidence": 170,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+28,
+0,
+2,
+4,
+32
+],
+"train_fit": [
+0.682,
+0.824
+],
+"held_out_fit": [
+0.5,
+0.654
+],
+"held_out_n": 26
+},
+{
+"species": "Klefki",
+"nature": "Bold",
+"evidence": 162,
+"smogon": [
+32,
+0,
+26,
+0,
+8,
+0
+],
+"fitted": [
+26,
+0,
+20,
+4,
+8,
+8
+],
+"train_fit": [
+0.809,
+0.87
+],
+"held_out_fit": [
+0.844,
+0.875
+],
+"held_out_n": 32
+},
+{
+"species": "Greninja",
+"nature": "Timid",
+"evidence": 141,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.887,
+0.887
+],
+"held_out_fit": [
+0.922,
+0.922
+],
+"held_out_n": 51
+},
+{
+"species": "Indeedee-F",
+"nature": "Calm",
+"evidence": 160,
+"smogon": [
+30,
+0,
+28,
+0,
+8,
+0
+],
+"fitted": [
+32,
+0,
+26,
+4,
+4,
+0
+],
+"train_fit": [
+0.812,
+0.838
+],
+"held_out_fit": [
+0.931,
+0.931
+],
+"held_out_n": 29
+},
+{
+"species": "Sinistcha",
+"nature": "Modest",
+"evidence": 149,
+"smogon": [
+30,
+0,
+12,
+16,
+8,
+0
+],
+"fitted": [
+32,
+0,
+4,
+14,
+8,
+8
+],
+"train_fit": [
+0.792,
+0.832
+],
+"held_out_fit": [
+0.667,
+0.718
+],
+"held_out_n": 39
+},
+{
+"species": "Mawile",
+"nature": "Brave",
+"evidence": 139,
+"smogon": [
+28,
+28,
+0,
+6,
+4,
+0
+],
+"fitted": [
+30,
+32,
+0,
+4,
+0,
+0
+],
+"train_fit": [
+0.885,
+0.906
+],
+"held_out_fit": [
+0.977,
+0.977
+],
+"held_out_n": 43
+},
+{
+"species": "Krookodile",
+"nature": "Adamant",
+"evidence": 157,
+"smogon": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"fitted": [
+8,
+32,
+0,
+0,
+0,
+26
+],
+"train_fit": [
+0.809,
+0.834
+],
+"held_out_fit": [
+0.92,
+0.88
+],
+"held_out_n": 25
+},
+{
+"species": "Rotom-Heat",
+"nature": "Timid",
+"evidence": 150,
+"smogon": [
+4,
+0,
+4,
+32,
+0,
+26
+],
+"fitted": [
+4,
+0,
+4,
+30,
+4,
+24
+],
+"train_fit": [
+0.833,
+0.84
+],
+"held_out_fit": [
+0.833,
+0.767
+],
+"held_out_n": 30
+},
+{
+"species": "Corviknight",
+"nature": "Impish",
+"evidence": 116,
+"smogon": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"fitted": [
+32,
+12,
+8,
+0,
+14,
+0
+],
+"train_fit": [
+0.664,
+0.724
+],
+"held_out_fit": [
+0.879,
+0.828
+],
+"held_out_n": 58
+},
+{
+"species": "Starmie",
+"nature": "Jolly",
+"evidence": 152,
+"smogon": [
+4,
+32,
+0,
+2,
+0,
+28
+],
+"fitted": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"train_fit": [
+0.875,
+0.875
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 21
+},
+{
+"species": "Blastoise",
+"nature": "Quiet",
+"evidence": 133,
+"smogon": [
+32,
+0,
+2,
+28,
+4,
+0
+],
+"fitted": [
+32,
+4,
+0,
+26,
+4,
+0
+],
+"train_fit": [
+0.835,
+0.85
+],
+"held_out_fit": [
+0.833,
+0.861
+],
+"held_out_n": 36
+},
+{
+"species": "Basculegion-F",
+"nature": "Timid",
+"evidence": 140,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"train_fit": [
+0.793,
+0.814
+],
+"held_out_fit": [
+0.655,
+0.655
+],
+"held_out_n": 29
+},
+{
+"species": "Tsareena",
+"nature": "Adamant",
+"evidence": 130,
+"smogon": [
+4,
+26,
+0,
+0,
+8,
+28
+],
+"fitted": [
+20,
+32,
+0,
+0,
+4,
+10
+],
+"train_fit": [
+0.669,
+0.8
+],
+"held_out_fit": [
+0.711,
+0.763
+],
+"held_out_n": 38
+},
+{
+"species": "Overqwil",
+"nature": "Adamant",
+"evidence": 95,
+"smogon": [
+0,
+32,
+0,
+8,
+0,
+26
+],
+"fitted": [
+4,
+32,
+0,
+8,
+20,
+2
+],
+"train_fit": [
+0.737,
+0.905
+],
+"held_out_fit": [
+0.729,
+0.843
+],
+"held_out_n": 70
+},
+{
+"species": "Tsareena",
+"nature": "Jolly",
+"evidence": 134,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+12,
+30,
+0,
+0,
+4,
+20
+],
+"train_fit": [
+0.791,
+0.828
+],
+"held_out_fit": [
+0.875,
+0.792
+],
+"held_out_n": 24
+},
+{
+"species": "Araquanid",
+"nature": "Brave",
+"evidence": 128,
+"smogon": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"fitted": [
+30,
+32,
+0,
+0,
+4,
+0
+],
+"train_fit": [
+0.938,
+0.938
+],
+"held_out_fit": [
+0.846,
+0.846
+],
+"held_out_n": 26
+},
+{
+"species": "Runerigus",
+"nature": "Careful",
+"evidence": 118,
+"smogon": [
+32,
+2,
+32,
+0,
+0,
+0
+],
+"fitted": [
+32,
+0,
+14,
+0,
+20,
+0
+],
+"train_fit": [
+0.822,
+0.915
+],
+"held_out_fit": [
+0.794,
+0.882
+],
+"held_out_n": 34
+},
+{
+"species": "Greninja-Bond",
+"nature": "Timid",
+"evidence": 115,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.704,
+0.704
+],
+"held_out_fit": [
+0.914,
+0.914
+],
+"held_out_n": 35
+},
+{
+"species": "Altaria",
+"nature": "Modest",
+"evidence": 110,
+"smogon": [
+22,
+0,
+4,
+32,
+0,
+8
+],
+"fitted": [
+26,
+0,
+4,
+32,
+0,
+4
+],
+"train_fit": [
+0.809,
+0.845
+],
+"held_out_fit": [
+0.65,
+0.75
+],
+"held_out_n": 40
+},
+{
+"species": "Terrakion",
+"nature": "Adamant",
+"evidence": 124,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+20,
+0,
+2,
+12,
+32
+],
+"train_fit": [
+0.597,
+0.823
+],
+"held_out_fit": [
+0.375,
+0.708
+],
+"held_out_n": 24
+},
+{
+"species": "Lucario",
+"nature": "Modest",
+"evidence": 121,
+"smogon": [
+8,
+0,
+8,
+18,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"train_fit": [
+0.785,
+0.843
+],
+"held_out_fit": [
+0.778,
+0.852
+],
+"held_out_n": 27
+},
+{
+"species": "Gyarados",
+"nature": "Adamant",
+"evidence": 124,
+"smogon": [
+0,
+32,
+0,
+0,
+8,
+26
+],
+"fitted": [
+0,
+32,
+16,
+0,
+8,
+10
+],
+"train_fit": [
+0.782,
+0.839
+],
+"held_out_fit": [
+0.792,
+0.75
+],
+"held_out_n": 24
+},
+{
+"species": "Regieleki",
+"nature": "Rash",
+"evidence": 115,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.809,
+0.809
+],
+"held_out_fit": [
+0.844,
+0.844
+],
+"held_out_n": 32
+},
+{
+"species": "Rotom-Wash",
+"nature": "Timid",
+"evidence": 130,
+"smogon": [
+8,
+0,
+0,
+22,
+4,
+32
+],
+"fitted": [
+12,
+0,
+8,
+16,
+4,
+26
+],
+"train_fit": [
+0.685,
+0.738
+],
+"held_out_fit": [
+0.647,
+0.765
+],
+"held_out_n": 17
+},
+{
+"species": "Meganium",
+"nature": "Timid",
+"evidence": 133,
+"smogon": [
+4,
+0,
+4,
+30,
+8,
+20
+],
+"fitted": [
+0,
+0,
+12,
+32,
+4,
+18
+],
+"train_fit": [
+0.805,
+0.865
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 14
+},
+{
+"species": "Toxapex",
+"nature": "Relaxed",
+"evidence": 110,
+"smogon": [
+32,
+0,
+14,
+4,
+16,
+0
+],
+"fitted": [
+32,
+4,
+0,
+0,
+30,
+0
+],
+"train_fit": [
+0.882,
+0.891
+],
+"held_out_fit": [
+0.865,
+0.838
+],
+"held_out_n": 37
+},
+{
+"species": "Hippowdon",
+"nature": "Careful",
+"evidence": 104,
+"smogon": [
+22,
+4,
+8,
+0,
+32,
+0
+],
+"fitted": [
+28,
+4,
+8,
+0,
+26,
+0
+],
+"train_fit": [
+0.846,
+0.885
+],
+"held_out_fit": [
+0.925,
+0.9
+],
+"held_out_n": 40
+},
+{
+"species": "Typhlosion-Hisui",
+"nature": "Timid",
+"evidence": 129,
+"smogon": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+2,
+32
+],
+"train_fit": [
+0.806,
+0.86
+],
+"held_out_fit": [
+1.0,
+0.909
+],
+"held_out_n": 11
+},
+{
+"species": "Espathra",
+"nature": "Timid",
+"evidence": 113,
+"smogon": [
+12,
+0,
+16,
+6,
+20,
+12
+],
+"fitted": [
+16,
+0,
+28,
+8,
+14,
+0
+],
+"train_fit": [
+0.522,
+0.708
+],
+"held_out_fit": [
+0.385,
+0.462
+],
+"held_out_n": 26
+},
+{
+"species": "Archaludon",
+"nature": "Quiet",
+"evidence": 99,
+"smogon": [
+32,
+0,
+1,
+1,
+32,
+0
+],
+"fitted": [
+32,
+0,
+4,
+8,
+22,
+0
+],
+"train_fit": [
+0.808,
+0.899
+],
+"held_out_fit": [
+0.821,
+0.846
+],
+"held_out_n": 39
+},
+{
+"species": "Mudsdale",
+"nature": "Brave",
+"evidence": 114,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+14,
+32,
+0,
+0,
+20,
+0
+],
+"train_fit": [
+0.833,
+0.868
+],
+"held_out_fit": [
+0.87,
+0.87
+],
+"held_out_n": 23
+},
+{
+"species": "Raichu",
+"nature": "Modest",
+"evidence": 89,
+"smogon": [
+0,
+12,
+4,
+18,
+0,
+32
+],
+"fitted": [
+0,
+4,
+4,
+28,
+0,
+30
+],
+"train_fit": [
+0.787,
+0.831
+],
+"held_out_fit": [
+0.848,
+0.739
+],
+"held_out_n": 46
+},
+{
+"species": "Volcarona",
+"nature": "Calm",
+"evidence": 96,
+"smogon": [
+28,
+0,
+16,
+0,
+16,
+6
+],
+"fitted": [
+18,
+0,
+20,
+0,
+20,
+8
+],
+"train_fit": [
+0.802,
+0.833
+],
+"held_out_fit": [
+0.846,
+0.821
+],
+"held_out_n": 39
+},
+{
+"species": "Blastoise",
+"nature": "Timid",
+"evidence": 113,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"train_fit": [
+0.823,
+0.841
+],
+"held_out_fit": [
+0.905,
+0.905
+],
+"held_out_n": 21
+},
+{
+"species": "Maushold",
+"nature": "Jolly",
+"evidence": 109,
+"smogon": [
+8,
+14,
+16,
+0,
+4,
+24
+],
+"fitted": [
+4,
+20,
+8,
+0,
+8,
+26
+],
+"train_fit": [
+0.807,
+0.89
+],
+"held_out_fit": [
+0.68,
+0.72
+],
+"held_out_n": 25
+},
+{
+"species": "Mamoswine",
+"nature": "Jolly",
+"evidence": 105,
+"smogon": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.867,
+0.876
+],
+"held_out_fit": [
+0.741,
+0.667
+],
+"held_out_n": 27
+},
+{
+"species": "Incineroar",
+"nature": "Serious",
+"evidence": 83,
+"smogon": [
+14,
+12,
+20,
+0,
+20,
+0
+],
+"fitted": [
+8,
+12,
+18,
+0,
+28,
+0
+],
+"train_fit": [
+0.771,
+0.807
+],
+"held_out_fit": [
+0.812,
+0.792
+],
+"held_out_n": 48
+},
+{
+"species": "Sylveon",
+"nature": "Bold",
+"evidence": 89,
+"smogon": [
+9,
+0,
+22,
+20,
+0,
+15
+],
+"fitted": [
+16,
+0,
+30,
+12,
+8,
+0
+],
+"train_fit": [
+0.708,
+0.876
+],
+"held_out_fit": [
+0.756,
+0.829
+],
+"held_out_n": 41
+},
+{
+"species": "Primarina",
+"nature": "Sassy",
+"evidence": 107,
+"smogon": [
+32,
+0,
+0,
+14,
+20,
+0
+],
+"fitted": [
+32,
+0,
+16,
+4,
+14,
+0
+],
+"train_fit": [
+0.757,
+0.822
+],
+"held_out_fit": [
+0.591,
+0.682
+],
+"held_out_n": 22
+},
+{
+"species": "Regirock",
+"nature": "Careful",
+"evidence": 93,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+4,
+0,
+2,
+32,
+0
+],
+"train_fit": [
+0.667,
+0.935
+],
+"held_out_fit": [
+0.629,
+0.886
+],
+"held_out_n": 35
+},
+{
+"species": "Azumarill",
+"nature": "Adamant",
+"evidence": 104,
+"smogon": [
+30,
+32,
+4,
+0,
+0,
+0
+],
+"fitted": [
+0,
+30,
+12,
+0,
+24,
+0
+],
+"train_fit": [
+0.837,
+0.894
+],
+"held_out_fit": [
+0.739,
+0.652
+],
+"held_out_n": 23
+},
+{
+"species": "Scrafty",
+"nature": "Brave",
+"evidence": 60,
+"smogon": [
+24,
+32,
+4,
+0,
+6,
+0
+],
+"fitted": [
+26,
+32,
+4,
+0,
+4,
+0
+],
+"train_fit": [
+0.85,
+0.85
+],
+"held_out_fit": [
+0.862,
+0.862
+],
+"held_out_n": 65
+},
+{
+"species": "Abomasnow",
+"nature": "Quiet",
+"evidence": 82,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+0,
+0,
+30,
+0,
+8
+],
+"train_fit": [
+0.646,
+0.866
+],
+"held_out_fit": [
+0.651,
+0.767
+],
+"held_out_n": 43
+},
+{
+"species": "Meowscarada",
+"nature": "Jolly",
+"evidence": 90,
+"smogon": [
+8,
+26,
+0,
+0,
+0,
+32
+],
+"fitted": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.9,
+0.922
+],
+"held_out_fit": [
+0.882,
+0.912
+],
+"held_out_n": 34
+},
+{
+"species": "Conkeldurr",
+"nature": "Adamant",
+"evidence": 86,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+22,
+32,
+4,
+0,
+8,
+0
+],
+"train_fit": [
+0.849,
+0.86
+],
+"held_out_fit": [
+0.868,
+0.842
+],
+"held_out_n": 38
+},
+{
+"species": "Grimmsnarl",
+"nature": "Adamant",
+"evidence": 82,
+"smogon": [
+29,
+0,
+22,
+0,
+15,
+0
+],
+"fitted": [
+14,
+20,
+4,
+0,
+12,
+16
+],
+"train_fit": [
+0.683,
+0.829
+],
+"held_out_fit": [
+0.7,
+0.775
+],
+"held_out_n": 40
+},
+{
+"species": "Tinkaton",
+"nature": "Adamant",
+"evidence": 104,
+"smogon": [
+32,
+0,
+25,
+0,
+9,
+0
+],
+"fitted": [
+18,
+24,
+8,
+0,
+8,
+8
+],
+"train_fit": [
+0.49,
+0.808
+],
+"held_out_fit": [
+0.471,
+0.765
+],
+"held_out_n": 17
+},
+{
+"species": "Maushold-Four",
+"nature": "Jolly",
+"evidence": 74,
+"smogon": [
+22,
+12,
+4,
+0,
+4,
+24
+],
+"fitted": [
+8,
+16,
+20,
+0,
+0,
+22
+],
+"train_fit": [
+0.649,
+0.757
+],
+"held_out_fit": [
+0.674,
+0.739
+],
+"held_out_n": 46
+},
+{
+"species": "Spiritomb",
+"nature": "Sassy",
+"evidence": 94,
+"smogon": [
+32,
+0,
+0,
+2,
+32,
+0
+],
+"fitted": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"train_fit": [
+0.809,
+0.84
+],
+"held_out_fit": [
+0.56,
+0.56
+],
+"held_out_n": 25
+},
+{
+"species": "Regice",
+"nature": "Calm",
+"evidence": 111,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+0,
+8,
+18,
+4,
+8
+],
+"train_fit": [
+0.333,
+0.892
+],
+"held_out_fit": [
+0.75,
+1.0
+],
+"held_out_n": 8
+},
+{
+"species": "Regidrago",
+"nature": "Quiet",
+"evidence": 92,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+0,
+4,
+32,
+8,
+10
+],
+"train_fit": [
+0.5,
+0.815
+],
+"held_out_fit": [
+0.815,
+0.926
+],
+"held_out_n": 27
+},
+{
+"species": "Zoroark-Hisui",
+"nature": "Timid",
+"evidence": 87,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.816,
+0.816
+],
+"held_out_fit": [
+0.793,
+0.793
+],
+"held_out_n": 29
+},
+{
+"species": "Annihilape",
+"nature": "Brave",
+"evidence": 97,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+20,
+26,
+0,
+0,
+20,
+0
+],
+"train_fit": [
+0.474,
+0.866
+],
+"held_out_fit": [
+0.263,
+0.895
+],
+"held_out_n": 19
+},
+{
+"species": "Hydreigon",
+"nature": "Modest",
+"evidence": 94,
+"smogon": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"fitted": [
+4,
+0,
+0,
+30,
+0,
+32
+],
+"train_fit": [
+0.83,
+0.84
+],
+"held_out_fit": [
+0.7,
+0.7
+],
+"held_out_n": 20
+},
+{
+"species": "Lycanroc-Dusk",
+"nature": "Adamant",
+"evidence": 90,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.789,
+0.8
+],
+"held_out_fit": [
+0.708,
+0.75
+],
+"held_out_n": 24
+},
+{
+"species": "Primarina",
+"nature": "Serious",
+"evidence": 95,
+"smogon": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"fitted": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"train_fit": [
+0.758,
+0.758
+],
+"held_out_fit": [
+0.556,
+0.556
+],
+"held_out_n": 18
+},
+{
+"species": "Scrafty",
+"nature": "Careful",
+"evidence": 92,
+"smogon": [
+32,
+0,
+4,
+0,
+4,
+26
+],
+"fitted": [
+30,
+0,
+12,
+0,
+16,
+8
+],
+"train_fit": [
+0.793,
+0.87
+],
+"held_out_fit": [
+0.85,
+0.8
+],
+"held_out_n": 20
+},
+{
+"species": "Salamence",
+"nature": "Jolly",
+"evidence": 85,
+"smogon": [
+8,
+6,
+0,
+28,
+8,
+16
+],
+"fitted": [
+4,
+0,
+16,
+6,
+8,
+32
+],
+"train_fit": [
+0.706,
+0.906
+],
+"held_out_fit": [
+0.731,
+0.769
+],
+"held_out_n": 26
+},
+{
+"species": "Rotom-Wash",
+"nature": "Modest",
+"evidence": 88,
+"smogon": [
+26,
+0,
+4,
+28,
+8,
+0
+],
+"fitted": [
+32,
+0,
+4,
+22,
+8,
+0
+],
+"train_fit": [
+0.636,
+0.693
+],
+"held_out_fit": [
+0.826,
+0.739
+],
+"held_out_n": 23
+},
+{
+"species": "Hippowdon",
+"nature": "Impish",
+"evidence": 103,
+"smogon": [
+18,
+4,
+24,
+0,
+20,
+0
+],
+"fitted": [
+4,
+0,
+32,
+0,
+30,
+0
+],
+"train_fit": [
+0.854,
+0.864
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 7
+},
+{
+"species": "Talonflame",
+"nature": "Adamant",
+"evidence": 68,
+"smogon": [
+4,
+22,
+0,
+0,
+8,
+32
+],
+"fitted": [
+0,
+32,
+0,
+0,
+2,
+32
+],
+"train_fit": [
+0.691,
+0.809
+],
+"held_out_fit": [
+0.658,
+0.789
+],
+"held_out_n": 38
+},
+{
+"species": "Toxapex",
+"nature": "Sassy",
+"evidence": 68,
+"smogon": [
+30,
+0,
+4,
+8,
+24,
+0
+],
+"fitted": [
+32,
+0,
+0,
+8,
+26,
+0
+],
+"train_fit": [
+0.912,
+0.941
+],
+"held_out_fit": [
+0.947,
+0.947
+],
+"held_out_n": 38
+},
+{
+"species": "Cobalion",
+"nature": "Jolly",
+"evidence": 72,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+4,
+0,
+2,
+28,
+24
+],
+"train_fit": [
+0.778,
+0.833
+],
+"held_out_fit": [
+0.794,
+0.794
+],
+"held_out_n": 34
+},
+{
+"species": "Emboar",
+"nature": "Adamant",
+"evidence": 87,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+28,
+12,
+2,
+12,
+12
+],
+"train_fit": [
+0.667,
+0.839
+],
+"held_out_fit": [
+0.684,
+0.789
+],
+"held_out_n": 19
+},
+{
+"species": "Empoleon",
+"nature": "Modest",
+"evidence": 102,
+"smogon": [
+30,
+0,
+0,
+32,
+4,
+0
+],
+"fitted": [
+30,
+0,
+0,
+32,
+4,
+0
+],
+"train_fit": [
+0.775,
+0.775
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 3
+},
+{
+"species": "Luxray",
+"nature": "Sassy",
+"evidence": 100,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+24,
+8,
+0,
+18,
+12,
+4
+],
+"train_fit": [
+0.42,
+0.92
+],
+"held_out_fit": [
+0.667,
+1.0
+],
+"held_out_n": 3
+},
+{
+"species": "Chandelure",
+"nature": "Modest",
+"evidence": 74,
+"smogon": [
+20,
+0,
+0,
+18,
+20,
+8
+],
+"fitted": [
+22,
+0,
+16,
+20,
+8,
+0
+],
+"train_fit": [
+0.743,
+0.851
+],
+"held_out_fit": [
+0.786,
+0.857
+],
+"held_out_n": 28
+},
+{
+"species": "Araquanid",
+"nature": "Adamant",
+"evidence": 65,
+"smogon": [
+10,
+28,
+0,
+0,
+20,
+8
+],
+"fitted": [
+12,
+30,
+12,
+0,
+8,
+4
+],
+"train_fit": [
+0.815,
+0.892
+],
+"held_out_fit": [
+0.865,
+0.892
+],
+"held_out_n": 37
+},
+{
+"species": "Indeedee-F",
+"nature": "Serious",
+"evidence": 76,
+"smogon": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"fitted": [
+32,
+0,
+22,
+4,
+8,
+0
+],
+"train_fit": [
+0.684,
+0.724
+],
+"held_out_fit": [
+0.8,
+0.72
+],
+"held_out_n": 25
+},
+{
+"species": "Tatsugiri-Stretchy",
+"nature": "Modest",
+"evidence": 90,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+16,
+32,
+0,
+18
+],
+"train_fit": [
+0.756,
+0.778
+],
+"held_out_fit": [
+0.455,
+0.545
+],
+"held_out_n": 11
+},
+{
+"species": "Whimsicott",
+"nature": "Serious",
+"evidence": 61,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"train_fit": [
+0.836,
+0.869
+],
+"held_out_fit": [
+0.769,
+0.769
+],
+"held_out_n": 39
+},
+{
+"species": "Milotic",
+"nature": "Timid",
+"evidence": 81,
+"smogon": [
+14,
+0,
+32,
+0,
+0,
+20
+],
+"fitted": [
+0,
+0,
+6,
+28,
+0,
+32
+],
+"train_fit": [
+0.568,
+0.852
+],
+"held_out_fit": [
+0.737,
+0.842
+],
+"held_out_n": 19
+},
+{
+"species": "Beedrill",
+"nature": "Jolly",
+"evidence": 83,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+20,
+8,
+2,
+4,
+32
+],
+"train_fit": [
+0.663,
+0.759
+],
+"held_out_fit": [
+0.375,
+0.75
+],
+"held_out_n": 16
+},
+{
+"species": "Heatran",
+"nature": "Sassy",
+"evidence": 76,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+0,
+8,
+10,
+20,
+0
+],
+"train_fit": [
+0.395,
+0.868
+],
+"held_out_fit": [
+0.545,
+0.818
+],
+"held_out_n": 22
+},
+{
+"species": "Feraligatr",
+"nature": "Adamant",
+"evidence": 85,
+"smogon": [
+18,
+32,
+0,
+0,
+12,
+4
+],
+"fitted": [
+20,
+30,
+8,
+0,
+8,
+0
+],
+"train_fit": [
+0.859,
+0.894
+],
+"held_out_fit": [
+0.917,
+0.917
+],
+"held_out_n": 12
+},
+{
+"species": "Rotom-Heat",
+"nature": "Modest",
+"evidence": 74,
+"smogon": [
+30,
+0,
+4,
+20,
+0,
+12
+],
+"fitted": [
+32,
+0,
+0,
+22,
+0,
+12
+],
+"train_fit": [
+0.73,
+0.743
+],
+"held_out_fit": [
+0.957,
+0.957
+],
+"held_out_n": 23
+},
+{
+"species": "Greninja",
+"nature": "Modest",
+"evidence": 90,
+"smogon": [
+22,
+0,
+0,
+32,
+0,
+12
+],
+"fitted": [
+2,
+0,
+4,
+32,
+8,
+20
+],
+"train_fit": [
+0.878,
+0.911
+],
+"held_out_fit": [
+0.714,
+0.857
+],
+"held_out_n": 7
+},
+{
+"species": "Sceptile",
+"nature": "Modest",
+"evidence": 57,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.877,
+0.877
+],
+"held_out_fit": [
+0.925,
+0.925
+],
+"held_out_n": 40
+},
+{
+"species": "Regice",
+"nature": "Bold",
+"evidence": 93,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+32,
+2,
+0,
+0
+],
+"train_fit": [
+0.462,
+0.849
+],
+"held_out_fit": [
+1.0,
+0.75
+],
+"held_out_n": 4
+},
+{
+"species": "Goodra",
+"nature": "Modest",
+"evidence": 93,
+"smogon": [
+32,
+0,
+2,
+32,
+0,
+0
+],
+"fitted": [
+22,
+0,
+16,
+16,
+12,
+0
+],
+"train_fit": [
+0.806,
+0.849
+],
+"held_out_fit": [
+0.75,
+0.5
+],
+"held_out_n": 4
+},
+{
+"species": "Golurk",
+"nature": "Adamant",
+"evidence": 73,
+"smogon": [
+4,
+20,
+8,
+2,
+24,
+8
+],
+"fitted": [
+0,
+32,
+0,
+0,
+26,
+8
+],
+"train_fit": [
+0.753,
+0.795
+],
+"held_out_fit": [
+0.826,
+0.826
+],
+"held_out_n": 23
+},
+{
+"species": "Klefki",
+"nature": "Calm",
+"evidence": 74,
+"smogon": [
+10,
+0,
+20,
+4,
+32,
+0
+],
+"fitted": [
+32,
+0,
+12,
+0,
+22,
+0
+],
+"train_fit": [
+0.73,
+0.824
+],
+"held_out_fit": [
+0.909,
+0.955
+],
+"held_out_n": 22
+},
+{
+"species": "Lucario",
+"nature": "Jolly",
+"evidence": 88,
+"smogon": [
+32,
+2,
+0,
+0,
+0,
+32
+],
+"fitted": [
+10,
+16,
+8,
+0,
+0,
+32
+],
+"train_fit": [
+0.716,
+0.841
+],
+"held_out_fit": [
+0.571,
+0.571
+],
+"held_out_n": 7
+},
+{
+"species": "Conkeldurr",
+"nature": "Brave",
+"evidence": 86,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"train_fit": [
+0.884,
+0.884
+],
+"held_out_fit": [
+0.889,
+0.889
+],
+"held_out_n": 9
+},
+{
+"species": "Garchomp",
+"nature": "Serious",
+"evidence": 93,
+"smogon": [
+0,
+18,
+0,
+16,
+0,
+32
+],
+"fitted": [
+4,
+32,
+0,
+0,
+0,
+30
+],
+"train_fit": [
+0.774,
+0.806
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 1
+},
+{
+"species": "Crabominable",
+"nature": "Brave",
+"evidence": 80,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+20,
+16,
+0,
+2,
+16,
+12
+],
+"train_fit": [
+0.588,
+0.938
+],
+"held_out_fit": [
+0.615,
+0.846
+],
+"held_out_n": 13
+},
+{
+"species": "Houndstone",
+"nature": "Adamant",
+"evidence": 78,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+20,
+22,
+4,
+0,
+4,
+16
+],
+"train_fit": [
+0.667,
+0.846
+],
+"held_out_fit": [
+0.357,
+0.714
+],
+"held_out_n": 14
+},
+{
+"species": "Palafin",
+"nature": "Jolly",
+"evidence": 71,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+4,
+30,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.831,
+0.873
+],
+"held_out_fit": [
+0.905,
+0.857
+],
+"held_out_n": 21
+},
+{
+"species": "Altaria",
+"nature": "Calm",
+"evidence": 61,
+"smogon": [
+26,
+0,
+8,
+8,
+20,
+4
+],
+"fitted": [
+26,
+0,
+8,
+8,
+20,
+4
+],
+"train_fit": [
+0.885,
+0.885
+],
+"held_out_fit": [
+0.871,
+0.871
+],
+"held_out_n": 31
+},
+{
+"species": "Slowking-Galar",
+"nature": "Sassy",
+"evidence": 69,
+"smogon": [
+32,
+0,
+2,
+0,
+32,
+0
+],
+"fitted": [
+32,
+0,
+16,
+0,
+18,
+0
+],
+"train_fit": [
+0.681,
+0.826
+],
+"held_out_fit": [
+0.636,
+0.864
+],
+"held_out_n": 22
+},
+{
+"species": "Indeedee-F",
+"nature": "Timid",
+"evidence": 69,
+"smogon": [
+30,
+0,
+8,
+12,
+0,
+16
+],
+"fitted": [
+26,
+0,
+0,
+12,
+4,
+24
+],
+"train_fit": [
+0.681,
+0.681
+],
+"held_out_fit": [
+0.762,
+0.714
+],
+"held_out_n": 21
+},
+{
+"species": "Gallade",
+"nature": "Adamant",
+"evidence": 72,
+"smogon": [
+32,
+32,
+2,
+0,
+0,
+0
+],
+"fitted": [
+26,
+32,
+0,
+0,
+0,
+8
+],
+"train_fit": [
+0.708,
+0.792
+],
+"held_out_fit": [
+0.588,
+0.529
+],
+"held_out_n": 17
+},
+{
+"species": "Tinkaton",
+"nature": "Jolly",
+"evidence": 70,
+"smogon": [
+6,
+24,
+0,
+0,
+4,
+32
+],
+"fitted": [
+28,
+12,
+0,
+0,
+4,
+22
+],
+"train_fit": [
+0.814,
+0.914
+],
+"held_out_fit": [
+0.842,
+0.842
+],
+"held_out_n": 19
+},
+{
+"species": "Tyranitar",
+"nature": "Brave",
+"evidence": 69,
+"smogon": [
+20,
+30,
+4,
+8,
+4,
+0
+],
+"fitted": [
+16,
+30,
+4,
+4,
+12,
+0
+],
+"train_fit": [
+0.899,
+0.913
+],
+"held_out_fit": [
+0.9,
+0.9
+],
+"held_out_n": 20
+},
+{
+"species": "Meowstic-F",
+"nature": "Timid",
+"evidence": 44,
+"smogon": [
+6,
+0,
+0,
+28,
+0,
+32
+],
+"fitted": [
+16,
+0,
+8,
+10,
+0,
+32
+],
+"train_fit": [
+0.727,
+0.841
+],
+"held_out_fit": [
+0.75,
+0.636
+],
+"held_out_n": 44
+},
+{
+"species": "Ninetales",
+"nature": "Timid",
+"evidence": 77,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"train_fit": [
+0.818,
+0.857
+],
+"held_out_fit": [
+0.364,
+0.364
+],
+"held_out_n": 11
+},
+{
+"species": "Archaludon",
+"nature": "Serious",
+"evidence": 65,
+"smogon": [
+32,
+0,
+1,
+1,
+32,
+0
+],
+"fitted": [
+32,
+0,
+2,
+0,
+32,
+0
+],
+"train_fit": [
+0.831,
+0.831
+],
+"held_out_fit": [
+0.913,
+0.913
+],
+"held_out_n": 23
+},
+{
+"species": "Hippowdon",
+"nature": "Adamant",
+"evidence": 75,
+"smogon": [
+25,
+0,
+4,
+0,
+28,
+0
+],
+"fitted": [
+26,
+8,
+0,
+0,
+32,
+0
+],
+"train_fit": [
+0.827,
+0.92
+],
+"held_out_fit": [
+0.7,
+0.8
+],
+"held_out_n": 10
+},
+{
+"species": "Dragonite",
+"nature": "Jolly",
+"evidence": 74,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+4,
+32,
+4,
+0,
+0,
+26
+],
+"train_fit": [
+0.797,
+0.851
+],
+"held_out_fit": [
+0.8,
+0.9
+],
+"held_out_n": 10
+},
+{
+"species": "Sinistcha",
+"nature": "Sassy",
+"evidence": 56,
+"smogon": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"fitted": [
+22,
+0,
+0,
+0,
+24,
+20
+],
+"train_fit": [
+0.839,
+0.875
+],
+"held_out_fit": [
+0.889,
+0.704
+],
+"held_out_n": 27
+},
+{
+"species": "Krookodile",
+"nature": "Jolly",
+"evidence": 56,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+0,
+32,
+0,
+4,
+0,
+30
+],
+"train_fit": [
+0.732,
+0.75
+],
+"held_out_fit": [
+0.852,
+0.852
+],
+"held_out_n": 27
+},
+{
+"species": "Gliscor",
+"nature": "Jolly",
+"evidence": 64,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.781,
+0.781
+],
+"held_out_fit": [
+0.842,
+0.842
+],
+"held_out_n": 19
+},
+{
+"species": "Toxapex",
+"nature": "Calm",
+"evidence": 52,
+"smogon": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"fitted": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"train_fit": [
+0.923,
+0.923
+],
+"held_out_fit": [
+0.967,
+0.967
+],
+"held_out_n": 30
+},
+{
+"species": "Clefable",
+"nature": "Modest",
+"evidence": 72,
+"smogon": [
+32,
+0,
+22,
+4,
+8,
+0
+],
+"fitted": [
+22,
+0,
+12,
+24,
+8,
+0
+],
+"train_fit": [
+0.778,
+0.889
+],
+"held_out_fit": [
+0.8,
+0.8
+],
+"held_out_n": 10
+},
+{
+"species": "Glaceon",
+"nature": "Quiet",
+"evidence": 55,
+"smogon": [
+32,
+0,
+2,
+32,
+0,
+0
+],
+"fitted": [
+32,
+0,
+0,
+30,
+4,
+0
+],
+"train_fit": [
+0.818,
+0.855
+],
+"held_out_fit": [
+0.72,
+0.68
+],
+"held_out_n": 25
+},
+{
+"species": "Umbreon",
+"nature": "Calm",
+"evidence": 75,
+"smogon": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"fitted": [
+32,
+0,
+18,
+0,
+16,
+0
+],
+"train_fit": [
+0.853,
+0.933
+],
+"held_out_fit": [
+0.8,
+0.8
+],
+"held_out_n": 5
+},
+{
+"species": "Skeledirge",
+"nature": "Modest",
+"evidence": 67,
+"smogon": [
+22,
+0,
+0,
+28,
+4,
+12
+],
+"fitted": [
+32,
+0,
+4,
+14,
+4,
+12
+],
+"train_fit": [
+0.866,
+0.925
+],
+"held_out_fit": [
+0.833,
+0.75
+],
+"held_out_n": 12
+},
+{
+"species": "Aegislash",
+"nature": "Brave",
+"evidence": 59,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+16,
+26,
+4,
+0,
+12,
+8
+],
+"train_fit": [
+0.475,
+0.915
+],
+"held_out_fit": [
+0.7,
+0.75
+],
+"held_out_n": 20
+},
+{
+"species": "Chesnaught",
+"nature": "Impish",
+"evidence": 64,
+"smogon": [
+29,
+0,
+32,
+0,
+5,
+0
+],
+"fitted": [
+32,
+0,
+10,
+0,
+24,
+0
+],
+"train_fit": [
+0.781,
+0.891
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 14
+},
+{
+"species": "Jolteon",
+"nature": "Timid",
+"evidence": 66,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+10,
+28,
+24
+],
+"train_fit": [
+0.53,
+0.652
+],
+"held_out_fit": [
+0.417,
+0.833
+],
+"held_out_n": 12
+},
+{
+"species": "Grapploct",
+"nature": "Brave",
+"evidence": 54,
+"smogon": [
+32,
+14,
+4,
+0,
+16,
+0
+],
+"fitted": [
+6,
+20,
+12,
+0,
+28,
+0
+],
+"train_fit": [
+0.704,
+0.852
+],
+"held_out_fit": [
+0.609,
+0.826
+],
+"held_out_n": 23
+},
+{
+"species": "Porygon-Z",
+"nature": "Modest",
+"evidence": 60,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+0,
+8,
+30,
+8,
+12
+],
+"train_fit": [
+0.667,
+0.85
+],
+"held_out_fit": [
+0.647,
+0.588
+],
+"held_out_n": 17
+},
+{
+"species": "Swampert",
+"nature": "Jolly",
+"evidence": 73,
+"smogon": [
+6,
+28,
+0,
+16,
+0,
+16
+],
+"fitted": [
+4,
+32,
+0,
+26,
+0,
+4
+],
+"train_fit": [
+0.877,
+0.904
+],
+"held_out_fit": [
+0.75,
+0.75
+],
+"held_out_n": 4
+},
+{
+"species": "Corviknight",
+"nature": "Adamant",
+"evidence": 54,
+"smogon": [
+26,
+24,
+0,
+0,
+16,
+0
+],
+"fitted": [
+22,
+24,
+4,
+0,
+12,
+4
+],
+"train_fit": [
+0.778,
+0.833
+],
+"held_out_fit": [
+0.565,
+0.522
+],
+"held_out_n": 23
+},
+{
+"species": "Pyroar",
+"nature": "Timid",
+"evidence": 63,
+"smogon": [
+0,
+0,
+0,
+30,
+4,
+32
+],
+"fitted": [
+0,
+0,
+4,
+32,
+0,
+30
+],
+"train_fit": [
+0.825,
+0.873
+],
+"held_out_fit": [
+0.769,
+0.923
+],
+"held_out_n": 13
+},
+{
+"species": "Absol",
+"nature": "Jolly",
+"evidence": 57,
+"smogon": [
+4,
+28,
+0,
+6,
+0,
+28
+],
+"fitted": [
+0,
+26,
+4,
+0,
+8,
+28
+],
+"train_fit": [
+0.842,
+0.895
+],
+"held_out_fit": [
+0.789,
+0.842
+],
+"held_out_n": 19
+},
+{
+"species": "Virizion",
+"nature": "Jolly",
+"evidence": 52,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+32,
+0,
+2,
+0,
+28
+],
+"train_fit": [
+0.808,
+0.923
+],
+"held_out_fit": [
+0.667,
+0.75
+],
+"held_out_n": 24
+},
+{
+"species": "Hydreigon",
+"nature": "Timid",
+"evidence": 64,
+"smogon": [
+4,
+0,
+8,
+22,
+4,
+28
+],
+"fitted": [
+0,
+0,
+8,
+22,
+4,
+32
+],
+"train_fit": [
+0.781,
+0.812
+],
+"held_out_fit": [
+0.417,
+0.417
+],
+"held_out_n": 12
+},
+{
+"species": "Sneasler",
+"nature": "Serious",
+"evidence": 62,
+"smogon": [
+4,
+32,
+0,
+0,
+4,
+26
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.694,
+0.726
+],
+"held_out_fit": [
+0.923,
+0.923
+],
+"held_out_n": 13
+},
+{
+"species": "Incineroar",
+"nature": "Calm",
+"evidence": 47,
+"smogon": [
+32,
+8,
+4,
+0,
+22,
+0
+],
+"fitted": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"train_fit": [
+0.872,
+0.894
+],
+"held_out_fit": [
+0.964,
+0.893
+],
+"held_out_n": 28
+},
+{
+"species": "Snorlax",
+"nature": "Brave",
+"evidence": 61,
+"smogon": [
+21,
+0,
+31,
+0,
+14,
+0
+],
+"fitted": [
+10,
+20,
+32,
+0,
+4,
+0
+],
+"train_fit": [
+0.738,
+0.967
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 14
+},
+{
+"species": "Ceruledge",
+"nature": "Jolly",
+"evidence": 55,
+"smogon": [
+0,
+30,
+0,
+0,
+4,
+32
+],
+"fitted": [
+4,
+20,
+0,
+0,
+12,
+30
+],
+"train_fit": [
+0.818,
+0.836
+],
+"held_out_fit": [
+0.833,
+0.611
+],
+"held_out_n": 18
+},
+{
+"species": "Registeel",
+"nature": "Serious",
+"evidence": 73,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+16,
+0,
+32,
+2,
+4,
+12
+],
+"train_fit": [
+0.658,
+0.863
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Sinistcha",
+"nature": "Quiet",
+"evidence": 42,
+"smogon": [
+32,
+0,
+14,
+0,
+20,
+0
+],
+"fitted": [
+26,
+0,
+8,
+12,
+20,
+0
+],
+"train_fit": [
+0.571,
+0.738
+],
+"held_out_fit": [
+0.733,
+0.7
+],
+"held_out_n": 30
+},
+{
+"species": "Regigigas",
+"nature": "Jolly",
+"evidence": 61,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+28,
+0,
+2,
+0,
+28
+],
+"train_fit": [
+0.393,
+0.59
+],
+"held_out_fit": [
+0.455,
+0.455
+],
+"held_out_n": 11
+},
+{
+"species": "Dondozo",
+"nature": "Sassy",
+"evidence": 65,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+16,
+0,
+0,
+32,
+12,
+6
+],
+"train_fit": [
+0.508,
+0.785
+],
+"held_out_fit": [
+0.667,
+0.667
+],
+"held_out_n": 6
+},
+{
+"species": "Floette-Eternal",
+"nature": "Serious",
+"evidence": 66,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+12,
+26,
+4,
+20
+],
+"train_fit": [
+0.621,
+0.924
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 4
+},
+{
+"species": "Primarina",
+"nature": "Timid",
+"evidence": 52,
+"smogon": [
+32,
+0,
+0,
+32,
+2,
+0
+],
+"fitted": [
+14,
+0,
+20,
+16,
+0,
+16
+],
+"train_fit": [
+0.481,
+0.788
+],
+"held_out_fit": [
+0.722,
+0.833
+],
+"held_out_n": 18
+},
+{
+"species": "Weavile",
+"nature": "Jolly",
+"evidence": 61,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.902,
+0.902
+],
+"held_out_fit": [
+0.778,
+0.778
+],
+"held_out_n": 9
+},
+{
+"species": "Oranguru",
+"nature": "Bold",
+"evidence": 66,
+"smogon": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"fitted": [
+26,
+0,
+28,
+0,
+12,
+0
+],
+"train_fit": [
+0.636,
+0.712
+],
+"held_out_fit": [
+1.0,
+0.5
+],
+"held_out_n": 2
+},
+{
+"species": "Sinistcha-Masterpiece",
+"nature": "Quiet",
+"evidence": 58,
+"smogon": [
+32,
+0,
+4,
+0,
+30,
+0
+],
+"fitted": [
+22,
+0,
+8,
+20,
+16,
+0
+],
+"train_fit": [
+0.724,
+0.776
+],
+"held_out_fit": [
+0.9,
+0.8
+],
+"held_out_n": 10
+},
+{
+"species": "Arcanine",
+"nature": "Adamant",
+"evidence": 60,
+"smogon": [
+31,
+3,
+3,
+0,
+29,
+0
+],
+"fitted": [
+30,
+4,
+4,
+8,
+8,
+12
+],
+"train_fit": [
+0.75,
+0.933
+],
+"held_out_fit": [
+0.75,
+0.75
+],
+"held_out_n": 8
+},
+{
+"species": "Raichu",
+"nature": "Adamant",
+"evidence": 52,
+"smogon": [
+4,
+24,
+0,
+6,
+4,
+28
+],
+"fitted": [
+4,
+24,
+28,
+4,
+0,
+6
+],
+"train_fit": [
+0.808,
+0.885
+],
+"held_out_fit": [
+0.867,
+0.867
+],
+"held_out_n": 15
+},
+{
+"species": "Ampharos",
+"nature": "Quiet",
+"evidence": 47,
+"smogon": [
+24,
+0,
+8,
+30,
+4,
+0
+],
+"fitted": [
+26,
+0,
+4,
+32,
+4,
+0
+],
+"train_fit": [
+0.872,
+0.915
+],
+"held_out_fit": [
+0.944,
+0.944
+],
+"held_out_n": 18
+},
+{
+"species": "Decidueye-Hisui",
+"nature": "Adamant",
+"evidence": 44,
+"smogon": [
+32,
+32,
+2,
+0,
+0,
+0
+],
+"fitted": [
+30,
+32,
+4,
+0,
+0,
+0
+],
+"train_fit": [
+0.659,
+0.682
+],
+"held_out_fit": [
+0.524,
+0.571
+],
+"held_out_n": 21
+},
+{
+"species": "Steelix",
+"nature": "Brave",
+"evidence": 40,
+"smogon": [
+4,
+28,
+0,
+2,
+16,
+16
+],
+"fitted": [
+4,
+26,
+0,
+0,
+28,
+8
+],
+"train_fit": [
+0.8,
+0.875
+],
+"held_out_fit": [
+0.958,
+0.917
+],
+"held_out_n": 24
+},
+{
+"species": "Espathra",
+"nature": "Bold",
+"evidence": 52,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+0,
+24,
+10,
+12,
+8
+],
+"train_fit": [
+0.058,
+0.808
+],
+"held_out_fit": [
+0.0,
+0.75
+],
+"held_out_n": 12
+},
+{
+"species": "Grimmsnarl",
+"nature": "Relaxed",
+"evidence": 51,
+"smogon": [
+29,
+0,
+22,
+0,
+15,
+0
+],
+"fitted": [
+30,
+0,
+20,
+0,
+16,
+0
+],
+"train_fit": [
+0.961,
+0.961
+],
+"held_out_fit": [
+0.769,
+0.769
+],
+"held_out_n": 13
+},
+{
+"species": "Regieleki",
+"nature": "Hasty",
+"evidence": 52,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+28,
+0,
+32,
+0,
+6
+],
+"train_fit": [
+0.808,
+0.827
+],
+"held_out_fit": [
+0.917,
+0.917
+],
+"held_out_n": 12
+},
+{
+"species": "Glaceon",
+"nature": "Modest",
+"evidence": 48,
+"smogon": [
+32,
+0,
+4,
+30,
+0,
+0
+],
+"fitted": [
+30,
+0,
+0,
+24,
+0,
+12
+],
+"train_fit": [
+0.729,
+0.812
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 16
+},
+{
+"species": "Cobalion",
+"nature": "Adamant",
+"evidence": 64,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+8,
+4,
+2,
+12,
+32
+],
+"train_fit": [
+0.719,
+0.875
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Swampert",
+"nature": "Careful",
+"evidence": 49,
+"smogon": [
+26,
+12,
+0,
+0,
+24,
+4
+],
+"fitted": [
+30,
+4,
+16,
+0,
+16,
+0
+],
+"train_fit": [
+0.694,
+0.898
+],
+"held_out_fit": [
+0.714,
+0.786
+],
+"held_out_n": 14
+},
+{
+"species": "Baxcalibur",
+"nature": "Jolly",
+"evidence": 59,
+"smogon": [
+0,
+22,
+12,
+0,
+0,
+32
+],
+"fitted": [
+0,
+32,
+2,
+0,
+0,
+32
+],
+"train_fit": [
+0.864,
+0.966
+],
+"held_out_fit": [
+0.75,
+1.0
+],
+"held_out_n": 4
+},
+{
+"species": "Camerupt",
+"nature": "Rash",
+"evidence": 54,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+0,
+4,
+32,
+12,
+6
+],
+"train_fit": [
+0.759,
+0.926
+],
+"held_out_fit": [
+0.889,
+0.889
+],
+"held_out_n": 9
+},
+{
+"species": "Kangaskhan",
+"nature": "Brave",
+"evidence": 48,
+"smogon": [
+18,
+28,
+8,
+0,
+12,
+0
+],
+"fitted": [
+22,
+32,
+8,
+0,
+4,
+0
+],
+"train_fit": [
+0.792,
+0.854
+],
+"held_out_fit": [
+0.857,
+0.857
+],
+"held_out_n": 14
+},
+{
+"species": "Audino",
+"nature": "Sassy",
+"evidence": 45,
+"smogon": [
+32,
+0,
+9,
+0,
+25,
+0
+],
+"fitted": [
+32,
+0,
+8,
+0,
+26,
+0
+],
+"train_fit": [
+0.911,
+0.911
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 17
+},
+{
+"species": "Kangaskhan",
+"nature": "Jolly",
+"evidence": 48,
+"smogon": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"fitted": [
+2,
+32,
+0,
+0,
+0,
+32
+],
+"train_fit": [
+0.875,
+0.875
+],
+"held_out_fit": [
+0.786,
+0.786
+],
+"held_out_n": 14
+},
+{
+"species": "Maushold",
+"nature": "Impish",
+"evidence": 48,
+"smogon": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"fitted": [
+30,
+0,
+16,
+0,
+20,
+0
+],
+"train_fit": [
+0.854,
+0.854
+],
+"held_out_fit": [
+0.923,
+0.923
+],
+"held_out_n": 13
+},
+{
+"species": "Heatran",
+"nature": "Serious",
+"evidence": 54,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+0,
+20,
+30,
+0,
+8
+],
+"train_fit": [
+0.648,
+0.833
+],
+"held_out_fit": [
+0.667,
+1.0
+],
+"held_out_n": 6
+},
+{
+"species": "Regirock",
+"nature": "Brave",
+"evidence": 60,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+24,
+12,
+0,
+18,
+4,
+8
+],
+"train_fit": [
+0.683,
+0.883
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Registeel",
+"nature": "Sassy",
+"evidence": 52,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+24,
+0,
+0,
+6,
+28,
+8
+],
+"train_fit": [
+0.731,
+0.904
+],
+"held_out_fit": [
+0.625,
+0.75
+],
+"held_out_n": 8
+},
+{
+"species": "Aegislash",
+"nature": "Adamant",
+"evidence": 45,
+"smogon": [
+28,
+32,
+0,
+0,
+4,
+2
+],
+"fitted": [
+28,
+14,
+12,
+0,
+12,
+0
+],
+"train_fit": [
+0.733,
+0.844
+],
+"held_out_fit": [
+0.8,
+0.8
+],
+"held_out_n": 15
+},
+{
+"species": "Arcanine",
+"nature": "Modest",
+"evidence": 60,
+"smogon": [
+1,
+32,
+0,
+0,
+1,
+32
+],
+"fitted": [
+8,
+18,
+20,
+12,
+0,
+8
+],
+"train_fit": [
+0.3,
+0.85
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Rotom-Wash",
+"nature": "Bold",
+"evidence": 50,
+"smogon": [
+20,
+0,
+0,
+2,
+16,
+28
+],
+"fitted": [
+24,
+0,
+8,
+12,
+16,
+6
+],
+"train_fit": [
+0.68,
+0.9
+],
+"held_out_fit": [
+0.778,
+0.889
+],
+"held_out_n": 9
+},
+{
+"species": "Pincurchin",
+"nature": "Quiet",
+"evidence": 50,
+"smogon": [
+32,
+0,
+4,
+26,
+4,
+0
+],
+"fitted": [
+26,
+0,
+8,
+32,
+0,
+0
+],
+"train_fit": [
+0.78,
+0.9
+],
+"held_out_fit": [
+0.889,
+0.889
+],
+"held_out_n": 9
+},
+{
+"species": "Kecleon",
+"nature": "Brave",
+"evidence": 50,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+32,
+0,
+14,
+8,
+0
+],
+"train_fit": [
+0.22,
+0.86
+],
+"held_out_fit": [
+0.556,
+0.778
+],
+"held_out_n": 9
+},
+{
+"species": "Alakazam",
+"nature": "Timid",
+"evidence": 57,
+"smogon": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"train_fit": [
+0.912,
+0.912
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 2
+},
+{
+"species": "Chimecho",
+"nature": "Calm",
+"evidence": 55,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+0,
+2,
+32,
+0
+],
+"train_fit": [
+0.309,
+0.945
+],
+"held_out_fit": [
+0.0,
+0.75
+],
+"held_out_n": 4
+},
+{
+"species": "Kommo-o",
+"nature": "Timid",
+"evidence": 47,
+"smogon": [
+0,
+0,
+12,
+30,
+4,
+20
+],
+"fitted": [
+0,
+0,
+0,
+32,
+4,
+30
+],
+"train_fit": [
+0.83,
+0.872
+],
+"held_out_fit": [
+0.818,
+0.818
+],
+"held_out_n": 11
+},
+{
+"species": "Typhlosion-Hisui",
+"nature": "Modest",
+"evidence": 51,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+4,
+0,
+0,
+32,
+0,
+30
+],
+"train_fit": [
+0.804,
+0.824
+],
+"held_out_fit": [
+1.0,
+0.857
+],
+"held_out_n": 7
+},
+{
+"species": "Heatran",
+"nature": "Relaxed",
+"evidence": 43,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+20,
+0,
+20,
+10,
+4,
+12
+],
+"train_fit": [
+0.465,
+0.837
+],
+"held_out_fit": [
+0.533,
+0.667
+],
+"held_out_n": 15
+},
+{
+"species": "Alcremie",
+"nature": "Bold",
+"evidence": 49,
+"smogon": [
+30,
+0,
+32,
+4,
+0,
+0
+],
+"fitted": [
+32,
+0,
+32,
+2,
+0,
+0
+],
+"train_fit": [
+0.857,
+0.898
+],
+"held_out_fit": [
+0.875,
+0.875
+],
+"held_out_n": 8
+},
+{
+"species": "Rhyperior",
+"nature": "Adamant",
+"evidence": 40,
+"smogon": [
+28,
+30,
+0,
+0,
+8,
+0
+],
+"fitted": [
+6,
+32,
+16,
+0,
+12,
+0
+],
+"train_fit": [
+0.875,
+0.9
+],
+"held_out_fit": [
+0.765,
+0.824
+],
+"held_out_n": 17
+},
+{
+"species": "Kommo-o",
+"nature": "Bold",
+"evidence": 50,
+"smogon": [
+8,
+0,
+4,
+22,
+0,
+32
+],
+"fitted": [
+20,
+0,
+4,
+16,
+8,
+18
+],
+"train_fit": [
+0.58,
+0.92
+],
+"held_out_fit": [
+0.857,
+1.0
+],
+"held_out_n": 7
+},
+{
+"species": "Dondozo",
+"nature": "Serious",
+"evidence": 40,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+16,
+0,
+14,
+12,
+24
+],
+"train_fit": [
+0.65,
+0.825
+],
+"held_out_fit": [
+0.625,
+0.875
+],
+"held_out_n": 16
+},
+{
+"species": "Oranguru",
+"nature": "Relaxed",
+"evidence": 51,
+"smogon": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"fitted": [
+32,
+0,
+32,
+0,
+2,
+0
+],
+"train_fit": [
+0.863,
+0.863
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 5
+},
+{
+"species": "Mudsdale",
+"nature": "Adamant",
+"evidence": 40,
+"smogon": [
+31,
+20,
+0,
+0,
+1,
+14
+],
+"fitted": [
+14,
+20,
+0,
+0,
+20,
+12
+],
+"train_fit": [
+0.7,
+0.825
+],
+"held_out_fit": [
+0.688,
+0.688
+],
+"held_out_n": 16
+},
+{
+"species": "Heatran",
+"nature": "Adamant",
+"evidence": 42,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+0,
+0,
+30,
+0,
+8
+],
+"train_fit": [
+0.643,
+0.905
+],
+"held_out_fit": [
+0.786,
+0.857
+],
+"held_out_n": 14
+},
+{
+"species": "Heracross",
+"nature": "Adamant",
+"evidence": 47,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+8,
+28,
+0,
+14,
+16,
+0
+],
+"train_fit": [
+0.617,
+0.83
+],
+"held_out_fit": [
+0.444,
+0.889
+],
+"held_out_n": 9
+},
+{
+"species": "Clefable",
+"nature": "Calm",
+"evidence": 46,
+"smogon": [
+26,
+0,
+12,
+4,
+24,
+0
+],
+"fitted": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"train_fit": [
+0.739,
+0.761
+],
+"held_out_fit": [
+0.778,
+0.778
+],
+"held_out_n": 9
+},
+{
+"species": "Arcanine",
+"nature": "Jolly",
+"evidence": 49,
+"smogon": [
+1,
+32,
+0,
+0,
+1,
+32
+],
+"fitted": [
+8,
+26,
+8,
+0,
+8,
+16
+],
+"train_fit": [
+0.735,
+0.939
+],
+"held_out_fit": [
+0.833,
+1.0
+],
+"held_out_n": 6
+},
+{
+"species": "Camerupt",
+"nature": "Calm",
+"evidence": 47,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+28,
+0,
+0,
+6,
+28,
+4
+],
+"train_fit": [
+0.638,
+1.0
+],
+"held_out_fit": [
+0.125,
+0.875
+],
+"held_out_n": 8
+},
+{
+"species": "Gholdengo",
+"nature": "Calm",
+"evidence": 55,
+"smogon": [
+7,
+0,
+0,
+27,
+0,
+32
+],
+"fitted": [
+12,
+0,
+0,
+20,
+20,
+14
+],
+"train_fit": [
+0.745,
+0.836
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Latias",
+"nature": "Bold",
+"evidence": 53,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+32,
+0,
+4,
+22,
+0,
+8
+],
+"train_fit": [
+0.509,
+0.906
+],
+"held_out_fit": [
+0.5,
+0.5
+],
+"held_out_n": 2
+},
+{
+"species": "Regice",
+"nature": "Quiet",
+"evidence": 51,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+24,
+0,
+8,
+32,
+0,
+2
+],
+"train_fit": [
+0.49,
+0.941
+],
+"held_out_fit": [
+0.0,
+1.0
+],
+"held_out_n": 3
+},
+{
+"species": "Porygon-Z",
+"nature": "Timid",
+"evidence": 45,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"train_fit": [
+0.933,
+0.933
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 9
+},
+{
+"species": "Greninja-Bond",
+"nature": "Modest",
+"evidence": 47,
+"smogon": [
+22,
+0,
+0,
+32,
+0,
+12
+],
+"fitted": [
+18,
+0,
+4,
+32,
+0,
+12
+],
+"train_fit": [
+0.787,
+0.809
+],
+"held_out_fit": [
+0.5,
+0.5
+],
+"held_out_n": 6
+},
+{
+"species": "Tatsugiri-Droopy",
+"nature": "Bold",
+"evidence": 47,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+12,
+0,
+0,
+14,
+20,
+20
+],
+"train_fit": [
+0.447,
+0.872
+],
+"held_out_fit": [
+0.333,
+0.5
+],
+"held_out_n": 6
+},
+{
+"species": "Goodra-Hisui",
+"nature": "Brave",
+"evidence": 47,
+"smogon": [
+21,
+0,
+5,
+30,
+0,
+10
+],
+"fitted": [
+24,
+32,
+0,
+2,
+8,
+0
+],
+"train_fit": [
+0.66,
+0.979
+],
+"held_out_fit": [
+0.667,
+1.0
+],
+"held_out_n": 6
+},
+{
+"species": "Sableye",
+"nature": "Bold",
+"evidence": 44,
+"smogon": [
+30,
+4,
+24,
+0,
+8,
+0
+],
+"fitted": [
+30,
+16,
+4,
+0,
+16,
+0
+],
+"train_fit": [
+0.773,
+0.955
+],
+"held_out_fit": [
+0.778,
+0.889
+],
+"held_out_n": 9
+},
+{
+"species": "Zoroark-Hisui",
+"nature": "Modest",
+"evidence": 51,
+"smogon": [
+4,
+0,
+8,
+22,
+0,
+32
+],
+"fitted": [
+0,
+0,
+4,
+30,
+0,
+32
+],
+"train_fit": [
+0.824,
+0.863
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 1
+},
+{
+"species": "Sinistcha",
+"nature": "Serious",
+"evidence": 44,
+"smogon": [
+32,
+0,
+14,
+0,
+20,
+0
+],
+"fitted": [
+32,
+0,
+4,
+4,
+26,
+0
+],
+"train_fit": [
+0.773,
+0.841
+],
+"held_out_fit": [
+0.625,
+0.625
+],
+"held_out_n": 8
+},
+{
+"species": "Gyarados",
+"nature": "Jolly",
+"evidence": 41,
+"smogon": [
+0,
+26,
+4,
+12,
+0,
+24
+],
+"fitted": [
+16,
+6,
+0,
+12,
+0,
+32
+],
+"train_fit": [
+0.78,
+0.902
+],
+"held_out_fit": [
+0.667,
+0.778
+],
+"held_out_n": 9
+},
+{
+"species": "Vivillon",
+"nature": "Timid",
+"evidence": 43,
+"smogon": [
+4,
+0,
+0,
+30,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+22,
+12,
+32
+],
+"train_fit": [
+0.628,
+0.721
+],
+"held_out_fit": [
+0.571,
+0.714
+],
+"held_out_n": 7
+},
+{
+"species": "Altaria",
+"nature": "Timid",
+"evidence": 43,
+"smogon": [
+32,
+0,
+5,
+0,
+0,
+29
+],
+"fitted": [
+30,
+0,
+0,
+28,
+4,
+4
+],
+"train_fit": [
+0.651,
+0.744
+],
+"held_out_fit": [
+0.667,
+0.667
+],
+"held_out_n": 6
+},
+{
+"species": "Hippowdon",
+"nature": "Sassy",
+"evidence": 40,
+"smogon": [
+22,
+8,
+8,
+0,
+28,
+0
+],
+"fitted": [
+24,
+8,
+4,
+0,
+30,
+0
+],
+"train_fit": [
+0.975,
+1.0
+],
+"held_out_fit": [
+0.875,
+0.75
+],
+"held_out_n": 8
+},
+{
+"species": "Golisopod",
+"nature": "Careful",
+"evidence": 45,
+"smogon": [
+32,
+32,
+0,
+0,
+2,
+0
+],
+"fitted": [
+32,
+18,
+4,
+0,
+12,
+0
+],
+"train_fit": [
+0.644,
+0.778
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 3
+},
+{
+"species": "Dragonite",
+"nature": "Timid",
+"evidence": 40,
+"smogon": [
+0,
+2,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+0,
+0,
+32,
+8,
+26
+],
+"train_fit": [
+0.725,
+0.75
+],
+"held_out_fit": [
+1.0,
+0.333
+],
+"held_out_n": 3
+},
+{
+"species": "Noivern",
+"nature": "Serious",
+"evidence": 43,
+"smogon": [
+2,
+0,
+0,
+32,
+0,
+32
+],
+"fitted": [
+0,
+20,
+12,
+2,
+0,
+32
+],
+"train_fit": [
+0.535,
+0.767
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Slowbro",
+"nature": "Quiet",
+"evidence": 42,
+"smogon": [
+32,
+0,
+10,
+24,
+0,
+0
+],
+"fitted": [
+30,
+0,
+8,
+28,
+0,
+0
+],
+"train_fit": [
+0.881,
+0.952
+],
+"held_out_fit": null,
+"held_out_n": 0
+},
+{
+"species": "Alcremie",
+"nature": "Calm",
+"evidence": 40,
+"smogon": [
+32,
+0,
+0,
+2,
+32,
+0
+],
+"fitted": [
+32,
+0,
+0,
+2,
+32,
+0
+],
+"train_fit": [
+0.95,
+0.95
+],
+"held_out_fit": [
+1.0,
+1.0
+],
+"held_out_n": 1
+}
+],
+"games": 26545
+}

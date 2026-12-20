@@ -45,7 +45,13 @@ def _sub(s): return len(s) > 2 and s.startswith('*') and s.endswith('*')
 MUTED = {toid(s) for s in _MUTED_L if not _sub(s)} - {''}
 MUTED_SUB = [p for p in (toid(s) for s in _MUTED_L if _sub(s)) if p]
 def muted(r): t = toid(r.get('from')); return t in MUTED or any(p in t for p in MUTED_SUB)
-def routine_row(r): return muted(r) or routine(r.get('text', ''))
+# our own bot's messages (the user, 2026-12-19: "can we filter out our own bot's messages to me"): the owner's listener records the PMs
+# the owner's account gets, so the bot's canned reply to the owner's PMs and challenges landed among the other messages; every message
+# from the bot's account (the git-ignored bot/account.json "name", matched as a Showdown id) is left out like a pleasantry
+ACCT_F = os.path.join(os.path.dirname(OUT), 'account.json')
+OWN = toid(json.load(open(ACCT_F)).get('name')) if os.path.exists(ACCT_F) else ''
+def own(r): return bool(OWN) and toid(r.get('from')) == OWN
+def routine_row(r): return own(r) or muted(r) or routine(r.get('text', ''))
 def rows():
     f = os.path.join(OUT, 'chat.jsonl')
     return [json.loads(l) for l in open(f) if l.strip()] if os.path.exists(f) else []
@@ -53,10 +59,10 @@ def other_count(): return sum(1 for r in rows() if not routine_row(r))
 if __name__ == '__main__':
     since = sys.argv[sys.argv.index('--since') + 1] if '--since' in sys.argv else ''
     R = rows(); new = [r for r in R if r['when'] >= since] if since else R
-    other = [r for r in R if not routine_row(r)]; nm = sum(1 for r in R if muted(r))
-    nc = sum(1 for r in R if not muted(r) and canned(r['text']) and not pleasantry(r['text']))
-    print(f"{len(R)} chat messages recorded: {len(R) - len(other) - nc - nm} only pleasantries (gg, gl, glhf, ...), {nc} canned bot greetings, "
-          f"{nm} from muted senders, "
+    other = [r for r in R if not routine_row(r)]; no = sum(1 for r in R if own(r)); nm = sum(1 for r in R if not own(r) and muted(r))
+    nc = sum(1 for r in R if not own(r) and not muted(r) and canned(r['text']) and not pleasantry(r['text']))
+    print(f"{len(R)} chat messages recorded: {len(R) - len(other) - nc - nm - no} only pleasantries (gg, gl, glhf, ...), {nc} canned bot greetings, "
+          f"{nm} from muted senders, {no} from our own bot, "
           f"{len(other)} other ({sum(1 for r in other if r['room'])} in battle rooms, {sum(1 for r in other if not r['room'])} private)"
           + (f"; since {since}: {sum(1 for r in new if routine_row(r))} pleasantries, greetings or muted, {sum(1 for r in new if not routine_row(r))} other" if since else '')
           + "; the other messages are for the user to read in bot/out/chat.jsonl")

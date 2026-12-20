@@ -1921,6 +1921,18 @@ registrations since its second version) and checks reachability of real logs in 
     only, battle4.rs: side 0 plays a given joint option on a given turn, with the forced and free values to stderr). v61: Charm / Fake
     Tears / Parting Shot onto a partner whose Mega has Contrary; Aqua Jet and Flip Turn into Weak Armor or Stamina (as U-turn already
     was); BATTLE_FORCE_0 takes "!a,b" (any move but those) and "+mega".
+  - Five more designs (2026-12-19, the user: "yes" to making more), queued after Imprison Protect, from the ladder scan's combos and
+    teams: Beat Up Terrakion (a ladder six as its Bo3 sheets show it; Whimsicott Beat Up into Justified Terrakion, 714 ladder teams,
+    55%), Frost Breath Tauros (a Bo1 six rebuilt from its games, 29-4: Froslass Frost Breath into Anger Point Paldean Tauros), Mono-Poison
+    (a Bo1 six, 31-10), and two monotype designs of ours, Mono-Fire sun and Mono-Water rain (the ladder has almost none: 6 and 28 sides).
+    Opening on the first two (the combo plus "not Protect" for the receiver); fixed bring on the first three. Sets: the sheets, or the
+    moves and items the Bo1 games showed (natures guessed, spreads from sets_lib.fill_spread).
+  - Engine v62 (= v61 + Anger Point, which the engine lacked: a crit maxes the holder's Attack; Beat Up into a Justified partner always,
+    the rest of the Beat Up rule still behind PARTNER_EXTRA; Frost Breath / Storm Throw / Wicked Blow / Surging Strikes / Flower Trick
+    into an Anger Point partner). Identical to champ-bot-2026-12-18 on 24 recent bot positions; the bot's link ->
+    champ-bot-2026-12-19 (= v62) since 2026-12-19 11:20 pm. Self-play (v62, budget 20,000, the same 12 opponents as v61's tests):
+    Beat Up Terrakion 7/12 free, 7/12 forced (forced value 0.448 vs its own mix 0.426); Frost Breath Tauros 2/12 free, 1/12 forced
+    (0.242 vs 0.240; Froslass is slow and Tauros is often hit first); Mono-Poison 3/12; Mono-Fire sun 4/12; Mono-Water rain 4/12.
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1
   bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
   loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /

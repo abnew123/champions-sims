@@ -1400,6 +1400,693 @@
      ]
     }
    ]
+  },
+  {
+   "name": "md meme Beat Up Terrakion",
+   "gimmick": "Prankster Beat Up from Whimsicott into its own Terrakion: each Dark hit trips Justified (+1 Attack a hit) before the Life Orb Rock Slides; a ladder six as its Bo3 team sheets show it (Whimsicott Beat Up into Terrakion: 714 ladder teams, 55%; this six 20-10)",
+   "bring": {
+    "lead": [
+     "Whimsicott",
+     "Terrakion"
+    ],
+    "back": [
+     "Basculegion",
+     "Salamence"
+    ]
+   },
+   "opening": {
+    "Whimsicott": {
+     "move": "Beat Up",
+     "target": "Terrakion"
+    },
+    "Terrakion": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Beat Up",
+      "Moonblast",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Terrakion",
+     "item": "Life Orb",
+     "ability": "Justified",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Rock Slide",
+      "Close Combat",
+      "High Horsepower",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Salamence",
+     "item": "Salamencite",
+     "ability": "Intimidate",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Hyper Voice",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Basculegion",
+     "item": "Choice Band",
+     "ability": "Adaptability",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Flip Turn"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "Wood Hammer",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Volcarona",
+     "item": "Grassy Seed",
+     "ability": "Flame Body",
+     "nature": "Modest",
+     "evs": [
+      21,
+      0,
+      15,
+      5,
+      1,
+      24
+     ],
+     "moves": [
+      "Quiver Dance",
+      "Heat Wave",
+      "Giga Drain",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Frost Breath Tauros",
+   "gimmick": "Froslass's Frost Breath always crits, and a crit on its own Blaze Tauros maxes its Attack (Anger Point, +6); Jolteon's Discharge feeds Mega Sceptile's Lightning Rod; Mega Glalie explodes. A ladder six rebuilt from its Bo1 games (29-4; moves and items as they showed, natures and spreads guessed)",
+   "bring": {
+    "lead": [
+     "Froslass",
+     "Tauros-Paldea-Blaze"
+    ],
+    "back": [
+     "Jolteon",
+     "Sceptile"
+    ]
+   },
+   "opening": {
+    "Froslass": {
+     "move": "Frost Breath",
+     "target": "Tauros-Paldea-Blaze"
+    },
+    "Tauros-Paldea-Blaze": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Froslass",
+     "item": "Focus Sash",
+     "ability": "Cursed Body",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Frost Breath",
+      "Taunt",
+      "Fake Tears",
+      "Haze"
+     ]
+    },
+    {
+     "species": "Tauros-Paldea-Blaze",
+     "item": "Sitrus Berry",
+     "ability": "Anger Point",
+     "nature": "Adamant",
+     "evs": [
+      14,
+      20,
+      2,
+      0,
+      4,
+      26
+     ],
+     "moves": [
+      "Raging Bull",
+      "Close Combat",
+      "High Horsepower",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Jolteon",
+     "item": "Flame Orb",
+     "ability": "Quick Feet",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Discharge",
+      "Weather Ball",
+      "Helping Hand",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sceptile",
+     "item": "Sceptilite",
+     "ability": "Overgrow",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Giga Drain",
+      "Earth Power",
+      "Dragon Pulse",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Glalie",
+     "item": "Glalitite",
+     "ability": "Inner Focus",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Explosion",
+      "Body Slam",
+      "Snowscape",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Farigiraf",
+     "item": "Mental Herb",
+     "ability": "Armor Tail",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Twin Beam",
+      "Helping Hand",
+      "Imprison",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Poison",
+   "gimmick": "six Poison types, a ladder six rebuilt from its Bo1 games (31-10; moves and items as they showed, natures and spreads guessed): double Intimidate from Arbok and Overqwil, Toxapex's Wide Guard, Mega Venusaur; its players' usual four",
+   "bring": {
+    "lead": [
+     "Arbok",
+     "Toxapex"
+    ],
+    "back": [
+     "Overqwil",
+     "Venusaur"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Arbok",
+     "item": "Leftovers",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      2,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Breaking Swipe",
+      "Toxic",
+      "Fire Fang",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Toxapex",
+     "item": "Light Clay",
+     "ability": "Regenerator",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      18,
+      0,
+      16,
+      0
+     ],
+     "moves": [
+      "Infestation",
+      "Toxic",
+      "Wide Guard",
+      "Light Screen"
+     ]
+    },
+    {
+     "species": "Overqwil",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Adamant",
+     "evs": [
+      1,
+      32,
+      0,
+      0,
+      1,
+      32
+     ],
+     "moves": [
+      "Crunch",
+      "Poison Jab",
+      "Aqua Jet",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Venusaur",
+     "item": "Venusaurite",
+     "ability": "Chlorophyll",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      10,
+      21,
+      0,
+      3
+     ],
+     "moves": [
+      "Giga Drain",
+      "Sludge Bomb",
+      "Earth Power",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Focus Sash",
+     "ability": "Cursed Body",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Sludge Bomb",
+      "Shadow Ball",
+      "Dazzling Gleam",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Fake Out",
+      "Rock Tomb",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Fire sun",
+   "gimmick": "six Fire types under sun from Torkoal and Mega Charizard Y (Water hits halved): Eruption, Heat Wave from three more, Gale Wings Tailwind from Talonflame, Quiver Dance Volcarona; the engine picks the four",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Torkoal",
+     "item": "Charcoal",
+     "ability": "Drought",
+     "nature": "Quiet",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Eruption",
+      "Heat Wave",
+      "Earth Power",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Charizard",
+     "item": "Charizardite Y",
+     "ability": "Blaze",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Heat Wave",
+      "Solar Beam",
+      "Scorching Sands",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Throat Chop"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Shuca Berry",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Heat Wave",
+      "Earth Power",
+      "Flash Cannon",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Talonflame",
+     "item": "Sharp Beak",
+     "ability": "Gale Wings",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Tailwind",
+      "Brave Bird",
+      "Will-O-Wisp",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Volcarona",
+     "item": "Lum Berry",
+     "ability": "Flame Body",
+     "nature": "Modest",
+     "evs": [
+      21,
+      0,
+      15,
+      5,
+      1,
+      24
+     ],
+     "moves": [
+      "Quiver Dance",
+      "Fiery Dance",
+      "Giga Drain",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Water rain",
+   "gimmick": "six Water types under Pelipper's rain (Fire hits halved): Mega Swampert's Swift Swim, Choice Band Basculegion's Last Respects, Liquid Voice Primarina, Intimidate Gyarados and Rotom-Wash for the Grass and Electric hits; the engine picks the four",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Pelipper",
+     "item": "Damp Rock",
+     "ability": "Drizzle",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Hurricane",
+      "Weather Ball",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Swampert",
+     "item": "Swampertite",
+     "ability": "Torrent",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Liquidation",
+      "High Horsepower",
+      "Ice Punch",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Basculegion",
+     "item": "Choice Band",
+     "ability": "Adaptability",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Flip Turn"
+     ]
+    },
+    {
+     "species": "Primarina",
+     "item": "Mystic Water",
+     "ability": "Liquid Voice",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Icy Wind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rotom-Wash",
+     "item": "Sitrus Berry",
+     "ability": "Levitate",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      12,
+      22,
+      0
+     ],
+     "moves": [
+      "Hydro Pump",
+      "Thunderbolt",
+      "Will-O-Wisp",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Gyarados",
+     "item": "Lum Berry",
+     "ability": "Intimidate",
+     "nature": "Adamant",
+     "evs": [
+      1,
+      32,
+      0,
+      0,
+      1,
+      32
+     ],
+     "moves": [
+      "Waterfall",
+      "Ice Fang",
+      "Thunder Wave",
+      "Protect"
+     ]
+    }
+   ]
   }
  ]
 }

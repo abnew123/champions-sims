@@ -9,6 +9,9 @@ native/champ/target*/
 # Stable sim binaries stay local (macOS builds); their sources are native/champ/src_battle_v*.tar.gz and the git history
 native/champ/bin/*
 !native/champ/bin/*.sha256
+# Source bundles from v32 on stay local: they record the Mac user as file owner (v1 to v31, already tracked, were rebuilt without it).
+# To commit one, rebuild it with tar --uid 0 --gid 0 --uname "" --gname "" and add it with -f.
+native/champ/src_battle_*.tar.gz
 
 # Generated, large and reproducible: sim results, starting positions, engine test cases, logs
 /results/

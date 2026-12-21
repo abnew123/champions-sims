@@ -6,8 +6,8 @@ This folder is the machinery behind the **Trick Room Six** sheet (Pokémon Champ
   `trsheet/HANDOFF.md`), "Battle sim" owns the full-battle simulator and planner (`native/champ/`, the position value, replay analysis;
   sections "Full 4v4 battle sim" and "Double Protect, real-game value weights" below), "Team search" owns `teamsearch/`, and "Eval bar"
   owns `evalbar/` (a chess-style evaluation bar for games; start at `evalbar/HANDOFF.md`). They coordinate by SendMessage.
-- **Git (since 2026-10-05):** the folder is a git repo (branch `main`) with a private GitHub remote, `abnew123/champions-sims`; the user
-  reviews it before it goes public. Each thread commits its own area with explicit paths (no `git add -A`) and **pushes `main` after
+- **Git (since 2026-10-05):** the folder is a git repo (branch `main`) with a **public** GitHub remote, `abnew123/champions-sims`
+  (public since 2026-10-14; the user is keeping it so), so every push is visible to anyone at once. Each thread commits its own area with explicit paths (no `git add -A`) and **pushes `main` after
   each commit without asking** (the user, 2026-10-07, 11:40 pm: "let's just push continuously, don't ask me"; a push carries every
   thread's commits, the pre-commit privacy hooks are the gate). Keep names out of everything tracked: write "the user" or "the player", never a real name, the Mac username, absolute `/Users/`
   paths or an email, and no other people's names either (opponents, Showdown usernames, tournament players). `.gitignore` keeps out
@@ -17,10 +17,11 @@ This folder is the machinery behind the **Trick Room Six** sheet (Pokémon Champ
   **Privacy hooks (since 2026-10-05, 6:50 pm):** `.githooks/pre-commit` and `commit-msg` run `tools/privacy_scan.py`, which refuses a
   commit whose added lines, file names or message carry an email, an absolute `/Users/` path, an IP or EC2 address, a key, a Showdown
   replay line with a username, or any string in the private list `.git/private-patterns.txt` (one case-insensitive regex per line; the
-  user's names, opponents' names, key-pair names; it is in the git directory, never tracked, shared by every worktree). Installed with
+  user's names, opponents' names, key-pair names; it is in the git directory, never tracked, shared by every worktree). The scan does not look inside
+  archives: make source tarballs with `tar --uid 0 --gid 0 --uname "" --gname "" ...`, or they record the Mac username. Installed with
   `python3 tools/privacy_scan.py install` (sets `core.hooksPath` to the absolute `.githooks` path, so the Eval bar worktree runs the
   same hooks); a refusal lists `file:line: what: the line`; fix the text, never `--no-verify`. Add a new private string by appending a
-  line to that file. Pre-public checks: `python3 tools/privacy_scan.py tree` (every tracked file) and `history origin/main` (every
+  line to that file. Full checks: `python3 tools/privacy_scan.py tree` (every tracked file) and `history origin/main` (every
   pushed commit, added lines and messages); on 2026-10-05 the latter finds one thing to purge, an AWS key-pair name in `cc65069`.
 - **Current battle-sim setup (final as of 2026-10-05, for every team; amended the same day: v13 and `RACE_TIES=avg`).** From `pssim/`:
   `RACE_TIES=avg DP2=1 RACE=1 CALC_DATA=../native/champions_data.json BATTLE_ANTICIPATE=1 EG_VALUE=egvalue9.json GRID_DIR=<the team's

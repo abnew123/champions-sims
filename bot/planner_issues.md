@@ -207,7 +207,7 @@ for opponents (a last Pokemon stalling, lost games played out) is fixed on the s
     the solved mixes). Today's EVAL_ADAPT staging is the special case "refine by rolls, top options only". Order: after v29; first cut
     = refine by rolls with the priority rule + value_se output (no depth), then depth for the top cells; the Eval bar scores budgets
     1 / 5 / 15 / 60 s on the 461 bot games and the replays to see where the gain flattens.
-19. **Trick Room into a known Imprison (lyph88, Bo3 …2698115565 / …2698116132, 2026-10-14; the opponent asked why we kept clicking
+19. **Trick Room into a known Imprison (one opponent, Bo3 …2698115565 / …2698116132, 2026-10-14; the opponent asked why we kept clicking
     Trick Room).** Their Timid Indeedee (Imprison, Trick Room on the sheet) led both games and Imprisoned first; our Farigiraf's Trick
     Room was blocked both times. Rebuilt turn 1: the bot predicted Imprison 71% and still played Trick Room 81%. (a) The value features'
     Trick Room potential ignores an opposing Imprison holder that knows Trick Room, so the Imprisoned position still reads as a live
@@ -217,7 +217,7 @@ for opponents (a last Pokemon stalling, lost games played out) is fixed on the s
     **(a) checked, 2026-10-14 morning:** the value features already saw an Imprison on an *active* Trick Room setter: end_turn's
     disable pass marks the Imprisoned Trick Room disabled at every searched leaf, and the potentials skip disabled moves. plan.rs
     `imprisoned()` now also covers bench setters and positions loaded without the disable refresh (features 25 / f0[16]: 1.0 -> 0.0 on a
-    hand-built Imprison position), but the lyph88 decision is unchanged to 4 decimals: by the engine's values Trick Room (0.511) is still
+    hand-built Imprison position), but the decision in that match is unchanged to 4 decimals: by the engine's values Trick Room (0.511) is still
     a little better than Thunderbolt (0.504) against a 71% Imprison, because Trick Room wins big when they do not Imprison. The real
     gap is (b): a human who led Imprison in game 1 does it again; the mixed-strategy opponent does not.
     **(b) not to be done (the user, 2026-10-14):** no Bo3 match memory; the bot keeps treating each game of a match on its own.

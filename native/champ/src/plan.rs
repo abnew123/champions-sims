@@ -104,7 +104,7 @@ pub fn load_cfg(grid_dir: &str) -> Cfg {
 /// stages (Keen Eye, Mind's Eye and Unaware ignore evasion; an Unaware target ignores accuracy), Compound Eyes, Hustle (physical),
 /// Victory Star, Wide Lens, the target's Bright Powder, Sand Veil and Snow Cloak (not against Mold Breaker and its kin), Gravity. Capped
 /// at 1. d None: no particular target (the target's side of it left out).
-/// the move is blocked for side s by an active foe holding Imprison that knows it (planner_issues 19, 2026-10-14: lyph88's Imprison
+/// the move is blocked for side s by an active foe holding Imprison that knows it (planner_issues 19, 2026-10-14: an opponent's Imprison
 /// Indeedee; the Trick Room potential still credited our Farigiraf, so the Imprisoned position read as a live Trick Room plan). Bench
 /// Pokemon count too: Imprison stops them as soon as they come in, for as long as the Imprisoner stays.
 pub(crate) fn imprisoned(b: &Battle, s: u8, mv: &str) -> bool {

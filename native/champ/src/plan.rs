@@ -948,6 +948,11 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
         "simplebeam" => boosted || ["truant", "slowstart", "defeatist", "klutz"].contains(&ab),
         // v61 (the ladder's Primarina Aqua Jet / Latios Flip Turn into Weak Armor Armarouge, ~490 games, 58-67%): Aqua Jet and Flip Turn too
         "uturn" | "grassyglide" | "aquajet" | "flipturn" => ab == "weakarmor" || ab == "stamina",
+        // v62 (the user, 2026-12-19, a meme team from the ladder's Whimsicott Beat Up into its own Terrakion: 714 teams, 55%): Beat Up
+        // into a Justified partner always (the rest of the Beat Up rule below stays behind PARTNER_EXTRA); and a move that always crits
+        // into an Anger Point partner (Froslass Frost Breath into Paldean Tauros: +6 Attack)
+        "beatup" if ab == "justified" => true,
+        "frostbreath" | "stormthrow" | "wickedblow" | "surgingstrikes" | "flowertrick" => ab == "angerpoint",
         "beatup" if partner_extra() => {
             let dark_se = p.types.iter().chain(std::iter::once(&p.added_type)).filter(|t| !t.is_empty()).map(|t| b.dex.effectiveness("Dark", t)).sum::<i64>() > 0;
             ab == "justified" || ab == "stamina" || p.move_slots.iter().any(|x| x.id == "ragefist") || (p.item == "weaknesspolicy" && dark_se)

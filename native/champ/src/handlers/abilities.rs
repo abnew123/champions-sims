@@ -468,5 +468,9 @@ pub fn register(r: &mut Reg) {
     h!(r, Ability, "sandveil", "onImmunity", |b, a| { if a.relay == RV::S(id("sandstorm")) { return RV::B(false); } RV::Undef });
     h!(r, Ability, "sandveil", "onModifyAccuracy", |b, a| { if let RV::N(_) = a.relay { if b.effective_weather() == "sandstorm" { return b.cm(3277.0, 4096.0); } } RV::Undef });
     h!(r, Ability, "justified", "onDamagingHit", |b, a| { if b.am(a.am()).mtype == "Dark" { b.boost(vec![(0, 1)], None, None, None, false, false); } RV::Undef });
+    // v62 (the user, 2026-12-19, a meme team from the ladder's Froslass Frost Breath into its own Paldean Tauros): a critical hit maxes
+    // the holder's Attack, as Showdown's onHit (a surviving holder only)
+    h!(r, Ability, "angerpoint", "onDamagingHit", |b, a| { let (t, am) = (a.t(), a.am()); let sl = b.slot_name(t);
+        if b.p(t).hp > 0 && b.amm(am).hd(sl).crit { b.boost(vec![(0, 12)], Some(t), Some(t), None, false, false); } RV::Undef });
     h!(r, Ability, "megasol", "onWeatherModifyDamage", |b, a| { sun_weather_mod(b, a); a.relay.clone() });
 }

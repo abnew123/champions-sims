@@ -23,7 +23,7 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            about as often as one main-pool team). Never dropped for a bad record; at each daily rotation, once a team has MEME_MIN
            games (Bo1 games and Bo3 games): promoted into the main pool when its edge is at least the main pool's average (results as
            the main pool counts them: Bo1 games and finished Bo3 matches against their Elo expectations; it then rotates like any team,
-           its meme results counted), removed when it has won MEME_DEAD or fewer ("meme teams aren't that interesting if they can't
+           its meme results counted), removed when it has won under MEME_DEAD of them ("meme teams aren't that interesting if they can't
            at least pop off now and then"); either way the next unused design takes the slot. bot/out/meme_state.json lists the
            promoted and removed (with their records); a team the server rejects counts as removed. `python3 bot/md_rotate.py memes`
            prints each meme team's record.
@@ -39,7 +39,7 @@ LIVE, SEED = os.path.join(OUT, 'md_pool_live.json'), os.path.join(OUT, 'md_pool.
 DROPPED, STATE, LOG = os.path.join(OUT, 'md_pool_dropped.json'), os.path.join(OUT, 'md_rotate_state.json'), os.path.join(OUT, 'md_rotate.log')
 HIST = os.path.join(OUT, 'md_pool_hist')
 MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path.join(OUT, 'meme_pool_live.json'), os.path.join(OUT, 'meme_state.json')
-MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 2, 100
+MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
 HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
@@ -197,7 +197,7 @@ def meme_records():
 
 def do_memes(dry=False, rotate=True):
     """fill the meme slots; with rotate, first promote and remove (MEME_MIN games: edge at least the main pool's average -> main pool;
-    MEME_DEAD wins or fewer -> out). Returns the teams promoted."""
+    under MEME_DEAD of them won -> out). Returns the teams promoted."""
     designs = json.load(open(MEME_DEF))['teams']; live = json.load(open(MEME_LIVE)) if os.path.exists(MEME_LIVE) else []
     S = meme_state(); R = meme_records() if live else {}
     rejected = json.load(open(os.path.join(OUT, 'rejected_teams.json'))) if os.path.exists(os.path.join(OUT, 'rejected_teams.json')) else []
@@ -208,8 +208,8 @@ def do_memes(dry=False, rotate=True):
         rec = {k: r[k] for k in ('games', 'wins', 'n', 'raw', 'post')}
         if t['name'] in rejected:
             say(f"{tag}: {t['name']} out (the server rejected it)"); S['removed'].append({'name': t['name'], 'when': stamp, 'why': 'rejected', 'record': rec})
-        elif rotate and r['games'] >= MEME_MIN and r['wins'] <= MEME_DEAD:
-            say(f"{tag}: {fmt(t, r)} out: {MEME_DEAD} or fewer wins"); S['removed'].append({'name': t['name'], 'when': stamp, 'why': 'no pop-off', 'record': rec})
+        elif rotate and r['games'] >= MEME_MIN and r['wins'] < MEME_DEAD * r['games']:
+            say(f"{tag}: {fmt(t, r)} out: under {MEME_DEAD:.0%} wins"); S['removed'].append({'name': t['name'], 'when': stamp, 'why': 'no pop-off', 'record': rec})
         elif rotate and r['games'] >= MEME_MIN and r['n'] and r['post'] >= 0:
             say(f"{tag}: {fmt(t, r)} promoted into the main pool"); S['promoted'].append({'name': t['name'], 'when': stamp, 'record': rec}); promote.append(t)
         else: keep.append(t)

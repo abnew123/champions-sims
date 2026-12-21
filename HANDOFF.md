@@ -1911,7 +1911,8 @@ registrations since its second version) and checks reachability of real logs in 
     - A meme team is never dropped for a weak edge.
     - At 15+ games (Bo1 games and each Bo3 game), it is promoted into the main pool when its edge over its Elo expectation is at
       least the main pool's average. Its meme results then count toward the main pool's edge.
-    - At 15+ games with 2 or fewer wins, it is removed: no pop-off.
+    - At 15+ games with under 20% wins, it is removed: no pop-off (the user, 2026-12-21; until then 2 or fewer wins, which let All Steel
+      and Kaboom, both 3-25, keep their slots).
     - A team the server rejects is removed.
     - Either way the next unused design takes the slot. bot/out/meme_state.json records who went where and with what record.
     - `python3 bot/md_rotate.py memes` prints the records.

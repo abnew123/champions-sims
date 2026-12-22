@@ -2087,6 +2087,735 @@
      ]
     }
    ]
+  },
+  {
+   "name": "md meme Water Compaction Heatran",
+   "gimmick": "Greninja's Water Shuriken into its own Mega Heatran: in M-D Mega Heatran has Water Compaction, so every hit is +2 Defense (up to +6 from one Shuriken) before the Heat Waves; Alolan Ninetales' Aurora Veil, Latias' Tailwind. A ladder six as its Bo3 team sheets show it (Greninja Water Shuriken into Mega Heatran: 138 players; this six 15-9 over 18 players)",
+   "bring": {
+    "lead": [
+     "Greninja-Bond",
+     "Heatran"
+    ],
+    "back": [
+     "Rillaboom",
+     "Sneasler"
+    ]
+   },
+   "opening": {
+    "Greninja": {
+     "move": "Water Shuriken",
+     "target": "Heatran"
+    },
+    "Heatran": {
+     "mega": true,
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Greninja-Bond",
+     "item": "Focus Sash",
+     "ability": "Battle Bond",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Water Shuriken",
+      "Dark Pulse",
+      "Icy Wind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Heatran",
+     "item": "Heatranite",
+     "ability": "Flash Fire",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Heat Wave",
+      "Earth Power",
+      "Flash Cannon",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Latias",
+     "item": "Sitrus Berry",
+     "ability": "Levitate",
+     "nature": "Calm",
+     "evs": [
+      32,
+      0,
+      2,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Mist Ball",
+      "Recover",
+      "Tailwind"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "High Horsepower",
+      "Wood Hammer"
+     ]
+    },
+    {
+     "species": "Ninetales-Alola",
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Aurora Veil",
+      "Blizzard",
+      "Freeze-Dry",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "Grassy Seed",
+     "ability": "Unburden",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Dire Claw",
+      "Protect",
+      "Swords Dance"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Simple Dondozo",
+   "gimmick": "Latios' Simple Beam onto its own Dondozo as it switches in, then Tatsugiri comes in behind it: Commander's +2 to every stat lands as +4, and Body Press hits off +4 Defense. A ladder six rebuilt from its Bo1 games (7-3; moves and items as they showed, natures and spreads guessed, Garchomp's other two moves ours)",
+   "bring": {
+    "lead": [
+     "Latios",
+     "Volcarona"
+    ],
+    "back": [
+     "Dondozo",
+     "Tatsugiri-Droopy"
+    ]
+   },
+   "opening": {
+    "Latios": {
+     "move": "Simple Beam",
+     "target": "Dondozo"
+    },
+    "Dondozo": {}
+   },
+   "sets": [
+    {
+     "species": "Latios",
+     "item": "Haban Berry",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Simple Beam",
+      "Ice Beam",
+      "Draco Meteor",
+      "Tailwind"
+     ]
+    },
+    {
+     "species": "Volcarona",
+     "item": "Charti Berry",
+     "ability": "Flame Body",
+     "nature": "Modest",
+     "evs": [
+      21,
+      0,
+      15,
+      5,
+      1,
+      24
+     ],
+     "moves": [
+      "Heat Wave",
+      "Giga Drain",
+      "Quiver Dance",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Dondozo",
+     "item": "Leftovers",
+     "ability": "Unaware",
+     "nature": "Impish",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Body Press",
+      "Order Up",
+      "Wave Crash",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Tatsugiri-Droopy",
+     "item": "Focus Sash",
+     "ability": "Commander",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Icy Wind",
+      "Muddy Water",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Corviknight",
+     "item": "Rocky Helmet",
+     "ability": "Unnerve",
+     "nature": "Impish",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Brave Bird",
+      "Iron Head",
+      "Bulk Up",
+      "Roost"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Garchompite Z",
+     "ability": "Rough Skin",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Earth Power",
+      "Draco Meteor",
+      "Flamethrower",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme No Guard Fissure",
+   "gimmick": "Mega Hawlucha's Entrainment hands its own Snorlax No Guard, and Fissure never misses (Stockpile into Body Press besides); Hawlucha's No Guard Cross Chop too. A ladder six rebuilt from its Bo1 games (3-0 over 2 players; moves and items as they showed, the rest ours)",
+   "bring": {
+    "lead": [
+     "Hawlucha",
+     "Snorlax"
+    ],
+    "back": [
+     "Annihilape",
+     "Rillaboom"
+    ]
+   },
+   "opening": {
+    "Hawlucha": {
+     "move": "Entrainment",
+     "target": "Snorlax",
+     "mega": true
+    },
+    "Snorlax": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Hawlucha",
+     "item": "Hawluchanite",
+     "ability": "Mold Breaker",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Entrainment",
+      "Cross Chop",
+      "Brave Bird",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Snorlax",
+     "item": "Leftovers",
+     "ability": "Thick Fat",
+     "nature": "Relaxed",
+     "evs": [
+      21,
+      0,
+      31,
+      0,
+      14,
+      0
+     ],
+     "moves": [
+      "Fissure",
+      "Body Press",
+      "Stockpile",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Annihilape",
+     "item": "Sitrus Berry",
+     "ability": "Defiant",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Rage Fist",
+      "Close Combat",
+      "Gunk Shot",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Assault Vest",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Grassy Glide",
+      "High Horsepower",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Froslass",
+     "item": "Froslassite",
+     "ability": "Cursed Body",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Blizzard",
+      "Aurora Veil",
+      "Icy Wind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Regieleki",
+     "item": "Magnet",
+     "ability": "Transistor",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Electroweb",
+      "Thunderbolt",
+      "Volt Switch",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Gravity",
+   "gimmick": "Sableye's Prankster Gravity makes the shaky moves sure: Alolan Ninetales' Hypnosis, Zoroark's Focus Blast and Greninja's Hydro Pump hit (x5/3 accuracy), and Flying types and Levitate come down to Ground moves. A ladder six rebuilt from its Bo1 games (7-1 over 3 players; moves and items as they showed, natures and spreads guessed)",
+   "bring": {
+    "lead": [
+     "Sableye",
+     "Ninetales-Alola"
+    ],
+    "back": [
+     "Greninja-Bond",
+     "Registeel"
+    ]
+   },
+   "opening": {
+    "Sableye": {
+     "move": "Gravity"
+    },
+    "Ninetales-Alola": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Sableye",
+     "item": "Eject Button",
+     "ability": "Prankster",
+     "nature": "Careful",
+     "evs": [
+      32,
+      2,
+      0,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Gravity",
+      "Fake Out",
+      "Encore",
+      "Quash"
+     ]
+    },
+    {
+     "species": "Ninetales-Alola",
+     "item": "Light Clay",
+     "ability": "Snow Warning",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Hypnosis",
+      "Blizzard",
+      "Freeze-Dry",
+      "Aurora Veil"
+     ]
+    },
+    {
+     "species": "Greninja-Bond",
+     "item": "Greninjite",
+     "ability": "Battle Bond",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Hydro Pump",
+      "Blizzard",
+      "Dark Pulse",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Registeel",
+     "item": "Leftovers",
+     "ability": "Clear Body",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      2,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Iron Defense",
+      "Body Press",
+      "Heavy Slam",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Zoroark-Hisui",
+     "item": "Focus Sash",
+     "ability": "Illusion",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Shadow Ball",
+      "Focus Blast",
+      "Hyper Beam",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "White Herb",
+     "ability": "Unburden",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Dire Claw",
+      "Fake Out",
+      "Rock Slide"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Copycat Commander",
+   "gimmick": "Metagross explodes on turn 1 while Tatsugiri Endures it; Dondozo comes in and Tatsugiri hops in for +2 to every stat; Tatsugiri's Toxic Orb then finishes it off inside Dondozo, which frees the slot for Mega Latias to Psych Up the boosts and fire Stored Power off them (Flamigo's Costar would copy them on entry). A ladder six rebuilt from its Bo1 games (5-1 over 3 players; Flamigo's and Glimmora's fourth moves ours)",
+   "bring": {
+    "lead": [
+     "Metagross",
+     "Tatsugiri"
+    ],
+    "back": [
+     "Dondozo",
+     "Latias"
+    ]
+   },
+   "opening": {
+    "Metagross": {
+     "move": "Explosion"
+    },
+    "Tatsugiri": {
+     "move": "Endure"
+    }
+   },
+   "sets": [
+    {
+     "species": "Metagross",
+     "item": "Life Orb",
+     "ability": "Clear Body",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Iron Head",
+      "Psychic Fangs",
+      "Hammer Arm",
+      "Explosion"
+     ]
+    },
+    {
+     "species": "Tatsugiri",
+     "item": "Toxic Orb",
+     "ability": "Commander",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Endure",
+      "Draco Meteor",
+      "Muddy Water",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Dondozo",
+     "item": "Leftovers",
+     "ability": "Unaware",
+     "nature": "Impish",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Order Up",
+      "Wave Crash",
+      "Earthquake",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Latias",
+     "item": "Latiasite",
+     "ability": "Levitate",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Psych Up",
+      "Stored Power",
+      "Dragon Pulse",
+      "Recover"
+     ]
+    },
+    {
+     "species": "Flamigo",
+     "item": "Sitrus Berry",
+     "ability": "Costar",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Dual Wingbeat",
+      "Throat Chop",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Glimmora",
+     "item": "Focus Sash",
+     "ability": "Toxic Debris",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Power Gem",
+      "Sludge Bomb",
+      "Mortal Spin",
+      "Spiky Shield"
+     ]
+    }
+   ]
   }
  ]
 }

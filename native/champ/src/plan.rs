@@ -945,7 +945,13 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
         // Evolution has Contrary counts too, as it Mega Evolves before any move that turn
         "charm" | "faketears" | "partingshot" => ab == "contrary" || mega_ab0(b, a) == Some("contrary"),
         "psychup" => boosted,
-        "simplebeam" => boosted || ["truant", "slowstart", "defeatist", "klutz"].contains(&ab),
+        // v63 (the user, 2026-12-21, meme teams from the ladder's Latios Simple Beam into its own Dondozo, 72 players): also into a
+        // Dondozo while a Commander Tatsugiri is on our team, so Commander's +2 to every stat lands doubled
+        "simplebeam" => boosted || ["truant", "slowstart", "defeatist", "klutz"].contains(&ab)
+            || (p.species.starts_with("dondozo") && b.sides[s as usize].pokemon.iter().any(|x| x.ability == "commander" && !x.fainted)),
+        // v63 (the ladder's Greninja Water Shuriken into its own Mega Heatran, 138 players): Water Shuriken into a Water Compaction
+        // partner, or one whose Mega Evolution has it, without PARTNER_WATERCOMP (each hit +2 Defense)
+        "watershuriken" => ab == "watercompaction" || mega_ab0(b, a) == Some("watercompaction"),
         // v61 (the ladder's Primarina Aqua Jet / Latios Flip Turn into Weak Armor Armarouge, ~490 games, 58-67%): Aqua Jet and Flip Turn too
         "uturn" | "grassyglide" | "aquajet" | "flipturn" => ab == "weakarmor" || ab == "stamina",
         // v62 (the user, 2026-12-19, a meme team from the ladder's Whimsicott Beat Up into its own Terrakion: 714 teams, 55%): Beat Up

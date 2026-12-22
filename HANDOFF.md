@@ -1935,6 +1935,23 @@ registrations since its second version) and checks reachability of real logs in 
     champ-bot-2026-12-19 (= v62) since 2026-12-19 11:20 pm. Self-play (v62, budget 20,000, the same 12 opponents as v61's tests):
     Beat Up Terrakion 7/12 free, 7/12 forced (forced value 0.448 vs its own mix 0.426); Frost Breath Tauros 2/12 free, 1/12 forced
     (0.242 vs 0.240; Froslass is slow and Tauros is often hit first); Mono-Poison 3/12; Mono-Fire sun 4/12; Mono-Water rain 4/12.
+  - Five more (2026-12-21, the user: "we should probably make some more meme teams"), queued after Mono-Water rain, all ladder sixes
+    built around a ladder ally combo: Water Compaction Heatran (Greninja Water Shuriken into Mega Heatran, whose M-D ability is Water
+    Compaction; the six's Bo3 sheets), Simple Dondozo (Latios Simple Beam onto Dondozo as it switches in, then Tatsugiri's Commander +2s
+    land doubled), No Guard Fissure (Mega Hawlucha Entrainment onto Snorlax), Gravity (Prankster Gravity: Hypnosis, Focus Blast, Hydro
+    Pump, Hyper Beam sure), Copycat Commander (Metagross Explosion while Tatsugiri Endures; Toxic Orb then KOs Tatsugiri inside Dondozo,
+    which frees the slot for Mega Latias' Psych Up and Stored Power). Bo1 rebuilds: moves and items as their games showed, natures and
+    spreads guessed; the Bo1 reconstruction must allow for Illusion (Hisuian Zoroark's moves showed under its teammates' names).
+    Openings on all but none needed for Simple Dondozo's ladder turn-1 line (Simple Beam into the incoming Dondozo; the engine aims only
+    at a partner already in, so the opening fires on turn 2 or 3).
+  - Engine v63 (= v62 + Simple Beam into a Dondozo while a Commander Tatsugiri is on the team; Water Shuriken into a Water Compaction
+    partner or one whose Mega has it, without PARTNER_WATERCOMP). Identical to the live engine on 24 recent bot positions; the bot's
+    link -> champ-bot-2026-12-21 (= v63) since 2026-12-21 8:19 pm. Self-play (v63, budget 20,000, the same 12 opponents), free /
+    turn-1 opening forced (forced value vs the engine's own mix): Water Compaction Heatran 4/12 (Shuriken into Heatran in 1) / 3/12
+    (0.25 vs 0.33); Gravity 0/12 (Gravity in 3) / 2/12 (0.23 vs 0.30); No Guard Fissure 2/12 (Entrainment never) / 6/12 (0.25 vs 0.28;
+    Fissure KOs in 9 of 12); Copycat Commander 2/12 (Explosion in 2) / 3/12 (0.22 vs 0.47); Simple Dondozo 3/12 (Simple Beam never).
+    The openings stay, as for Kaboom and Slow Start fix: the engine seldom plays these combos on its own, and a meme team plays its
+    combo (the user, 2026-12-18); only Charm Staraptor, whose combo the engine plays itself, has none.
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1
   bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
   loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /

@@ -1942,8 +1942,8 @@ registrations since its second version) and checks reachability of real logs in 
     Pump, Hyper Beam sure), Copycat Commander (Metagross Explosion while Tatsugiri Endures; Toxic Orb then KOs Tatsugiri inside Dondozo,
     which frees the slot for Mega Latias' Psych Up and Stored Power). Bo1 rebuilds: moves and items as their games showed, natures and
     spreads guessed; the Bo1 reconstruction must allow for Illusion (Hisuian Zoroark's moves showed under its teammates' names).
-    Openings on all but none needed for Simple Dondozo's ladder turn-1 line (Simple Beam into the incoming Dondozo; the engine aims only
-    at a partner already in, so the opening fires on turn 2 or 3).
+    All five have openings. Simple Dondozo's can't copy the ladder's turn-1 line (Simple Beam into the incoming Dondozo; the engine aims
+    only at a partner already in), so it fires on turn 2 or 3 once both are in.
   - Engine v63 (= v62 + Simple Beam into a Dondozo while a Commander Tatsugiri is on the team; Water Shuriken into a Water Compaction
     partner or one whose Mega has it, without PARTNER_WATERCOMP). Identical to the live engine on 24 recent bot positions; the bot's
     link -> champ-bot-2026-12-21 (= v63) since 2026-12-21 8:19 pm. Self-play (v63, budget 20,000, the same 12 opponents), free /

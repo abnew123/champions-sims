@@ -347,8 +347,17 @@ function experimentTeam() {
     // pools, one drawn by weight each match, then a team from it by the teams' own "weight" (default 1; bot/md_rotate.py sets the M-D
     // pool's from results, 2026-12-13, the user: "play the worst teams less"); the arm is the pool's (a pool missing or empty is skipped)
     if (F.pools) {
-      const ps = F.pools.map(q => { let t = []; try { t = JSON.parse(fs.readFileSync(path.join(ROOT, q.pool))).filter(x => !rejected.includes(x.name)); } catch (e) {} return {...q, teams: t}; })
+      let ps = F.pools.map(q => { let t = []; try { t = JSON.parse(fs.readFileSync(path.join(ROOT, q.pool))).filter(x => !rejected.includes(x.name)); } catch (e) {} return {...q, teams: t}; })
         .filter(q => q.teams.length && (q.weight == null ? 1 : q.weight) > 0);
+      // the meme hour (2026-12-23, the user: "let's do 1 meme hour a day and not play the meme teams during normal play"): E.meme_hour
+      // {start: "HH:MM" in the Mac's local time, minutes, arm}: inside the window only that arm's pools are drawn (the others when those
+      // are empty or all rejected), outside it never
+      const MH = E.meme_hour;
+      if (MH && MH.arm && MH.start) {
+        const [h, m] = MH.start.split(':').map(Number), d = new Date(), now = d.getHours() * 60 + d.getMinutes();
+        const on = (now - (h * 60 + m) + 1440) % 1440 < (MH.minutes || 60), mine = ps.filter(q => q.arm === MH.arm);
+        ps = on ? (mine.length ? mine : ps) : ps.filter(q => q.arm !== MH.arm);
+      }
       if (!ps.length) return null;
       const draw = w => { let r = Math.random() * w.reduce((a, b) => a + b, 0), k = 0; while (k < w.length - 1 && r >= w[k]) { r -= w[k]; k++; } return k; };
       const k = draw(ps.map(q => q.weight == null ? 1 : q.weight)), T = ps[k].teams;

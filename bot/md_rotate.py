@@ -19,8 +19,8 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            in the pool (the same six species holding the same items) or dropped before is skipped. Names: "md ladder-MMDD #k".
   memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
            rotation): bot/out/meme_pool_live.json, MEME_SLOTS teams from bot/meme_teams.json in its order, each with its own fixed
-           bring (brain.preview), weight 1, drawn as their own pool (bot/experiment.json, arm 'meme', pool weight 0.05: each meme team
-           about as often as one main-pool team). Never dropped for a bad record; at each daily rotation, once a team has MEME_MIN
+           bring (brain.preview), weight 1, drawn as their own pool (bot/experiment.json, arm 'meme'): only in the daily meme hour
+           (experiment.json "meme_hour", the user 2026-12-23; before that at pool weight 0.05 all day). Never dropped for a bad record; at each daily rotation, once a team has MEME_MIN
            games (Bo1 games and Bo3 games): promoted into the main pool when its edge is at least the main pool's average (results as
            the main pool counts them: Bo1 games and finished Bo3 matches against their Elo expectations; it then rotates like any team,
            its meme results counted), removed when it has won under MEME_DEAD of them ("meme teams aren't that interesting if they can't

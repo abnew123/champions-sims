@@ -1906,8 +1906,11 @@ registrations since its second version) and checks reachability of real logs in 
   - Live 2026-12-18 ~7 pm: the bot's engine link native/champ/bin/battlesim-champ29-bot -> champ-bot-2026-12-18 (= champ-battle-v61,
     sha256 594ea79b...; was champ-bot-2026-12-07 = v57); bot/experiment.json draws the meme pool in both M-D formats; both clients
     restarted for brain.py / position.py; the md_rotate loop restarted and filled bot/out/meme_pool_live.json.
-  - bot/out/meme_pool_live.json holds the five in play (weight 1 each), drawn as a third pool in bot/experiment.json (arm "meme", pool
-    weight 0.05: each meme team about as often as one main-pool team). brain.preview plays a team's "bring" when it has one.
+  - bot/out/meme_pool_live.json holds the five in play (weight 1 each), drawn as a third pool in bot/experiment.json (arm "meme").
+    brain.preview plays a team's "bring" when it has one.
+  - Since 2026-12-23 (the user: one meme hour a day, no meme teams in normal play): experiment.json "meme_hour" {start "21:00" in the
+    Mac's local time, minutes 60, arm "meme"}. bot/client.js draws only the meme pool inside that window (the other pools if every meme
+    team is rejected) and never outside it. Until then the meme pool was drawn all day at pool weight 0.05, plus hand-run meme-only hours.
   - bot/md_rotate.py `do_memes`, at each 3 am rotation:
     - A meme team is never dropped for a weak edge.
     - At 15+ games (Bo1 games and each Bo3 game), it is promoted into the main pool when its edge over its Elo expectation is at

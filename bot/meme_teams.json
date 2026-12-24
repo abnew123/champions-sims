@@ -2816,6 +2816,710 @@
      ]
     }
    ]
+  },
+  {
+   "name": "md meme Instruct Eruption",
+   "gimmick": "Oranguru sets Trick Room, then Instructs its own Torkoal: under Trick Room Torkoal moves first, and Instruct fires the sun Eruption a second time the same turn; Mega Mawile and Rhyperior hit hard under the room. A ladder six rebuilt from its Bo1 games (24-13 over 2 players; Instruct into Torkoal or Mega Camerupt: 31 players; moves and items as they showed, natures and spreads guessed, Torkoal's item ours)",
+   "bring": {
+    "lead": [
+     "Oranguru",
+     "Torkoal"
+    ],
+    "back": [
+     "Mawile",
+     "Rillaboom"
+    ]
+   },
+   "opening": {
+    "Oranguru": {
+     "move": "Trick Room"
+    },
+    "Torkoal": {
+     "move": "Eruption"
+    }
+   },
+   "sets": [
+    {
+     "species": "Oranguru",
+     "item": "Colbur Berry",
+     "ability": "Inner Focus",
+     "nature": "Sassy",
+     "evs": [
+      32,
+      0,
+      0,
+      2,
+      32,
+      0
+     ],
+     "moves": [
+      "Instruct",
+      "Trick Room",
+      "Psychic",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Torkoal",
+     "item": "Charcoal",
+     "ability": "Drought",
+     "nature": "Quiet",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Eruption",
+      "Weather Ball",
+      "Helping Hand",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Mawile",
+     "item": "Mawilite",
+     "ability": "Intimidate",
+     "nature": "Brave",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Play Rough",
+      "Iron Head",
+      "Swords Dance",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rhyperior",
+     "item": "Life Orb",
+     "ability": "Solid Rock",
+     "nature": "Brave",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "High Horsepower",
+      "Rock Slide",
+      "Ice Punch",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rillaboom",
+     "item": "Rocky Helmet",
+     "ability": "Grassy Surge",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Wood Hammer",
+      "Grassy Glide",
+      "U-turn"
+     ]
+    },
+    {
+     "species": "Sneasler",
+     "item": "Focus Sash",
+     "ability": "Poison Touch",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Fake Out",
+      "Close Combat",
+      "Poison Jab",
+      "U-turn"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Psych Up Stored Power",
+   "gimmick": "Registeel stacks Iron Defense and Amnesia behind Grimmsnarl's screens, then Mega Latias Psych Ups the boosts and sweeps with Stored Power (+20 power a boost). A ladder six as its Bo3 team sheets show it (89 sides, 52 players, 28-61)",
+   "bring": {
+    "lead": [
+     "Grimmsnarl",
+     "Registeel"
+    ],
+    "back": [
+     "Latias",
+     "Basculegion"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Registeel",
+     "item": "Leftovers",
+     "ability": "Clear Body",
+     "nature": "Impish",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Iron Defense",
+      "Amnesia",
+      "Body Press",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Latias",
+     "item": "Latiasite",
+     "ability": "Levitate",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Psych Up",
+      "Stored Power",
+      "Recover",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Grimmsnarl",
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      19,
+      0,
+      15,
+      0
+     ],
+     "moves": [
+      "Reflect",
+      "Light Screen",
+      "Parting Shot",
+      "Spirit Break"
+     ]
+    },
+    {
+     "species": "Kangaskhan",
+     "item": "Kangaskhanite",
+     "ability": "Scrappy",
+     "nature": "Adamant",
+     "evs": [
+      31,
+      32,
+      1,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Double-Edge",
+      "Sucker Punch",
+      "Rock Tomb"
+     ]
+    },
+    {
+     "species": "Basculegion",
+     "item": "Choice Band",
+     "ability": "Adaptability",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Last Respects",
+      "Wave Crash",
+      "Flip Turn",
+      "Aqua Jet"
+     ]
+    },
+    {
+     "species": "Politoed",
+     "item": "Choice Scarf",
+     "ability": "Drizzle",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Weather Ball",
+      "Ice Beam",
+      "Icy Wind",
+      "Rain Dance"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Contrary Malamar",
+   "gimmick": "Prankster Liepard's Fake Tears and Screech onto its own Mega Malamar: Contrary turns the drops into +2 Special Defense and +2 Defense, and Superpower's drops into +1 Attack and Defense; Sinistcha's Hospitality and Matcha Gotcha keep it up. A ladder six rebuilt from its Bo1 games (7-2; moves and items as they showed, natures and spreads guessed, Beedrill's set ours: it was never brought)",
+   "bring": {
+    "lead": [
+     "Liepard",
+     "Malamar"
+    ],
+    "back": [
+     "Arcanine-Hisui",
+     "Sinistcha"
+    ]
+   },
+   "opening": {
+    "Liepard": {
+     "move": "Fake Tears",
+     "target": "Malamar"
+    },
+    "Malamar": {
+     "mega": true,
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Liepard",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "evs": [
+      32,
+      0,
+      0,
+      0,
+      2,
+      32
+     ],
+     "moves": [
+      "Fake Tears",
+      "Screech",
+      "Thunder Wave",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Malamar",
+     "item": "Malamarite",
+     "ability": "Contrary",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Superpower",
+      "Knock Off",
+      "Topsy-Turvy",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Arcanine-Hisui",
+     "item": "Choice Scarf",
+     "ability": "Intimidate",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Flare Blitz",
+      "Rock Slide",
+      "Psychic Fangs",
+      "Extreme Speed"
+     ]
+    },
+    {
+     "species": "Sinistcha",
+     "item": "Colbur Berry",
+     "ability": "Hospitality",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Matcha Gotcha",
+      "Life Dew",
+      "Rage Powder",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Slowking-Galar",
+     "item": "Leftovers",
+     "ability": "Regenerator",
+     "nature": "Sassy",
+     "evs": [
+      32,
+      0,
+      2,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Eerie Spell",
+      "Sludge Bomb",
+      "Trick Room",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Beedrill",
+     "item": "Beedrillite",
+     "ability": "Swarm",
+     "nature": "Jolly",
+     "evs": [
+      1,
+      32,
+      0,
+      0,
+      1,
+      32
+     ],
+     "moves": [
+      "Poison Jab",
+      "U-turn",
+      "Drill Run",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Beat Up Stamina",
+   "gimmick": "Prankster Whimsicott's Beat Up into its own Archaludon: Stamina gives +1 Defense for each hit (one per healthy teammate), so it walls physical hits while Electro Shot fires at once in Pelipper's rain; Justified Terrakion takes Beat Up too. A ladder six rebuilt from its Bo1 games (6-0, one player; moves and items as they showed, natures, spreads and the unseen items guessed)",
+   "bring": {
+    "lead": [
+     "Whimsicott",
+     "Archaludon"
+    ],
+    "back": [
+     "Pelipper",
+     "Basculegion"
+    ]
+   },
+   "opening": {
+    "Whimsicott": {
+     "move": "Beat Up",
+     "target": "Archaludon"
+    },
+    "Archaludon": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Beat Up",
+      "Tailwind",
+      "Moonblast",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Archaludon",
+     "item": "Leftovers",
+     "ability": "Stamina",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      1,
+      5,
+      25,
+      3
+     ],
+     "moves": [
+      "Electro Shot",
+      "Dragon Pulse",
+      "Flash Cannon",
+      "Snarl"
+     ]
+    },
+    {
+     "species": "Pelipper",
+     "item": "Damp Rock",
+     "ability": "Drizzle",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Weather Ball",
+      "Hurricane",
+      "Wide Guard",
+      "Tailwind"
+     ]
+    },
+    {
+     "species": "Basculegion",
+     "item": "Choice Band",
+     "ability": "Adaptability",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Flip Turn",
+      "Last Respects",
+      "Aqua Jet"
+     ]
+    },
+    {
+     "species": "Terrakion",
+     "item": "Life Orb",
+     "ability": "Justified",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Rock Slide",
+      "High Horsepower",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Fake Out",
+      "Flare Blitz",
+      "Parting Shot",
+      "Throat Chop"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Ice snow",
+   "gimmick": "six Ice types: Mega Froslass's Snow Warning (Abomasnow's too) makes Blizzard sure to hit and powers Aurora Veil; Rotom-Frost, Regice, Weavile and Baxcalibur. A ladder six rebuilt from its Bo1 games (7-1, one player; moves and items as they showed, natures, spreads and the unseen items guessed)",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Froslass",
+     "item": "Froslassite",
+     "ability": "Cursed Body",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Blizzard",
+      "Shadow Ball",
+      "Aurora Veil",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Abomasnow",
+     "item": "Abomasite",
+     "ability": "Snow Warning",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Blizzard",
+      "Earth Power",
+      "Helping Hand",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Rotom-Frost",
+     "item": "Sitrus Berry",
+     "ability": "Levitate",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Blizzard",
+      "Electroweb",
+      "Volt Switch",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Weavile",
+     "item": "Focus Sash",
+     "ability": "Pressure",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Fake Out",
+      "Knock Off",
+      "Ice Spinner",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Regice",
+     "item": "Leftovers",
+     "ability": "Ice Body",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Thunderbolt",
+      "Blizzard",
+      "Ancient Power",
+      "Focus Blast"
+     ]
+    },
+    {
+     "species": "Baxcalibur",
+     "item": "Life Orb",
+     "ability": "Thermal Exchange",
+     "nature": "Adamant",
+     "evs": [
+      1,
+      32,
+      0,
+      0,
+      1,
+      32
+     ],
+     "moves": [
+      "Glaive Rush",
+      "High Horsepower",
+      "Ice Shard",
+      "Protect"
+     ]
+    }
+   ]
   }
  ]
 }

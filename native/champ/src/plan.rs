@@ -957,12 +957,17 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
         // v62 (the user, 2026-12-19, a meme team from the ladder's Whimsicott Beat Up into its own Terrakion: 714 teams, 55%): Beat Up
         // into a Justified partner always (the rest of the Beat Up rule below stays behind PARTNER_EXTRA); and a move that always crits
         // into an Anger Point partner (Froslass Frost Breath into Paldean Tauros: +6 Attack)
-        "beatup" if ab == "justified" => true,
+        // v64 (the user, 2026-12-23, a meme team from the ladder's Whimsicott Beat Up into its own Stamina Archaludon): Stamina too,
+        // +1 Defense a hit
+        "beatup" if ab == "justified" || ab == "stamina" => true,
         "frostbreath" | "stormthrow" | "wickedblow" | "surgingstrikes" | "flowertrick" => ab == "angerpoint",
         "beatup" if partner_extra() => {
             let dark_se = p.types.iter().chain(std::iter::once(&p.added_type)).filter(|t| !t.is_empty()).map(|t| b.dex.effectiveness("Dark", t)).sum::<i64>() > 0;
             ab == "justified" || ab == "stamina" || p.move_slots.iter().any(|x| x.id == "ragefist") || (p.item == "weaknesspolicy" && dark_se)
         }
+        // v64 (the user, 2026-12-23, a meme team from the ladder's Oranguru Instruct into its own Torkoal / Mega Camerupt under Trick
+        // Room): Instruct into a partner that knows Eruption, Water Spout or Dragon Energy, without PARTNER_EXTRA
+        "instruct" if p.move_slots.iter().any(|x| ["eruption", "waterspout", "dragonenergy"].contains(&x.id)) => true,
         "instruct" if partner_extra() => true,
         // v59 (the user, 2026-12-18, the bots' meme teams: Grafaiai's Prankster Toxic onto its Toxic Boost Zangoose, Sableye's
         // Prankster Will-O-Wisp onto its Guts Conkeldurr): a status onto a partner that gains from it, while it has none and its type

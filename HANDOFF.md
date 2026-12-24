@@ -1955,6 +1955,22 @@ registrations since its second version) and checks reachability of real logs in 
     Fissure KOs in 9 of 12); Copycat Commander 2/12 (Explosion in 2) / 3/12 (0.22 vs 0.47); Simple Dondozo 3/12 (Simple Beam never).
     The openings stay, as for Kaboom and Slow Start fix: the engine seldom plays these combos on its own, and a meme team plays its
     combo (the user, 2026-12-18); only Charm Staraptor, whose combo the engine plays itself, has none.
+  - Five more (2026-12-23, the user: "write a few more meme designs for the queue"), queued after Copycat Commander, all ladder sixes
+    from a rescan of 132,773 M-D ladder logs (human sides; the ladder_scan / recon / make scripts live in the session scratchpad and were
+    rebuilt from the session log after the Dec 22 reboot cleared it): Instruct Eruption (Oranguru Trick Room, then Instruct into Torkoal's
+    sun Eruption; a Bo1 six, 24-13 over 2 players), Psych Up Stored Power (Registeel Iron Defense / Amnesia behind Grimmsnarl's screens,
+    Mega Latias Psych Up then Stored Power; Bo3 sheets, 89 sides, 52 players, 28-61), Contrary Malamar (Prankster Liepard Fake Tears /
+    Screech onto Contrary Mega Malamar, Superpower; a Bo1 six, 7-2), Beat Up Stamina (Whimsicott Beat Up into Stamina Archaludon in
+    Pelipper's rain, Justified Terrakion; a Bo1 six, 6-0; Archaludon has no Body Press in M-D), Mono-Ice snow (Mega Froslass / Abomasnow
+    Snow Warning, Blizzard; a Bo1 six, 7-1; no fixed bring). Openings: Instruct Eruption turn 1 Trick Room + Eruption (Instruct is then
+    the engine's own pick), Fake Tears onto Malamar (Mega), Beat Up onto Archaludon; none for Psych Up (Latias comes in from the back,
+    the engine offers Psych Up once Registeel is boosted) or Mono-Ice.
+  - Engine v64 (= v63 + Beat Up into a Stamina partner; Instruct into a partner that knows Eruption, Water Spout or Dragon Energy,
+    without PARTNER_EXTRA). Identical to the live engine on 24 recent bot positions; the bot's link -> champ-bot-2026-12-23 (= v64)
+    since 2026-12-24 12:03 am. Self-play (v64, budget 20,000, the same 12 opponents as v61-v63's tests), free / turn-1 opening forced:
+    Instruct Eruption 2/12 (Instruct into Torkoal in 5) / 5/12 (Instruct in 6); Psych Up Stored Power 1/12 (Psych Up in 3); Contrary
+    Malamar 6/12 (Fake Tears or Screech onto Malamar in 1) / 3/12; Beat Up Stamina 8/12 (Beat Up never) / 5/12 (in 9); Mono-Ice snow
+    6/12. The openings stay, as before: a meme team plays its combo.
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1
   bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
   loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /

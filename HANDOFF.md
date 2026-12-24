@@ -1971,6 +1971,17 @@ registrations since its second version) and checks reachability of real logs in 
     Instruct Eruption 2/12 (Instruct into Torkoal in 5) / 5/12 (Instruct in 6); Psych Up Stored Power 1/12 (Psych Up in 3); Contrary
     Malamar 6/12 (Fake Tears or Screech onto Malamar in 1) / 3/12; Beat Up Stamina 8/12 (Beat Up never) / 5/12 (in 9); Mono-Ice snow
     6/12. The openings stay, as before: a meme team plays its combo.
+  - The ladder sides themselves (2026-12-24, the user: "do they use the combos often"), games with both pieces brought: Contrary Malamar
+    9 of 9 (turn 1 in 6), Psych Up 31 of 50 (turns 3-9), Beat Up into Archaludon 3 of 4 (turns 4-5, never turn 1), Instruct into
+    Torkoal only 7 of 22: that player Instructed Mega Mawile, Rhyperior and Sneasler more often. So (the user: "do both"):
+    - Engine v65 (= v64 with Instruct into any partner, without PARTNER_EXTRA). Only a Pokemon that knows Instruct gets a new option.
+      On 24 recent bot positions v65 matched the live v64 on 16; v64 itself matched its own rerun on only 11 of the same 24 under the
+      load then (none of them has Instruct), so those were run-to-run noise. The bot's link -> champ-bot-2026-12-24 (= v65) since
+      2026-12-24 12:33 am.
+    - Beat Up Stamina leads Whimsicott + Basculegion with Archaludon + Pelipper behind, as the ladder player did, and has no opening.
+      Self-play (v65, the same 12 opponents): 7/12, but Beat Up into Archaludon in none: the engine doesn't pick it on its own.
+    - Instruct Eruption on v65: 3/12 free (Instruct in 5), 7/12 with the turn-1 Trick Room + Eruption opening (Instruct in 6); every
+      Instruct went into Torkoal (Mawile and Rillaboom are the back two).
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1
   bot misclicked Earth Power (turn 1, its Mega Garchomp Z into a Whimsicott; Mega Garchomp Z is pure Dragon with Levitate, so Earth Power
   loses STAB). Rebuilt as the bot saw it (scratchpad replay of brain.turn; Whimsicott's Bo1 guess was the commonest set, Sash Encore /

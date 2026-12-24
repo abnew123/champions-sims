@@ -933,7 +933,8 @@ pub(crate) fn slot_options(b: &mut Battle, s: u8, i: usize) -> Vec<PChoice> {
 /// Weak Armor or Stamina. PARTNER_TARGETS=0 off, s0 / s1 for one side only (head-to-heads), on otherwise. With PARTNER_EXTRA=1 (v45,
 /// the user 2026-11-30, from Eval bar's Stuttgart Masters final: Farigiraf's Beat Up into its own Annihilape for Rage Fist), also Beat
 /// Up onto a partner the hits help (it knows Rage Fist, has Justified or Stamina, or holds Weakness Policy with Dark super effective on
-/// it) and Instruct always; off by default, so the bot's options stay as they were until the user says otherwise
+/// it) and Instruct always; off by default, so the bot's options stay as they were until the user says otherwise. Since v65 (the user,
+/// 2026-12-24) Instruct is aimed at the partner always, without PARTNER_EXTRA
 fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
     static ON: std::sync::OnceLock<[bool; 2]> = std::sync::OnceLock::new();
     let on = *ON.get_or_init(|| match std::env::var("PARTNER_TARGETS").as_deref() { Ok("0") => [false, false], Ok("s0") => [true, false], Ok("s1") => [false, true], _ => [true, true] });
@@ -965,10 +966,10 @@ fn partner_target(b: &Battle, s: u8, mid: Id, a: MonRef) -> bool {
             let dark_se = p.types.iter().chain(std::iter::once(&p.added_type)).filter(|t| !t.is_empty()).map(|t| b.dex.effectiveness("Dark", t)).sum::<i64>() > 0;
             ab == "justified" || ab == "stamina" || p.move_slots.iter().any(|x| x.id == "ragefist") || (p.item == "weaknesspolicy" && dark_se)
         }
-        // v64 (the user, 2026-12-23, a meme team from the ladder's Oranguru Instruct into its own Torkoal / Mega Camerupt under Trick
-        // Room): Instruct into a partner that knows Eruption, Water Spout or Dragon Energy, without PARTNER_EXTRA
-        "instruct" if p.move_slots.iter().any(|x| ["eruption", "waterspout", "dragonenergy"].contains(&x.id)) => true,
-        "instruct" if partner_extra() => true,
+        // v65 (the user, 2026-12-24: "do both"; the ladder's Instruct Oranguru six Instructs Mega Mawile, Rhyperior and Sneasler more
+        // often than its Torkoal): Instruct into any partner, without PARTNER_EXTRA. v64 had it only into a partner that knows
+        // Eruption, Water Spout or Dragon Energy
+        "instruct" => true,
         // v59 (the user, 2026-12-18, the bots' meme teams: Grafaiai's Prankster Toxic onto its Toxic Boost Zangoose, Sableye's
         // Prankster Will-O-Wisp onto its Guts Conkeldurr): a status onto a partner that gains from it, while it has none and its type
         // allows it. Toxic: Toxic Boost, Poison Heal, Guts, Quick Feet, Marvel Scale; Will-O-Wisp: Guts, Quick Feet, Marvel Scale, Flare
@@ -998,7 +999,7 @@ fn mega_ab0(b: &Battle, a: MonRef) -> Option<&'static str> {
 fn partner_watercomp() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_WATERCOMP").as_deref() == Ok("1")) }
 /// PARTNER_STATUS: Toxic and Will-O-Wisp also aimed at a partner that gains from the status (partner_target, v59); on unless "0"
 fn partner_status() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_STATUS").as_deref() != Ok("0")) }
-/// PARTNER_EXTRA=1: Beat Up and Instruct also aimed at the partner (partner_target); unset or anything else, not
+/// PARTNER_EXTRA=1: Beat Up also aimed at the partner the hits help (partner_target; Instruct always since v65); unset or anything else, not
 fn partner_extra() -> bool { static F: std::sync::OnceLock<bool> = std::sync::OnceLock::new(); *F.get_or_init(|| std::env::var("PARTNER_EXTRA").as_deref() == Ok("1")) }
 /// MEGA_ACC=1 (v52; Team search, 2026-12-03: in 1,866 self-play games of the Mega Raichu-Y six, v51n1 used Zap Cannon 68 times and
 /// Focus Blast 37 times before Mega Evolving, so without No Guard, and 29 of Raichu's 30 misses were those): a move the Mega's ability

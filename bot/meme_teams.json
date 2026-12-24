@@ -2819,7 +2819,7 @@
   },
   {
    "name": "md meme Instruct Eruption",
-   "gimmick": "Oranguru sets Trick Room, then Instructs its own Torkoal: under Trick Room Torkoal moves first, and Instruct fires the sun Eruption a second time the same turn; Mega Mawile and Rhyperior hit hard under the room. A ladder six rebuilt from its Bo1 games (24-13 over 2 players; Instruct into Torkoal or Mega Camerupt: 31 players; moves and items as they showed, natures and spreads guessed, Torkoal's item ours)",
+   "gimmick": "Oranguru sets Trick Room, then Instructs a partner to repeat its attack: Torkoal's sun Eruption (under Trick Room Torkoal moves first, so it fires twice the same turn), Mega Mawile's Play Rough or Rhyperior's High Horsepower (the ladder player Instructed those more often than Torkoal). A ladder six rebuilt from its Bo1 games (24-13 over 2 players; Instruct into Torkoal or Mega Camerupt: 31 players; moves and items as they showed, natures and spreads guessed, Torkoal's item ours)",
    "bring": {
     "lead": [
      "Oranguru",
@@ -3248,28 +3248,18 @@
   },
   {
    "name": "md meme Beat Up Stamina",
-   "gimmick": "Prankster Whimsicott's Beat Up into its own Archaludon: Stamina gives +1 Defense for each hit (one per healthy teammate), so it walls physical hits while Electro Shot fires at once in Pelipper's rain; Justified Terrakion takes Beat Up too. A ladder six rebuilt from its Bo1 games (6-0, one player; moves and items as they showed, natures, spreads and the unseen items guessed)",
+   "gimmick": "Prankster Whimsicott's Beat Up into its own Archaludon: Stamina gives +1 Defense for each hit (one per healthy teammate), so it walls physical hits while Electro Shot fires at once in Pelipper's rain; Justified Terrakion takes Beat Up too. Led and brought as the ladder player did (Whimsicott and Basculegion in front, Beat Up once Archaludon comes in, turns 4-5 there; no forced opening). A ladder six rebuilt from its Bo1 games (6-0, one player; moves and items as they showed, natures, spreads and the unseen items guessed)",
    "bring": {
     "lead": [
      "Whimsicott",
-     "Archaludon"
+     "Basculegion"
     ],
     "back": [
-     "Pelipper",
-     "Basculegion"
+     "Archaludon",
+     "Pelipper"
     ]
    },
-   "opening": {
-    "Whimsicott": {
-     "move": "Beat Up",
-     "target": "Archaludon"
-    },
-    "Archaludon": {
-     "not": [
-      "Protect"
-     ]
-    }
-   },
+   "opening": null,
    "sets": [
     {
      "species": "Whimsicott",

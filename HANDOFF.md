@@ -1983,6 +1983,13 @@ registrations since its second version) and checks reachability of real logs in 
       Then (the user: "yeah let's add the later opening"): opening Beat Up onto Archaludon with "by_turn": 8 (bot/position.py
       opening_live: a slot spec's by_turn sets the last turn the opening applies; 3 without it), so it fires the first time the two
       stand together.
+      Does it ever help (the user, 2026-12-24)? Self-play, v65, Whimsicott + Archaludon leading, 12 games a situation, Beat Up forced on
+      turn 1 / engine free (turn-1 root value of the Beat Up line vs the engine's own mix): the usual 12 opponents 5/12 / 8/12 (0.21 vs
+      0.35); the 12 most physical opposing fours 7 / 8 (0.31 vs 0.39); the 12 most special 2 / 6 (0.31 vs 0.45); physical + Grassy
+      Terrain set 9 / 8 (0.31 vs 0.39; their Rillaboom sets it in 9 of 12 anyway); physical + rain set 10 / 9 (0.45 vs 0.50); physical
+      2v2 with both backs fainted 3 / 3 (0.23 vs 0.24; the engine picks Beat Up itself in 4, but it is 2 hits there). Never ahead on
+      value; about even against physical attackers, best in rain (Electro Shot without the charge turn). Archaludon has no Body Press in
+      M-D, so the Defense only buys turns.
     - Instruct Eruption on v65: 3/12 free (Instruct in 5), 7/12 with the turn-1 Trick Room + Eruption opening (Instruct in 6); every
       Instruct went into Torkoal (Mawile and Rillaboom are the back two).
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1

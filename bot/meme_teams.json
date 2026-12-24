@@ -3248,7 +3248,7 @@
   },
   {
    "name": "md meme Beat Up Stamina",
-   "gimmick": "Prankster Whimsicott's Beat Up into its own Archaludon: Stamina gives +1 Defense for each hit (one per healthy teammate), so it walls physical hits while Electro Shot fires at once in Pelipper's rain; Justified Terrakion takes Beat Up too. Led and brought as the ladder player did (Whimsicott and Basculegion in front, Beat Up once Archaludon comes in, turns 4-5 there; no forced opening). A ladder six rebuilt from its Bo1 games (6-0, one player; moves and items as they showed, natures, spreads and the unseen items guessed)",
+   "gimmick": "Prankster Whimsicott's Beat Up into its own Archaludon: Stamina gives +1 Defense for each hit (one per healthy teammate), so it walls physical hits while Electro Shot fires at once in Pelipper's rain; Justified Terrakion takes Beat Up too. Led and brought as the ladder player did (Whimsicott and Basculegion in front, Beat Up the first time Whimsicott and Archaludon stand together, by turn 8: turns 4-5 there). A ladder six rebuilt from its Bo1 games (6-0, one player; moves and items as they showed, natures, spreads and the unseen items guessed)",
    "bring": {
     "lead": [
      "Whimsicott",
@@ -3259,7 +3259,18 @@
      "Pelipper"
     ]
    },
-   "opening": null,
+   "opening": {
+    "Whimsicott": {
+     "move": "Beat Up",
+     "target": "Archaludon",
+     "by_turn": 8
+    },
+    "Archaludon": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
    "sets": [
     {
      "species": "Whimsicott",

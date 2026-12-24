@@ -1980,6 +1980,9 @@ registrations since its second version) and checks reachability of real logs in 
       2026-12-24 12:33 am.
     - Beat Up Stamina leads Whimsicott + Basculegion with Archaludon + Pelipper behind, as the ladder player did, and has no opening.
       Self-play (v65, the same 12 opponents): 7/12, but Beat Up into Archaludon in none: the engine doesn't pick it on its own.
+      Then (the user: "yeah let's add the later opening"): opening Beat Up onto Archaludon with "by_turn": 8 (bot/position.py
+      opening_live: a slot spec's by_turn sets the last turn the opening applies; 3 without it), so it fires the first time the two
+      stand together.
     - Instruct Eruption on v65: 3/12 free (Instruct in 5), 7/12 with the turn-1 Trick Room + Eruption opening (Instruct in 6); every
       Instruct went into Torkoal (Mawile and Rillaboom are the back two).
 - **champ-battle-v58 (2026-12-14) = v57 + EVAL_DEEP_PRIOR; not on the bots, no measurable gain in self-play.** An opponent asked whether the Bo1

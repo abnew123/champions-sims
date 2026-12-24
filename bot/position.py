@@ -209,11 +209,12 @@ def fresh_tag(kind, rqid):
 def opening_live(opening, request, side, log):
     """a meme team's opening (bot/meme_teams.json 'opening', the user 2026-12-18: play the combo as the ladder's players do, both
     slots on it the turn the pieces first stand together): the slot specs by species when both its Pokemon are in, no Pokemon of
-    ours has used the opener's move yet, and it is turn 3 or before; None otherwise"""
+    ours has used the opener's move yet, and it is turn 3 or before (a slot spec's "by_turn" sets a later last turn: Beat Up Stamina, the
+    user 2026-12-24, whose Archaludon comes in from the back as the ladder player's did); None otherwise"""
     if not opening or log is None: return None
     text = '\n'.join(log) if isinstance(log, list) else (log or '')
     turn = max([int(x) for x in re.findall(r'^\|turn\|(\d+)', text, re.M)] or [0])
-    if turn > 3: return None
+    if turn > max([v.get('by_turn') or 3 for v in opening.values()] or [3]): return None
     act = request.get('active') or []; mons = request['side']['pokemon']
     here = [toid(mons[i]['details'].split(',')[0]) for i in range(min(len(act), len(mons))) if not mons[i]['condition'].endswith(' fnt')]
     if not all(any(h.startswith(toid(sp)) for h in here) for sp in opening): return None

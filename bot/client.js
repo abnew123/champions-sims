@@ -79,9 +79,17 @@ const finished = new Set([...readRooms(GAMES), ...readRooms(MATCHES), ...readRoo
   finished.has = r => has(r) || (typeof r === 'string' && PW.test(r) && has(r.replace(PW, ''))); }
 const games = () => allGames().filter(x => (x.format || 'gen9championsvgc2026regmcbo3') === FORMAT);   // this client's format (caps, stops, experiment)
 let myRating = null;
+// no search for 5 min after the Mac sleeps (2026-12-25: with the lid closed from 7:06 to 10:17 pm the Mac woke in the background for
+// about 6 s at a time, and at 7:49 pm both bots were matched in one of those wakes and then froze mid-game). A wall-clock tick every 5 s;
+// a gap over 30 s means the process was asleep, and a search still out then is cancelled
+const WAKE_HOLD = 300e3; let lastTick = Date.now(), wokeAt = 0;
+function sleptCheck() { const now = Date.now(); if (now - lastTick > 30e3) { wokeAt = now; log(`the Mac was asleep ${((now - lastTick) / 60e3).toFixed(0)} min: no search for 5 min`); if (searching) { send(`|/cancelsearch ${FORMAT}`); searching = false; } } lastTick = now; }
+setInterval(sleptCheck, 5e3);
 function mayPlay(reason) {
   const L = limits(); const g = games(); const now = Date.now();
   if (LOCAL) return null;
+  if (now - lastTick > 30e3) sleptCheck();
+  if (now - wokeAt < WAKE_HOLD) return 'the Mac woke from sleep under 5 min ago';
   // logged in first (2026-10-20, 6:53 pm: after Showdown's server restart the socket reconnected as a guest and searched while the slow
   // login was still out; it was matched as "Guest 2552", and the login going through mid-game forfeited that game)
   if (!me) return 'not logged in yet';

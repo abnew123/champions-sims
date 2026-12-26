@@ -3521,6 +3521,815 @@
      ]
     }
    ]
+  },
+  {
+   "name": "md meme Mono-Water Commander",
+   "gimmick": "six Water types: Dondozo and Mega Tatsugiri-Droopy's Commander, Pelipper's rain and Tailwind, Choice Scarf Basculegion, Mega Swampert, Toxapex's Wide Guard. A mono-type tournament six (December 2026), every set as its team sheet showed (spreads ours); replaces Mono-Water rain (2-5)",
+   "bring": {
+    "lead": [
+     "Dondozo",
+     "Tatsugiri-Droopy"
+    ],
+    "back": [
+     "Pelipper",
+     "Swampert"
+    ]
+   },
+   "opening": null,
+   "sets": [
+    {
+     "species": "Dondozo",
+     "item": "Sitrus Berry",
+     "ability": "Oblivious",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Order Up",
+      "Earthquake",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Tatsugiri-Droopy",
+     "item": "Tatsugirinite",
+     "ability": "Commander",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Muddy Water",
+      "Icy Wind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Pelipper",
+     "item": "Focus Sash",
+     "ability": "Drizzle",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Hurricane",
+      "Weather Ball",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Basculegion",
+     "item": "Choice Scarf",
+     "ability": "Adaptability",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Last Respects",
+      "Wave Crash",
+      "Aqua Jet",
+      "Flip Turn"
+     ]
+    },
+    {
+     "species": "Swampert",
+     "item": "Swampertite",
+     "ability": "Torrent",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Ice Punch",
+      "High Horsepower",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Toxapex",
+     "item": "Leftovers",
+     "ability": "Regenerator",
+     "nature": "Relaxed",
+     "evs": [
+      32,
+      0,
+      18,
+      0,
+      16,
+      0
+     ],
+     "moves": [
+      "Infestation",
+      "Toxic",
+      "Wide Guard",
+      "Baneful Bunker"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Ghost",
+   "gimmick": "six Ghost types: Sinistcha's Rage Powder and Trick Room, Sableye's Prankster screens, Choice Scarf Basculegion, Annihilape, Ceruledge, Mega Gengar. A mono-type tournament six (December 2026), three moves a set, items and natures as its team sheet showed (the hidden fourth moves and spreads ours)",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Basculegion",
+     "item": "Choice Scarf",
+     "ability": "Adaptability",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Flip Turn",
+      "Aqua Jet"
+     ]
+    },
+    {
+     "species": "Annihilape",
+     "item": "Leftovers",
+     "ability": "Defiant",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      2,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Drain Punch",
+      "Rage Fist",
+      "Protect",
+      "Bulk Up"
+     ]
+    },
+    {
+     "species": "Sinistcha",
+     "item": "Sitrus Berry",
+     "ability": "Hospitality",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      14,
+      0,
+      20,
+      0
+     ],
+     "moves": [
+      "Rage Powder",
+      "Matcha Gotcha",
+      "Trick Room",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sableye",
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "nature": "Bold",
+     "evs": [
+      32,
+      0,
+      32,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Reflect",
+      "Light Screen",
+      "Foul Play",
+      "Fake Out"
+     ]
+    },
+    {
+     "species": "Ceruledge",
+     "item": "Colbur Berry",
+     "ability": "Flash Fire",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Bitter Blade",
+      "Shadow Sneak",
+      "Protect",
+      "Swords Dance"
+     ]
+    },
+    {
+     "species": "Gengar",
+     "item": "Gengarite",
+     "ability": "Cursed Body",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Shadow Ball",
+      "Sludge Bomb",
+      "Protect",
+      "Icy Wind"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Rock Rock Slide",
+   "gimmick": "six Rock types and five Rock Slides (20% flinch since the Dec 2 patch, both foes): Tyranitar's sand (+50% Special Defense for every Rock type), Choice Scarf Barbaracle Beat Ups its own Justified Terrakion (+1 Attack a hit), Mega Aerodactyl's Tailwind, Choice Band Sand Rush Lycanroc, Focus Sash Glimmora. A mono-type tournament six (December 2026) as its builder described it (items, abilities and moves; Barbaracle's last two moves, natures and spreads ours)",
+   "bring": {
+    "lead": [
+     "Barbaracle",
+     "Terrakion"
+    ],
+    "back": [
+     "Tyranitar",
+     "Aerodactyl"
+    ]
+   },
+   "opening": {
+    "Barbaracle": {
+     "move": "Beat Up",
+     "target": "Terrakion"
+    },
+    "Terrakion": {
+     "not": [
+      "Protect"
+     ]
+    }
+   },
+   "sets": [
+    {
+     "species": "Barbaracle",
+     "item": "Choice Scarf",
+     "ability": "Tough Claws",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Beat Up",
+      "Rock Slide",
+      "Liquidation",
+      "Cross Chop"
+     ]
+    },
+    {
+     "species": "Terrakion",
+     "item": "Sitrus Berry",
+     "ability": "Justified",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Rock Slide",
+      "Sacred Sword",
+      "Earthquake",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Tyranitar",
+     "item": "Tyranitarite",
+     "ability": "Sand Stream",
+     "nature": "Adamant",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Rock Slide",
+      "Knock Off",
+      "Low Kick",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Aerodactyl",
+     "item": "Aerodactylite",
+     "ability": "Unnerve",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Rock Slide",
+      "Dual Wingbeat",
+      "Ice Fang",
+      "Tailwind"
+     ]
+    },
+    {
+     "species": "Lycanroc",
+     "item": "Choice Band",
+     "ability": "Sand Rush",
+     "nature": "Jolly",
+     "evs": [
+      1,
+      32,
+      0,
+      0,
+      1,
+      32
+     ],
+     "moves": [
+      "Rock Slide",
+      "Accelerock",
+      "Psychic Fangs",
+      "Close Combat"
+     ]
+    },
+    {
+     "species": "Glimmora",
+     "item": "Focus Sash",
+     "ability": "Toxic Debris",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Sludge Bomb",
+      "Earth Power",
+      "Mortal Spin",
+      "Spiky Shield"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Fire Trick Room",
+   "gimmick": "six Fire types under Trick Room and sun: Chandelure sets Trick Room behind Incineroar's Fake Out, then Torkoal and Mega Camerupt Eruption first; Charizard-Y and Mega Scovillain bring their own sun (three Mega Stones, one Mega a game). A mono-type tournament six (December 2026), three moves a set, items and natures as its team sheet showed (the hidden fourth moves and spreads ours)",
+   "bring": {
+    "lead": [
+     "Chandelure",
+     "Incineroar"
+    ],
+    "back": [
+     "Torkoal",
+     "Camerupt"
+    ]
+   },
+   "opening": {
+    "Chandelure": {
+     "move": "Trick Room"
+    }
+   },
+   "sets": [
+    {
+     "species": "Chandelure",
+     "item": "Focus Sash",
+     "ability": "Flame Body",
+     "nature": "Quiet",
+     "evs": [
+      32,
+      0,
+      2,
+      32,
+      0,
+      0
+     ],
+     "moves": [
+      "Shadow Ball",
+      "Flamethrower",
+      "Trick Room",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Incineroar",
+     "item": "Eject Button",
+     "ability": "Intimidate",
+     "nature": "Brave",
+     "evs": [
+      32,
+      32,
+      0,
+      0,
+      2,
+      0
+     ],
+     "moves": [
+      "Flare Blitz",
+      "Parting Shot",
+      "Fake Out",
+      "Throat Chop"
+     ]
+    },
+    {
+     "species": "Torkoal",
+     "item": "Life Orb",
+     "ability": "Drought",
+     "nature": "Quiet",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Flamethrower",
+      "Earth Power",
+      "Eruption",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Camerupt",
+     "item": "Cameruptite",
+     "ability": "Magma Armor",
+     "nature": "Quiet",
+     "evs": [
+      32,
+      0,
+      2,
+      32,
+      0,
+      0
+     ],
+     "moves": [
+      "Ancient Power",
+      "Earth Power",
+      "Eruption",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Charizard",
+     "item": "Charizardite Y",
+     "ability": "Solar Power",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Solar Beam",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Scovillain",
+     "item": "Scovillainite",
+     "ability": "Chlorophyll",
+     "nature": "Sassy",
+     "evs": [
+      32,
+      0,
+      2,
+      0,
+      32,
+      0
+     ],
+     "moves": [
+      "Sunny Day",
+      "Flamethrower",
+      "Giga Drain",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Dragon",
+   "gimmick": "six Dragon types: Mega Salamence's Tailwind and Hyper Voice, Archaludon and Goodra-Hisui (Steel, so Fairy and Ice moves bounce off them), Garchomp, Dragapult's Will-O-Wisp, Kommo-o's Close Combat and Iron Head for the Steel and Fairy types. Our design",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Salamence",
+     "item": "Salamencite",
+     "ability": "Intimidate",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Hyper Voice",
+      "Draco Meteor",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Archaludon",
+     "item": "Assault Vest",
+     "ability": "Stamina",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Flash Cannon",
+      "Thunderbolt",
+      "Dragon Pulse"
+     ]
+    },
+    {
+     "species": "Garchomp",
+     "item": "Yache Berry",
+     "ability": "Rough Skin",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Earthquake",
+      "Dragon Claw",
+      "Rock Slide",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Dragapult",
+     "item": "Focus Sash",
+     "ability": "Clear Body",
+     "nature": "Jolly",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Dragon Darts",
+      "Phantom Force",
+      "Will-O-Wisp",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Kommo-o",
+     "item": "Sitrus Berry",
+     "ability": "Bulletproof",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Close Combat",
+      "Iron Head",
+      "Dragon Claw",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Goodra-Hisui",
+     "item": "Leftovers",
+     "ability": "Sap Sipper",
+     "nature": "Modest",
+     "evs": [
+      21,
+      0,
+      5,
+      30,
+      0,
+      10
+     ],
+     "moves": [
+      "Draco Meteor",
+      "Flamethrower",
+      "Thunderbolt",
+      "Protect"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "md meme Mono-Fairy",
+   "gimmick": "six Fairy types: Whimsicott's Tailwind, Grimmsnarl's screens, Mega Floette's Light of Ruin, Choice Specs Pixilate Sylveon, Primarina (Water for the Fire and Steel types), Tinkaton (Steel: Poison moves can't touch it) with Fake Out. Our design",
+   "bring": null,
+   "opening": null,
+   "sets": [
+    {
+     "species": "Whimsicott",
+     "item": "Focus Sash",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Tailwind",
+      "Moonblast",
+      "Encore",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Floette-Eternal",
+     "item": "Floettite",
+     "ability": "Flower Veil",
+     "nature": "Modest",
+     "evs": [
+      2,
+      0,
+      0,
+      32,
+      0,
+      32
+     ],
+     "moves": [
+      "Light of Ruin",
+      "Moonblast",
+      "Dazzling Gleam",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Sylveon",
+     "item": "Choice Specs",
+     "ability": "Pixilate",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Shadow Ball",
+      "Psyshock"
+     ]
+    },
+    {
+     "species": "Grimmsnarl",
+     "item": "Light Clay",
+     "ability": "Prankster",
+     "nature": "Careful",
+     "evs": [
+      32,
+      0,
+      19,
+      0,
+      15,
+      0
+     ],
+     "moves": [
+      "Reflect",
+      "Light Screen",
+      "Spirit Break",
+      "Parting Shot"
+     ]
+    },
+    {
+     "species": "Tinkaton",
+     "item": "Sitrus Berry",
+     "ability": "Mold Breaker",
+     "nature": "Adamant",
+     "evs": [
+      2,
+      32,
+      0,
+      0,
+      0,
+      32
+     ],
+     "moves": [
+      "Gigaton Hammer",
+      "Play Rough",
+      "Fake Out",
+      "Protect"
+     ]
+    },
+    {
+     "species": "Primarina",
+     "item": "Leftovers",
+     "ability": "Liquid Voice",
+     "nature": "Modest",
+     "evs": [
+      32,
+      0,
+      0,
+      32,
+      2,
+      0
+     ],
+     "moves": [
+      "Hyper Voice",
+      "Moonblast",
+      "Calm Mind",
+      "Protect"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -13,7 +13,14 @@ EMOTICON = re.compile(r'<3+|(?<![a-z0-9])(?:[:;=]-?[dpo3]+|x+d+)(?![a-z0-9])')
 # repeated letters don't matter either: ggg, gggg wp, tyyy, thankss (the user, 2026-10-20)
 def squeeze(s): return re.sub(r'(.)\1+', r'\1', s)
 SQUEEZED = {squeeze(p) for p in PLEASANTRIES}
-def pleasantry(text): return squeeze(re.sub(r'[^a-z0-9]', '', EMOTICON.sub(' ', text.lower()))) in SQUEEZED
+# greetings too (the user, 2026-12-26, of a lone "hi": "is this not a pleasantry?"), and a message made only of these words, as "hi gl"
+GREETINGS = {'hi', 'hello', 'hey', 'goodluck', 'havefun', 'goodluckhavefun'}
+SQUEEZED |= {squeeze(p) for p in GREETINGS}
+def pleasantry(text):
+    t = EMOTICON.sub(' ', text.lower())
+    if squeeze(re.sub(r'[^a-z0-9]', '', t)) in SQUEEZED: return True
+    words = [squeeze(w) for w in re.split(r'[^a-z0-9]+', t) if w]
+    return bool(words) and all(w in SQUEEZED for w in words)
 # other bots' canned greetings, left out like pleasantries (the user, 2026-11-03): a message containing any line of the git-ignored
 # bot/out/chat_canned.json (they name the bots' accounts), with case, spaces and punctuation ignored
 CANNED_F = os.path.join(OUT, 'chat_canned.json')

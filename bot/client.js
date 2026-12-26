@@ -85,11 +85,19 @@ let myRating = null;
 const WAKE_HOLD = 300e3; let lastTick = Date.now(), wokeAt = 0;
 function sleptCheck() { const now = Date.now(); if (now - lastTick > 30e3) { wokeAt = now; log(`the Mac was asleep ${((now - lastTick) / 60e3).toFixed(0)} min: no search for 5 min`); if (searching) { send(`|/cancelsearch ${FORMAT}`); searching = false; } } lastTick = now; }
 setInterval(sleptCheck, 5e3);
+// and none while the lid is closed (the user, 2026-12-25), read every 5 s from ioreg's AppleClamshellState: on battery the Mac sleeps
+// seconds after the lid shuts, and a game matched then freezes. A search still out when the lid closes is cancelled
+let lidClosed = false;
+setInterval(() => require('child_process').execFile('ioreg', ['-r', '-k', 'AppleClamshellState', '-d', '4'], {timeout: 3000}, (e, out) => {
+  if (e) return; const c = /"AppleClamshellState" = Yes/.test(out);
+  if (c !== lidClosed) { lidClosed = c; log(c ? 'the lid is closed: no search' : 'the lid is open again'); if (c && searching) { send(`|/cancelsearch ${FORMAT}`); searching = false; } }
+}), 5e3);
 function mayPlay(reason) {
   const L = limits(); const g = games(); const now = Date.now();
   if (LOCAL) return null;
   if (now - lastTick > 30e3) sleptCheck();
   if (now - wokeAt < WAKE_HOLD) return 'the Mac woke from sleep under 5 min ago';
+  if (lidClosed) return 'the lid is closed';
   // logged in first (2026-10-20, 6:53 pm: after Showdown's server restart the socket reconnected as a guest and searched while the slow
   // login was still out; it was matched as "Guest 2552", and the login going through mid-game forfeited that game)
   if (!me) return 'not logged in yet';

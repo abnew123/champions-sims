@@ -17,6 +17,12 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            as the sheet among its players' that best agrees with the six's most common sets. Sheets don't show spreads, so each set
            takes sets_lib.fill_spread (Smogon's M-C spread for the forme and nature, else the nature's role default). A six already
            in the pool (the same six species holding the same items) or dropped before is skipped. Names: "md ladder-MMDD #k".
+           Both pools since 2026-12-27 (the user: "have our daily rotation drop from either pool, and just backfill m-d ladder
+           sixes in both cases"): the DROP teams come from one list over the M-D pool and the M-C regional pool, ranked by each
+           team's expected edge vs rating (its pool's average + its shrunk edge; M-D games only), and a ladder six takes the slot in
+           the pool the team left, so both pools keep their size and their half of the draws. The regional pool M-D plays is
+           bot/out/regional_pool_live.json, started from bot/out/regional_pool.json (frozen; the M-C formats' pool), its teams
+           drawn evenly (the weights above are the M-D pool's alone).
   memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
            rotation): bot/out/meme_pool_live.json, MEME_SLOTS teams from bot/meme_teams.json in its order, each with its own fixed
            bring (brain.preview), weight 1, drawn as their own pool (bot/experiment.json, arm 'meme'): only in the daily meme hour
@@ -38,6 +44,7 @@ import sets_lib as L
 LIVE, SEED = os.path.join(OUT, 'md_pool_live.json'), os.path.join(OUT, 'md_pool.json')
 DROPPED, STATE, LOG = os.path.join(OUT, 'md_pool_dropped.json'), os.path.join(OUT, 'md_rotate_state.json'), os.path.join(OUT, 'md_rotate.log')
 HIST = os.path.join(OUT, 'md_pool_hist')
+REG_LIVE, REG_SEED = os.path.join(OUT, 'regional_pool_live.json'), os.path.join(OUT, 'regional_pool.json')
 MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path.join(OUT, 'meme_pool_live.json'), os.path.join(OUT, 'meme_state.json')
 MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
@@ -58,19 +65,24 @@ def load_pool():
     if not os.path.exists(LIVE): save(LIVE, [{k: v for k, v in t.items() if k != 'weight'} for t in json.load(open(SEED))])
     return json.load(open(LIVE))
 
+def load_regional():
+    if not os.path.exists(REG_LIVE): save(REG_LIVE, json.load(open(REG_SEED)))
+    return json.load(open(REG_LIVE))
+
 # ---- each team's shrunk edge ----
 def meme_state():
     return json.load(open(MEME_STATE)) if os.path.exists(MEME_STATE) else {'promoted': [], 'removed': []}
 
 def units(arm='md'):
-    """team name -> [(won, expected)] from the md arm (with a promoted meme team's meme results) or from the meme arm: Bo1 games,
-    finished Bo3 matches"""
+    """team name -> [(won, expected)] from the md arm (with a promoted meme team's meme results), the regional arm (its M-D
+    games only: it played M-C too) or the meme arm: Bo1 games, finished Bo3 matches"""
     u = collections.defaultdict(list); m = collections.defaultdict(list)
     promoted = {x['name'] for x in meme_state()['promoted']} if arm == 'md' else set()
     for l in open(os.path.join(OUT, 'games.jsonl')):
         try: g = json.loads(l)
         except ValueError: continue
         if not (g.get('arm') == arm or (g.get('arm') == 'meme' and g.get('team') in promoted)) or not g.get('myRating') or not g.get('oppRating'): continue
+        if arm == 'regional' and 'regmd' not in str(g.get('format', '')): continue
         p = 1 / (1 + 10 ** ((g['oppRating'] - g['myRating']) / 400))
         if str(g.get('format', '')).endswith('bo3'): m[(g['team'], g.get('match') or g['room'])].append((g['when'], g['won'], p))
         else: u[g['team']].append((bool(g['won']), p))
@@ -79,11 +91,11 @@ def units(arm='md'):
         if w >= 2 or l >= 2: u[t].append((w >= 2, gs[0][2]))
     return u
 
-def edges(names):
+def edges(names, arm='md'):
     """name -> dict(n, w, l, raw, post) with post the shrunk edge relative to the average; and (mean, tau). The average and the real
-    spread come from every team the md arm has played, dropped ones included: the pool alone, cut by its rotations, would look as
+    spread come from every team the arm has played, dropped ones included: the pool alone, cut by its rotations, would look as
     if its teams barely differed (on Dec 13 the 100 teams left after the first rotation gave 0 against 5.5 points before it)"""
-    U = units(); st = {}
+    U = units(arm); st = {}
     for t in set(names) | set(U):
         x = U.get(t, [])
         n = len(x); a = sum(w for w, _ in x); e = sum(p for _, p in x); v = sum(p * (1 - p) for _, p in x)
@@ -228,18 +240,24 @@ def do_rotate(dry=False):
     promoted = do_memes(dry)
     now = time.time(); pool = load_pool()
     if promoted and not dry: pool += [{'name': t['name'], 'sets': t['sets'], 'source': 'meme, promoted ' + time.strftime('%Y-%m-%d')} for t in promoted]
-    pool, st = do_weights(pool, quiet=True, write=not dry)
+    pool, st = do_weights(pool, quiet=True, write=not dry); mu = edges([])[1][0]
+    reg = load_regional(); rst, (rmu, _) = edges([t['name'] for t in reg], 'regional'); size = len(json.load(open(REG_SEED)))
     dropped = json.load(open(DROPPED)) if os.path.exists(DROPPED) else []
-    # the DROP lowest shrunk edges (ties: more units first) among teams with MIN_N units or more
-    order = sorted(pool, key=lambda t: (st[t['name']]['post'], -st[t['name']]['n']))
-    out = [t for t in order if st[t['name']]['n'] >= MIN_N and t['name'] not in {p['name'] for p in promoted}][:DROP]
-    # ADD common ladder sixes not in the pool and never dropped
+    # the DROP lowest expected edges over both pools (ties: more units first) among teams with MIN_N units or more
+    new = {p['name'] for p in promoted}
+    cand = [(mu + st[t['name']]['post'], -st[t['name']]['n'], 'md', t, st[t['name']]) for t in pool if t['name'] not in new]
+    cand += [(rmu + rst[t['name']]['post'], -rst[t['name']]['n'], 'regional', t, rst[t['name']]) for t in reg]
+    out = [c for c in sorted(cand, key=lambda c: c[:2]) if c[4]['n'] >= MIN_N][:DROP]
+    gone = {(c[2], c[3]['name']) for c in out}
+    keep, rkeep = [t for t in pool if ('md', t['name']) not in gone], [t for t in reg if ('regional', t['name']) not in gone]
+    # common ladder sixes, in neither pool and never dropped, for the open slots (at most ADD): the M-D pool's first
+    slots = (['md'] * max(0, TARGET - len(keep)) + ['regional'] * max(0, size - len(rkeep)))[:ADD]
     sixes, nbots, ngames = ladder_sixes(now)
-    have = [key_of(t['sets']) for t in pool if t not in out] + [key_of(d['sets']) for d in dropped] + [key_of(t['sets']) for t in out]
-    tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool} | {d['name'] for d in dropped}
+    have = [key_of(t['sets']) for t in pool + reg + dropped]
+    tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool + reg + dropped}
     add = []
     for n, key, sheet in sixes:
-        if len(add) >= min(ADD, max(0, TARGET - (len(pool) - len(out)))): break
+        if len(add) >= len(slots): break
         sets = [to_set(s) for s in sheet]
         if None in sets: continue
         its = [s['item'] for s in sets if s['item']]
@@ -247,17 +265,20 @@ def do_rotate(dry=False):
         name = f"md ladder-{tag} #{len(add) + 1}"
         while name in used: name += "'"
         have.append(key_of(sets)); used.add(name)
-        add.append(dict(name=name, sets=sets, players=n))
-    fmt = lambda t: f"{t['name']} ({st[t['name']]['w']}-{st[t['name']]['l']}, {st[t['name']]['post'] * 100:+.1f})"
-    say(f"rotate{' (dry run)' if dry else ''}: drop {', '.join(map(fmt, out))}")
+        add.append(dict(name=name, sets=sets, players=n, pool=slots[len(add)]))
+    fmt = lambda c: f"{c[3]['name']} ({c[2]} pool, {c[4]['w']}-{c[4]['l']}, {c[0] * 100:+.1f})"
+    say(f"rotate{' (dry run)' if dry else ''}: averages {mu * 100:+.1f} (M-D pool) and {rmu * 100:+.1f} (regional pool); drop {', '.join(map(fmt, out))}")
     say(f"  ladder: {ngames} rated M-D Bo3 games in the last {DAYS} days, {nbots} bot accounts left out, {len(sixes)} distinct sixes; "
-        f"adding " + ', '.join(f"{a['name']} ({a['players']} players: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
+        f"adding " + ', '.join(f"{a['name']} ({a['pool']} pool, {a['players']} players: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
     if dry: return out, add
-    os.makedirs(HIST, exist_ok=True); shutil.copy(LIVE, os.path.join(HIST, time.strftime('%Y-%m-%d_%H%M') + '.json'))
-    for t in out: dropped.append({**t, 'dropped': time.strftime('%Y-%m-%d %H:%M'), 'record': {k: st[t['name']][k] for k in ('n', 'w', 'l', 'raw', 'post')}})
+    os.makedirs(HIST, exist_ok=True); stamp = time.strftime('%Y-%m-%d_%H%M')
+    shutil.copy(LIVE, os.path.join(HIST, stamp + '.json')); shutil.copy(REG_LIVE, os.path.join(HIST, stamp + '_regional.json'))
+    for edge, _, where, t, r in out:
+        dropped.append({**t, 'pool': where, 'dropped': time.strftime('%Y-%m-%d %H:%M'), 'record': {**{k: r[k] for k in ('n', 'w', 'l', 'raw', 'post')}, 'edge': edge}})
     save(DROPPED, dropped)
-    pool = [t for t in pool if t not in out] + [{'name': a['name'], 'sets': a['sets'], 'source': f"ladder {tag}, {a['players']} players"} for a in add]
-    do_weights(pool)
+    team = lambda a: {'name': a['name'], 'sets': a['sets'], 'source': f"ladder {tag}, {a['players']} players"}
+    save(REG_LIVE, rkeep + [team(a) for a in add if a['pool'] == 'regional'])
+    do_weights(keep + [team(a) for a in add if a['pool'] == 'md'])
     save(STATE, {'last_rotation': time.strftime('%Y-%m-%d'), 'at': time.strftime('%Y-%m-%d %H:%M')})
     return out, add
 

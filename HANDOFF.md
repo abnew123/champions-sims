@@ -1865,6 +1865,12 @@ registrations since its second version) and checks reachability of real logs in 
   - 2026-12-18 (ea89fa6; the user agreed): a team leaves only after 15 results (Bo1 games + Bo3 matches), and as many ladder sixes join as
     keep the pool at 100. By Dec 17 the cut had run out of clearly weak teams: it dropped new ladder teams after 1-4 results at -1 to
     -2 points, mostly noise against a real spread of ~6 points. 64 of the 100 teams qualified that day.
+  - 2026-12-27 (the user: "have our daily rotation drop from either pool, and just backfill m-d ladder sixes in both cases"): the 10 a
+    day now come from one list over the M-D pool and the M-C regional pool, ranked by expected edge vs rating (pool average + shrunk
+    edge, M-D games only, 15+ results), and a ladder six takes the slot in the pool the team left; both pools keep their size (100 and
+    179) and half the draws. The M-D formats' regional pool is bot/out/regional_pool_live.json (experiment.json by_format), started from
+    the frozen regional_pool.json, which the M-C formats and the analysis scripts still read. Its teams are drawn evenly (no weights).
+    That day the regional pool averaged -1.0 points and the M-D pool +1.7; the 40 lowest teams were all regional.
   - Pool trends on Dec 18 (six rotations, 60 out, 60 ladder sixes in; the pool 57 original, 43 ladder):
     - Heatran 1% of the seed's teams -> 52% of the ladder sixes -> 22% of the pool; Gholdengo 32% -> 3% -> 18%. No Volcarona or
       Hisuian Arcanine on any ladder six.

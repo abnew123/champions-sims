@@ -22,7 +22,11 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            team's expected edge vs rating (its pool's average + its shrunk edge; M-D games only), and a ladder six takes the slot in
            the pool the team left, so both pools keep their size and their half of the draws. The regional pool M-D plays is
            bot/out/regional_pool_live.json, started from bot/out/regional_pool.json (frozen; the M-C formats' pool), its teams
-           drawn evenly (the weights above are the M-D pool's alone).
+           drawn evenly (the weights above are the M-D pool's alone). One pool once a rotation leaves fewer than MC_MERGE of the
+           M-C teams (the user, 2026-12-27: "once we hit <25 reg m-c teams we can start weighting the pool (or rather we should just
+           combine pools at that point)"): `merge` moves the regional pool's teams into the M-D pool and leaves regional_pool_live.json
+           an empty list, which the client skips; from then on every draw is by weight, the pool's size is both pools' together, and
+           the edges count both arms' M-D games.
   memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
            rotation): bot/out/meme_pool_live.json, MEME_SLOTS teams from bot/meme_teams.json in its order, each with its own fixed
            bring (brain.preview), weight 1, drawn as their own pool (bot/experiment.json, arm 'meme'): only in the daily meme hour
@@ -49,6 +53,7 @@ MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path
 MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
+MC_MERGE = 25   # fewer M-C teams than this left in the regional pool: the two pools become one
 HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
 UNPORTED = {'revivalblessing'}
 idf = L.idf
@@ -69,20 +74,29 @@ def load_regional():
     if not os.path.exists(REG_LIVE): save(REG_LIVE, json.load(open(REG_SEED)))
     return json.load(open(REG_LIVE))
 
+def merged(): return os.path.exists(REG_LIVE) and not json.load(open(REG_LIVE))
+
+def merge():
+    """the regional pool's teams into the M-D pool, the regional pool left empty (safe to run again if it stopped half way)"""
+    pool, reg = load_pool(), load_regional(); have = {t['name'] for t in pool}
+    save(LIVE, pool + [t for t in reg if t['name'] not in have]); save(REG_LIVE, [])
+    do_weights()
+
 # ---- each team's shrunk edge ----
 def meme_state():
     return json.load(open(MEME_STATE)) if os.path.exists(MEME_STATE) else {'promoted': [], 'removed': []}
 
 def units(arm='md'):
     """team name -> [(won, expected)] from the md arm (with a promoted meme team's meme results), the regional arm (its M-D
-    games only: it played M-C too) or the meme arm: Bo1 games, finished Bo3 matches"""
+    games only: it played M-C too) or the meme arm: Bo1 games, finished Bo3 matches. Once the pools are one, md takes both arms"""
     u = collections.defaultdict(list); m = collections.defaultdict(list)
     promoted = {x['name'] for x in meme_state()['promoted']} if arm == 'md' else set()
+    arms = {'md', 'regional'} if arm == 'md' and merged() else {arm}
     for l in open(os.path.join(OUT, 'games.jsonl')):
         try: g = json.loads(l)
         except ValueError: continue
-        if not (g.get('arm') == arm or (g.get('arm') == 'meme' and g.get('team') in promoted)) or not g.get('myRating') or not g.get('oppRating'): continue
-        if arm == 'regional' and 'regmd' not in str(g.get('format', '')): continue
+        if not (g.get('arm') in arms or (g.get('arm') == 'meme' and g.get('team') in promoted)) or not g.get('myRating') or not g.get('oppRating'): continue
+        if g.get('arm') == 'regional' and 'regmd' not in str(g.get('format', '')): continue
         p = 1 / (1 + 10 ** ((g['oppRating'] - g['myRating']) / 400))
         if str(g.get('format', '')).endswith('bo3'): m[(g['team'], g.get('match') or g['room'])].append((g['when'], g['won'], p))
         else: u[g['team']].append((bool(g['won']), p))
@@ -241,7 +255,8 @@ def do_rotate(dry=False):
     now = time.time(); pool = load_pool()
     if promoted and not dry: pool += [{'name': t['name'], 'sets': t['sets'], 'source': 'meme, promoted ' + time.strftime('%Y-%m-%d')} for t in promoted]
     pool, st = do_weights(pool, quiet=True, write=not dry); mu = edges([])[1][0]
-    reg = load_regional(); rst, (rmu, _) = edges([t['name'] for t in reg], 'regional'); size = len(json.load(open(REG_SEED)))
+    reg = load_regional(); rst, (rmu, _) = edges([t['name'] for t in reg], 'regional'); seed = {t['name'] for t in json.load(open(REG_SEED))}
+    size, target = (len(seed), TARGET) if reg else (0, TARGET + len(seed))   # one pool of both sizes once they are merged
     dropped = json.load(open(DROPPED)) if os.path.exists(DROPPED) else []
     # the DROP lowest expected edges over both pools (ties: more units first) among teams with MIN_N units or more
     new = {p['name'] for p in promoted}
@@ -251,7 +266,7 @@ def do_rotate(dry=False):
     gone = {(c[2], c[3]['name']) for c in out}
     keep, rkeep = [t for t in pool if ('md', t['name']) not in gone], [t for t in reg if ('regional', t['name']) not in gone]
     # common ladder sixes, in neither pool and never dropped, for the open slots (at most ADD): the M-D pool's first
-    slots = (['md'] * max(0, TARGET - len(keep)) + ['regional'] * max(0, size - len(rkeep)))[:ADD]
+    slots = (['md'] * max(0, target - len(keep)) + ['regional'] * max(0, size - len(rkeep)))[:ADD]
     sixes, nbots, ngames = ladder_sixes(now)
     have = [key_of(t['sets']) for t in pool + reg + dropped]
     tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool + reg + dropped}
@@ -267,9 +282,12 @@ def do_rotate(dry=False):
         have.append(key_of(sets)); used.add(name)
         add.append(dict(name=name, sets=sets, players=n, pool=slots[len(add)]))
     fmt = lambda c: f"{c[3]['name']} ({c[2]} pool, {c[4]['w']}-{c[4]['l']}, {c[0] * 100:+.1f})"
-    say(f"rotate{' (dry run)' if dry else ''}: averages {mu * 100:+.1f} (M-D pool) and {rmu * 100:+.1f} (regional pool); drop {', '.join(map(fmt, out))}")
+    say(f"rotate{' (dry run)' if dry else ''}: averages {mu * 100:+.1f} (M-D pool)" + (f" and {rmu * 100:+.1f} (regional pool)" if reg else '') + f"; drop {', '.join(map(fmt, out))}")
     say(f"  ladder: {ngames} rated M-D Bo3 games in the last {DAYS} days, {nbots} bot accounts left out, {len(sixes)} distinct sixes; "
         f"adding " + ', '.join(f"{a['name']} ({a['pool']} pool, {a['players']} players: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
+    left = sum(t['name'] in seed for t in rkeep) if reg else sum(t['name'] in seed for t in keep)
+    join = bool(reg) and left < MC_MERGE
+    say(f"  M-C teams left: {left}" + (f": under {MC_MERGE}, the two pools become one" if join else ''))
     if dry: return out, add
     os.makedirs(HIST, exist_ok=True); stamp = time.strftime('%Y-%m-%d_%H%M')
     shutil.copy(LIVE, os.path.join(HIST, stamp + '.json')); shutil.copy(REG_LIVE, os.path.join(HIST, stamp + '_regional.json'))
@@ -279,6 +297,7 @@ def do_rotate(dry=False):
     team = lambda a: {'name': a['name'], 'sets': a['sets'], 'source': f"ladder {tag}, {a['players']} players"}
     save(REG_LIVE, rkeep + [team(a) for a in add if a['pool'] == 'regional'])
     do_weights(keep + [team(a) for a in add if a['pool'] == 'md'])
+    if join: merge()
     save(STATE, {'last_rotation': time.strftime('%Y-%m-%d'), 'at': time.strftime('%Y-%m-%d %H:%M')})
     return out, add
 

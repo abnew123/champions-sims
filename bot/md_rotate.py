@@ -24,7 +24,8 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            bot/out/regional_pool_live.json, started from bot/out/regional_pool.json (frozen; the M-C formats' pool), its teams
            drawn evenly (the weights above are the M-D pool's alone). One pool once a rotation leaves fewer than MC_MERGE of the
            M-C teams (the user, 2026-12-27: "once we hit <25 reg m-c teams we can start weighting the pool (or rather we should just
-           combine pools at that point)"): `merge` moves the regional pool's teams into the M-D pool and leaves regional_pool_live.json
+           combine pools at that point)"; 75 since later that day, "yeah let's do 75": the last M-C teams are the good ones, so 25 was months
+           away): `merge` moves the regional pool's teams into the M-D pool and leaves regional_pool_live.json
            an empty list, which the client skips; from then on every draw is by weight, the pool's size is both pools' together, and
            the edges count both arms' M-D games.
   memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
@@ -53,7 +54,7 @@ MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path
 MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
-MC_MERGE = 25   # fewer M-C teams than this left in the regional pool: the two pools become one
+MC_MERGE = 75   # fewer M-C teams than this left in the regional pool: the two pools become one
 HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
 UNPORTED = {'revivalblessing'}
 idf = L.idf

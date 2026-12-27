@@ -1872,11 +1872,12 @@ registrations since its second version) and checks reachability of real logs in 
     the frozen regional_pool.json, which the M-C formats and the analysis scripts still read. Its teams are drawn evenly (no weights).
     That day the regional pool averaged -1.0 points and the M-D pool +1.7; the 40 lowest teams were all regional.
   - 2026-12-27 (the user: "once we hit <25 reg m-c teams we can start weighting the pool (or rather we should just combine pools at that
-    point)"): the rotation logs how many M-C teams are left, and one that leaves fewer than MC_MERGE = 25 moves the regional pool's teams
+    point)"): the rotation logs how many M-C teams are left, and one that leaves fewer than MC_MERGE = 75 moves the regional pool's teams
     into md_pool_live.json and empties regional_pool_live.json (the client skips an empty pool). From then on: one pool of 279, all drawn
     by weight, edges from both arms' M-D games. Tested on copies. A simulation of the rotation (newcomers averaging the ladder sixes'
     +0.7 points, dropped too once they have 15 results) has about 100 M-C teams left after 10 days, 60 after three weeks and 50 after a
-    month, and takes over three months to get under 25: the M-C teams still there by then are the ones that beat the average.
+    month, and takes over three months to get under 25: the M-C teams still there by then are the ones that beat the average. So the cutoff went from 25 to 75 the same day (the user:
+    "yeah let's do 75"), expected around January 10.
   - Pool trends on Dec 18 (six rotations, 60 out, 60 ladder sixes in; the pool 57 original, 43 ladder):
     - Heatran 1% of the seed's teams -> 52% of the ladder sixes -> 22% of the pool; Gholdengo 32% -> 3% -> 18%. No Volcarona or
       Hisuian Arcanine on any ladder six.

@@ -36,8 +36,9 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            the main pool counts them: Bo1 games and finished Bo3 matches against their Elo expectations; it then rotates like any team,
            its meme results counted), removed when it has won under MEME_DEAD of them ("meme teams aren't that interesting if they can't
            at least pop off now and then"); either way the next unused design takes the slot. bot/out/meme_state.json lists the
-           promoted and removed (with their records); a team the server rejects counts as removed. `python3 bot/md_rotate.py memes`
-           prints each meme team's record.
+           promoted and removed (with their records); a team the server rejects counts as removed. Its "since" {team: UTC time}
+           starts a team's record afresh from then (the user, 2026-12-29: Mono-Water Commander and Kaboom, whose games until then were
+           played with Commander read wrongly). `python3 bot/md_rotate.py memes` prints each meme team's record.
   loop     weights every 30 min, the rotation at ROTATE_HOUR each day (md_rotate_state.json holds the last rotation's date).
 Logs to bot/out/md_rotate.log; each rotation first copies the pool to bot/out/md_pool_hist/. Prints counts and team names only.
   python3 bot/md_rotate.py weights | rotate [--dry] | loop        (the loop runs as battlesim-mdrotate)
@@ -87,17 +88,22 @@ def merge():
 def meme_state():
     return json.load(open(MEME_STATE)) if os.path.exists(MEME_STATE) else {'promoted': [], 'removed': []}
 
+def counts(g, since):
+    """does this meme-arm game count? Not when the team's record starts later (meme_state.json "since", same UTC format as 'when')"""
+    return g.get('arm') != 'meme' or str(g.get('when', '')) >= since.get(g.get('team'), '')
+
 def units(arm='md'):
     """team name -> [(won, expected)] from the md arm (with a promoted meme team's meme results), the regional arm (its M-D
     games only: it played M-C too) or the meme arm: Bo1 games, finished Bo3 matches. Once the pools are one, md takes both arms"""
     u = collections.defaultdict(list); m = collections.defaultdict(list)
-    promoted = {x['name'] for x in meme_state()['promoted']} if arm == 'md' else set()
+    S = meme_state(); since = S.get('since', {}); promoted = {x['name'] for x in S['promoted']} if arm == 'md' else set()
     arms = {'md', 'regional'} if arm == 'md' and merged() else {arm}
     for l in open(os.path.join(OUT, 'games.jsonl')):
         try: g = json.loads(l)
         except ValueError: continue
         if not (g.get('arm') in arms or (g.get('arm') == 'meme' and g.get('team') in promoted)) or not g.get('myRating') or not g.get('oppRating'): continue
         if g.get('arm') == 'regional' and 'regmd' not in str(g.get('format', '')): continue
+        if not counts(g, since): continue
         p = 1 / (1 + 10 ** ((g['oppRating'] - g['myRating']) / 400))
         if str(g.get('format', '')).endswith('bo3'): m[(g['team'], g.get('match') or g['room'])].append((g['when'], g['won'], p))
         else: u[g['team']].append((bool(g['won']), p))
@@ -206,11 +212,11 @@ def key_of(sets): return sorted([s['species'], s['item'] or ''] for s in sets)
 
 def meme_games():
     """meme team name -> [games, wins], every game (Bo1 games and each Bo3 game)"""
-    c = collections.defaultdict(lambda: [0, 0])
+    c = collections.defaultdict(lambda: [0, 0]); since = meme_state().get('since', {})
     for l in open(os.path.join(OUT, 'games.jsonl')):
         try: g = json.loads(l)
         except ValueError: continue
-        if g.get('arm') == 'meme': c[g.get('team')][0] += 1; c[g.get('team')][1] += bool(g.get('won'))
+        if g.get('arm') == 'meme' and counts(g, since): c[g.get('team')][0] += 1; c[g.get('team')][1] += bool(g.get('won'))
     return c
 
 def meme_records():

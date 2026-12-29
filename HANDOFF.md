@@ -1896,6 +1896,9 @@ registrations since its second version) and checks reachability of real logs in 
     identical; the pair on either side read as the request and the log have it, boosts +2.
   - Records made with the bug: 104 M-D games with our own pair (34 won) and 306 against one (126 won). Teams: Mono-Water Commander, Kaboom,
     md commander #1 / #2, ladder-1219 #8, ladder-1221 #2, ladder-1224 #8. The eval bar's own flags (battlestate.FLAGS) don't have it yet.
+  - 2026-12-29 (the user: "reset the mono water commander record and put kaboom back in the queue"): meme_state.json "since" starts both
+    teams' records from the fix (md_rotate.counts); Kaboom left the removed list, so it is next into a free meme slot. Its 3-27 and Mono-Water
+    Commander's 6-17 stay in games.jsonl.
 - **Meme teams (2026-12-18; the user: "5 dedicated meme slots that don't drop out with bad win rate", with "a cohesive plan or
   gimmick", then their own rotation).**
   - bot/meme_teams.json: ten designs with their gimmick in a line, checked against the M-D species, learnset and item lists

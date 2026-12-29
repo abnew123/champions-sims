@@ -28,6 +28,12 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            away): `merge` moves the regional pool's teams into the M-D pool and leaves regional_pool_live.json
            an empty list, which the client skips; from then on every draw is by weight, the pool's size is both pools' together, and
            the edges count both arms' M-D games.
+           Tournament teams since 2026-12-29 (the user, asked whether to split the slots evenly: "yeah I like that"): every other
+           open slot goes to a six with a top finish at an M-D online tournament of the last TOUR_DAYS days (tour_sixes; the predictor's
+           Limitless saves), deepest finish for the event's size first (placing / players), and only a six neither pool has had, whatever
+           its items. Names: "md tour-MMDD #k". Either kind fills the other's slots when it runs out. By then 203 teams the bots had
+           played showed no link between a six's tournament record and its edge here (slope -0.01 +- 0.14), and ladder sixes with a top
+           finish did as well as the rest: this is for variety, not rating.
   memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
            rotation): bot/out/meme_pool_live.json, MEME_SLOTS teams from bot/meme_teams.json in its order, each with its own fixed
            bring (brain.preview), weight 1, drawn as their own pool (bot/experiment.json, arm 'meme'): only in the daily meme hour
@@ -43,7 +49,7 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
 Logs to bot/out/md_rotate.log; each rotation first copies the pool to bot/out/md_pool_hist/. Prints counts and team names only.
   python3 bot/md_rotate.py weights | rotate [--dry] | loop        (the loop runs as battlesim-mdrotate)
 """
-import os, re, sys, json, glob, time, math, hashlib, shutil, datetime, collections
+import os, re, sys, json, glob, time, math, hashlib, shutil, calendar, datetime, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); OUT = os.path.join(HERE, 'out')
 sys.path.insert(0, os.path.join(ROOT, 'teamsearch'))
 import sets_lib as L
@@ -55,6 +61,9 @@ MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path
 MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
+TOURS, TOUR_DAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'tours'), 14
+TOP = ((128, 16), (32, 8), (16, 4))   # a top finish: (players at least, placing at most)
+OFF_META = re.compile(r'off.?meta|mono|draft|random|singles|\bbss\b|1v1|little cup|\blc\b|\buu\b|\bnu\b|\bru\b|\bpu\b', re.I)   # parse_games.OFFMETA
 MC_MERGE = 75   # fewer M-C teams than this left in the regional pool: the two pools become one
 HALF, FLOOR, TAU_MIN = 0.05, 0.25, 0.02
 UNPORTED = {'revivalblessing'}
@@ -160,7 +169,8 @@ def sheets(text):
     return out
 
 def ladder_sixes(now):
-    """[(players, six key, best sheet)] for the M-D Bo3 ladder's sixes over the last DAYS days, most players first"""
+    """[(players, six key, best sheet)] for the M-D Bo3 ladder's sixes over the last DAYS days, most players first; the number of
+    bot accounts and of games; and what the ladder has accepted since M-D began (`accepted`)"""
     games = []
     for f in glob.glob(os.path.join(REPLAYS, 'gen9championsvgc2026regmdbo3-*.log')):
         try: text = open(f, errors='replace').read()
@@ -194,7 +204,48 @@ def ladder_sixes(now):
         best = max(pl.values(), key=lambda x: (sum(cnt[s] for s in x[1]), x[0]))[1]
         out.append((len(pl), key, best))
     out.sort(key=lambda x: -x[0])
-    return out, len(bots), sum(1 for g in games if g[0] >= cut)
+    return out, len(bots), sum(1 for g in games if g[0] >= cut), accepted(sh for _, _, sh in games)
+
+def dexid(sp): return idf((L.DEX['species'].get(idf(sp)) or {}).get('name') or sp)
+
+def accepted(sheet_maps):
+    """what Showdown has accepted, from ladder sheets: (items, {(species, move)}, {species: {ability: times}})"""
+    items, moves, abil = set(), set(), collections.defaultdict(collections.Counter)
+    for sh in sheet_maps:
+        for team in sh.values():
+            for sp, it, ab, _, mv in team:
+                k = dexid(sp); items.add(idf(it)); abil[k][idf(ab)] += 1; moves.update((k, idf(m)) for m in mv)
+    return items, moves, abil
+
+def as_accepted(sheet, seen):
+    """a tournament sheet as the ladder would take it, or None: every species, item and move must have been on an M-D ladder sheet
+    for that species (custom events may allow others, and hand-typed sheets have slips); an ability never seen on the species (the
+    Mega's own, typed for the base forme's) becomes its most common one"""
+    items, moves, abil = seen; out = []
+    for sp, it, ab, nat, mv in sheet:
+        k = dexid(sp)
+        if k not in abil or idf(it) not in items or any((k, idf(m)) not in moves for m in mv): return None
+        out.append((sp, it, ab if idf(ab) in abil[k] else abil[k].most_common(1)[0][0], nat, mv))
+    return out
+
+def tour_sixes(now):
+    """[(placing, players, six key, sheet)] for the sixes with a top finish at an M-D online tournament of the last TOUR_DAYS days,
+    each by its deepest finish (placing / players), deepest first. Player and event names are never kept"""
+    best = {}; events = 0
+    for t in json.load(open(os.path.join(TOURS, 'index.json'))).values():
+        if t.get('format') != 'M-D' or OFF_META.search(t.get('name', '')): continue
+        if calendar.timegm(time.strptime(t['date'][:19], '%Y-%m-%dT%H:%M:%S')) < now - TOUR_DAYS * 86400: continue
+        try: st = json.load(open(os.path.join(TOURS, t['id'] + '.json'))).get('standings') or []
+        except (OSError, ValueError): continue
+        n = len(st); cut = next((k for m, k in TOP if n >= m), 0); events += bool(cut)
+        for p in st:
+            dl, pl = p.get('decklist') or [], p.get('placing')
+            if not pl or pl > cut or len(dl) != 6 or not all(x.get('nature') for x in dl): continue
+            sheet = [(x.get('id') or x.get('name') or '', x.get('item') or '', x.get('ability') or '', x['nature'],
+                      tuple(sorted(m for m in (x.get('attacks') or []) if m))) for x in dl]
+            key = tuple(sorted(idf(s[0]) for s in sheet))
+            if key not in best or pl / n < best[key][0] / best[key][1]: best[key] = (pl, n, key, sheet)
+    return sorted(best.values(), key=lambda x: (x[0] / x[1], -x[1])), events
 
 def to_set(s):
     """a sheet entry -> a pool set (Showdown display names, a spread from fill_spread), or None if the engine data lacks a part"""
@@ -272,26 +323,40 @@ def do_rotate(dry=False):
     out = [c for c in sorted(cand, key=lambda c: c[:2]) if c[4]['n'] >= MIN_N][:DROP]
     gone = {(c[2], c[3]['name']) for c in out}
     keep, rkeep = [t for t in pool if ('md', t['name']) not in gone], [t for t in reg if ('regional', t['name']) not in gone]
-    # common ladder sixes, in neither pool and never dropped, for the open slots (at most ADD): the M-D pool's first
+    # the open slots (at most ADD), the M-D pool's first: every other one a common ladder six, the rest tournament teams; in neither
+    # pool and never dropped
     slots = (['md'] * max(0, target - len(keep)) + ['regional'] * max(0, size - len(rkeep)))[:ADD]
-    sixes, nbots, ngames = ladder_sixes(now)
-    have = [key_of(t['sets']) for t in pool + reg + dropped]
-    tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); used = {t['name'] for t in pool + reg + dropped}
-    add = []
-    for n, key, sheet in sixes:
-        if len(add) >= len(slots): break
+    sixes, nbots, ngames, seen = ladder_sixes(now); tours, nev = tour_sixes(now)
+    old = pool + reg + dropped; have = [key_of(t['sets']) for t in old]; used = {t['name'] for t in old}
+    species = lambda sets: tuple(sorted(s['species'] for s in sets)); played = {species(t['sets']) for t in old}
+    def fresh(sheet, new_six):
         sets = [to_set(s) for s in sheet]
-        if None in sets: continue
+        if None in sets: return None
         its = [s['item'] for s in sets if s['item']]
-        if len(set(its)) != len(its) or key_of(sets) in have: continue
-        name = f"md ladder-{tag} #{len(add) + 1}"
+        if len(set(its)) != len(its) or key_of(sets) in have or (new_six and species(sets) in played): return None
+        return sets
+    def from_ladder():
+        for n, key, sheet in sixes:
+            sets = fresh(sheet, False)
+            if sets: yield dict(kind='ladder', sets=sets, note=f'{n} players')
+    def from_tours():
+        for pl, n, key, sheet in tours:
+            sheet = as_accepted(sheet, seen); sets = sheet and fresh(sheet, True)
+            if sets: yield dict(kind='tour', sets=sets, note=f'placed {pl} of {n}')
+    tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); add = []; count = collections.Counter()
+    src = [from_ladder(), from_tours()]
+    for i, slot in enumerate(slots):
+        a = next(src[i % 2], None) or next(src[1 - i % 2], None)
+        if not a: break
+        count[a['kind']] += 1; name = f"md {a['kind']}-{tag} #{count[a['kind']]}"
         while name in used: name += "'"
-        have.append(key_of(sets)); used.add(name)
-        add.append(dict(name=name, sets=sets, players=n, pool=slots[len(add)]))
+        have.append(key_of(a['sets'])); played.add(species(a['sets'])); used.add(name)
+        add.append(dict(a, name=name, pool=slot))
     fmt = lambda c: f"{c[3]['name']} ({c[2]} pool, {c[4]['w']}-{c[4]['l']}, {c[0] * 100:+.1f})"
     say(f"rotate{' (dry run)' if dry else ''}: averages {mu * 100:+.1f} (M-D pool)" + (f" and {rmu * 100:+.1f} (regional pool)" if reg else '') + f"; drop {', '.join(map(fmt, out))}")
     say(f"  ladder: {ngames} rated M-D Bo3 games in the last {DAYS} days, {nbots} bot accounts left out, {len(sixes)} distinct sixes; "
-        f"adding " + ', '.join(f"{a['name']} ({a['pool']} pool, {a['players']} players: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
+        f"tournaments: {nev} in the last {TOUR_DAYS} days, {len(tours)} sixes with a top finish; "
+        f"adding " + ', '.join(f"{a['name']} ({a['pool']} pool, {a['note']}: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
     left = sum(t['name'] in seed for t in rkeep) if reg else sum(t['name'] in seed for t in keep)
     join = bool(reg) and left < MC_MERGE
     say(f"  M-C teams left: {left}" + (f": under {MC_MERGE}, the two pools become one" if join else ''))
@@ -301,7 +366,7 @@ def do_rotate(dry=False):
     for edge, _, where, t, r in out:
         dropped.append({**t, 'pool': where, 'dropped': time.strftime('%Y-%m-%d %H:%M'), 'record': {**{k: r[k] for k in ('n', 'w', 'l', 'raw', 'post')}, 'edge': edge}})
     save(DROPPED, dropped)
-    team = lambda a: {'name': a['name'], 'sets': a['sets'], 'source': f"ladder {tag}, {a['players']} players"}
+    team = lambda a: {'name': a['name'], 'sets': a['sets'], 'source': f"{'ladder' if a['kind'] == 'ladder' else 'tournament'} {tag}, {a['note']}"}
     save(REG_LIVE, rkeep + [team(a) for a in add if a['pool'] == 'regional'])
     do_weights(keep + [team(a) for a in add if a['pool'] == 'md'])
     if join: merge()

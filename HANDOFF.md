@@ -1878,6 +1878,14 @@ registrations since its second version) and checks reachability of real logs in 
     +0.7 points, dropped too once they have 15 results) has about 100 M-C teams left after 10 days, 60 after three weeks and 50 after a
     month, and takes over three months to get under 25: the M-C teams still there by then are the ones that beat the average. So the cutoff went from 25 to 75 the same day (the user:
     "yeah let's do 75"), expected around January 10.
+  - 2026-12-29 (the user, asked whether to split the 10 slots evenly between ladder sixes and tournament teams: "yeah I like that"): every
+    other open slot goes to a six with a top finish (top 16 of 128+, top 8 of 32+, top 4 of 16+) at an M-D online tournament of the
+    last 14 days (teamsearch/predictor/tours, Limitless), deepest finish for the event's size first, and only a six neither pool has
+    had. Names "md tour-MMDD #k"; ladder and tournament teams fill each other's slots when one runs out. Tournament sheets are typed by
+    hand, so each must match what M-D ladder sheets show (`as_accepted`): items, and moves by species; a Mega's own ability becomes the
+    base forme's usual one. 290 of that day's 309 sixes passed, and 226 of the 309 were new to the pools. Expect variety, not
+    rating: over 203 teams the bots had played, a six's tournament record said nothing about its edge here (slope -0.01 +- 0.14), and
+    ladder sixes with a top finish did as well (+1.6 +- 1.3 points) as all ladder sixes (+1.8 +- 1.2). First run: 3 am Dec 30.
   - Pool trends on Dec 18 (six rotations, 60 out, 60 ladder sixes in; the pool 57 original, 43 ladder):
     - Heatran 1% of the seed's teams -> 52% of the ladder sixes -> 22% of the pool; Gholdengo 32% -> 3% -> 18%. No Volcarona or
       Hisuian Arcanine on any ladder six.

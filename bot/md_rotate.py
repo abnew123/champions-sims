@@ -63,6 +63,7 @@ REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
 TOURS, TOUR_DAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'tours'), 14
 LEARN = os.path.join(ROOT, 'teamsearch', 'backtest', 'md', 'showdown_md_2026-12-02.json')
+SLIPS = {('kingambit', 'knockoff'): 'Kowtow Cleave', ('heatran', 'playrough'): 'Protect', ('maushold', 'hyperfang'): 'Super Fang'}   # mistyped on tournament sheets (the user, 2026-12-29)
 TOP = ((128, 16), (32, 8), (16, 4))   # a top finish: (players at least, placing at most)
 OFF_META = re.compile(r'off.?meta|mono|draft|random|singles|\bbss\b|1v1|little cup|\blc\b|\buu\b|\bnu\b|\bru\b|\bpu\b', re.I)   # parse_games.OFFMETA
 MC_MERGE = 75   # fewer M-C teams than this left in the regional pool: the two pools become one
@@ -223,10 +224,11 @@ def accepted(sheet_maps):
 def as_accepted(sheet, seen):
     """a tournament sheet as the ladder would take it, or None: every species and item must have been on an M-D ladder sheet, and the
     species must learn each move (custom events may allow others, and hand-typed sheets have slips); an ability never seen on the species (the
-    Mega's own, typed for the base forme's) becomes its most common one"""
+    Mega's own, typed for the base forme's) becomes its most common one, and a known slip (SLIPS) the move that was meant"""
     items, moves, abil = seen; out = []
     for sp, it, ab, nat, mv in sheet:
-        k = dexid(sp)
+        k = dexid(sp); mv = tuple(SLIPS.get((k, idf(m)), m) for m in mv)
+        if len(set(map(idf, mv))) != len(mv): return None
         if k not in abil or idf(it) not in items or any((k, idf(m)) not in moves for m in mv): return None
         out.append((sp, it, ab if idf(ab) in abil[k] else abil[k].most_common(1)[0][0], nat, mv))
     return out

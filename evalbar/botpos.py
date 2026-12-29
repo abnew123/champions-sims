@@ -32,7 +32,7 @@ toid = R.toid
 # their remaining turns) the user, 2026-10-12; pctDue, abilDue, chipDue (Toxic's stage, binding moves), fallenDue (Supreme Overlord's count)
 # and typeDue (types changed in battle) the user, 2026-10-12 evening; then syrupDue and srcDue
 BOT_FLAGS = dict.fromkeys(('yawnDue', 'volDue', 'fieldDue', 'pctDue', 'abilDue', 'chipDue', 'fallenDue', 'typeDue', 'syrupDue', 'srcDue',
-                           'rechargeDue', 'itemDue', 'chargeDue', 'ppDue'), True)   # rechargeDue / itemDue: on for the bot 2026-10-14 (Battle sim, the standing rule)
+                           'rechargeDue', 'itemDue', 'chargeDue', 'ppDue', 'commandDue'), True)   # rechargeDue / itemDue: on for the bot 2026-10-14 (Battle sim, the standing rule)
 # chargeDue: on 2026-10-16 (Battle sim, the standing rule): a charged move stopped before it fired is no longer charging; of the bot's
 # 1,933 decisions in its 243 games with a charged move, only …2698578723's turn 7 changes (their Archaludon, flinched mid Electro Shot,
 # was read as locked into the charge; it used Protect)
@@ -121,6 +121,29 @@ def set_pp(ms, log, sd, req=None):
         mv = a.get('moves') or []
         if len(mv) == 1 and mv[0].get('id') == 'struggle': d['ppUsed'] = {toid(m): 999 for m in d.get('moves', [])}
         else: d['ppUsed'] = {m['id']: m['maxpp'] - m['pp'] for m in mv if m.get('maxpp') is not None and m.get('pp') is not None}
+# commandDue: on 2026-12-28 (Battle sim, the standing rule): a Tatsugiri inside its Dondozo (Commander) was read as a free Pokemon, so the
+# engine planned a move for it, took it as a target and gave the Dondozo its +2s a second time (they are in the log's boosts already), and
+# the two moves sent were refused ("You sent more choices than unfainted Pokemon"): the turn was played with Showdown's default choice
+def commanders(log):
+    """{slot ('p1a'): 'commanding' | 'commanded'} at the end of the log, as Showdown's volatiles have it: both from the |-activate| line;
+    the Tatsugiri's ends when either of them faints or leaves, the Dondozo's when the Dondozo does"""
+    out = {}
+    for l in log.split('\n'):
+        p = l.split('|')
+        if len(p) < 3: continue
+        s = p[2][:3]
+        if p[1] == '-activate' and len(p) > 4 and p[3] == 'ability: Commander' and p[4].startswith('[of] '):
+            out[s] = 'commanding'; out[p[4][5:8]] = 'commanded'
+        elif p[1] in ('switch', 'drag', 'replace', 'faint') and s in out:
+            if out.pop(s) == 'commanded': out.pop(s[:2] + ('b' if s[2] == 'a' else 'a'), None)
+    return out
+def set_command(ms, C, sd):
+    """the Pokemon dicts of side sd in a Commander pair get command: 'commanding' (the Tatsugiri) or 'commanded' (the Dondozo)"""
+    role = {'commanding': 'tatsugiri', 'commanded': 'dondozo'}
+    for s, v in C.items():
+        if s[:2] != sd: continue
+        d = next((x for x in ms if x.get('onField') and toid(x['species'].split('-')[0]) == role[v]), None)
+        if d: d['command'] = v
 def own_side(state, sets, req, mine, dropped, slots=False):
     """the bot's side from its request, with what the log tracks laid under it; None if the log and the request disagree"""
     out = []
@@ -161,6 +184,9 @@ def bot_position(log, request, side, topk=1, team=None, tag='bot'):
     if bad: return [], {'skip': 'no set for ' + ', '.join(bad)}
     seen = [BS.mon(m, sets[opp][m['sp']], BOT_FLAGS) for m in order]; out = []
     if BOT_FLAGS.get('ppDue'): set_pp(mine, pre, side, req); set_pp(seen, pre, opp)
+    if BOT_FLAGS.get('commandDue'):
+        C = commanders(pre)
+        if C: set_command(mine, C, side); set_command(seen, C, opp)
     for h, (w, back) in enumerate(H):
         theirs = seen + [BS.fresh(sets[opp][sp], True) for sp in back]
         sides = [BS.side(st[sd], ms) for sd, ms in ((side, mine), (opp, theirs))]

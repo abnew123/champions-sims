@@ -167,6 +167,14 @@ function rebuild(spec, flip) {
     for (const s of STATS) p.boosts[s] = (x.boosts || {})[s] || 0;
     const item = toID(x.itemNow); if (p.item !== item) { p.item = item; p.itemState = b.initEffectState({id: item, target: p}); }
   }));
+  // commandDue (the bot's: botpos.BOT_FLAGS; Battle sim, 2026-12-28): a Tatsugiri inside its Dondozo (Commander) has no action and can't be
+  // hit, and the Dondozo is trapped; set without their start, whose +2 to every stat is in the log's boosts already
+  if (spec.commandDue) sides.forEach((sd, si) => {
+    const at = v => b.sides[si].active.find((p, i) => p && !p.fainted && sd.mons.some((x, k) => x.command === v && b.sides[si].pokemon[k] === p));
+    const t = at('commanding'), d = at('commanded');
+    if (t && d) t.volatiles.commanding = b.initEffectState({id: 'commanding', name: 'Commanding', target: t});
+    if (d) d.volatiles.commanded = b.initEffectState({id: 'commanded', name: 'Commanded', target: d, ...(t ? {source: t, sourceSlot: t.getSlot()} : {})});
+  });
   // trapping, as Showdown works it out at the end of each turn (Shadow Tag, Arena Trap, Magnet Pull): the engine reads it from the state
   for (const side of b.sides) for (const p of side.active) {
     if (!p || p.fainted) continue;

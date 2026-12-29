@@ -1885,6 +1885,17 @@ registrations since its second version) and checks reachability of real logs in 
     - Ladder batches Dec 13-15 -7.3 / -3.9 / -3.4, Dec 16-18 +9.1 / +9.3 / +11.6 (small samples). Ladder teams went -5.0 -> +2.6
       across the engine-scored preview while the originals went +2.5 -> -3.1; maybe the old bring model's gap on Heatran, the Regis
       and the Latis (1.5-2 sigma).
+- **Commander read wrongly until 2026-12-28 (Battle sim, commandDue; the standing rule on battle-reading fixes).** Found from Showdown's
+  "You sent more choices than unfainted Pokemon" refusals while looking into a losing hour.
+  - The engine plays Commander right, but the rebuilt position never said a Tatsugiri was inside its Dondozo. So the engine planned a move
+    for the Tatsugiri, aimed at one that can't be hit, and gave the Dondozo its +2s again on top of the log's (+4).
+  - With our own pair out, both slots got a move, Showdown refused the choice and the turn was played as "default" (the first legal move).
+  - Now botpos.commanders() reads the pair from the |-activate| line, positions.js sets commanding / commanded without the boosts
+    (spec.commandDue), and position.py passes the slot the request marks as commanding.
+  - Checked: 12 refused turns replayed, every command legal, our value lower on all 12 (e.g. 0.80 -> 0.41); 81 ordinary positions
+    identical; the pair on either side read as the request and the log have it, boosts +2.
+  - Records made with the bug: 104 M-D games with our own pair (34 won) and 306 against one (126 won). Teams: Mono-Water Commander, Kaboom,
+    md commander #1 / #2, ladder-1219 #8, ladder-1221 #2, ladder-1224 #8. The eval bar's own flags (battlestate.FLAGS) don't have it yet.
 - **Meme teams (2026-12-18; the user: "5 dedicated meme slots that don't drop out with bad win rate", with "a cohesive plan or
   gimmick", then their own rotation).**
   - bot/meme_teams.json: ten designs with their gimmick in a line, checked against the M-D species, learnset and item lists

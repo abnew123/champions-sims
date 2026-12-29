@@ -282,7 +282,7 @@ def decide(specs, request, side, threads=2, seeds=32, log=None, cap=None, fmt=No
     base = lambda n: toid(n.split(',')[0]).replace('mega', '') if n else ''
     pos_slot = {}
     for i in range(len(act)):
-        if i >= len(team_now) or team_now[i]['condition'].endswith(' fnt'): continue
+        if i >= len(team_now) or team_now[i]['condition'].endswith(' fnt') or team_now[i].get('commanding'): continue   # a Tatsugiri inside its Dondozo passes (2026-12-28)
         sp = base(team_now[i]['details'])
         k = next((x for x, sl in enumerate(s0['slots']) if base(sl['mon']) == sp or base(sl['mon']).startswith(sp) or sp.startswith(base(sl['mon']))), None)
         if k is not None: pos_slot[i] = k

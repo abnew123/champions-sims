@@ -1887,6 +1887,9 @@ registrations since its second version) and checks reachability of real logs in 
     sixes passed (Kingambit with Knock Off, Heatran with Play Rough, Maushold with Hyper Fang), and about 225 were new. Expect variety, not
     rating: over 203 teams the bots had played, a six's tournament record said nothing about its edge here (slope -0.01 +- 0.14), and
     ladder sixes with a top finish did as well (+1.6 +- 1.3 points) as all ladder sixes (+1.8 +- 1.2). First run: 3 am Dec 30.
+    The three illegal sheets each looked like a normal set with one move mistyped, so the user had them added by hand the same
+    morning with the likely move (Kowtow Cleave, Protect, Super Fang): md tour-1229 #1-3, in the M-D pool, which holds 103 teams until
+    three M-D teams have rotated out.
   - Pool trends on Dec 18 (six rotations, 60 out, 60 ladder sixes in; the pool 57 original, 43 ladder):
     - Heatran 1% of the seed's teams -> 52% of the ladder sixes -> 22% of the pool; Gholdengo 32% -> 3% -> 18%. No Volcarona or
       Hisuian Arcanine on any ladder six.

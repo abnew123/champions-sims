@@ -62,6 +62,7 @@ MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
 TOURS, TOUR_DAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'tours'), 14
+LEARN = os.path.join(ROOT, 'teamsearch', 'backtest', 'md', 'showdown_md_2026-12-02.json')
 TOP = ((128, 16), (32, 8), (16, 4))   # a top finish: (players at least, placing at most)
 OFF_META = re.compile(r'off.?meta|mono|draft|random|singles|\bbss\b|1v1|little cup|\blc\b|\buu\b|\bnu\b|\bru\b|\bpu\b', re.I)   # parse_games.OFFMETA
 MC_MERGE = 75   # fewer M-C teams than this left in the regional pool: the two pools become one
@@ -209,8 +210,10 @@ def ladder_sixes(now):
 def dexid(sp): return idf((L.DEX['species'].get(idf(sp)) or {}).get('name') or sp)
 
 def accepted(sheet_maps):
-    """what Showdown has accepted, from ladder sheets: (items, {(species, move)}, {species: {ability: times}})"""
-    items, moves, abil = set(), set(), collections.defaultdict(collections.Counter)
+    """what Showdown accepts: (items, {(species, move)}, {species: {ability: times}}) from ladder sheets, and the moves of its M-D
+    learnsets (rare ones may never have been on a ladder sheet)"""
+    d = json.load(open(LEARN)); past = set(d['past_moves'])
+    items, moves, abil = set(), {(k, m) for k, ms in d['learnsets'].items() for m in ms if m not in past}, collections.defaultdict(collections.Counter)
     for sh in sheet_maps:
         for team in sh.values():
             for sp, it, ab, _, mv in team:
@@ -218,8 +221,8 @@ def accepted(sheet_maps):
     return items, moves, abil
 
 def as_accepted(sheet, seen):
-    """a tournament sheet as the ladder would take it, or None: every species, item and move must have been on an M-D ladder sheet
-    for that species (custom events may allow others, and hand-typed sheets have slips); an ability never seen on the species (the
+    """a tournament sheet as the ladder would take it, or None: every species and item must have been on an M-D ladder sheet, and the
+    species must learn each move (custom events may allow others, and hand-typed sheets have slips); an ability never seen on the species (the
     Mega's own, typed for the base forme's) becomes its most common one"""
     items, moves, abil = seen; out = []
     for sp, it, ab, nat, mv in sheet:
@@ -243,6 +246,7 @@ def tour_sixes(now):
             if not pl or pl > cut or len(dl) != 6 or not all(x.get('nature') for x in dl): continue
             sheet = [(x.get('id') or x.get('name') or '', x.get('item') or '', x.get('ability') or '', x['nature'],
                       tuple(sorted(m for m in (x.get('attacks') or []) if m))) for x in dl]
+            sheet = [('Floette-Eternal',) + s[1:] if (idf(s[0]), idf(s[1])) == ('floette', 'floettite') else s for s in sheet]   # often listed as plain Floette
             key = tuple(sorted(idf(s[0]) for s in sheet))
             if key not in best or pl / n < best[key][0] / best[key][1]: best[key] = (pl, n, key, sheet)
     return sorted(best.values(), key=lambda x: (x[0] / x[1], -x[1])), events

@@ -30,8 +30,9 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            the edges count both arms' M-D games.
            Tournament teams since 2026-12-29 (the user, asked whether to split the slots evenly: "yeah I like that"): every other
            open slot goes to a six with a top finish at an M-D online tournament of the last TOUR_DAYS days (tour_sixes; the predictor's
-           Limitless saves), deepest finish for the event's size first (placing / players), and only a six neither pool has had, whatever
-           its items. Names: "md tour-MMDD #k". Either kind fills the other's slots when it runs out. By then 203 teams the bots had
+           Limitless saves), drawn at random with a deeper finish likelier (draw_tours: weight log2(players / placing); the user,
+           2026-12-29: "let's pick the tournament teams randomly, weighted by finish"; strictly deepest first would have left most of
+           them no chance within TOUR_DAYS), and only a six neither pool has had, whatever its items. Names: "md tour-MMDD #k". Either kind fills the other's slots when it runs out. By then 203 teams the bots had
            played showed no link between a six's tournament record and its edge here (slope -0.01 +- 0.14), and ladder sixes with a top
            finish did as well as the rest: this is for variety, not rating.
   memes    the meme teams (the user, 2026-12-18: "5 dedicated meme slots that don't drop out with bad win rate", and their own
@@ -49,7 +50,7 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
 Logs to bot/out/md_rotate.log; each rotation first copies the pool to bot/out/md_pool_hist/. Prints counts and team names only.
   python3 bot/md_rotate.py weights | rotate [--dry] | loop        (the loop runs as battlesim-mdrotate)
 """
-import os, re, sys, json, glob, time, math, hashlib, shutil, calendar, datetime, collections
+import os, re, sys, json, glob, time, math, random, hashlib, shutil, calendar, datetime, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); OUT = os.path.join(HERE, 'out')
 sys.path.insert(0, os.path.join(ROOT, 'teamsearch'))
 import sets_lib as L
@@ -253,6 +254,13 @@ def tour_sixes(now):
             if key not in best or pl / n < best[key][0] / best[key][1]: best[key] = (pl, n, key, sheet)
     return sorted(best.values(), key=lambda x: (x[0] / x[1], -x[1])), events
 
+def draw_tours(tours, now):
+    """tour_sixes' list in a random order, each next one drawn with weight log2(players / placing): how many times the field was halved
+    to get there (1st of 128: 7, 8th of 32: 2). One draw a day per six, so a dry run shows the day's real picks"""
+    day = time.strftime('%Y-%m-%d', time.localtime(now))
+    wait = lambda t: random.Random(f"{day} {' '.join(t[2])}").expovariate(math.log2(t[1] / t[0]))
+    return sorted(tours, key=wait)
+
 def to_set(s):
     """a sheet entry -> a pool set (Showdown display names, a spread from fill_spread), or None if the engine data lacks a part"""
     sp, it, ab, nat, mv = s
@@ -346,7 +354,7 @@ def do_rotate(dry=False):
             sets = fresh(sheet, False)
             if sets: yield dict(kind='ladder', sets=sets, note=f'{n} players')
     def from_tours():
-        for pl, n, key, sheet in tours:
+        for pl, n, key, sheet in draw_tours(tours, now):
             sheet = as_accepted(sheet, seen); sets = sheet and fresh(sheet, True)
             if sets: yield dict(kind='tour', sets=sets, note=f'placed {pl} of {n}')
     tag = datetime.datetime.fromtimestamp(now).strftime('%m%d'); add = []; count = collections.Counter()

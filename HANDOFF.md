@@ -1880,8 +1880,9 @@ registrations since its second version) and checks reachability of real logs in 
     "yeah let's do 75"), expected around January 10.
   - 2026-12-29 (the user, asked whether to split the 10 slots evenly between ladder sixes and tournament teams: "yeah I like that"): every
     other open slot goes to a six with a top finish (top 16 of 128+, top 8 of 32+, top 4 of 16+) at an M-D online tournament of the
-    last 14 days (teamsearch/predictor/tours, Limitless), deepest finish for the event's size first, and only a six neither pool has
-    had. Names "md tour-MMDD #k"; ladder and tournament teams fill each other's slots when one runs out. Tournament sheets are typed by
+    last 14 days (teamsearch/predictor/tours, Limitless), and only a six neither pool has had. Since that night the picks are random,
+    a deeper finish likelier (`draw_tours`, weight log2(players / placing); the user: "let's pick the tournament teams randomly, weighted
+    by finish"): 226 candidates at 1.5-3% a day each, where deepest first would have left most of them no chance. Names "md tour-MMDD #k"; ladder and tournament teams fill each other's slots when one runs out. Tournament sheets are typed by
     hand, so each is checked (`as_accepted`): species and items seen on M-D ladder sheets, moves from Showdown's M-D learnsets; a Mega's
     own ability becomes the base forme's usual one, a plain Floette with Floettite is Floette-Eternal. All but 3 of that day's 308
     sixes passed (Kingambit with Knock Off, Heatran with Play Rough, Maushold with Hyper Fang), and about 225 were new. Expect variety, not

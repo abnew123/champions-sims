@@ -1878,6 +1878,14 @@ registrations since its second version) and checks reachability of real logs in 
     +0.7 points, dropped too once they have 15 results) has about 100 M-C teams left after 10 days, 60 after three weeks and 50 after a
     month, and takes over three months to get under 25: the M-C teams still there by then are the ones that beat the average. So the cutoff went from 25 to 75 the same day (the user:
     "yeah let's do 75"), expected around January 10.
+  - 2026-12-31 (the user: "279 is a bit of a weird number. maybe let's just do 300 and merge today (add 21 roughly evenly based on
+    however we did the old pools)"): merged by hand at 1:23 pm with 139 M-C teams left (`python3 bot/md_rotate.py merge`, with the loop
+    stopped), then 11 ladder sixes and 10 tournament teams filled the one pool to MERGED = 300. Every ladder match is now drawn by weight
+    from md_pool_live.json, arm 'md'; regional_pool_live.json is empty. The M-C teams' share of the draws went from 39% to 46%, since 100
+    M-D teams used to get half of them. 10 out and 10 in a day as before, from the one list. About 40 of the 300 repeat another
+    team's species and items: 38 of them M-C, several players' copies of one regional six. The owner's challenges
+    (experiment.json "owner_pools") draw evenly from the same file, so M-C teams come up there too. Copies of the pools from before:
+    bot/out/md_pool_hist/2026-12-31_before_merge_*.json.
   - 2026-12-29 (the user, asked whether to split the 10 slots evenly between ladder sixes and tournament teams: "yeah I like that"): every
     other open slot goes to a six with a top finish (top 16 of 128+, top 8 of 32+, top 4 of 16+) at an M-D online tournament of the
     last 14 days (teamsearch/predictor/tours, Limitless), and only a six neither pool has had. Since that night the picks are random,

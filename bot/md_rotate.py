@@ -26,8 +26,10 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            M-C teams (the user, 2026-12-27: "once we hit <25 reg m-c teams we can start weighting the pool (or rather we should just
            combine pools at that point)"; 75 since later that day, "yeah let's do 75": the last M-C teams are the good ones, so 25 was months
            away): `merge` moves the regional pool's teams into the M-D pool and leaves regional_pool_live.json
-           an empty list, which the client skips; from then on every draw is by weight, the pool's size is both pools' together, and
-           the edges count both arms' M-D games.
+           an empty list, which the client skips; from then on every draw is by weight, the pool's size is MERGED, and
+           the edges count both arms' M-D games. Done by hand on 2026-12-31 with 139 M-C teams left (the user: "let's just do 300 and
+           merge today (add 21 roughly evenly ...)"): `python3 bot/md_rotate.py merge` merges the pools and fills the pool to MERGED with
+           the rotation's own picks, ladder sixes and tournament teams in turn, dropping none.
            Tournament teams since 2026-12-29 (the user, asked whether to split the slots evenly: "yeah I like that"): every other
            open slot goes to a six with a top finish at an M-D online tournament of the last TOUR_DAYS days (tour_sixes; the predictor's
            Limitless saves), drawn at random with a deeper finish likelier (draw_tours: weight log2(players / placing); the user,
@@ -48,7 +50,7 @@ pool (bot/out/md_pool.json, frozen since the self-play stopped on Dec 3), which 
            played with Commander read wrongly). `python3 bot/md_rotate.py memes` prints each meme team's record.
   loop     weights every 30 min, the rotation at ROTATE_HOUR each day (md_rotate_state.json holds the last rotation's date).
 Logs to bot/out/md_rotate.log; each rotation first copies the pool to bot/out/md_pool_hist/. Prints counts and team names only.
-  python3 bot/md_rotate.py weights | rotate [--dry] | loop        (the loop runs as battlesim-mdrotate)
+  python3 bot/md_rotate.py weights | rotate [--dry] | merge | loop        (the loop runs as battlesim-mdrotate)
 """
 import os, re, sys, json, glob, time, math, random, hashlib, shutil, calendar, datetime, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); OUT = os.path.join(HERE, 'out')
@@ -59,7 +61,7 @@ DROPPED, STATE, LOG = os.path.join(OUT, 'md_pool_dropped.json'), os.path.join(OU
 HIST = os.path.join(OUT, 'md_pool_hist')
 REG_LIVE, REG_SEED = os.path.join(OUT, 'regional_pool_live.json'), os.path.join(OUT, 'regional_pool.json')
 MEME_DEF, MEME_LIVE, MEME_STATE = os.path.join(HERE, 'meme_teams.json'), os.path.join(OUT, 'meme_pool_live.json'), os.path.join(OUT, 'meme_state.json')
-MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET = 5, 15, 0.2, 100   # MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
+MEME_SLOTS, MEME_MIN, MEME_DEAD, TARGET, MERGED = 5, 15, 0.2, 100, 300   # TARGET: the M-D pool's size, MERGED: the one pool's; MEME_DEAD: the win share under which a meme team is out (2026-12-21; before: 2 wins or fewer)
 REPLAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'replays')
 DROP, ADD, DAYS, ROTATE_HOUR, MIN_N = 10, 10, 7, 3, 15
 TOURS, TOUR_DAYS = os.path.join(ROOT, 'teamsearch', 'predictor', 'tours'), 14
@@ -322,24 +324,25 @@ def do_memes(dry=False, rotate=True):
     save(MEME_LIVE, keep); save(MEME_STATE, S)
     return promote
 
-def do_rotate(dry=False):
-    promoted = do_memes(dry)
+def do_rotate(dry=False, fill=False):
+    """the daily rotation; with fill, no team leaves, the memes stay as they are, and every open slot is filled at once"""
+    promoted = [] if fill else do_memes(dry)
     now = time.time(); pool = load_pool()
     if promoted and not dry: pool += [{'name': t['name'], 'sets': t['sets'], 'source': 'meme, promoted ' + time.strftime('%Y-%m-%d')} for t in promoted]
     pool, st = do_weights(pool, quiet=True, write=not dry); mu = edges([])[1][0]
     reg = load_regional(); rst, (rmu, _) = edges([t['name'] for t in reg], 'regional'); seed = {t['name'] for t in json.load(open(REG_SEED))}
-    size, target = (len(seed), TARGET) if reg else (0, TARGET + len(seed))   # one pool of both sizes once they are merged
+    size, target = (len(seed), TARGET) if reg else (0, MERGED)   # one pool once they are merged
     dropped = json.load(open(DROPPED)) if os.path.exists(DROPPED) else []
     # the DROP lowest expected edges over both pools (ties: more units first) among teams with MIN_N units or more
     new = {p['name'] for p in promoted}
     cand = [(mu + st[t['name']]['post'], -st[t['name']]['n'], 'md', t, st[t['name']]) for t in pool if t['name'] not in new]
     cand += [(rmu + rst[t['name']]['post'], -rst[t['name']]['n'], 'regional', t, rst[t['name']]) for t in reg]
-    out = [c for c in sorted(cand, key=lambda c: c[:2]) if c[4]['n'] >= MIN_N][:DROP]
+    out = [c for c in sorted(cand, key=lambda c: c[:2]) if c[4]['n'] >= MIN_N][:0 if fill else DROP]
     gone = {(c[2], c[3]['name']) for c in out}
     keep, rkeep = [t for t in pool if ('md', t['name']) not in gone], [t for t in reg if ('regional', t['name']) not in gone]
-    # the open slots (at most ADD), the M-D pool's first: every other one a common ladder six, the rest tournament teams; in neither
+    # the open slots (at most ADD unless filling), the M-D pool's first: every other one a common ladder six, the rest tournament teams; in neither
     # pool and never dropped
-    slots = (['md'] * max(0, target - len(keep)) + ['regional'] * max(0, size - len(rkeep)))[:ADD]
+    slots = (['md'] * max(0, target - len(keep)) + ['regional'] * max(0, size - len(rkeep)))[:None if fill else ADD]
     sixes, nbots, ngames, seen = ladder_sixes(now); tours, nev = tour_sixes(now)
     old = pool + reg + dropped; have = [key_of(t['sets']) for t in old]; used = {t['name'] for t in old}
     species = lambda sets: tuple(sorted(s['species'] for s in sets)); played = {species(t['sets']) for t in old}
@@ -362,12 +365,13 @@ def do_rotate(dry=False):
     for i, slot in enumerate(slots):
         a = next(src[i % 2], None) or next(src[1 - i % 2], None)
         if not a: break
-        count[a['kind']] += 1; name = f"md {a['kind']}-{tag} #{count[a['kind']]}"
-        while name in used: name += "'"
+        while True:   # the first free number: a fill may follow the day's rotation
+            count[a['kind']] += 1; name = f"md {a['kind']}-{tag} #{count[a['kind']]}"
+            if name not in used: break
         have.append(key_of(a['sets'])); played.add(species(a['sets'])); used.add(name)
         add.append(dict(a, name=name, pool=slot))
     fmt = lambda c: f"{c[3]['name']} ({c[2]} pool, {c[4]['w']}-{c[4]['l']}, {c[0] * 100:+.1f})"
-    say(f"rotate{' (dry run)' if dry else ''}: averages {mu * 100:+.1f} (M-D pool)" + (f" and {rmu * 100:+.1f} (regional pool)" if reg else '') + f"; drop {', '.join(map(fmt, out))}")
+    say(f"{'fill' if fill else 'rotate'}{' (dry run)' if dry else ''}: averages {mu * 100:+.1f} (M-D pool)" + (f" and {rmu * 100:+.1f} (regional pool)" if reg else '') + f"; drop {', '.join(map(fmt, out)) or 'none'}")
     say(f"  ladder: {ngames} rated M-D Bo3 games in the last {DAYS} days, {nbots} bot accounts left out, {len(sixes)} distinct sixes; "
         f"tournaments: {nev} in the last {TOUR_DAYS} days, {len(tours)} sixes with a top finish; "
         f"adding " + ', '.join(f"{a['name']} ({a['pool']} pool, {a['note']}: {'/'.join(s['species'] for s in a['sets'])})" for a in add))
@@ -384,7 +388,7 @@ def do_rotate(dry=False):
     save(REG_LIVE, rkeep + [team(a) for a in add if a['pool'] == 'regional'])
     do_weights(keep + [team(a) for a in add if a['pool'] == 'md'])
     if join: merge()
-    save(STATE, {'last_rotation': time.strftime('%Y-%m-%d'), 'at': time.strftime('%Y-%m-%d %H:%M')})
+    if not fill: save(STATE, {'last_rotation': time.strftime('%Y-%m-%d'), 'at': time.strftime('%Y-%m-%d %H:%M')})
     return out, add
 
 def loop():
@@ -404,6 +408,9 @@ if __name__ == '__main__':
     if cmd == 'weights': do_weights()
     elif cmd == 'rotate': do_rotate('--dry' in sys.argv)
     elif cmd == 'loop': loop()
+    elif cmd == 'merge':   # stop the loop first
+        if not merged(): merge()
+        do_rotate(fill=True)
     elif cmd == 'memes':
         if '--fill' in sys.argv: do_memes(rotate=False)
         R = meme_records()
